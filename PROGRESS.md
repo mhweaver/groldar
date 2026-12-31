@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 15 | 103 | 0 | 0 | 0 |
+| Element 3 | 118 | 14 | 104 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **22** | **183** | **0** | **0** | **0** |
+| **Total** | **205** | **21** | **184** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (103/118 drafted or further)
+## Element 3 (104/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -100,7 +100,7 @@ python3 scripts/progress.py --write
 | KT 16: Impedance Networks-1 | `content/element-3/kt-16-impedance-networks-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 17: Impedance Networks-2 | `content/element-3/kt-17-impedance-networks-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 18: Calculations | `content/element-3/kt-18-calculations.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement C: Components** | `content/element-3/subelement-c/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement C: Components** | `content/element-3/subelement-c/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 19: Photoconductive Devices | `content/element-3/kt-19-photoconductive-devices.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 20: Capacitors | `content/element-3/kt-20-capacitors.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 21: Transformers | `content/element-3/kt-21-transformers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
