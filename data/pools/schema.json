@@ -39,7 +39,11 @@
           },
           "answer": { "type": "string", "enum": ["A", "B", "C", "D"] },
           "cfr_citation": { "type": ["string", "null"] },
-          "figure": { "type": ["string", "null"] }
+          "figure": { "type": ["string", "null"] },
+          "figure_image": {
+            "type": ["string", "null"],
+            "description": "Hugo assets/-relative path to the official FCC pool graphic (e.g., figures/element3/fig-3b1.png), or null if no graphic applies."
+          }
         }
       }
     }

@@ -56,6 +56,7 @@ PUA_MAP = str.maketrans(
         "\uf0d6": "√",
         "\uf0b4": "×",
         "\uf0b8": "÷",
+        "\uf020": " ",
     }
 )
 
@@ -155,7 +156,28 @@ def _is_next_expected_letter(letter: str, choices: dict[str, str]) -> bool:
     return idx == 0 or order[idx - 1] in choices
 
 
-def parse_pool_text(raw_text: str, element: int, source_label: str) -> dict[str, Any]:
+def _resolve_figure_image(element: int, figure_label: str | None, assets_dir: Path | None) -> str | None:
+    if not figure_label:
+        return None
+    m = re.search(r"(\d+[A-Z]\d+)", figure_label, re.IGNORECASE)
+    if not m:
+        return None
+    code = m.group(1).lower()
+    if assets_dir is not None:
+        fig_dir = assets_dir / "figures" / f"element{element}"
+        for ext in ("png", "jpg", "jpeg", "svg"):
+            candidate = fig_dir / f"fig-{code}.{ext}"
+            if candidate.is_file():
+                return f"figures/element{element}/{candidate.name}"
+    return f"figures/element{element}/fig-{code}.png"
+
+
+def parse_pool_text(
+    raw_text: str,
+    element: int,
+    source_label: str,
+    assets_dir: Path | None = None,
+) -> dict[str, Any]:
     """Parse FCC Commercial Operator Question Pool text into canonical JSON dict."""
     text = raw_text.translate(PUA_MAP).replace("\r\n", "\n").replace("\r", "\n").replace("\f", "\n")
     lines = text.split("\n")
@@ -214,6 +236,7 @@ def parse_pool_text(raw_text: str, element: int, source_label: str) -> dict[str,
         fig_match = FIGURE_RE.search(current_q["question"])
         if fig_match and not current_q["figure"]:
             current_q["figure"] = fig_match.group(1).replace("  ", " ")
+        current_q["figure_image"] = _resolve_figure_image(element, current_q["figure"], assets_dir)
         cfr_match = CFR_RE.search(current_q["question"])
         if cfr_match and not current_q["cfr_citation"]:
             current_q["cfr_citation"] = _clean_ws(cfr_match.group(1))
@@ -280,6 +303,7 @@ def parse_pool_text(raw_text: str, element: int, source_label: str) -> dict[str,
                     "answer": answer_key.get(qid, ""),
                     "cfr_citation": None,
                     "figure": None,
+                    "figure_image": None,
                 }
                 current_choice = None
                 continue
@@ -434,7 +458,26 @@ Answer Key:     1-3A3 D
     assert p1["questions"][0]["answer"] == "D"
     assert p1["questions"][0]["choices"]["D"] == "No other channel than 16."
 
-    print("import_pools.py self-test PASSED (2-col choices, PUA symbols, missing hyphen/colon/prefix, comma & no-punct choices).")
+    sample_e8 = """
+Subelement A – RADAR Principles
+Key Topic 10: Circuits
+
+8-10A3 In the circuit shown in Fig. 8A6, which of the following is true?
+   A. Option A.
+   B. Option B.
+   C. Option C.
+   D. Option D.
+
+Answer Key: 8-10A3: B
+"""
+    p8 = parse_pool_text(sample_e8, element=8, source_label="self-test E8", assets_dir=Path("assets"))
+    assert len(p8["questions"]) == 1
+    assert p8["questions"][0]["figure"] == "Fig. 8A6"
+    assert p8["questions"][0]["figure_image"] == "figures/element8/fig-8a6.jpg"
+    assert _resolve_figure_image(3, "Figure 3B1", None) == "figures/element3/fig-3b1.png"
+    assert _resolve_figure_image(3, None, Path("assets")) is None
+
+    print("import_pools.py self-test PASSED (2-col choices, PUA symbols, missing hyphen/colon/prefix, comma & no-punct choices, figure_image).")
     return 0
 
 
@@ -442,6 +485,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Import official FCC question pools into canonical JSON.")
     parser.add_argument("--input-dir", type=Path, default=Path("sources/pools"))
     parser.add_argument("--output-dir", type=Path, default=Path("data/pools"))
+    parser.add_argument("--assets-dir", type=Path, default=Path("assets"))
     parser.add_argument("--element", type=int, choices=[1, 3, 8], help="Import only one element")
     parser.add_argument("--self-test", action="store_true", help="Run built-in parser self-test")
     args = parser.parse_args()
@@ -459,7 +503,12 @@ def main() -> int:
             print(f"[SKIP] Element {el}: no file found in {args.input_dir}/ (expected element{el}.pdf or .txt)")
             continue
         raw_text = extract_text_from_file(pool_file)
-        data = parse_pool_text(raw_text, element=el, source_label=ELEMENT_META[el]["source_label"])
+        data = parse_pool_text(
+            raw_text,
+            element=el,
+            source_label=ELEMENT_META[el]["source_label"],
+            assets_dir=args.assets_dir,
+        )
         out_path = args.output_dir / f"element{el}.json"
         out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"[OK] Element {el}: wrote {len(data['questions'])} questions -> {out_path}")

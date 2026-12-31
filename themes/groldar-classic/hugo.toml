@@ -13,6 +13,7 @@
   element_grid_aria_label = "Study Elements"
   question_count_label = "questions"
   question_aria_prefix = "Question"
+  figure_alt_prefix = ""
   quiz_question_label = "Questions"
   sources_heading = "Reference Sources"
   sources_aria_label = "Reference sources"

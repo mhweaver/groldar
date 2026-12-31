@@ -22,7 +22,8 @@
       },
       "answer": "A",
       "cfr_citation": null,
-      "figure": null
+      "figure": null,
+      "figure_image": null
     },
     {
       "id": "1-2A2",
@@ -40,7 +41,8 @@
       },
       "answer": "B",
       "cfr_citation": "Demo Ref §2.1",
-      "figure": null
+      "figure": null,
+      "figure_image": null
     },
     {
       "id": "1-2A3",
@@ -58,7 +60,8 @@
       },
       "answer": "C",
       "cfr_citation": null,
-      "figure": "Figure D-1"
+      "figure": "Figure D-1",
+      "figure_image": "figures/demo/fig-d1.png"
     },
     {
       "id": "1-2A4",
@@ -76,7 +79,8 @@
       },
       "answer": "D",
       "cfr_citation": "Demo Ref §4.3",
-      "figure": "Figure D-2"
+      "figure": null,
+      "figure_image": null
     }
   ]
 }

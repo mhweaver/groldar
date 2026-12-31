@@ -29,6 +29,7 @@ disableKinds = ["taxonomy", "term"]
   element_grid_aria_label = "Demo Elements"
   question_count_label = "demo questions"
   question_aria_prefix = "Demo Question"
+  figure_alt_prefix = "Demo"
   quiz_question_label = "Demo Questions"
   sources_heading = "Demo Reference Sources"
   sources_aria_label = "Demo reference sources"

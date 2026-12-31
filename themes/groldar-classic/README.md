@@ -61,13 +61,15 @@ Sites using `q` and `pool-quiz` must supply JSON files under `data/pools/element
       },
       "answer": "A",
       "cfr_citation": null,
-      "figure": null
+      "figure": null,
+      "figure_image": null
     }
   ]
 }
 ```
 
-- `cfr_citation` and `figure` are optional (`string` or `null`).
+- `cfr_citation`, `figure`, and `figure_image` are optional (`string` or `null`).
+- `figure_image` is an `assets/`-relative path to a raster image (PNG or JPG; required because Hugo reads `.Width` and `.Height` attributes when rendering the image inside inline popovers and quiz cards).
 - The theme degrades gracefully when `data/pools/` or a specific `element<N>.json` is absent (displaying `0 Qs` on element cards).
 
 ---
@@ -117,6 +119,7 @@ All params are lowercase `snake_case` (except the legacy keys `shortTitle`, `des
 | `element_grid_aria_label` | `"Study Elements"` | `aria-label` on the home element card grid |
 | `question_count_label` | `"questions"` | Suffix for the header question-count badge (`N <label>`) |
 | `question_aria_prefix` | `"Question"` | Prefix for inline badge `aria-label` (`<prefix> <ID>`) |
+| `figure_alt_prefix` | `""` | Optional prefix prepended to `figure` in image `alt` text (`<prefix> <figure> for question <ID>`) |
 | `quiz_question_label` | `"Questions"` | Suffix for the quiz panel heading (`Self-Check Quiz (N <label>)`) |
 | `sources_heading` | `"Reference Sources"` | Heading for the bottom reference box |
 | `sources_aria_label` | `"Reference sources"` | `aria-label` for the bottom reference box |

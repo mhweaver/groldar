@@ -9,6 +9,8 @@ from __future__ import annotations
 
 import math
 from pathlib import Path
+import struct
+import zlib
 
 # CSS custom properties matching the theme contract, paired with light-mode fallbacks
 BG = "var(--svg-bg, #f8fafd)"
@@ -119,11 +121,76 @@ def build_svg() -> str:
 """
 
 
+def build_demo_png(width: int = 320, height: int = 160) -> bytes:
+    """Emit a simple white-background schematic PNG using stdlib only."""
+    white = (255, 255, 255)
+    grid = (220, 228, 239)
+    ink = (51, 65, 85)
+    accent = (15, 76, 129)
+
+    pixels = bytearray(width * height * 3)
+
+    def set_px(x: int, y: int, rgb: tuple[int, int, int]) -> None:
+        if 0 <= x < width and 0 <= y < height:
+            i = (y * width + x) * 3
+            pixels[i], pixels[i + 1], pixels[i + 2] = rgb
+
+    def fill_rect(x0: int, y0: int, x1: int, y1: int, rgb: tuple[int, int, int]) -> None:
+        for y in range(y0, y1):
+            for x in range(x0, x1):
+                set_px(x, y, rgb)
+
+    def stroke_rect(x0: int, y0: int, x1: int, y1: int, rgb: tuple[int, int, int], t: int = 2) -> None:
+        fill_rect(x0, y0, x1, y0 + t, rgb)
+        fill_rect(x0, y1 - t, x1, y1, rgb)
+        fill_rect(x0, y0, x0 + t, y1, rgb)
+        fill_rect(x1 - t, y0, x1, y1, rgb)
+
+    # Background + light grid
+    fill_rect(0, 0, width, height, white)
+    for x in range(0, width, 32):
+        fill_rect(x, 0, x + 1, height, grid)
+    for y in range(0, height, 32):
+        fill_rect(0, y, width, y + 1, grid)
+
+    # Simple series circuit schematic outline (outer loop + resistor + source boxes)
+    stroke_rect(44, 34, 276, 126, ink, t=2)
+    fill_rect(128, 22, 192, 48, white)
+    stroke_rect(128, 22, 192, 48, accent, t=2)
+    fill_rect(128, 112, 192, 138, white)
+    stroke_rect(128, 112, 192, 138, ink, t=2)
+    # Battery/source vertical bars inside left lead
+    fill_rect(32, 72, 56, 88, white)
+    fill_rect(30, 76, 58, 79, ink)
+    fill_rect(36, 84, 52, 87, ink)
+    # Accent junction dots
+    for cx, cy in ((128, 35), (192, 35), (128, 125), (192, 125)):
+        fill_rect(cx - 3, cy - 3, cx + 3, cy + 3, accent)
+
+    raw = bytearray()
+    stride = width * 3
+    for y in range(height):
+        raw.append(0)  # PNG filter type 0 (None)
+        raw.extend(pixels[y * stride : (y + 1) * stride])
+
+    def chunk(tag: bytes, data: bytes) -> bytes:
+        return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data) & 0xFFFFFFFF)
+
+    ihdr = struct.pack(">IIBBBBB", width, height, 8, 2, 0, 0, 0)
+    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", ihdr) + chunk(b"IDAT", zlib.compress(bytes(raw), 9)) + chunk(b"IEND", b"")
+
+
 def main() -> None:
-    out_path = Path(__file__).resolve().parent.parent / "assets" / "diagrams" / "demo" / "sample-waveform.svg"
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(build_svg(), encoding="utf-8")
-    print(f"Wrote {out_path}")
+    root = Path(__file__).resolve().parent.parent
+    out_svg = root / "assets" / "diagrams" / "demo" / "sample-waveform.svg"
+    out_svg.parent.mkdir(parents=True, exist_ok=True)
+    out_svg.write_text(build_svg(), encoding="utf-8")
+    print(f"Wrote {out_svg}")
+
+    out_png = root / "assets" / "figures" / "demo" / "fig-d1.png"
+    out_png.parent.mkdir(parents=True, exist_ok=True)
+    out_png.write_bytes(build_demo_png())
+    print(f"Wrote {out_png}")
 
 
 if __name__ == "__main__":

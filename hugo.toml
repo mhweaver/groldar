@@ -28,6 +28,7 @@ disableKinds = ["taxonomy", "term"]
   element_grid_aria_label = "FCC License Elements"
   question_count_label = "FCC questions"
   question_aria_prefix = "FCC Question"
+  figure_alt_prefix = "Official FCC"
   quiz_question_label = "Official FCC Questions"
   sources_heading = "Public-Domain Reference Sources"
   sources_aria_label = "Authoritative public-domain references"
