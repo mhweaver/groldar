@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 466" width="880" height="466" role="img" aria-label="Rectangular Complex Impedance Plane" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Rectangular Complex Impedance Plane</title>
+  <desc>Complex impedance plane plotting series RL (20 + j19 ohms), series RC (400 - j318 ohms), and parallel RC (159 - j150 ohms).</desc>
+
+  <defs>
+    <marker id="e3kt16-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3kt16-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3kt16-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3kt16-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="466" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="32" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Rectangular Complex Impedance Plane (R ± jX)</text>
+  <text x="440" y="52" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Real resistance (R) is always plotted horizontally (+first); inductive (+j) points up, capacitive (−j) points down</text>
+  <rect x="24" y="70" width="832" height="376" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="94" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Quadrants I (Inductive) and IV (Capacitive)</text>
+  <text x="40" y="111" font-size="11.5" fill="var(--svg-muted, #526277)">Z = R + jX_L  (Series RL)   |   Z = R − jX_C  (Series RC)</text>
+  <line x1="116" y1="266" x2="540" y2="266" stroke="var(--svg-ink, #1b2430)" stroke-width="2" marker-end="url(#e3kt16-arr-accent)"/>
+  <line x1="116" y1="418" x2="116" y2="122" stroke="var(--svg-ink, #1b2430)" stroke-width="2" marker-end="url(#e3kt16-arr-accent)"/>
+  <text x="548" y="270" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Real Axis: R (Ω)</text>
+  <text x="128" y="130" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">+jX_L  (Inductive)</text>
+  <text x="128" y="412" font-size="12" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">−jX_C  (Capacitive)</text>
+  <line x1="290" y1="266" x2="290" y2="162" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="116" y1="162" x2="290" y2="162" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="116" y1="266" x2="286" y2="164" stroke="var(--svg-teal, #0d7a6f)" stroke-width="3" marker-end="url(#e3kt16-arr-teal)"/>
+  <text x="298" y="158" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Z = 20 + j19 Ω</text>
+  <text x="298" y="174" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Series RL (3-16B1)</text>
+  <line x1="436" y1="266" x2="436" y2="378" stroke="var(--svg-amber, #b45309)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="116" y1="378" x2="436" y2="378" stroke="var(--svg-amber, #b45309)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="116" y1="266" x2="432" y2="376" stroke="var(--svg-amber, #b45309)" stroke-width="3" marker-end="url(#e3kt16-arr-amber)"/>
+  <text x="428" y="394" font-size="12.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Z = 400 − j318 Ω</text>
+  <text x="428" y="409" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end">Series RC (3-16B6)</text>
+  <line x1="116" y1="266" x2="233" y2="334" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.6" stroke-dasharray="6,3" marker-end="url(#e3kt16-arr-accent)"/>
+  <text x="244" y="334" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">159 − j150 Ω</text>
+  <text x="244" y="348" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Parallel RC (3-16B5)</text>
+  <rect x="576" y="138" width="258" height="252" rx="8" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <text x="705" y="166" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Rectangular Form Rules</text>
+  <line x1="594" y1="178" x2="816" y2="178" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="594" y="204" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">1. Real R is ALWAYS written first</text>
+  <text x="594" y="226" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">2. Inductive X_L uses +j</text>
+  <text x="594" y="248" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">3. Capacitive X_C uses −j</text>
+  <line x1="594" y1="266" x2="816" y2="266" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="594" y="290" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Parallel RC Conversion:</text>
+  <text x="594" y="314" font-size="11" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">R_eq = (R · X²) / (R² + X²)</text>
+  <text x="594" y="336" font-size="11" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">X_eq = (R² · X) / (R² + X²)</text>
+  <text x="594" y="366" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-16B5: Z = 159 − j150 Ω</text>
+  <text x="440" y="434" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Parallel equivalent impedance is always smaller than either branch component alone.</text>
+</svg>

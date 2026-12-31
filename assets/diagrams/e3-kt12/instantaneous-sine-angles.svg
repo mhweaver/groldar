@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 466" width="880" height="466" role="img" aria-label="Instantaneous Sine Wave Amplitudes at 60, 150, and 240 Degrees" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Instantaneous Sine Wave Amplitudes at 60, 150, and 240 Degrees</title>
+  <desc>One cycle of a 5 V peak sine wave marking +4.3 V at 60 degrees (pi/3 rad), +2.5 V at 150 degrees, and -4.3 V at 240 degrees.</desc>
+
+  <defs>
+    <marker id="e3kt12-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3kt12-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3kt12-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3kt12-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="466" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="32" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Instantaneous Sine Wave Amplitudes (5 V Peak)</text>
+  <text x="440" y="52" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">e(θ) = E_peak × sin(θ) evaluated at 60° (π/3 rad), 150°, and 240°</text>
+  <rect x="24" y="70" width="832" height="376" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="94" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">One Complete 360° (2π rad) Cycle</text>
+  <text x="40" y="111" font-size="11.5" fill="var(--svg-muted, #526277)">Positive half-cycle (0°–180°) and negative half-cycle (180°–360°)</text>
+  <rect x="96" y="141.0" width="350.0" height="125" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.06"/>
+  <rect x="446.0" y="266" width="350.0" height="125" fill="var(--svg-red, #b91c1c)" fill-opacity="0.06"/>
+  <text x="271.0" y="133.0" font-size="11" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Positive Half-Cycle (+)</text>
+  <text x="621.0" y="409.0" font-size="11" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Negative Half-Cycle (−)</text>
+  <line x1="96" y1="141.0" x2="796" y2="141.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <text x="86" y="145.0" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+5 V</text>
+  <line x1="96" y1="158.5" x2="796" y2="158.5" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <text x="86" y="162.5" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+4.3 V</text>
+  <line x1="96" y1="203.5" x2="796" y2="203.5" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <text x="86" y="207.5" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+2.5 V</text>
+  <line x1="96" y1="266.0" x2="796" y2="266.0" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="86" y="270.0" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0 V</text>
+  <line x1="96" y1="328.5" x2="796" y2="328.5" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <text x="86" y="332.5" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">-2.5 V</text>
+  <line x1="96" y1="373.5" x2="796" y2="373.5" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <text x="86" y="377.5" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">-4.3 V</text>
+  <line x1="96" y1="391.0" x2="796" y2="391.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <text x="86" y="395.0" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">-5 V</text>
+  <line x1="96.0" y1="141.0" x2="96.0" y2="391.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="96.0" y="282" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">0°</text>
+  <line x1="271.0" y1="141.0" x2="271.0" y2="391.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="271.0" y="153.0" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">90° (π/2)</text>
+  <line x1="446.0" y1="141.0" x2="446.0" y2="391.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="446.0" y="282" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">180° (π)</text>
+  <line x1="621.0" y1="141.0" x2="621.0" y2="391.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <line x1="796.0" y1="141.0" x2="796.0" y2="391.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="796.0" y="282" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">360° (2π)</text>
+  <text x="621.0" y="258" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">270° (3π/2)</text>
+  <polyline points="96.0,266.0 99.9,261.6 103.8,257.3 107.7,252.9 111.6,248.6 115.4,244.3 119.3,240.0 123.2,235.8 127.1,231.5 131.0,227.4 134.9,223.2 138.8,219.2 142.7,215.2 146.6,211.2 150.4,207.3 154.3,203.5 158.2,199.8 162.1,196.1 166.0,192.5 169.9,189.0 173.8,185.7 177.7,182.4 181.6,179.2 185.4,176.1 189.3,173.1 193.2,170.2 197.1,167.5 201.0,164.9 204.9,162.4 208.8,160.0 212.7,157.7 216.6,155.6 220.4,153.7 224.3,151.8 228.2,150.1 232.1,148.5 236.0,147.1 239.9,145.8 243.8,144.7 247.7,143.7 251.6,142.9 255.4,142.2 259.3,141.7 263.2,141.3 267.1,141.1 271.0,141.0 274.9,141.1 278.8,141.3 282.7,141.7 286.6,142.2 290.4,142.9 294.3,143.7 298.2,144.7 302.1,145.8 306.0,147.1 309.9,148.5 313.8,150.1 317.7,151.8 321.6,153.7 325.4,155.6 329.3,157.7 333.2,160.0 337.1,162.4 341.0,164.9 344.9,167.5 348.8,170.2 352.7,173.1 356.6,176.1 360.4,179.2 364.3,182.4 368.2,185.7 372.1,189.0 376.0,192.5 379.9,196.1 383.8,199.8 387.7,203.5 391.6,207.3 395.4,211.2 399.3,215.2 403.2,219.2 407.1,223.2 411.0,227.4 414.9,231.5 418.8,235.8 422.7,240.0 426.6,244.3 430.4,248.6 434.3,252.9 438.2,257.3 442.1,261.6 446.0,266.0 449.9,270.4 453.8,274.7 457.7,279.1 461.6,283.4 465.4,287.7 469.3,292.0 473.2,296.2 477.1,300.5 481.0,304.6 484.9,308.8 488.8,312.8 492.7,316.8 496.6,320.8 500.4,324.7 504.3,328.5 508.2,332.2 512.1,335.9 516.0,339.5 519.9,343.0 523.8,346.3 527.7,349.6 531.6,352.8 535.4,355.9 539.3,358.9 543.2,361.8 547.1,364.5 551.0,367.1 554.9,369.6 558.8,372.0 562.7,374.3 566.6,376.4 570.4,378.3 574.3,380.2 578.2,381.9 582.1,383.5 586.0,384.9 589.9,386.2 593.8,387.3 597.7,388.3 601.6,389.1 605.4,389.8 609.3,390.3 613.2,390.7 617.1,390.9 621.0,391.0 624.9,390.9 628.8,390.7 632.7,390.3 636.6,389.8 640.4,389.1 644.3,388.3 648.2,387.3 652.1,386.2 656.0,384.9 659.9,383.5 663.8,381.9 667.7,380.2 671.6,378.3 675.4,376.4 679.3,374.3 683.2,372.0 687.1,369.6 691.0,367.1 694.9,364.5 698.8,361.8 702.7,358.9 706.6,355.9 710.4,352.8 714.3,349.6 718.2,346.3 722.1,343.0 726.0,339.5 729.9,335.9 733.8,332.2 737.7,328.5 741.6,324.7 745.4,320.8 749.3,316.8 753.2,312.8 757.1,308.8 761.0,304.6 764.9,300.5 768.8,296.2 772.7,292.0 776.6,287.7 780.4,283.4 784.3,279.1 788.2,274.7 792.1,270.4 796.0,266.0" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="3"/>
+  <line x1="212.7" y1="266.0" x2="212.7" y2="157.7" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6" stroke-dasharray="3,3"/>
+  <circle cx="212.7" cy="157.7" r="6.5" fill="var(--svg-teal, #0d7a6f)" stroke="var(--svg-surface, #ffffff)" stroke-width="2"/>
+  <text x="194.66666666666666" y="143.74682452694518" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="end">60° (π/3 rad) → +4.3 V</text>
+  <text x="194.66666666666666" y="157.74682452694518" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5 × sin 60° = +4.33 V</text>
+  <line x1="387.7" y1="266.0" x2="387.7" y2="203.5" stroke="var(--svg-amber, #b45309)" stroke-width="1.6" stroke-dasharray="3,3"/>
+  <circle cx="387.7" cy="203.5" r="6.5" fill="var(--svg-amber, #b45309)" stroke="var(--svg-surface, #ffffff)" stroke-width="2"/>
+  <text x="401.6666666666667" y="191.5" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">150° → +2.5 V</text>
+  <text x="401.6666666666667" y="205.5" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5 × sin 150° = +2.50 V</text>
+  <line x1="562.7" y1="266.0" x2="562.7" y2="374.3" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6" stroke-dasharray="3,3"/>
+  <circle cx="562.7" cy="374.3" r="6.5" fill="var(--svg-red, #b91c1c)" stroke="var(--svg-surface, #ffffff)" stroke-width="2"/>
+  <text x="548.6666666666666" y="390.2531754730548" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="end">240° → −4.3 V</text>
+  <text x="548.6666666666666" y="404.2531754730548" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5 × sin 240° = −4.33 V</text>
+  <text x="440" y="434" font-size="11.5" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Convert radians to degrees:  deg = rad × (180° / π)   →   π/3 rad = 60°</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 466" width="880" height="466" role="img" aria-label="Polar Coordinate Representation for Series and Parallel Impedance" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Polar Coordinate Representation for Series and Parallel Impedance</title>
+  <desc>Polar plot of 500 ohms at +37 deg, 240 ohms at +36.9 deg, and 500 ohms at -53.1 deg, paired with series and parallel magnitude and angle formulas.</desc>
+
+  <defs>
+    <marker id="e3kt17-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3kt17-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3kt17-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3kt17-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="466" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="32" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Polar Coordinates: Magnitude ∠ Phase Angle</text>
+  <text x="440" y="52" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Arrow length represents impedance magnitude |Z|; angle from 0° indicates phase angle θ</text>
+  <rect x="24" y="70" width="480" height="376" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="94" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Polar Phasor Plot (3-17B6)</text>
+  <text x="40" y="111" font-size="11.5" fill="var(--svg-muted, #526277)">Inductive = +θ (Quadrant I)   •   Capacitive = −θ (Quadrant IV)</text>
+  <path d="M 148 154.0 A 112.0 112.0 0 0 1 148 378.0" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="264.0" y="280" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">250 Ω</text>
+  <path d="M 148 42.0 A 224.0 224.0 0 0 1 148 490.0" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="376.0" y="280" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">500 Ω</text>
+  <line x1="148" y1="266" x2="148.0" y2="490.0" stroke="var(--svg-ink, #1b2430)" stroke-width="1.1"/>
+  <text x="148.00000000000003" y="512.0" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">-90°</text>
+  <line x1="148" y1="266" x2="306.4" y2="424.4" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.1"/>
+  <text x="319.1198410471445" y="441.1198410471445" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">-45°</text>
+  <line x1="148" y1="266" x2="372.0" y2="266.0" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="390.0" y="270.0" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">0°</text>
+  <line x1="148" y1="266" x2="306.4" y2="107.6" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.1"/>
+  <text x="319.1198410471445" y="98.88015895285551" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">+45°</text>
+  <line x1="148" y1="266" x2="148.0" y2="42.0" stroke="var(--svg-ink, #1b2430)" stroke-width="1.1"/>
+  <text x="148.00000000000003" y="28.0" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">+90°</text>
+  <line x1="148" y1="266" x2="326.9" y2="131.2" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.8" marker-end="url(#e3kt17-arr-teal)"/>
+  <text x="332.8943542505936" y="121.1934348139412" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">500 Ω ∠ +37°</text>
+  <text x="332.8943542505936" y="135.1934348139412" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Series RLC (3-17B4)</text>
+  <line x1="148" y1="266" x2="234.0" y2="201.4" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.8" marker-end="url(#e3kt17-arr-accent)"/>
+  <text x="231.98209448053197" y="219.44281737296097" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">240 Ω ∠ +36.9°</text>
+  <text x="231.98209448053197" y="232.44281737296097" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Parallel RL (3-17B5)</text>
+  <line x1="148" y1="266" x2="282.5" y2="445.1" stroke="var(--svg-amber, #b45309)" stroke-width="2.8" marker-end="url(#e3kt17-arr-amber)"/>
+  <text x="290.494130472998" y="439.1293635011083" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">500 Ω ∠ −53.1°</text>
+  <text x="290.494130472998" y="453.1293635011083" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Series RC (3-17B3)</text>
+  <rect x="524" y="70" width="332" height="376" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="540" y="94" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Series vs. Parallel Polar Formulas</text>
+  <text x="540" y="111" font-size="11.5" fill="var(--svg-muted, #526277)">Watch the inverted tangent ratio!</text>
+  <rect x="544" y="128" width="292" height="104" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="560" y="152" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Series Circuits (R, X in series)</text>
+  <text x="560" y="180" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">|Z| = √(R² + X²)</text>
+  <text x="560" y="206" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">θ = arctan(X / R)</text>
+  <rect x="544" y="246" width="292" height="104" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="560" y="270" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Parallel Circuits (R, X in parallel)</text>
+  <text x="560" y="298" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">|Z| = (R · X) / √(R² + X²)</text>
+  <text x="560" y="324" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">θ = ±arctan(R / X)</text>
+  <rect x="544" y="366" width="292" height="58" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
+  <text x="690" y="389" font-size="12" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Sign Rule (Always!)</text>
+  <text x="690" y="409" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Inductive (+X_L) = +θ   |   Capacitive (−X_C) = −θ</text>
+</svg>

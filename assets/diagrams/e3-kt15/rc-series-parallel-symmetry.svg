@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 466" width="880" height="466" role="img" aria-label="RC Time Constant Symmetry Across Single, Series, and Parallel Topologies" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>RC Time Constant Symmetry Across Single, Series, and Parallel Topologies</title>
+  <desc>Three-column comparison showing why a single R and C, two in series, and two in parallel all yield the exact same 220 second time constant.</desc>
+
+  <defs>
+    <marker id="e3kt15-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3kt15-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3kt15-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3kt15-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="466" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="32" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">RC Time Constant Symmetry: Single, Series, &amp; Parallel</text>
+  <text x="440" y="52" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Identical factor changes in R_T and C_T cancel out — all three topologies yield the exact same τ</text>
+  <rect x="24" y="72" width="264" height="340" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Single R &amp; C</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Baseline topology</text>
+  <rect x="80" y="150" width="152" height="100" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <rect x="124" y="140" width="64" height="20" fill="var(--svg-surface, #ffffff)"/>
+  <polyline points="126,150 132,141 142,159 152,141 162,159 172,141 180,159 186,150" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.3"/>
+  <text x="156" y="134" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1 MΩ</text>
+  <rect x="220" y="191" width="24" height="18" fill="var(--svg-surface, #ffffff)"/>
+  <line x1="220" y1="194" x2="244" y2="194" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.6"/>
+  <line x1="220" y1="206" x2="244" y2="206" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.6"/>
+  <text x="212" y="204" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">220 µF</text>
+  <circle cx="80" cy="184" r="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <circle cx="80" cy="216" r="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <rect x="76" y="188" width="8" height="24" fill="var(--svg-surface, #ffffff)"/>
+  <rect x="44" y="278" width="224" height="114" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="156" y="304" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">R_T = 1 MΩ</text>
+  <text x="156" y="328" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C_T = 220 µF</text>
+  <line x1="62" y1="344" x2="250" y2="344" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="156" y="369" font-size="13" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">τ = 1 × 220 = 220 s</text>
+  <rect x="308" y="72" width="264" height="340" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="324" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Two in Series</text>
+  <text x="324" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">R doubles, C halves</text>
+  <rect x="348" y="150" width="184" height="100" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <rect x="370" y="140" width="48" height="20" fill="var(--svg-surface, #ffffff)"/>
+  <polyline points="372,150 378,142 386,158 394,142 402,158 410,142 416,150" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <text x="394" y="134" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1 MΩ</text>
+  <rect x="446" y="140" width="48" height="20" fill="var(--svg-surface, #ffffff)"/>
+  <polyline points="448,150 454,142 462,158 470,142 478,158 486,142 492,150" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <text x="470" y="134" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1 MΩ</text>
+  <rect x="520" y="174" width="24" height="12" fill="var(--svg-surface, #ffffff)"/>
+  <line x1="520" y1="176" x2="544" y2="176" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="520" y1="184" x2="544" y2="184" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <text x="512" y="184" font-size="9.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">220 µF</text>
+  <rect x="520" y="216" width="24" height="12" fill="var(--svg-surface, #ffffff)"/>
+  <line x1="520" y1="218" x2="544" y2="218" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="520" y1="226" x2="544" y2="226" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <text x="512" y="226" font-size="9.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">220 µF</text>
+  <circle cx="348" cy="184" r="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <circle cx="348" cy="216" r="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <rect x="344" y="188" width="8" height="24" fill="var(--svg-surface, #ffffff)"/>
+  <rect x="328" y="278" width="224" height="114" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="440" y="304" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">R_T = 2 MΩ  (×2)</text>
+  <text x="440" y="328" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C_T = 110 µF  (÷2)</text>
+  <line x1="346" y1="344" x2="534" y2="344" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="369" font-size="13" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">τ = 2 × 110 = 220 s</text>
+  <rect x="592" y="72" width="264" height="340" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="608" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Two in Parallel</text>
+  <text x="608" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">R halves, C doubles</text>
+  <line x1="624" y1="150" x2="824" y2="150" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="624" y1="250" x2="824" y2="250" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="654" y1="150" x2="654" y2="250" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <rect x="644" y="176" width="20" height="48" fill="var(--svg-surface, #ffffff)"/>
+  <polyline points="654,176 646,183 662,192 646,201 662,210 646,218 654,224" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
+  <text x="654" y="141" font-size="9.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1 MΩ</text>
+  <line x1="706" y1="150" x2="706" y2="250" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <rect x="696" y="176" width="20" height="48" fill="var(--svg-surface, #ffffff)"/>
+  <polyline points="706,176 698,183 714,192 698,201 714,210 698,218 706,224" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
+  <text x="706" y="141" font-size="9.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1 MΩ</text>
+  <line x1="760" y1="150" x2="760" y2="250" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <rect x="748" y="192" width="24" height="16" fill="var(--svg-surface, #ffffff)"/>
+  <line x1="749" y1="195" x2="771" y2="195" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <line x1="749" y1="205" x2="771" y2="205" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <text x="760" y="141" font-size="9.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">220µ</text>
+  <line x1="808" y1="150" x2="808" y2="250" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <rect x="796" y="192" width="24" height="16" fill="var(--svg-surface, #ffffff)"/>
+  <line x1="797" y1="195" x2="819" y2="195" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <line x1="797" y1="205" x2="819" y2="205" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <text x="808" y="141" font-size="9.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">220µ</text>
+  <rect x="612" y="278" width="224" height="114" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="724" y="304" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">R_T = 0.5 MΩ  (÷2)</text>
+  <text x="724" y="328" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C_T = 440 µF  (×2)</text>
+  <line x1="630" y1="344" x2="818" y2="344" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="724" y="369" font-size="13" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">τ = 0.5 × 440 = 220 s</text>
+  <rect x="24" y="424" width="832" height="28" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="442" font-size="11.2" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Rule: MΩ × µF = seconds   •   ×2 and ÷2 cancel out!   •   Same symmetry applies to 470 kΩ &amp; 100 µF → 47 s (3-15B1–B6)</text>
+</svg>

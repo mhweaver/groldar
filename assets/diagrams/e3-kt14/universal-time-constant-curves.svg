@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 466" width="880" height="466" role="img" aria-label="Universal RC and RL Time Constant Curves" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Universal RC and RL Time Constant Curves</title>
+  <desc>Plot of exponential charging (1 - e^-n) and discharging (e^-n) curves from 0 to 5 time constants with callouts at 1t (63.2%/36.8%), 2t (86.5%/13.5%), 3t (95%/5%), and 5t (99.3%/0.7%).</desc>
+
+  <defs>
+    <marker id="e3kt14-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3kt14-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3kt14-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3kt14-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="466" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="32" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Universal RC &amp; RL Time Constant Curves (1τ to 5τ)</text>
+  <text x="440" y="52" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Exponential charging / build-up (1 − e⁻ⁿ) and discharging / decay (e⁻ⁿ) across 5 time constants</text>
+  <rect x="24" y="70" width="832" height="376" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="94" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Percentage of Supply / Maximum Value vs. Elapsed Time Constants</text>
+  <text x="40" y="111" font-size="11.5" fill="var(--svg-muted, #526277)">RC: τ = R × C (voltage)   |   RL: τ = L / R (current)</text>
+  <line x1="92" y1="388.0" x2="782" y2="388.0" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="82" y="392.0" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0%</text>
+  <line x1="92" y1="340.0" x2="782" y2="340.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <text x="82" y="344.0" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">20%</text>
+  <line x1="92" y1="292.0" x2="782" y2="292.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <text x="82" y="296.0" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">40%</text>
+  <line x1="92" y1="244.0" x2="782" y2="244.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <text x="82" y="248.0" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">60%</text>
+  <line x1="92" y1="196.0" x2="782" y2="196.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <text x="82" y="200.0" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">80%</text>
+  <line x1="92" y1="148.0" x2="782" y2="148.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <text x="82" y="152.0" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">100%</text>
+  <line x1="92.0" y1="148.0" x2="92.0" y2="388.0" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="92.0" y="406" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0τ</text>
+  <line x1="230.0" y1="148.0" x2="230.0" y2="388.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <text x="230.0" y="406" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1τ</text>
+  <line x1="368.0" y1="148.0" x2="368.0" y2="388.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <text x="368.0" y="406" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2τ</text>
+  <line x1="506.0" y1="148.0" x2="506.0" y2="388.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <text x="506.0" y="406" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3τ</text>
+  <line x1="644.0" y1="148.0" x2="644.0" y2="388.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <text x="644.0" y="406" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4τ</text>
+  <line x1="782.0" y1="148.0" x2="782.0" y2="388.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0" stroke-dasharray="4,3"/>
+  <text x="782.0" y="406" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5τ</text>
+  <polyline points="92.0,388.0 98.9,376.3 105.8,365.2 112.7,354.6 119.6,344.5 126.5,334.9 133.4,325.8 140.3,317.1 147.2,308.9 154.1,301.0 161.0,293.6 167.9,286.5 174.8,279.7 181.7,273.3 188.6,267.2 195.5,261.4 202.4,255.8 209.3,250.6 216.2,245.6 223.1,240.8 230.0,236.3 236.9,232.0 243.8,227.9 250.7,224.0 257.6,220.3 264.5,216.8 271.4,213.4 278.3,210.2 285.2,207.2 292.1,204.3 299.0,201.6 305.9,198.9 312.8,196.5 319.7,194.1 326.6,191.8 333.5,189.7 340.4,187.7 347.3,185.7 354.2,183.9 361.1,182.1 368.0,180.5 374.9,178.9 381.8,177.4 388.7,176.0 395.6,174.6 402.5,173.3 409.4,172.1 416.3,170.9 423.2,169.8 430.1,168.7 437.0,167.7 443.9,166.7 450.8,165.8 457.7,165.0 464.6,164.1 471.5,163.3 478.4,162.6 485.3,161.9 492.2,161.2 499.1,160.6 506.0,159.9 512.9,159.4 519.8,158.8 526.7,158.3 533.6,157.8 540.5,157.3 547.4,156.9 554.3,156.4 561.2,156.0 568.1,155.6 575.0,155.2 581.9,154.9 588.8,154.6 595.7,154.2 602.6,153.9 609.5,153.6 616.4,153.4 623.3,153.1 630.2,152.9 637.1,152.6 644.0,152.4 650.9,152.2 657.8,152.0 664.7,151.8 671.6,151.6 678.5,151.4 685.4,151.3 692.3,151.1 699.2,150.9 706.1,150.8 713.0,150.7 719.9,150.5 726.8,150.4 733.7,150.3 740.6,150.2 747.5,150.1 754.4,150.0 761.3,149.9 768.2,149.8 775.1,149.7 782.0,149.6" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="3"/>
+  <polyline points="92.0,148.0 98.9,159.7 105.8,170.8 112.7,181.4 119.6,191.5 126.5,201.1 133.4,210.2 140.3,218.9 147.2,227.1 154.1,235.0 161.0,242.4 167.9,249.5 174.8,256.3 181.7,262.7 188.6,268.8 195.5,274.6 202.4,280.2 209.3,285.4 216.2,290.4 223.1,295.2 230.0,299.7 236.9,304.0 243.8,308.1 250.7,312.0 257.6,315.7 264.5,319.2 271.4,322.6 278.3,325.8 285.2,328.8 292.1,331.7 299.0,334.4 305.9,337.1 312.8,339.5 319.7,341.9 326.6,344.2 333.5,346.3 340.4,348.3 347.3,350.3 354.2,352.1 361.1,353.9 368.0,355.5 374.9,357.1 381.8,358.6 388.7,360.0 395.6,361.4 402.5,362.7 409.4,363.9 416.3,365.1 423.2,366.2 430.1,367.3 437.0,368.3 443.9,369.3 450.8,370.2 457.7,371.0 464.6,371.9 471.5,372.7 478.4,373.4 485.3,374.1 492.2,374.8 499.1,375.4 506.0,376.1 512.9,376.6 519.8,377.2 526.7,377.7 533.6,378.2 540.5,378.7 547.4,379.1 554.3,379.6 561.2,380.0 568.1,380.4 575.0,380.8 581.9,381.1 588.8,381.4 595.7,381.8 602.6,382.1 609.5,382.4 616.4,382.6 623.3,382.9 630.2,383.1 637.1,383.4 644.0,383.6 650.9,383.8 657.8,384.0 664.7,384.2 671.6,384.4 678.5,384.6 685.4,384.7 692.3,384.9 699.2,385.1 706.1,385.2 713.0,385.3 719.9,385.5 726.8,385.6 733.7,385.7 740.6,385.8 747.5,385.9 754.4,386.0 761.3,386.1 768.2,386.2 775.1,386.3 782.0,386.4" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.6" stroke-dasharray="7,4"/>
+  <circle cx="230.0" cy="236.3" r="5" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <circle cx="230.0" cy="299.7" r="5" fill="var(--svg-amber, #b45309)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <text x="236.0" y="226.32" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">63.2%</text>
+  <text x="236.0" y="315.68" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">36.8%</text>
+  <circle cx="368.0" cy="180.4" r="5" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <circle cx="368.0" cy="355.6" r="5" fill="var(--svg-amber, #b45309)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <text x="374.0" y="170.4" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">86.5%</text>
+  <text x="374.0" y="371.6" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">13.5%</text>
+  <circle cx="506.0" cy="160.0" r="5" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <circle cx="506.0" cy="376.0" r="5" fill="var(--svg-amber, #b45309)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <text x="512.0" y="150.0" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">95.0%</text>
+  <text x="512.0" y="367.0" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5.0%</text>
+  <circle cx="644.0" cy="152.3" r="5" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <circle cx="644.0" cy="383.7" r="5" fill="var(--svg-amber, #b45309)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <text x="650.0" y="142.32" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">98.2%</text>
+  <circle cx="782.0" cy="149.7" r="5" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <circle cx="782.0" cy="386.3" r="5" fill="var(--svg-amber, #b45309)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <text x="776.0" y="139.68" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">99.3%</text>
+  <text x="776.0" y="377.32" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0.7%</text>
+  <rect x="502" y="84" width="332" height="32" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="668" y="105" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">RC: τ = R × C   |   RL: τ = L / R</text>
+  <line x1="278" y1="262" x2="314" y2="262" stroke="var(--svg-accent, #0f4c81)" stroke-width="3"/>
+  <text x="322" y="266" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Charging / Build-up:  1 − e⁻ⁿ</text>
+  <line x1="278" y1="284" x2="314" y2="284" stroke="var(--svg-amber, #b45309)" stroke-width="2.6" stroke-dasharray="7,4"/>
+  <text x="322" y="288" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Discharging / Decay:  e⁻ⁿ</text>
+  <text x="440" y="434" font-size="11.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Key Exam Landmarks:  1τ = 63.2% charged / 36.8% left   •   2τ = 86.5% / 13.5%   •   5τ ≈ 99.3% complete</text>
+</svg>

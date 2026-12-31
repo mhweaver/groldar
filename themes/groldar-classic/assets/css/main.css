@@ -1060,6 +1060,20 @@ summary.nav-sub-title:hover {
   max-width: 100%;
   border-radius: 6px;
 }
+.diagram-raster {
+  padding: 10px 12px;
+  border-radius: 8px;
+  color-scheme: only light;
+  background: #ffffff;
+  color: #1b2430;
+  text-align: center;
+}
+.diagram-raster img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
 @media (max-width: 640px) {
   .diagram-scroll svg {
     min-width: 540px;
