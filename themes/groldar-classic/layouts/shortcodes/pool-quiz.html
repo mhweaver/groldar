@@ -24,7 +24,7 @@
 <section class="quiz-panel" id="self-check-quiz" aria-labelledby="quiz-heading">
   <div class="quiz-header">
     <div>
-      <h2 id="quiz-heading">Self-Check Quiz ({{ len $resolved }} Official FCC Questions)</h2>
+      <h2 id="quiz-heading">Self-Check Quiz ({{ len $resolved }} {{ site.Params.quiz_question_label | default "Questions" }})</h2>
       <p class="quiz-subtitle">Pulled directly from canonical <code>data/pools/{{ $poolKey }}.json</code> — click a choice to check your answer.</p>
     </div>
     <div class="quiz-controls">

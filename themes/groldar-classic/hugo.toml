@@ -1,0 +1,18 @@
+[module]
+  [module.hugoVersion]
+    extended = false
+    min = "0.173.0"
+
+[params]
+  shortTitle = "Study Guide"
+  brand_title = "Interactive Textbook & Question Pool Guide"
+  storage_prefix = "studyguide"
+  hero_eyebrow = "Open-Source Study Guide & Interactive Textbook"
+  home_nav_label = "Overview & Study Plan"
+  filter_placeholder = "Filter topic or Q-ID…"
+  element_grid_aria_label = "Study Elements"
+  question_count_label = "questions"
+  question_aria_prefix = "Question"
+  quiz_question_label = "Questions"
+  sources_heading = "Reference Sources"
+  sources_aria_label = "Reference sources"

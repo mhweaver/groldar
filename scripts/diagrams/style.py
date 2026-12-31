@@ -1,8 +1,9 @@
 """Shared SVG styling and primitive helpers for GROLDAR technical diagrams.
 
-All generated SVGs use CSS custom properties defined in `assets/css/main.css`
-with explicit light-mode fallback values so they render crisply both inline
-(light & dark mode) and when opened standalone in a viewer.
+All generated SVGs use CSS custom properties defined in
+`themes/groldar-classic/assets/css/main.css` with explicit light-mode fallback
+values so they render crisply both inline (light & dark mode) and when opened
+standalone in a viewer.
 """
 
 from __future__ import annotations

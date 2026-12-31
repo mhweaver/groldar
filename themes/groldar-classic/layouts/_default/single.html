@@ -22,7 +22,7 @@
     <div class="topic-meta">
       <span class="status-badge status-{{ $status }}">{{ $status }}</span>
       {{ with .Params.questions }}
-        <span class="qcount-badge">{{ len . }} FCC questions</span>
+        <span class="qcount-badge">{{ len . }} {{ site.Params.question_count_label | default "questions" }}</span>
       {{ end }}
       <button type="button" class="studied-btn" id="studied-toggle" data-topic-id="{{ $tid }}" aria-pressed="false">
         <span class="studied-icon" aria-hidden="true">○</span>
@@ -36,8 +36,8 @@
   </div>
 
   {{ with .Params.sources }}
-  <aside class="sources-box" aria-label="Authoritative public-domain references">
-    <h2>Public-Domain Reference Sources</h2>
+  <aside class="sources-box" aria-label="{{ site.Params.sources_aria_label | default "Reference sources" }}">
+    <h2>{{ site.Params.sources_heading | default "Reference Sources" }}</h2>
     <ul>
       {{ range . }}
         <li>{{ . }}</li>

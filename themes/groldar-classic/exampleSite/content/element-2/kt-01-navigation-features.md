@@ -1,0 +1,46 @@
+---
+title: "Navigation, Theme & Print Features"
+element: 2
+subelement: "A"
+subelement_title: "Navigation & Reading Flow"
+key_topic: 1
+weight: 1
+status: "verified"
+summary: "Walkthrough of sidebar search, element filter tabs, breadcrumbs, prev/next cards, dark mode, studied persistence, mobile drawer, and print CSS."
+sources:
+  - "groldar-classic client script (themes/groldar-classic/assets/js/site.js)"
+  - "groldar-classic print stylesheet (themes/groldar-classic/assets/css/print.css)"
+---
+
+This chapter documents and lets you manually test every interactive navigation and chrome feature provided by `groldar-classic`.
+
+## Sidebar Filter & Element Tabs
+
+- **Live search input:** Type a word like `formula`, a subelement name, a key topic number (`kt 4`), or a question ID (`1-2A1`) in the sidebar search box. Matching elements and subelements expand automatically; non-matching items hide; clearing restores the previous state.
+- **Element tabs (`All`, `E1`, `E2`, `E9`):** Generated dynamically from `[[params.elements]]`. Selecting `E9` demonstrates the empty-element fallback message (`No key topics scaffolded yet.`).
+
+## Breadcrumbs & Previous / Next Cards
+
+- At the top of every chapter, `.breadcrumb` links back to the home page and current section.
+- At the bottom of every chapter, `.topic-nav` renders Previous and Next cards computed from `.CurrentSection.RegularPages.ByWeight`. Because this is the first chapter in Element 2, only the **Next →** card appears.
+
+## Color Scheme Toggle & Persistence
+
+Click the **Dark / Light** button in the top bar:
+
+1. Switching away from your OS default stores `"light"` or `"dark"` in `localStorage` under `<storage_prefix>-color-scheme`.
+2. An inline `<script>` in `<head>` applies the stored value before first paint to prevent a flash of the wrong theme.
+3. Because this demo uses `storage_prefix = "groldar-classic-demo"`, toggling here does **not** overwrite the main GROLDAR study guide's preference on the same origin.
+
+## Studied Progress Toggle
+
+Click **Mark as Studied** in the chapter header to persist completion in `<storage_prefix>_studied`:
+
+- The button flips to active state and updates `aria-pressed="true"`.
+- A checkmark (`✓`) appears next to this chapter in the sidebar.
+- The **Studied** counter in the top bar increments immediately across page loads.
+
+## Mobile Drawer & Print Stylesheet
+
+- **Narrow viewports:** Resize the window below the mobile breakpoint to test the hamburger menu button, slide-out drawer, backdrop overlay, and close button.
+- **Print preview:** Open your browser's Print dialog to confirm `assets/css/print.css` hides navigation chrome and formats prose, formulas, diagrams, and quiz cards cleanly for paper or PDF output.

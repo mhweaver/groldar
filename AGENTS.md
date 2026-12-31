@@ -19,10 +19,12 @@ This file defines the strict rules and repeatable workflow for authoring, review
 3. **Original, consistent vector art.**
    - Prefer scripted SVG generators under `scripts/diagrams/` using shared helpers in `scripts/diagrams/style.py`.
    - Output SVGs into `assets/diagrams/<slug>/` and embed via `{{< diagram src="diagrams/<slug>/<name>.svg" caption="..." >}}`.
-   - Use CSS custom properties (`--svg-*`) defined in `assets/css/main.css` with light-mode fallbacks so diagrams automatically support both light and dark modes.
+   - Use CSS custom properties (`--svg-*`) defined in `themes/groldar-classic/assets/css/main.css` (and preserved by any alternative theme) with light-mode fallbacks so diagrams automatically support both light and dark modes.
    - Always commit **both** the Python generator script and the rendered `.svg` output.
-4. **Subpath-safe Hugo links & zero bloat.**
-   - Always use `.RelPermalink` or `relURL` for internal links (GitHub Pages deploys under `/groldar/`).
+4. **Subpath-safe Hugo links, standalone themes & zero bloat.**
+   - Always use `.RelPermalink` or `relURL` for internal links (GitHub Pages deploys under `/groldar/`, and theme demos under `/groldar/themes/<theme-name>/`).
+   - Keep theme templates under `themes/<theme-name>/` completely site-agnostic (put site-specific copy, element metadata, and `storage_prefix` in root `hugo.toml`).
+   - Whenever adding or changing a theme feature, add or update a corresponding demonstration page in `themes/<theme-name>/exampleSite/`.
    - Keep frontend dependencies minimal: plain semantic HTML, modern CSS (`color-scheme`, `light-dark()`, native Popover API + Anchor Positioning with fallbacks), and vanilla JS.
 
 ---

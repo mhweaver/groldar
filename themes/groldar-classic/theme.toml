@@ -1,0 +1,12 @@
+name = "groldar-classic"
+license = "MIT"
+description = "Clean, zero-dependency Hugo theme for public-domain-grounded textbook study guides with interactive question pools, inline question popovers, formulas, and dark-mode-aware SVG diagrams."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-classic"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-classic/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "textbook", "documentation", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"
