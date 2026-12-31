@@ -1,0 +1,75 @@
+# GROLDAR — FCC Commercial Radio Study Guide
+
+An open-source, textbook-style study guide and interactive quiz trainer for the **FCC Commercial Radio Operator License** written exams:
+
+- **Element 1** — Marine Radio Operator Permit (MROP)
+- **Element 3** — General Radiotelephone Operator License (GROL)
+- **Element 8** — Ship Radar Endorsement
+
+Built with **Hugo**, **zero-dependency CSS/JS**, scripted **original vector SVG diagrams**, a **zero-cost offline SQLite FTS5 RAG layer**, and automated coverage/copyright QA.
+
+---
+
+## Quick Start
+
+### Prerequisites
+- **Hugo Extended** (`0.173.2` or compatible)
+- **Python 3.12+** (stdlib only — no `pip install` required)
+- **poppler-utils** (`pdftotext`) for parsing FCC pool PDFs and NEETS modules
+
+### Local Build & Preview
+
+```bash
+python3 scripts/verify_coverage.py
+hugo --gc --minify
+hugo server -D
+```
+
+---
+
+## Loading the Full Official FCC Question Pools
+
+This repository currently ships with **small verbatim sample fixtures** under `data/pools/` (`"is_sample_fixture": true`) so the site and CI build immediately. To populate the full official question pools:
+
+1. Download the official PDFs from the FCC (see [`sources/MANIFEST.md`](sources/MANIFEST.md)) into `sources/pools/` (gitignored):
+   - `sources/pools/element1.pdf`
+   - `sources/pools/element3.pdf`
+   - `sources/pools/element8.pdf`
+2. Run the canonical pool importer:
+   ```bash
+   python3 scripts/import_pools.py
+   ```
+3. Verify the parser anytime with its built-in self-test:
+   ```bash
+   python3 scripts/import_pools.py --self-test
+   ```
+
+---
+
+## Grounding / RAG Layer (`scripts/rag/`)
+
+Keep downloaded U.S. government public-domain references under `sources/` (gitignored) and index them offline into SQLite FTS5 (BM25):
+
+```bash
+# Download Title 47 eCFR XML (Parts 13, 80, and 87)
+python3 scripts/rag/rag.py fetch-ecfr --parts 13 80 87
+
+# Index all PDFs, XML, Markdown, and HTML under sources/
+python3 scripts/rag/rag.py index
+
+# Query with file / page / CFR section citations
+python3 scripts/rag/rag.py query "Element 3 General Radiotelephone" --top-k 5
+```
+
+An optional Gemini API File Search backend adapter is available at `scripts/rag/backends/gemini_file_search.py` when `GEMINI_API_KEY` and `GEMINI_RAG_STORE` are configured.
+
+---
+
+## Authoring Workflow & Copyright Hygiene
+
+See [`AGENTS.md`](AGENTS.md) for the full authoring playbook. All prose and vector art must be **100% original** and grounded solely in U.S. government public-domain sources. Never retype official FCC questions into Markdown—reference question IDs with `{{< q "ID" >}}` and end chapters with `{{< pool-quiz >}}`.
+
+## License & Public-Domain Notice
+
+- Official FCC question pools, eCFR Title 47, U.S. Navy NEETS modules, and USCG NAVCEN documentation are U.S. government works in the public domain.
+- Original GROLDAR prose, diagrams, scripts, and templates are intended for open-source educational use.

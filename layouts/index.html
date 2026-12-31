@@ -1,0 +1,68 @@
+{{ define "main" }}
+<div class="reader home-reader">
+  <section class="hero">
+    <p class="eyebrow">Open-Source FCC Study Guide &amp; Interactive Textbook</p>
+    <h1>{{ site.Title }}</h1>
+    <p class="hero-lead">{{ site.Params.description }}</p>
+    <div class="hero-actions">
+      {{ with site.GetPage "/element-3/kt-02-magnetism" }}
+      <a class="btn primary" href="{{ .RelPermalink }}">Read Sample Chapter: E3 Key Topic 2 →</a>
+      {{ end }}
+      <a class="btn" href="{{ site.Params.repoURL }}" target="_blank" rel="noopener">View Source on GitHub</a>
+    </div>
+  </section>
+
+  <section class="callout info-callout">
+    <h2>Public-Domain Grounding &amp; Strict Copyright Hygiene</h2>
+    <p>
+      Every explanation and vector diagram in GROLDAR is <strong>100% original</strong>, grounded exclusively in U.S. government public-domain references:
+      the official FCC Commercial Radio Operator Question Pools, <strong>eCFR Title 47</strong> (Parts 13, 80, and 87),
+      U.S. Navy <strong>NEETS</strong> modules (NAVEDTRA 14173–14196), and <strong>USCG NAVCEN</strong> GMDSS documentation.
+      Official exam questions are never retyped into Markdown—they are pulled at build time directly from canonical JSON under <code>data/pools/</code>.
+    </p>
+  </section>
+
+  {{ $elements := slice
+    (dict "num" 1 "section" "element-1" "poolKey" "element1" "title" "Element 1: Marine Radio Operator Permit (MROP)" "examMeta" "24 exam questions · 18 to pass (75%)" "desc" "Basic radio law, FCC Part 80 operating practices, distress/urgency/safety priority, and maritime radiotelephone procedures.")
+    (dict "num" 3 "section" "element-3" "poolKey" "element3" "title" "Element 3: General Radiotelephone (GROL)" "examMeta" "100 exam questions · 75 to pass (75%)" "desc" "Electronic fundamentals, circuits, RF propagation, antennas, transmitters, receivers, and servicing techniques for aviation and maritime stations.")
+    (dict "num" 8 "section" "element-8" "poolKey" "element8" "title" "Element 8: Ship Radar Endorsement" "examMeta" "50 exam questions · 38 to pass (75%)" "desc" "Marine navigation radar theory, pulse circuits, magnetrons, waveguides, receivers, displays, and FCC Part 80 radar maintenance rules.")
+  }}
+
+  <section class="element-grid" aria-label="FCC License Elements">
+    {{ range $el := $elements }}
+      {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
+      {{ $pool := index hugo.Data.pools $el.poolKey }}
+      {{ $poolCount := 0 }}
+      {{ $isSample := false }}
+      {{ if $pool }}
+        {{ $poolCount = len $pool.questions }}
+        {{ $isSample = $pool.is_sample_fixture }}
+      {{ end }}
+      {{ $pages := slice }}
+      {{ if $sectionPage }}
+        {{ $pages = $sectionPage.RegularPages.ByWeight }}
+      {{ end }}
+      {{ $drafted := where $pages "Params.status" "in" (slice "draft" "verified") }}
+      <article class="el-card">
+        <div class="el-card-top">
+          <span class="el-pill">Element {{ $el.num }}</span>
+          <span class="status-pill">{{ len $drafted }} drafted &middot; {{ len $pages }} pages</span>
+        </div>
+        <h2><a href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}">{{ $el.title }}</a></h2>
+        <p class="el-meta">{{ $el.examMeta }}</p>
+        <p>{{ $el.desc }}</p>
+        <div class="el-card-footer">
+          <span class="pool-note">
+            Pool JSON: <strong>{{ $poolCount }}</strong> Qs{{ if $isSample }} (sample fixture){{ end }}
+          </span>
+          <a class="text-link" href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}">Browse Element {{ $el.num }} →</a>
+        </div>
+      </article>
+    {{ end }}
+  </section>
+
+  {{ with .Content }}
+  <section class="prose-card">{{ . }}</section>
+  {{ end }}
+</div>
+{{ end }}

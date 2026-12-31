@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img" aria-label="Magnetic core reluctance and Lenz&#x27;s law back EMF diagram" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Magnetic core reluctance and Lenz&#x27;s law back EMF diagram</title>
+  <desc>Left panel compares a low-permeability air core with spread magnetic flux against a high-permeability iron core with concentrated flux. Right panel shows an inductor generating an opposing back EMF voltage when applied current increases.</desc>
+
+  <defs>
+    <marker id="mcl-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="mcl-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="mcl-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="mcl-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="320" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="380.0" y="28" font-size="15" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Magnetic Core Reluctance and Lenz&#x27;s Law (Back EMF)</text>
+  <text x="380.0" y="46" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">High permeability (μ) lowers reluctance (R) · Changing flux induces opposing voltage (3-2A3, 3-2A4, 3-2A5, 3-2A6)</text>
+  <rect x="20" y="62" width="352" height="238" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">A. Permeability (μ) and Reluctance (R = L / μA)</text>
+  <text x="36" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Comparing identical coils with different core materials</text>
+  <text x="38" y="128" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Air Core</text>
+  <text x="38" y="144" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Low μ · High R</text>
+  <rect x="136" y="114" width="144" height="32" rx="4" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <path d="M 118 130 Q 208 78.3 298 130" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4" opacity="0.85"/>
+  <path d="M 118 130 Q 208 106.5 298 130" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4" opacity="0.85"/>
+  <path d="M 118 130 Q 208 130.0 298 130" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4" opacity="0.85"/>
+  <path d="M 118 130 Q 208 153.5 298 130" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4" opacity="0.85"/>
+  <path d="M 118 130 Q 208 181.70000000000002 298 130" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4" opacity="0.85"/>
+  <path d="M 150 109 L 160 151" stroke="var(--svg-accent, #0f4c81)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 171 109 L 181 151" stroke="var(--svg-accent, #0f4c81)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 192 109 L 202 151" stroke="var(--svg-accent, #0f4c81)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 213 109 L 223 151" stroke="var(--svg-accent, #0f4c81)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 234 109 L 244 151" stroke="var(--svg-accent, #0f4c81)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 255 109 L 265 151" stroke="var(--svg-accent, #0f4c81)" stroke-width="3" stroke-linecap="round"/>
+  <text x="308" y="134" font-size="10.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Spread flux</text>
+  <text x="38" y="224" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Iron Core</text>
+  <text x="38" y="240" font-size="10.5" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">High μ · Low R</text>
+  <rect x="136" y="210" width="144" height="32" rx="4" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.6"/>
+  <line x1="120" y1="217" x2="294" y2="217" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#mcl-arr-accent)"/>
+  <line x1="120" y1="222" x2="294" y2="222" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#mcl-arr-accent)"/>
+  <line x1="120" y1="226" x2="294" y2="226" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#mcl-arr-accent)"/>
+  <line x1="120" y1="231" x2="294" y2="231" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#mcl-arr-accent)"/>
+  <line x1="120" y1="236" x2="294" y2="236" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#mcl-arr-accent)"/>
+  <path d="M 150 205 L 160 247" stroke="var(--svg-amber, #b45309)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 171 205 L 181 247" stroke="var(--svg-amber, #b45309)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 192 205 L 202 247" stroke="var(--svg-amber, #b45309)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 213 205 L 223 247" stroke="var(--svg-amber, #b45309)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 234 205 L 244 247" stroke="var(--svg-amber, #b45309)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 255 205 L 265 247" stroke="var(--svg-amber, #b45309)" stroke-width="3" stroke-linecap="round"/>
+  <text x="302" y="229" font-size="10.5" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Dense flux</text>
+  <text x="196" y="282" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">μ = B / H  (flux density ÷ magnetizing force)</text>
+  <rect x="388" y="62" width="352" height="238" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="404" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">B. Lenz&#x27;s Law &amp; Self-Induced Back EMF</text>
+  <text x="404" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">When applied current increases (dI/dt &gt; 0)</text>
+  <path d="M 426 176 L 462 176 C 462 138, 498 138, 498 176 C 498 138, 534 138, 534 176 C 534 138, 570 138, 570 176 C 570 138, 606 138, 606 176 C 606 138, 642 138, 642 176 L 702 176" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="3.2" stroke-linecap="round"/>
+  <ellipse cx="552" cy="158" rx="108" ry="30" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <ellipse cx="552" cy="158" rx="126" ry="42" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.75"/>
+  <text x="552" y="110" font-size="11" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Expanding magnetic field cuts windings</text>
+  <line x1="432" y1="204" x2="528" y2="204" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.4" marker-end="url(#mcl-arr-accent)"/>
+  <text x="480" y="222" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Applied EMF / +ΔI</text>
+  <line x1="672" y1="204" x2="574" y2="204" stroke="var(--svg-red, #b91c1c)" stroke-width="2.4" marker-end="url(#mcl-arr-red)"/>
+  <text x="624" y="222" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Back EMF (voltage)</text>
+  <text x="468" y="193" font-size="14" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+</text>
+  <text x="638" y="193" font-size="14" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−</text>
+  <rect x="412" y="242" width="304" height="44" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="564" y="260" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Back EMF is an opposing VOLTAGE, not a current.</text>
+  <text x="564" y="276" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">It resists rapid changes in current flow.</text>
+</svg>

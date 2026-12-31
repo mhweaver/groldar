@@ -1,0 +1,64 @@
+{
+  "element": 1,
+  "title": "Basic Radio Law and Operating Practice (MROP)",
+  "source": "2009 FCC Commercial Element 1 Question Pool (approved 25 June 2009)",
+  "source_url": "https://www.fcc.gov/sites/default/files/Element%201_0.pdf",
+  "pool_date": "2009-06-25",
+  "is_sample_fixture": true,
+  "questions": [
+    {
+      "id": "1-8B4",
+      "element": 1,
+      "subelement": "B",
+      "subelement_title": "Operating Procedures",
+      "key_topic": 8,
+      "key_topic_title": "Calling, Working Frequencies, and Priority",
+      "question": "What is required of a ship station which has established initial contact with another station on 2182 kHz or Ch-16?",
+      "choices": {
+        "A": "The stations must change to an authorized working frequency for the transmission of messages.",
+        "B": "The stations must check the radio channel for Distress, Urgency and Safety calls at least once every ten minutes.",
+        "C": "Radiated power must be minimized so as not to interfere with other stations needing to use the channel.",
+        "D": "To expedite safety communications, the vessels must observe radio silence for two out of every fifteen minutes."
+      },
+      "answer": "A",
+      "cfr_citation": "47 CFR § 80.111",
+      "figure": null
+    },
+    {
+      "id": "1-8B5",
+      "element": 1,
+      "subelement": "B",
+      "subelement_title": "Operating Procedures",
+      "key_topic": 8,
+      "key_topic_title": "Calling, Working Frequencies, and Priority",
+      "question": "How does a coast station notify a ship that it has a message for the ship?",
+      "choices": {
+        "A": "By making a directed transmission on 2182 kHz or 156.800 MHz.",
+        "B": "The coast station changes to the vessel's known working frequency.",
+        "C": "By establishing communications using the eight-digit maritime mobile service identification.",
+        "D": "The coast station may transmit, at intervals, lists of call signs in alphabetical order for which they have traffic."
+      },
+      "answer": "D",
+      "cfr_citation": "47 CFR § 80.111",
+      "figure": null
+    },
+    {
+      "id": "1-8B6",
+      "element": 1,
+      "subelement": "B",
+      "subelement_title": "Operating Procedures",
+      "key_topic": 8,
+      "key_topic_title": "Calling, Working Frequencies, and Priority",
+      "question": "What is the priority of communications?",
+      "choices": {
+        "A": "Safety, Distress, Urgency and radio direction-finding.",
+        "B": "Distress, Urgency and Safety.",
+        "C": "Distress, Safety, radio direction-finding, search and rescue.",
+        "D": "Radio direction-finding, Distress and Safety."
+      },
+      "answer": "B",
+      "cfr_citation": "47 CFR § 80.91",
+      "figure": null
+    }
+  ]
+}

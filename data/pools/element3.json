@@ -1,0 +1,118 @@
+{
+  "element": 3,
+  "title": "General Radiotelephone Operator License (GROL)",
+  "source": "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009)",
+  "source_url": "https://www.fcc.gov/wireless/bureau-divisions/mobility-division/commercial-radio-operator-license-program/examinations",
+  "pool_date": "2009-06-25",
+  "is_sample_fixture": true,
+  "questions": [
+    {
+      "id": "3-2A1",
+      "element": 3,
+      "subelement": "A",
+      "subelement_title": "Principles",
+      "key_topic": 2,
+      "key_topic_title": "Magnetism",
+      "question": "What determines the strength of the magnetic field around a conductor?",
+      "choices": {
+        "A": "The resistance divided by the current.",
+        "B": "The ratio of the current to the resistance.",
+        "C": "The diameter of the conductor.",
+        "D": "The amount of current."
+      },
+      "answer": "D",
+      "cfr_citation": null,
+      "figure": null
+    },
+    {
+      "id": "3-2A2",
+      "element": 3,
+      "subelement": "A",
+      "subelement_title": "Principles",
+      "key_topic": 2,
+      "key_topic_title": "Magnetism",
+      "question": "What will produce a magnetic field?",
+      "choices": {
+        "A": "A DC source not connected to a circuit.",
+        "B": "The presence of a voltage across a capacitor.",
+        "C": "A current flowing through a conductor.",
+        "D": "The force that drives current through a resistor."
+      },
+      "answer": "C",
+      "cfr_citation": null,
+      "figure": null
+    },
+    {
+      "id": "3-2A3",
+      "element": 3,
+      "subelement": "A",
+      "subelement_title": "Principles",
+      "key_topic": 2,
+      "key_topic_title": "Magnetism",
+      "question": "When induced currents produce expanding magnetic fields around conductors in a direction that opposes the original magnetic field, this is known as:",
+      "choices": {
+        "A": "Lenz’s law.",
+        "B": "Gilbert's law.",
+        "C": "Maxwell’s law.",
+        "D": "Norton’s law."
+      },
+      "answer": "A",
+      "cfr_citation": null,
+      "figure": null
+    },
+    {
+      "id": "3-2A4",
+      "element": 3,
+      "subelement": "A",
+      "subelement_title": "Principles",
+      "key_topic": 2,
+      "key_topic_title": "Magnetism",
+      "question": "The opposition to the creation of magnetic lines of force in a magnetic circuit is known as:",
+      "choices": {
+        "A": "Eddy currents.",
+        "B": "Hysteresis.",
+        "C": "Permeability.",
+        "D": "Reluctance."
+      },
+      "answer": "D",
+      "cfr_citation": null,
+      "figure": null
+    },
+    {
+      "id": "3-2A5",
+      "element": 3,
+      "subelement": "A",
+      "subelement_title": "Principles",
+      "key_topic": 2,
+      "key_topic_title": "Magnetism",
+      "question": "What is meant by the term \"back EMF\"?",
+      "choices": {
+        "A": "A current equal to the applied EMF.",
+        "B": "An opposing EMF equal to R times C (RC) percent of the applied EMF.",
+        "C": "A voltage that opposes the applied EMF.",
+        "D": "A current that opposes the applied EMF."
+      },
+      "answer": "C",
+      "cfr_citation": null,
+      "figure": null
+    },
+    {
+      "id": "3-2A6",
+      "element": 3,
+      "subelement": "A",
+      "subelement_title": "Principles",
+      "key_topic": 2,
+      "key_topic_title": "Magnetism",
+      "question": "Permeability is defined as:",
+      "choices": {
+        "A": "The magnetic field created by a conductor wound on a laminated core and carrying current.",
+        "B": "The ratio of magnetic flux density in a substance to the magnetizing force that produces it.",
+        "C": "Polarized molecular alignment in a ferromagnetic material while under the influence of a magnetizing force.",
+        "D": "None of these."
+      },
+      "answer": "B",
+      "cfr_citation": null,
+      "figure": null
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "element": 8,
+  "title": "Ship Radar Endorsement",
+  "source": "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)",
+  "source_url": "https://www.fcc.gov/sites/default/files/Element%208%20Question%20Pool%20updated%2003062024.pdf",
+  "pool_date": "2024-03-06",
+  "is_sample_fixture": true,
+  "questions": [
+    {
+      "id": "8-9A1",
+      "element": 8,
+      "subelement": "A",
+      "subelement_title": "RADAR Principles & Circuits",
+      "key_topic": 9,
+      "key_topic_title": "Circuits-1",
+      "question": "Blocking oscillators operate on the formula of:",
+      "choices": {
+        "A": "T = R x C.",
+        "B": "I = E/R.",
+        "C": "By using the receiver's AGC.",
+        "D": "None of the above are correct."
+      },
+      "answer": "A",
+      "cfr_citation": null,
+      "figure": null
+    },
+    {
+      "id": "8-9A2",
+      "element": 8,
+      "subelement": "A",
+      "subelement_title": "RADAR Principles & Circuits",
+      "key_topic": 9,
+      "key_topic_title": "Circuits-1",
+      "question": "The block diagram of a typical RADAR system microprocessor is shown in Fig. 8A2. Choose the most correct statement regarding this system.",
+      "choices": {
+        "A": "The ALU is used for address decoding.",
+        "B": "The Memory and I/O communicate with peripherals.",
+        "C": "The control unit executes arithmetic manipulations.",
+        "D": "The internal bus is used simultaneously by all units."
+      },
+      "answer": "B",
+      "cfr_citation": null,
+      "figure": "Fig. 8A2"
+    },
+    {
+      "id": "8-9A3",
+      "element": 8,
+      "subelement": "A",
+      "subelement_title": "RADAR Principles & Circuits",
+      "key_topic": 9,
+      "key_topic_title": "Circuits-1",
+      "question": "The phantastron circuit is capable of:",
+      "choices": {
+        "A": "Stabilizing the magnetron.",
+        "B": "Preventing saturation of the RADAR receiver.",
+        "C": "Being used to control repeller voltage in the AFC system.",
+        "D": "Developing a linear ramp voltage when triggered by an external source."
+      },
+      "answer": "D",
+      "cfr_citation": null,
+      "figure": null
+    }
+  ]
+}

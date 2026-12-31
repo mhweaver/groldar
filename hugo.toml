@@ -1,0 +1,16 @@
+baseURL = "https://mhweaver.github.io/groldar/"
+locale = "en-us"
+title = "GROLDAR — FCC Commercial Radio Study Guide"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  shortTitle = "GROLDAR"
+  subtitle = "Open-Source Textbook Study Guide for FCC Elements 1, 3, and 8"
+  description = "Free, public-domain-grounded textbook study guide and interactive question pool trainer for the FCC Marine Radio Operator Permit (Element 1), General Radiotelephone Operator License (Element 3), and Ship Radar Endorsement (Element 8)."
+  repoURL = "https://github.com/mhweaver/groldar"

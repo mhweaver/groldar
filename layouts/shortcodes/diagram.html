@@ -1,0 +1,15 @@
+{{- $src := .Get "src" -}}
+{{- $caption := .Get "caption" -}}
+{{- if not $src -}}
+  {{- errorf "diagram shortcode requires `src` in %s" .Page.File.Path -}}
+{{- end -}}
+{{- $res := resources.Get $src -}}
+{{- if not $res -}}
+  {{- errorf "diagram shortcode could not find asset %q under assets/ (in %s)" $src .Page.File.Path -}}
+{{- end -}}
+<figure class="diagram-figure">
+  {{ $res.Content | safeHTML }}
+  {{ with $caption }}
+  <figcaption>{{ . | markdownify }}</figcaption>
+  {{ end }}
+</figure>

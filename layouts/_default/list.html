@@ -1,0 +1,75 @@
+{{ define "main" }}
+<div class="reader">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ "" | relURL }}">Home</a>
+    <span aria-hidden="true">›</span>
+    <span>{{ .Title }}</span>
+  </nav>
+
+  <header class="topic-header">
+    <div>
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.exam_meta }}
+        <p class="el-meta">{{ . }}</p>
+      {{ end }}
+    </div>
+    {{ with .Params.element }}
+      {{ $pool := index hugo.Data.pools (printf "element%v" .) }}
+      {{ if $pool }}
+        <span class="stat-pill">
+          Canonical Pool: <strong>{{ len $pool.questions }}</strong> Qs{{ if $pool.is_sample_fixture }} (sample){{ end }}
+        </span>
+      {{ end }}
+    {{ end }}
+  </header>
+
+  {{ with .Content }}
+  <div class="prose-card">{{ . }}</div>
+  {{ end }}
+
+  {{ $pages := .RegularPages.ByWeight }}
+  {{ if gt (len $pages) 0 }}
+    {{ $subKeys := slice }}
+    {{ range $p := $pages }}
+      {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+      {{ if not (in $subKeys $sk) }}
+        {{ $subKeys = $subKeys | append $sk }}
+      {{ end }}
+    {{ end }}
+
+    {{ range $sk := $subKeys }}
+      {{ $parts := split $sk "|" }}
+      {{ $subCode := index $parts 0 }}
+      {{ $subTitle := index $parts 1 }}
+      <section class="subelement-list">
+        <h2>Subelement {{ $subCode }}: {{ $subTitle }}</h2>
+        <div class="topic-list-grid">
+          {{ range $p := $pages }}
+            {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+            {{ if eq $psk $sk }}
+              {{ $status := default "stub" $p.Params.status }}
+              <a class="topic-row" href="{{ $p.RelPermalink }}">
+                <div class="topic-row-main">
+                  <span class="topic-row-kt">Key Topic {{ $p.Params.key_topic }}</span>
+                  <span class="topic-row-title">{{ $p.Title }}</span>
+                  {{ with $p.RawSummary }}
+                    <span class="topic-row-summary">{{ . }}</span>
+                  {{ end }}
+                </div>
+                <div class="topic-row-meta">
+                  <span class="status-badge status-{{ $status }}">{{ $status }}</span>
+                  {{ with $p.Params.questions }}
+                    <span class="qcount-badge">{{ len . }} Qs</span>
+                  {{ end }}
+                </div>
+              </a>
+            {{ end }}
+          {{ end }}
+        </div>
+      </section>
+    {{ end }}
+  {{ else }}
+    <p class="muted-note">No Key Topic chapters have been created for this Element yet.</p>
+  {{ end }}
+</div>
+{{ end }}

@@ -1,0 +1,113 @@
+{{ $elements := slice
+  (dict "num" 1 "section" "element-1" "poolKey" "element1" "short" "Element 1 — MROP" "examTopics" 24)
+  (dict "num" 3 "section" "element-3" "poolKey" "element3" "short" "Element 3 — GROL" "examTopics" 100)
+  (dict "num" 8 "section" "element-8" "poolKey" "element8" "short" "Element 8 — Ship Radar" "examTopics" 50)
+}}
+
+<aside id="sidebar-drawer" class="sidebar" aria-label="Study Guide Navigation">
+  <div class="sidebar-header-mobile">
+    <span class="brand-badge">{{ site.Params.shortTitle }}</span>
+    <button type="button" class="icon-btn drawer-close" id="drawer-close" aria-label="Close navigation menu">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+
+  <div class="sidebar-controls">
+    <div class="search-wrap">
+      <label class="sr-only" for="nav-filter">Filter topics</label>
+      <input
+        id="nav-filter"
+        class="search-input"
+        type="search"
+        placeholder="Filter topic or Q-ID (e.g. 3-2A1)…"
+        autocomplete="off"
+      >
+    </div>
+    <div class="el-tabs" role="group" aria-label="Filter by exam element">
+      <button type="button" class="el-tab active" data-el-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="el-tab" data-el-filter="1" aria-pressed="false">E1</button>
+      <button type="button" class="el-tab" data-el-filter="3" aria-pressed="false">E3</button>
+      <button type="button" class="el-tab" data-el-filter="8" aria-pressed="false">E8</button>
+    </div>
+  </div>
+
+  <nav class="nav-scroll" aria-label="Elements and Key Topics">
+    <a class="nav-home{{ if .IsHome }} active{{ end }}" href="{{ "" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>
+      Overview &amp; Study Plan
+    </a>
+
+    {{ $currentRel := .RelPermalink }}
+    {{ range $el := $elements }}
+      {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
+      {{ $pages := slice }}
+      {{ if $sectionPage }}
+        {{ $pages = $sectionPage.RegularPages.ByWeight }}
+      {{ end }}
+      {{ $drafted := where $pages "Params.status" "in" (slice "draft" "verified") }}
+      <div class="nav-el" data-el-group="{{ $el.num }}">
+        <div class="nav-el-header">
+          <a href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}" class="nav-el-link{{ if and $sectionPage (eq $currentRel $sectionPage.RelPermalink) }} active{{ end }}">
+            {{ $el.short }}
+          </a>
+          <span class="nav-count" title="{{ len $drafted }} drafted/verified of {{ $el.examTopics }} exam key topics">{{ len $drafted }}/{{ $el.examTopics }}</span>
+        </div>
+
+        {{ if gt (len $pages) 0 }}
+          {{ $subKeys := slice }}
+          {{ range $p := $pages }}
+            {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+            {{ if not (in $subKeys $sk) }}
+              {{ $subKeys = $subKeys | append $sk }}
+            {{ end }}
+          {{ end }}
+
+          {{ range $sk := $subKeys }}
+            {{ $parts := split $sk "|" }}
+            {{ $subCode := index $parts 0 }}
+            {{ $subTitle := index $parts 1 }}
+            <div class="nav-sub">
+              <div class="nav-sub-title">Subelement {{ $subCode }}: {{ $subTitle }}</div>
+              <ul class="nav-topic-list">
+                {{ range $p := $pages }}
+                  {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+                  {{ if eq $psk $sk }}
+                    {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+                    {{ $qJoined := "" }}
+                    {{ with $p.Params.questions }}
+                      {{ $qJoined = delimit . " " }}
+                    {{ end }}
+                    {{ $status := default "stub" $p.Params.status }}
+                    <li class="nav-topic-item" data-search="{{ lower (printf "%s %s key topic %v %s" $p.Title $subTitle $p.Params.key_topic $qJoined) }}">
+                      <a
+                        class="nav-topic{{ if eq $currentRel $p.RelPermalink }} active{{ end }}"
+                        href="{{ $p.RelPermalink }}"
+                        data-topic-id="{{ $tid }}"
+                        {{ if eq $currentRel $p.RelPermalink }}aria-current="page"{{ end }}
+                      >
+                        <span class="status-dot status-{{ $status }}" title="Status: {{ $status }}" aria-label="{{ $status }}"></span>
+                        <span class="nav-topic-label">KT {{ $p.Params.key_topic }}: {{ $p.Title }}</span>
+                        <span class="nav-topic-check" data-check-for="{{ $tid }}" aria-label="Studied" hidden>✓</span>
+                      </a>
+                    </li>
+                  {{ end }}
+                {{ end }}
+              </ul>
+            </div>
+          {{ end }}
+        {{ else }}
+          <div class="nav-empty-el">No key topics scaffolded yet.</div>
+        {{ end }}
+      </div>
+    {{ end }}
+    <div class="nav-no-results" id="nav-no-results" hidden>No matching topics found.</div>
+  </nav>
+
+  <div class="sidebar-footer">
+    <span class="legend-item"><span class="status-dot status-verified"></span> verified</span>
+    <span class="legend-item"><span class="status-dot status-draft"></span> draft</span>
+    <span class="legend-item"><span class="status-dot status-stub"></span> stub</span>
+  </div>
+</aside>

@@ -1,0 +1,20 @@
+# Hugo build artifacts
+public/
+resources/
+.hugo_build.lock
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local downloaded public-domain sources & RAG indexes (tracked manifest stays in git)
+sources/*
+!sources/MANIFEST.md
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

@@ -1,0 +1,83 @@
+{{ define "main" }}
+{{ $tid := printf "E%v-KT%v" .Params.element .Params.key_topic }}
+{{ $status := default "stub" .Params.status }}
+<article class="reader" data-topic-page="{{ $tid }}">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ "" | relURL }}">Home</a>
+    <span aria-hidden="true">›</span>
+    {{ with .CurrentSection }}
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      <span aria-hidden="true">›</span>
+    {{ end }}
+    <span>Subelement {{ .Params.subelement }}{{ with .Params.subelement_title }}: {{ . }}{{ end }}</span>
+    <span aria-hidden="true">›</span>
+    <span>Key Topic {{ .Params.key_topic }}</span>
+  </nav>
+
+  <header class="topic-header">
+    <div>
+      <p class="topic-kicker">Element {{ .Params.element }} &middot; Key Topic {{ .Params.key_topic }}</p>
+      <h1 class="topic-title">{{ .Title }}</h1>
+    </div>
+    <div class="topic-meta">
+      <span class="status-badge status-{{ $status }}">{{ $status }}</span>
+      {{ with .Params.questions }}
+        <span class="qcount-badge">{{ len . }} FCC questions</span>
+      {{ end }}
+      <button type="button" class="studied-btn" id="studied-toggle" data-topic-id="{{ $tid }}" aria-pressed="false">
+        <span class="studied-icon" aria-hidden="true">○</span>
+        <span class="studied-label">Mark as Studied</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="chapter-body">
+    {{ .Content }}
+  </div>
+
+  {{ with .Params.sources }}
+  <aside class="sources-box" aria-label="Authoritative public-domain references">
+    <h2>Public-Domain Reference Sources</h2>
+    <ul>
+      {{ range . }}
+        <li>{{ . }}</li>
+      {{ end }}
+    </ul>
+  </aside>
+  {{ end }}
+
+  {{ $siblings := .CurrentSection.RegularPages.ByWeight }}
+  {{ $prev := false }}
+  {{ $next := false }}
+  {{ $found := false }}
+  {{ range $siblings }}
+    {{ if $found }}
+      {{ if not $next }}{{ $next = . }}{{ end }}
+    {{ else if eq .RelPermalink $.RelPermalink }}
+      {{ $found = true }}
+    {{ else }}
+      {{ $prev = . }}
+    {{ end }}
+  {{ end }}
+
+  <nav class="topic-nav" aria-label="Chapter navigation">
+    {{ if $prev }}
+      <a class="nav-card-btn nav-prev" href="{{ $prev.RelPermalink }}">
+        <span class="nav-dir">← Previous</span>
+        <span class="nav-name">KT {{ $prev.Params.key_topic }}: {{ $prev.Title }}</span>
+      </a>
+    {{ else }}
+      <span class="nav-spacer"></span>
+    {{ end }}
+
+    {{ if $next }}
+      <a class="nav-card-btn nav-next" href="{{ $next.RelPermalink }}">
+        <span class="nav-dir">Next →</span>
+        <span class="nav-name">KT {{ $next.Params.key_topic }}: {{ $next.Title }}</span>
+      </a>
+    {{ else }}
+      <span class="nav-spacer"></span>
+    {{ end }}
+  </nav>
+</article>
+{{ end }}
