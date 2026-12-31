@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 6 | 112 | 0 | 0 | 0 |
+| Element 3 | 118 | 5 | 113 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **13** | **192** | **0** | **0** | **0** |
+| **Total** | **205** | **12** | **193** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (112/118 drafted or further)
+## Element 3 (113/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -164,7 +164,7 @@ python3 scripts/progress.py --write
 | KT 71: Automatic Direction Finding Equipment (ADF) & Transponders | `content/element-3/kt-71-automatic-direction-finding-equipment-adf-transponders.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 72: Aircraft Antenna Systems and Frequencies | `content/element-3/kt-72-aircraft-antenna-systems-and-frequencies.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 73: Equipment Functions | `content/element-3/kt-73-equipment-functions.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement L: Installation, Maintenance & Repair** | `content/element-3/subelement-l/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement L: Installation, Maintenance & Repair** | `content/element-3/subelement-l/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 74: Indicating Meters | `content/element-3/kt-74-indicating-meters.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 75: Test Equipment | `content/element-3/kt-75-test-equipment.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 76: Oscilloscopes | `content/element-3/kt-76-oscilloscopes.md` | `draft` | [x] | [ ] | [ ] | [ ] |
