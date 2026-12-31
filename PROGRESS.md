@@ -32,8 +32,8 @@ python3 scripts/progress.py --write
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
 | Element 3 | 118 | 18 | 100 | 0 | 0 | 0 |
-| Element 8 | 57 | 47 | 10 | 0 | 0 | 0 |
-| **Total** | **205** | **65** | **140** | **0** | **0** | **0** |
+| Element 8 | 57 | 39 | 18 | 0 | 0 | 0 |
+| **Total** | **205** | **57** | **148** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -198,7 +198,7 @@ python3 scripts/progress.py --write
 | KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 8 (10/57 drafted or further)
+## Element 8 (18/57 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -215,14 +215,14 @@ python3 scripts/progress.py --write
 | KT 09: Circuits-1 | `content/element-8/kt-09-circuits-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 10: Circuits-2 | `content/element-8/kt-10-circuits-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement B: Transmitting Systems** | `content/element-8/subelement-b/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 11: Transmitting Systems | `content/element-8/kt-11-transmitting-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 12: Magnetrons | `content/element-8/kt-12-magnetrons.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 13: Modulation | `content/element-8/kt-13-modulation.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 14: Pulse Forming Networks Modulation | `content/element-8/kt-14-pulse-forming-networks-modulation.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 15: TR - ATR - Circulators - Directional Couplers-1 | `content/element-8/kt-15-tr-atr-circulators-directional-couplers-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 16: TR - ATR - Circulators - Directional Couplers-2 | `content/element-8/kt-16-tr-atr-circulators-directional-couplers-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 17: Timer - Trigger - Synchronizer Circuits | `content/element-8/kt-17-timer-trigger-synchronizer-circuits.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 18: Power Supplies | `content/element-8/kt-18-power-supplies.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 11: Transmitting Systems | `content/element-8/kt-11-transmitting-systems.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 12: Magnetrons | `content/element-8/kt-12-magnetrons.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 13: Modulation | `content/element-8/kt-13-modulation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 14: Pulse Forming Networks Modulation | `content/element-8/kt-14-pulse-forming-networks-modulation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 15: TR - ATR - Circulators - Directional Couplers-1 | `content/element-8/kt-15-tr-atr-circulators-directional-couplers-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 16: TR - ATR - Circulators - Directional Couplers-2 | `content/element-8/kt-16-tr-atr-circulators-directional-couplers-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 17: Timer - Trigger - Synchronizer Circuits | `content/element-8/kt-17-timer-trigger-synchronizer-circuits.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 18: Power Supplies | `content/element-8/kt-18-power-supplies.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement C: Receiving Systems** | `content/element-8/subelement-c/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 19: Receiving Systems | `content/element-8/kt-19-receiving-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 20: Mixers | `content/element-8/kt-20-mixers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |

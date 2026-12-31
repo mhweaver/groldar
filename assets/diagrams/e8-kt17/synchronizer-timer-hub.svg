@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" role="img" aria-label="RADAR Synchronizer Timer Triggering Section Hub" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>RADAR Synchronizer Timer Triggering Section Hub</title>
+  <desc>Hub-and-spoke diagram showing the triggering section (synchronizer/timer) with a single-swing blocking oscillator driving the modulator PRR, range marker generator, and CRT blanking and unblanking pulses.</desc>
+
+  <defs>
+    <marker id="e8k17-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k17-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k17-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k17-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="390" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">RADAR Synchronizer / Timer / Triggering Section Hub</text>
+  <text x="28" y="54" font-size="11.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Master clock origin, single-swing blocking oscillator, PRR, range markers, and CRT unblanking (8-17B1–8-17B6)</text>
+  <rect x="24" y="72" width="832" height="238" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Hub-and-Spoke Timing Architecture</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Timer circuit performs ALL THREE output jobs simultaneously (8-17B4: All of the above)</text>
+  <rect x="64" y="146" width="290" height="122" rx="10" fill="var(--svg-amber, #b45309)" fill-opacity="0.10" stroke="var(--svg-amber, #b45309)" stroke-width="2.2"/>
+  <text x="209" y="174" font-size="13" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">TRIGGERING SECTION</text>
+  <text x="209" y="193" font-size="10.3" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">= Synchronizer = Timer Circuit (8-17B2)</text>
+  <line x1="88" y1="206" x2="330" y2="206" stroke="var(--svg-amber, #b45309)" stroke-width="1" opacity="0.5"/>
+  <text x="209" y="226" font-size="9.8" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Where RADAR Operation Begins (8-17B3)</text>
+  <text x="209" y="245" font-size="9.6" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Heart: Single-Swing Blocking Oscillator</text>
+  <text x="209" y="259" font-size="8.9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(8-17B5 • Sharp timing triggers)</text>
+  <path d="M 354 176 L 444 176 L 444 148 L 490 148" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e8k17-arr-accent)"/>
+  <line x1="354" y1="207" x2="490" y2="207" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2" marker-end="url(#e8k17-arr-teal)"/>
+  <path d="M 354 238 L 444 238 L 444 268 L 490 268" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.2" marker-end="url(#e8k17-arr-amber)"/>
+  <rect x="492" y="122" width="338" height="50" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="512" y="144" font-size="11.2" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">1. Modulator / Magnetron</text>
+  <text x="512" y="160" font-size="9.6" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Determines Pulse Repetition Rate (PRR)  •  8-17B1</text>
+  <rect x="492" y="182" width="338" height="50" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <text x="512" y="204" font-size="11.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">2. Range Marker Generator</text>
+  <text x="512" y="220" font-size="9.6" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Starts fixed range rings cleanly at range = 0  •  8-17B4</text>
+  <rect x="492" y="242" width="338" height="50" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="512" y="264" font-size="11.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">3. CRT Display (Indicator)</text>
+  <text x="512" y="280" font-size="9.6" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Blanking &amp; unblanking pulses sent to CRT  •  8-17B6</text>
+  <rect x="24" y="324" width="832" height="44" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.3"/>
+  <text x="440" y="350" font-size="10.4" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Remember:  Timer (Synchronizer) sets PRR (8-17B1)   •   PFN (Artificial Line) sets Pulse Width   •   Unblanking pulses → CRT (8-17B6)</text>
+</svg>

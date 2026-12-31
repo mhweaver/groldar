@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" role="img" aria-label="Line-Type RADAR Pulse Modulator" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Line-Type RADAR Pulse Modulator</title>
+  <desc>Schematic of a line-type marine radar pulse modulator showing HV DC supply, charging choke and diode, PFN, thyratron or SCR switch, step-up pulse transformer, and magnetron cathode with the 8-13B2 modulation frequency exam note.</desc>
+
+  <defs>
+    <marker id="e8k13-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k13-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k13-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k13-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Line-Type RADAR Pulse Modulator</text>
+  <text x="28" y="54" font-size="11.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">PFN, SCR/thyratron switch, step-up pulse transformer, and magnetron cathode pulse modulation (8-13B1–8-13B6)</text>
+  <rect x="24" y="72" width="832" height="232" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Line-Type Modulator Schematic</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Provides the correct high-voltage waveform to the magnetron transmitter (8-13B6)</text>
+  <rect x="44" y="152" width="112" height="58" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="100" y="177" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">HV DC Supply</text>
+  <text x="100" y="195" font-size="9.8" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">+E_DC</text>
+  <line x1="156" y1="181" x2="188" y2="181" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <path d="M 188 181 C 192 169 200 169 204 181 C 208 169 216 169 220 181 C 224 169 232 169 236 181" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="212" y="162" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Choke</text>
+  <line x1="236" y1="181" x2="254" y2="181" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <polygon points="254,172 254,190 268,181" fill="var(--svg-accent, #0f4c81)"/>
+  <line x1="268" y1="172" x2="268" y2="190" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <line x1="268" y1="181" x2="294" y2="181" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <rect x="294" y="142" width="154" height="78" rx="7" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.08" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <text x="371" y="165" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">PFN</text>
+  <text x="371" y="182" font-size="9.6" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Pulse Forming Network</text>
+  <text x="371" y="197" font-size="9.1" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Sets shape &amp; duration</text>
+  <text x="371" y="211" font-size="9.0" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">(8-13B1, 8-13B4)</text>
+  <line x1="448" y1="181" x2="554" y2="181" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <circle cx="496" cy="181" r="3.8" fill="var(--svg-ink, #1b2430)"/>
+  <line x1="496" y1="181" x2="496" y2="206" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <rect x="454" y="206" width="84" height="58" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="496" y="226" font-size="10.8" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Switch</text>
+  <text x="496" y="241" font-size="8.8" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Thyratron / SCR</text>
+  <text x="496" y="255" font-size="8.7" font-weight="400" fill="var(--svg-amber, #b45309)" text-anchor="middle">(8-13B5)</text>
+  <line x1="496" y1="264" x2="496" y2="281" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="484" y1="281" x2="508" y2="281" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="488" y1="286" x2="504" y2="286" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+  <line x1="492" y1="291" x2="500" y2="291" stroke="var(--svg-ink, #1b2430)" stroke-width="1.2"/>
+  <line x1="406" y1="242" x2="452" y2="242" stroke="var(--svg-amber, #b45309)" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#e8k13-arr-amber)"/>
+  <text x="404" y="238" font-size="9.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="end">Sync Trig</text>
+  <text x="404" y="251" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end">(PRR)</text>
+  <rect x="554" y="142" width="108" height="78" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="608" y="165" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Step-Up</text>
+  <text x="608" y="180" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Pulse XFMR</text>
+  <text x="608" y="197" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Inverts &amp; steps</text>
+  <text x="608" y="210" font-size="9.0" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="middle">up to −10 kV</text>
+  <line x1="662" y1="181" x2="700" y2="181" stroke="var(--svg-red, #b91c1c)" stroke-width="2" marker-end="url(#e8k13-arr-red)"/>
+  <text x="681" y="171" font-size="9.0" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">−HV</text>
+  <rect x="702" y="142" width="132" height="78" rx="7" fill="var(--svg-red, #b91c1c)" fill-opacity="0.08" stroke="var(--svg-red, #b91c1c)" stroke-width="1.9"/>
+  <text x="768" y="165" font-size="12" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Magnetron</text>
+  <text x="768" y="182" font-size="9.6" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Cathode Driven</text>
+  <text x="768" y="197" font-size="9.2" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">→ Pulse Modulation</text>
+  <text x="768" y="211" font-size="8.9" font-weight="400" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">(8-13B3)</text>
+  <rect x="24" y="320" width="536" height="68" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="44" y="344" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Key Role Separation (8-13B1, B4, B5, B6)</text>
+  <text x="44" y="364" font-size="10.2" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">PFN = sets pulse shape &amp; duration/width   •   Thyratron/SCR = modulator switch</text>
+  <text x="44" y="380" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Step-up transformer drives magnetron cathode → Pulse Modulation (8-13B3)</text>
+  <rect x="578" y="320" width="278" height="68" rx="8" fill="var(--svg-amber, #b45309)" fill-opacity="0.10" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="717" y="344" font-size="11.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">FCC Exam Pool Spec (8-13B2)</text>
+  <text x="717" y="366" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Modulation Frequency:</text>
+  <text x="717" y="382" font-size="11.8" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">60 and 500 Hz</text>
+</svg>

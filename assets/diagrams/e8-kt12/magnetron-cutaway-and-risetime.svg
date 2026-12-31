@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" role="img" aria-label="Cavity Magnetron Cutaway and Pulse Rise Time" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Cavity Magnetron Cutaway and Pulse Rise Time</title>
+  <desc>Cross-section of a cavity magnetron showing grounded copper anode block with eight cavities, central cathode fed with negative high voltage, external permanent magnet poles, and comparison of fast versus slow pulse rise time.</desc>
+
+  <defs>
+    <marker id="e8k12-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k12-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k12-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k12-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="440" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Cavity Magnetron Cutaway &amp; Pulse Rise Time</text>
+  <text x="28" y="54" font-size="11.1" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Diode with external magnetic field, grounded anode safety, negative HV cathode, and leading-edge ranging (8-12B1–8-12B6)</text>
+  <rect x="24" y="72" width="412" height="344" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Cavity Magnetron Cross-Section</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">8-12B1, 8-12B3–8-12B6 • Diode + External Magnetic Field</text>
+  <rect x="106" y="134" width="244" height="24" rx="5" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.16" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="228" y="150" font-size="9.6" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">External Permanent Magnet — N Pole (8-12B4)</text>
+  <rect x="106" y="346" width="244" height="24" rx="5" fill="var(--svg-red, #b91c1c)" fill-opacity="0.12" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
+  <text x="228" y="362" font-size="9.6" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">External Permanent Magnet — S Pole (B-Field Axial)</text>
+  <circle cx="228" cy="252" r="82" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="2.2"/>
+  <circle cx="228" cy="252" r="42" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.6"/>
+  <line x1="276.0" y1="252.0" x2="288.0" y2="252.0" stroke="var(--svg-core-stroke, #475569)" stroke-width="6"/>
+  <circle cx="288.0" cy="252.0" r="11" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4"/>
+  <line x1="276.0" y1="252.0" x2="288.0" y2="252.0" stroke="var(--svg-surface, #ffffff)" stroke-width="3.6"/>
+  <line x1="261.9" y1="285.9" x2="270.4" y2="294.4" stroke="var(--svg-core-stroke, #475569)" stroke-width="6"/>
+  <circle cx="270.4" cy="294.4" r="11" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4"/>
+  <line x1="261.9" y1="285.9" x2="270.4" y2="294.4" stroke="var(--svg-surface, #ffffff)" stroke-width="3.6"/>
+  <line x1="228.0" y1="300.0" x2="228.0" y2="312.0" stroke="var(--svg-core-stroke, #475569)" stroke-width="6"/>
+  <circle cx="228.0" cy="312.0" r="11" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4"/>
+  <line x1="228.0" y1="300.0" x2="228.0" y2="312.0" stroke="var(--svg-surface, #ffffff)" stroke-width="3.6"/>
+  <line x1="194.1" y1="285.9" x2="185.6" y2="294.4" stroke="var(--svg-core-stroke, #475569)" stroke-width="6"/>
+  <circle cx="185.6" cy="294.4" r="11" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4"/>
+  <line x1="194.1" y1="285.9" x2="185.6" y2="294.4" stroke="var(--svg-surface, #ffffff)" stroke-width="3.6"/>
+  <line x1="180.0" y1="252.0" x2="168.0" y2="252.0" stroke="var(--svg-core-stroke, #475569)" stroke-width="6"/>
+  <circle cx="168.0" cy="252.0" r="11" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4"/>
+  <line x1="180.0" y1="252.0" x2="168.0" y2="252.0" stroke="var(--svg-surface, #ffffff)" stroke-width="3.6"/>
+  <line x1="194.1" y1="218.1" x2="185.6" y2="209.6" stroke="var(--svg-core-stroke, #475569)" stroke-width="6"/>
+  <circle cx="185.6" cy="209.6" r="11" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4"/>
+  <line x1="194.1" y1="218.1" x2="185.6" y2="209.6" stroke="var(--svg-surface, #ffffff)" stroke-width="3.6"/>
+  <line x1="228.0" y1="204.0" x2="228.0" y2="192.0" stroke="var(--svg-core-stroke, #475569)" stroke-width="6"/>
+  <circle cx="228.0" cy="192.0" r="11" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4"/>
+  <line x1="228.0" y1="204.0" x2="228.0" y2="192.0" stroke="var(--svg-surface, #ffffff)" stroke-width="3.6"/>
+  <line x1="261.9" y1="218.1" x2="270.4" y2="209.6" stroke="var(--svg-core-stroke, #475569)" stroke-width="6"/>
+  <circle cx="270.4" cy="209.6" r="11" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4"/>
+  <line x1="261.9" y1="218.1" x2="270.4" y2="209.6" stroke="var(--svg-surface, #ffffff)" stroke-width="3.6"/>
+  <path d="M 246.4 256.9 Q 251.5 272.2 243.9 288.7" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.7" stroke-dasharray="3,2" marker-end="url(#e8k12-arr-amber)"/>
+  <path d="M 223.1 270.4 Q 207.8 275.5 191.3 267.9" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.7" stroke-dasharray="3,2" marker-end="url(#e8k12-arr-amber)"/>
+  <path d="M 209.6 247.1 Q 204.5 231.8 212.1 215.3" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.7" stroke-dasharray="3,2" marker-end="url(#e8k12-arr-amber)"/>
+  <path d="M 232.9 233.6 Q 248.2 228.5 264.7 236.1" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.7" stroke-dasharray="3,2" marker-end="url(#e8k12-arr-amber)"/>
+  <circle cx="228" cy="252" r="15" fill="var(--svg-red, #b91c1c)" fill-opacity="0.18" stroke="var(--svg-red, #b91c1c)" stroke-width="2"/>
+  <text x="228" y="256" font-size="12" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">K</text>
+  <line x1="310" y1="252" x2="340" y2="252" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <line x1="340" y1="252" x2="340" y2="272" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <line x1="328" y1="272" x2="352" y2="272" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <line x1="332" y1="277" x2="348" y2="277" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <line x1="336" y1="282" x2="344" y2="282" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="346" y="246" font-size="9.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">0 V GND</text>
+  <text x="346" y="258" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Safety</text>
+  <line x1="60" y1="252" x2="212" y2="252" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#e8k12-arr-red)"/>
+  <text x="58" y="244" font-size="9.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">−10 kV HV</text>
+  <text x="58" y="266" font-size="8.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">to Cathode</text>
+  <text x="228" y="392" font-size="9.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Anode = 0 V Ground (Safety: 8-12B5, B6)  •  HV on Cathode (8-12B1)</text>
+  <text x="228" y="406" font-size="9.3" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">No Grids (Diode)  •  Transmitter Tube in Marine RADAR (8-12B3)</text>
+  <rect x="452" y="72" width="404" height="344" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="468" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Pulse Rise Time &amp; Range Accuracy (8-12B2)</text>
+  <text x="468" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Leading-edge sharpness sets distance measurement accuracy</text>
+  <line x1="488" y1="286" x2="830" y2="286" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5" marker-end="url(#e8k12-arr-accent)"/>
+  <line x1="488" y1="286" x2="488" y2="140" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+  <text x="480" y="152" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end">Power</text>
+  <text x="828" y="304" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end">Time (t)</text>
+  <path d="M 488 286 L 538 286 L 544 166 L 680 166 L 686 286 L 810 286" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
+  <text x="548" y="156" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Fast Rise Time (Sharp Edge)</text>
+  <path d="M 538 286 C 562 286 588 210 618 166 L 680 166 L 700 286" fill="none" stroke="var(--svg-red, #b91c1c)" stroke-width="2.2" stroke-dasharray="6,3"/>
+  <text x="606" y="206" font-size="9.8" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Slow Rise Time</text>
+  <text x="606" y="220" font-size="9" font-weight="400" fill="var(--svg-red, #b91c1c)" text-anchor="start">(Sluggish Edge)</text>
+  <rect x="542" y="230" width="60" height="56" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="542" y1="308" x2="602" y2="308" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4" marker-start="url(#e8k12-arr-red)" marker-end="url(#e8k12-arr-red)"/>
+  <text x="572" y="323" font-size="9.2" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Range Error</text>
+  <rect x="476" y="340" width="356" height="58" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="654" y="361" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Fast Rise Time  →  Accurate Range Measurement (8-12B2)</text>
+  <text x="654" y="381" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Contrast: Pulse Width sets Min Range &amp; Resolution (not accuracy)</text>
+</svg>

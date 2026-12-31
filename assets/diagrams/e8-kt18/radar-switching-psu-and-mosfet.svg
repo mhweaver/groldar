@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 456" width="880" height="456" role="img" aria-label="RADAR Switching Power Supply and Power MOSFET" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>RADAR Switching Power Supply and Power MOSFET</title>
+  <desc>Block diagram of a fixed-frequency PWM switching power supply showing duty-cycle increase when load impedance decreases, power MOSFET ON and OFF equivalent states with gate punch-through risk, and the HV supply advantage of resonant charging.</desc>
+
+  <defs>
+    <marker id="e8k18-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k18-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k18-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k18-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="456" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">RADAR Switching Power Supply, Power MOSFET &amp; Resonant HV</text>
+  <text x="28" y="54" font-size="11.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">PWM duty-cycle load response, switching vs. linear efficiency, MOSFET model, and gate punch-through (8-18B1–8-18B6)</text>
+  <rect x="24" y="72" width="832" height="206" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Fixed-Frequency PWM Switching Regulator (8-18B3, 8-18B4, 8-18B5)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Efficiency is MUCH higher than linear supplies because the switch runs fully ON or fully OFF</text>
+  <rect x="44" y="138" width="90" height="48" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.7"/>
+  <text x="89" y="160" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">DC Input</text>
+  <text x="89" y="174" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Unregulated</text>
+  <line x1="134" y1="162" x2="162" y2="162" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8" marker-end="url(#e8k18-arr-accent)"/>
+  <rect x="164" y="134" width="136" height="56" rx="7" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.10" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.9"/>
+  <text x="232" y="156" font-size="10.8" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Power MOSFET</text>
+  <text x="232" y="171" font-size="9.1" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">High-speed switch</text>
+  <text x="232" y="183" font-size="8.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(ON/OFF only)</text>
+  <line x1="300" y1="162" x2="328" y2="162" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8" marker-end="url(#e8k18-arr-accent)"/>
+  <rect x="330" y="138" width="108" height="48" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.7"/>
+  <text x="384" y="159" font-size="10.0" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">LC Output Filter</text>
+  <text x="384" y="174" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Averages pulses</text>
+  <line x1="438" y1="162" x2="466" y2="162" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8" marker-end="url(#e8k18-arr-teal)"/>
+  <rect x="468" y="138" width="90" height="48" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.7"/>
+  <text x="513" y="159" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Load (Z)</text>
+  <text x="513" y="174" font-size="8.7" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Regulated V_out</text>
+  <rect x="164" y="210" width="274" height="50" rx="6" fill="var(--svg-amber, #b45309)" fill-opacity="0.10" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="301" y="231" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">PWM Controller (8-18B3)</text>
+  <text x="301" y="247" font-size="9.4" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Varies DUTY CYCLE to control V_out</text>
+  <path d="M 513 186 L 513 235 L 440 235" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.7" stroke-dasharray="4,3" marker-end="url(#e8k18-arr-amber)"/>
+  <text x="476" y="229" font-size="8.6" font-weight="400" fill="var(--svg-amber, #b45309)" text-anchor="middle">V_out feedback</text>
+  <line x1="232" y1="210" x2="232" y2="192" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e8k18-arr-amber)"/>
+  <rect x="578" y="128" width="258" height="132" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.3"/>
+  <text x="707" y="146" font-size="10.2" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">PWM Duty-Cycle Response (8-18B4)</text>
+  <text x="592" y="168" font-size="9.1" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Light load (High Z):</text>
+  <path d="M 592 194 L 610 194 L 610 176 L 634 176 L 634 194 L 690 194 L 690 176 L 714 176 L 714 194 L 770 194 L 770 176 L 794 176 L 794 194 L 820 194" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <text x="592" y="216" font-size="9.1" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Heavy load (Z DECREASES → Wider ON):</text>
+  <path d="M 592 244 L 610 244 L 610 226 L 668 226 L 668 244 L 690 244 L 690 226 L 748 226 L 748 244 L 770 244 L 770 226 L 820 226" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.3"/>
+  <rect x="24" y="294" width="514" height="138" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="318" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Power MOSFET Characteristics (8-18B2, 8-18B6)</text>
+  <text x="40" y="335" font-size="11.5" fill="var(--svg-muted, #526277)">Zero junction offset when ON; thin SiO₂ gate oxide insulation</text>
+  <rect x="44" y="348" width="146" height="66" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
+  <text x="117" y="371" font-size="10.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">ON State (8-18B2)</text>
+  <text x="117" y="389" font-size="10.4" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Pure Resistor</text>
+  <text x="117" y="404" font-size="8.9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">R_DS(on) ≈ mΩ</text>
+  <rect x="206" y="348" width="146" height="66" rx="6" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.08" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="279" y="371" font-size="10.2" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">OFF State (8-18B2)</text>
+  <text x="279" y="389" font-size="10.4" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Mechanical Relay</text>
+  <text x="279" y="404" font-size="8.9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Open circuit</text>
+  <rect x="368" y="348" width="152" height="66" rx="6" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
+  <text x="444" y="371" font-size="10.0" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Input &amp; Failure (B6)</text>
+  <text x="444" y="388" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">High Input Z</text>
+  <text x="444" y="403" font-size="9.1" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Gate Punch-Through</text>
+  <rect x="556" y="294" width="300" height="138" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="572" y="318" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Resonant HV Charging (8-18B1)</text>
+  <text x="572" y="335" font-size="11.5" fill="var(--svg-muted, #526277)">Charges PFN to ≈ 2× DC supply voltage</text>
+  <rect x="576" y="348" width="260" height="66" rx="6" fill="var(--svg-amber, #b45309)" fill-opacity="0.10" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
+  <text x="706" y="373" font-size="11.0" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Reduces HV Power Supply</text>
+  <text x="706" y="391" font-size="11.0" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Requirements</text>
+  <text x="706" y="407" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Smaller XFMR, diodes &amp; caps</text>
+</svg>
