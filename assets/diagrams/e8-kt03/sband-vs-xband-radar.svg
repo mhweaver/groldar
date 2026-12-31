@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" role="img" aria-label="Marine SHF RADAR Bands: S-Band vs. X-Band" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Marine SHF RADAR Bands: S-Band vs. X-Band</title>
+  <desc>Spectrum chart comparing S-Band (2-4 GHz, 10 cm, weather penetration) and X-Band (8-12 GHz, ~3 cm, high resolution) in the SHF band.</desc>
+
+  <defs>
+    <marker id="e8k03-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k03-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k03-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k03-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Marine SHF RADAR Bands: S-Band vs. X-Band</text>
+  <text x="28" y="54" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">SHF band (3–30 GHz), wavelength λ(cm) = 30 / f(GHz), and weather penetration vs. resolution (8-3A1–8-3A6)</text>
+  <rect x="24" y="72" width="832" height="84" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">SHF Spectrum (3–30 GHz) — 8-3A1</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Shipboard marine radars operate in S-Band and X-Band</text>
+  <rect x="64" y="122" width="752" height="16" rx="4" fill="var(--svg-grid, #dce4ef)"/>
+  <rect x="110" y="118" width="170" height="24" rx="5" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.24" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="195" y="134" font-size="10.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">S-Band: 2–4 GHz (8-3A3)</text>
+  <rect x="420" y="118" width="210" height="24" rx="5" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.24" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="525" y="134" font-size="10.2" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">X-Band: 8–12 GHz (8-3A6)</text>
+  <text x="64" y="151" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">2 GHz</text>
+  <text x="330" y="151" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">3 GHz (SHF start)</text>
+  <text x="816" y="151" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end">30 GHz</text>
+  <rect x="24" y="172" width="404" height="156" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="196" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">S-Band (2–4 GHz  •  ~10 cm @ 3 GHz)</text>
+  <text x="40" y="213" font-size="11.5" fill="var(--svg-muted, #526277)">Longer wavelength passes cleanly through rain (8-3A4, 8-3A5)</text>
+  <rect x="200" y="220" width="90" height="58" rx="18" fill="var(--svg-grid, #dce4ef)" fill-opacity="0.55" stroke="var(--svg-muted, #526277)" stroke-dasharray="4,3"/>
+  <text x="245" y="253" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Rain</text>
+  <path d="M 46.0 249.0 L 49.0 245.3 L 51.9 241.7 L 54.9 238.4 L 57.9 235.6 L 60.8 233.4 L 63.8 231.9 L 66.8 231.1 L 69.7 231.1 L 72.7 231.9 L 75.7 233.4 L 78.6 235.6 L 81.6 238.4 L 84.6 241.7 L 87.5 245.3 L 90.5 249.0 L 93.5 252.7 L 96.4 256.3 L 99.4 259.6 L 102.4 262.4 L 105.3 264.6 L 108.3 266.1 L 111.3 266.9 L 114.2 266.9 L 117.2 266.1 L 120.2 264.6 L 123.1 262.4 L 126.1 259.6 L 129.1 256.3 L 132.0 252.7 L 135.0 249.0 L 138.0 245.3 L 140.9 241.7 L 143.9 238.4 L 146.9 235.6 L 149.8 233.4 L 152.8 231.9 L 155.8 231.1 L 158.7 231.1 L 161.7 231.9 L 164.7 233.4 L 167.6 235.6 L 170.6 238.4 L 173.6 241.7 L 176.5 245.3 L 179.5 249.0 L 182.5 252.7 L 185.4 256.3 L 188.4 259.6 L 191.4 262.4 L 194.3 264.6 L 197.3 266.1 L 200.3 266.9 L 203.2 266.9 L 206.2 266.1 L 209.2 264.6 L 212.1 262.4 L 215.1 259.6 L 218.1 256.3 L 221.0 252.7 L 224.0 249.0 L 227.0 245.3 L 229.9 241.7 L 232.9 238.4 L 235.9 235.6 L 238.8 233.4 L 241.8 231.9 L 244.8 231.1 L 247.7 231.1 L 250.7 231.9 L 253.7 233.4 L 256.6 235.6 L 259.6 238.4 L 262.6 241.7 L 265.5 245.3 L 268.5 249.0 L 271.5 252.7 L 274.4 256.3 L 277.4 259.6 L 280.4 262.4 L 283.3 264.6 L 286.3 266.1 L 289.3 266.9 L 292.2 266.9 L 295.2 266.1 L 298.2 264.6 L 301.1 262.4 L 304.1 259.6 L 307.1 256.3 L 310.0 252.7 L 313.0 249.0 L 316.0 245.3 L 318.9 241.7 L 321.9 238.4 L 324.9 235.6 L 327.8 233.4 L 330.8 231.9 L 333.8 231.1 L 336.7 231.1 L 339.7 231.9 L 342.7 233.4 L 345.6 235.6 L 348.6 238.4 L 351.6 241.7 L 354.5 245.3 L 357.5 249.0 L 360.5 252.7 L 363.4 256.3 L 366.4 259.6 L 369.4 262.4 L 372.3 264.6 L 375.3 266.1 L 378.3 266.9 L 381.2 266.9 L 384.2 266.1 L 387.2 264.6 L 390.1 262.4 L 393.1 259.6 L 396.1 256.3 L 399.0 252.7 L 402.0 249.0" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.5"/>
+  <text x="226" y="300" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Major Advantage: Less Affected by Weather (8-3A5)</text>
+  <text x="226" y="316" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">λ = 30 / 3 GHz = 10 cm</text>
+  <rect x="452" y="172" width="404" height="156" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="468" y="196" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">X-Band (8–12 GHz  •  ~3 cm @ 9.4 GHz)</text>
+  <text x="468" y="213" font-size="11.5" fill="var(--svg-muted, #526277)">Sharper bearing resolution; triggers 9 GHz SART (8-3A6)</text>
+  <rect x="628" y="220" width="90" height="58" rx="18" fill="var(--svg-grid, #dce4ef)" fill-opacity="0.55" stroke="var(--svg-muted, #526277)" stroke-dasharray="4,3"/>
+  <text x="673" y="253" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Rain</text>
+  <path d="M 474.0 249.0 L 477.0 239.9 L 479.9 234.1 L 482.9 233.4 L 485.9 238.3 L 488.8 246.9 L 491.8 256.3 L 494.8 263.1 L 497.7 264.9 L 500.7 261.2 L 503.7 253.1 L 506.6 243.7 L 509.6 236.1 L 512.6 233.0 L 515.5 235.6 L 518.5 242.9 L 521.5 252.3 L 524.4 260.6 L 527.4 264.8 L 530.4 263.4 L 533.3 257.0 L 536.3 247.7 L 539.3 238.9 L 542.2 233.7 L 545.2 233.8 L 548.2 239.3 L 551.1 248.2 L 554.1 257.4 L 557.1 263.6 L 560.0 264.7 L 563.0 260.3 L 566.0 251.9 L 568.9 242.5 L 571.9 235.4 L 574.9 233.0 L 577.8 236.3 L 580.8 244.1 L 583.8 253.5 L 586.7 261.4 L 589.7 265.0 L 592.7 262.9 L 595.6 255.9 L 598.6 246.5 L 601.6 238.0 L 604.5 233.3 L 607.5 234.2 L 610.5 240.3 L 613.4 249.4 L 616.4 258.4 L 619.4 264.1 L 622.3 264.5 L 625.3 259.4 L 628.3 250.7 L 631.2 241.4 L 634.2 234.7 L 637.2 233.1 L 640.1 237.1 L 643.1 245.3 L 646.1 254.7 L 649.0 262.2 L 652.0 265.0 L 655.0 262.2 L 657.9 254.7 L 660.9 245.3 L 663.9 237.1 L 666.8 233.1 L 669.8 234.7 L 672.8 241.4 L 675.7 250.7 L 678.7 259.4 L 681.7 264.5 L 684.6 264.1 L 687.6 258.4 L 690.6 249.4 L 693.5 240.3 L 696.5 234.2 L 699.5 233.3 L 702.4 238.0 L 705.4 246.5 L 708.4 255.9 L 711.3 262.9 L 714.3 265.0 L 717.3 261.4 L 720.2 253.5 L 723.2 244.1 L 726.2 236.3 L 729.1 233.0 L 732.1 235.4 L 735.1 242.5 L 738.0 251.9 L 741.0 260.3 L 744.0 264.7 L 746.9 263.6 L 749.9 257.4 L 752.9 248.2 L 755.8 239.3 L 758.8 233.8 L 761.8 233.7 L 764.7 238.9 L 767.7 247.7 L 770.7 257.0 L 773.6 263.4 L 776.6 264.8 L 779.6 260.6 L 782.5 252.3 L 785.5 242.9 L 788.5 235.6 L 791.4 233.0 L 794.4 236.1 L 797.4 243.7 L 800.3 253.1 L 803.3 261.2 L 806.3 264.9 L 809.2 263.1 L 812.2 256.3 L 815.2 246.9 L 818.1 238.3 L 821.1 233.4 L 824.1 234.1 L 827.0 239.9 L 830.0 249.0" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <text x="654" y="300" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Better Target Resolution &amp; Small-Target Detail</text>
+  <text x="654" y="316" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">More rain clutter • λ ≈ 3 cm @ 9.4 GHz</text>
+  <rect x="24" y="344" width="832" height="56" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="368" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)"></text>
+  <text x="440" y="370" font-size="13" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Why Microwave Frequencies?  →  Stronger Target Echoes (8-3A2)</text>
+  <text x="440" y="389" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Shortcut:  λ(cm) = 30 ÷ f(GHz)   •   Higher frequency = shorter λ = smaller antenna for same beamwidth</text>
+</svg>

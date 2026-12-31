@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460" role="img" aria-label="Shipboard Pulse RADAR System Architecture" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Shipboard Pulse RADAR System Architecture</title>
+  <desc>Block diagram of a shipboard pulse radar showing synchronizer timing, modulator, transmitter, duplexer, rotating antenna, receiver, indicator sweep, range equation factors, and recovery time rule.</desc>
+
+  <defs>
+    <marker id="e8k01-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k01-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k01-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k01-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="460" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Shipboard Pulse RADAR System Architecture</text>
+  <text x="28" y="54" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Synchronizer timing, duplexer antenna sharing, peak vs. average power, and range equation (8-1A1–8-1A6)</text>
+  <rect x="24" y="72" width="832" height="240" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Core Block Diagram</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Master timer triggers both the transmitter modulator and the indicator sweep at the PRF</text>
+  <rect x="52" y="128" width="138" height="56" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.9"/>
+  <text x="121.0" y="152.0" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Modulator</text>
+  <text x="121.0" y="169.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">HV Pulse Gate</text>
+  <rect x="226" y="128" width="174" height="56" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.9"/>
+  <text x="313.0" y="152.0" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Transmitter</text>
+  <text x="313.0" y="169.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Peak vs. Avg Power (8-1A3)</text>
+  <rect x="442" y="128" width="170" height="56" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.9"/>
+  <text x="527.0" y="152.0" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Duplexer (TR/ATR)</text>
+  <text x="527.0" y="169.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">1 Antenna TX/RX (8-1A5)</text>
+  <rect x="656" y="128" width="168" height="56" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.9"/>
+  <text x="740.0" y="152.0" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Rotating Antenna</text>
+  <text x="740.0" y="169.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Directional SHF Beam</text>
+  <line x1="190" y1="156" x2="224" y2="156" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#e8k01-arr-accent)"/>
+  <line x1="400" y1="156" x2="440" y2="156" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#e8k01-arr-accent)"/>
+  <line x1="612" y1="156" x2="654" y2="156" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-start="url(#e8k01-arr-teal)" marker-end="url(#e8k01-arr-teal)"/>
+  <rect x="442" y="224" width="170" height="56" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.9"/>
+  <text x="527.0" y="248.0" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Receiver</text>
+  <text x="527.0" y="265.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Weak Echo Amp/IF</text>
+  <rect x="656" y="224" width="168" height="56" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.9"/>
+  <text x="740.0" y="248.0" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Indicator (PPI)</text>
+  <text x="740.0" y="265.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Sweep Freq = PRF (8-1A6)</text>
+  <line x1="527" y1="184" x2="527" y2="222" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#e8k01-arr-teal)"/>
+  <line x1="612" y1="252" x2="654" y2="252" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#e8k01-arr-teal)"/>
+  <rect x="122" y="224" width="240" height="56" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.9"/>
+  <text x="242.0" y="248.0" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Synchronizer (Timer)</text>
+  <text x="242.0" y="265.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Controls System Timing (8-1A4)</text>
+  <path d="M 148 224 L 148 186" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#e8k01-arr-amber)"/>
+  <text x="156" y="208" font-size="9.6" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="start">TX Trigger (PRF)</text>
+  <path d="M 362 252 L 420 252 L 420 296 L 740 296 L 740 282" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#e8k01-arr-amber)"/>
+  <text x="580" y="292" font-size="9.6" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Sweep Trigger = PRF (8-1A6)</text>
+  <rect x="24" y="328" width="536" height="110" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="352" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Target Echo Size — Radar Range Equation (8-1A1)</text>
+  <text x="40" y="369" font-size="11.5" fill="var(--svg-muted, #526277)">Five physical factors governing returned echo power at the receiver</text>
+  <text x="44" y="388" font-size="11" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="start">1. TX Power   •   2. Antenna Effective Area   •   3. TX / RX Losses</text>
+  <text x="44" y="412" font-size="11" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">4. Target Radar Cross Section (RCS)   •   5. Range to Target (1/R⁴)</text>
+  <rect x="578" y="328" width="278" height="110" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="594" y="352" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">TR Recovery Time (8-1A2)</text>
+  <text x="594" y="369" font-size="11.5" fill="var(--svg-muted, #526277)">What it affects vs. what it does NOT</text>
+  <rect x="596" y="378" width="242" height="44" rx="6" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
+  <text x="717" y="397" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Affects MINIMUM Range Only</text>
+  <text x="717" y="413" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">NO Effect on MAX Range</text>
+</svg>

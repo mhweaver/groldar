@@ -32,8 +32,8 @@ python3 scripts/progress.py --write
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
 | Element 3 | 118 | 18 | 100 | 0 | 0 | 0 |
-| Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **205** | **75** | **130** | **0** | **0** | **0** |
+| Element 8 | 57 | 47 | 10 | 0 | 0 | 0 |
+| **Total** | **205** | **65** | **140** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -198,22 +198,22 @@ python3 scripts/progress.py --write
 | KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 8 (0/57 drafted or further)
+## Element 8 (10/57 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | **Element 8 Overview** | `content/element-8/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | **Subelement A: RADAR Principles** | `content/element-8/subelement-a/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 01: Marine RADAR Systems | `content/element-8/kt-01-marine-radar-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 02: Distance and Time | `content/element-8/kt-02-distance-and-time.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 03: Frequency and Wavelength | `content/element-8/kt-03-frequency-and-wavelength.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 04: Power, Pulse Width, PRR | `content/element-8/kt-04-power-pulse-width-prr.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 05: Range, Pulse Width, PRF | `content/element-8/kt-05-range-pulse-width-prf.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 06: Pulse Width - Pulse Repetition Rates | `content/element-8/kt-06-pulse-width-pulse-repetition-rates.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 07: Components-1 | `content/element-8/kt-07-components-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 08: Components-2 | `content/element-8/kt-08-components-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 09: Circuits-1 | `content/element-8/kt-09-circuits-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 10: Circuits-2 | `content/element-8/kt-10-circuits-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 01: Marine RADAR Systems | `content/element-8/kt-01-marine-radar-systems.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 02: Distance and Time | `content/element-8/kt-02-distance-and-time.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 03: Frequency and Wavelength | `content/element-8/kt-03-frequency-and-wavelength.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 04: Power, Pulse Width, PRR | `content/element-8/kt-04-power-pulse-width-prr.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 05: Range, Pulse Width, PRF | `content/element-8/kt-05-range-pulse-width-prf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 06: Pulse Width - Pulse Repetition Rates | `content/element-8/kt-06-pulse-width-pulse-repetition-rates.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 07: Components-1 | `content/element-8/kt-07-components-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 08: Components-2 | `content/element-8/kt-08-components-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 09: Circuits-1 | `content/element-8/kt-09-circuits-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 10: Circuits-2 | `content/element-8/kt-10-circuits-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement B: Transmitting Systems** | `content/element-8/subelement-b/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 11: Transmitting Systems | `content/element-8/kt-11-transmitting-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 12: Magnetrons | `content/element-8/kt-12-magnetrons.md` | `stub` | [ ] | [ ] | [ ] | [ ] |

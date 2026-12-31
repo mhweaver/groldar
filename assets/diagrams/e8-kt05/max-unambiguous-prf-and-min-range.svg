@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" role="img" aria-label="Maximum Unambiguous PRF and Minimum Range" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Maximum Unambiguous PRF and Minimum Range</title>
+  <desc>Inverse curve of maximum unambiguous PRF = 81 kHz / NM with 5, 10, 30, and 100 NM points, paired with pulse-width minimum range blind-zone geometry.</desc>
+
+  <defs>
+    <marker id="e8k05-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k05-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k05-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k05-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Maximum Unambiguous PRF &amp; Minimum Range</text>
+  <text x="28" y="54" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">PRF ≤ 81,000 ÷ NM ceiling and pulse-width close-in blind zone (8-5A1–8-5A6)</text>
+  <rect x="24" y="72" width="434" height="322" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Max Unambiguous PRF = 81 kHz ÷ NM</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Always choose &#x27;OR LESS&#x27; — prevents second-time-around echoes</text>
+  <line x1="76" y1="312" x2="430" y2="312" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <line x1="76" y1="312" x2="76" y2="138" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="253" y="338" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Target Range (Nautical Miles)</text>
+  <text x="66" y="134" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end">kHz</text>
+  <path d="M 92.4 160.8 L 98.9 204.0 L 108.8 236.4 L 125.1 261.6 L 141.5 274.2 L 174.3 286.8 L 207.0 293.1 L 239.8 296.9 L 272.6 299.4 L 321.7 301.9 L 370.9 303.6 L 403.6 304.4" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.6"/>
+  <circle cx="92.4" cy="160.8" r="4.8" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <text x="102.38095238095238" y="156.8" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">5 NM → 16.2 kHz or less (8-5A1)</text>
+  <circle cx="108.8" cy="236.4" r="4.8" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <text x="118.76190476190476" y="232.4" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">10 NM → 8.1 kHz or less (8-5A6)</text>
+  <circle cx="174.3" cy="286.8" r="4.8" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <text x="182.28571428571428" y="272.8" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">30 NM → 2.7 kHz or less (8-5A5)</text>
+  <circle cx="403.6" cy="304.4" r="4.8" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.6"/>
+  <text x="385.6190476190476" y="288.44" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="end">100 NM → 810 Hz or less (8-5A2)</text>
+  <rect x="64" y="348" width="354" height="32" rx="6" fill="var(--svg-amber, #b45309)" fill-opacity="0.11" stroke="var(--svg-amber, #b45309)" stroke-width="1.2"/>
+  <text x="241" y="368" font-size="10.8" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">PRF ≤ 81,000 ÷ NM  (Always &#x27;OR LESS&#x27;!)</text>
+  <rect x="476" y="72" width="380" height="322" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="492" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Minimum Range Blind Zone (8-5A3, 8-5A4)</text>
+  <text x="492" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Receiver is muted while the magnetron is transmitting</text>
+  <path d="M 508 228 L 570 228 L 594 214 L 570 200 L 508 200 Z" fill="var(--svg-ink, #1b2430)" fill-opacity="0.82"/>
+  <text x="544" y="218" font-size="10.5" font-weight="700" fill="var(--svg-surface, #ffffff)" text-anchor="middle">Ship</text>
+  <path d="M 594 214 L 748 158 A 164 164 0 0 1 748 270 Z" fill="var(--svg-red, #b91c1c)" fill-opacity="0.15" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="692" y="210" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Blind While TX</text>
+  <text x="692" y="226" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">R_min = 150 m/µs × PW</text>
+  <path d="M 594 214 L 648 194 A 58 58 0 0 1 648 234 Z" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.30" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="666" y="294" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Narrow Pulse → Tiny Blind Zone</text>
+  <text x="666" y="312" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Min range is set by Transmitted Pulse Width (8-5A3)</text>
+  <rect x="498" y="336" width="336" height="44" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.11" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="666" y="355" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Short-Range RADAR (8-5A4)</text>
+  <text x="666" y="371" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Narrow Pulses at a Fast Rate (High PRF)</text>
+</svg>

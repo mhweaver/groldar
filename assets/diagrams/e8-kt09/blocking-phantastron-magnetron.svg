@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-label="Blocking Oscillator, Phantastron &amp; Magnetron HV Safety" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Blocking Oscillator, Phantastron &amp; Magnetron HV Safety</title>
+  <desc>Three-card reference showing blocking oscillator T = R×C spikes, phantastron triggered linear ramp, and grounded-anode magnetron with high-voltage filament warning.</desc>
+
+  <defs>
+    <marker id="e8k09-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k09-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k09-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k09-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="340" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Blocking Oscillator, Phantastron &amp; Magnetron HV Safety</text>
+  <text x="28" y="54" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Timing spike generation, linear sweep ramps, and grounded-anode magnetron shock hazard (8-9A1, 8-9A3, 8-9A6)</text>
+  <rect x="24" y="74" width="268" height="242" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="98" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Blocking Oscillator (8-9A1)</text>
+  <text x="40" y="115" font-size="11.5" fill="var(--svg-muted, #526277)">Sharp narrow trigger spikes</text>
+  <line x1="48" y1="216" x2="268" y2="216" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+  <path d="M 60 216 L 64 140 L 70 216 L 76 238 L 138 216 L 142 140 L 148 216 L 154 238 L 216 216 L 220 140 L 226 216" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <line x1="66" y1="132" x2="144" y2="132" stroke="var(--svg-amber, #b45309)" stroke-width="1.5" marker-start="url(#e8k09-arr-amber)" marker-end="url(#e8k09-arr-amber)"/>
+  <text x="105" y="124" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">T = R × C</text>
+  <text x="158" y="272" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">RC recovery time between</text>
+  <text x="158" y="289" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">pulses sets oscillation period</text>
+  <rect x="306" y="74" width="268" height="242" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="322" y="98" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Phantastron (8-9A3)</text>
+  <text x="322" y="115" font-size="11.5" fill="var(--svg-muted, #526277)">Triggered linear ramp generator</text>
+  <line x1="330" y1="176" x2="394" y2="176" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <path d="M 344 176 L 344 148 L 352 148 L 352 176" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
+  <text x="362" y="142" font-size="9.8" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Trigger</text>
+  <line x1="398" y1="162" x2="432" y2="162" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#e8k09-arr-teal)"/>
+  <line x1="438" y1="226" x2="554" y2="226" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <path d="M 444 226 L 444 148 L 534 226 L 550 226" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <text x="496" y="178" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Linear</text>
+  <text x="496" y="192" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Ramp</text>
+  <text x="440" y="272" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Produces precision linear voltage</text>
+  <text x="440" y="289" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">ramp for radar ranging / sweeps</text>
+  <rect x="588" y="74" width="268" height="242" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="604" y="98" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Magnetron Safety (8-9A6)</text>
+  <text x="604" y="115" font-size="11.5" fill="var(--svg-muted, #526277)">Anode grounded; filament at HV!</text>
+  <circle cx="722" cy="182" r="52" fill="var(--svg-grid, #dce4ef)" fill-opacity="0.5" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <circle cx="722" cy="182" r="20" fill="var(--svg-red, #b91c1c)" fill-opacity="0.22" stroke="var(--svg-red, #b91c1c)" stroke-width="2.2"/>
+  <text x="722" y="186" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">−HV</text>
+  <text x="722" y="148" font-size="9.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Anode Block = 0 V</text>
+  <rect x="608" y="250" width="228" height="48" rx="6" fill="var(--svg-red, #b91c1c)" fill-opacity="0.11" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
+  <text x="722" y="270" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">DANGER: Filament Carries</text>
+  <text x="722" y="287" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Pulsed High Voltage (−10 kV+)</text>
+</svg>

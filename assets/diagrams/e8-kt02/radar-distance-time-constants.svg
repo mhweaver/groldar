@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" role="img" aria-label="RADAR Propagation Constants Compared" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>RADAR Propagation Constants Compared</title>
+  <desc>Comparison of one-way 6.17 µs/NM propagation vs. round-trip 12.34 µs/NM RADAR mile and 150 m/µs metric constant with worked examples.</desc>
+
+  <defs>
+    <marker id="e8k02-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k02-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k02-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k02-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">RADAR Propagation Constants Compared</text>
+  <text x="28" y="54" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">One-way travel (6.17 µs/NM) vs. round-trip RADAR mile (12.34 µs/NM) and metric 150 m/µs (8-2A1–8-2A6)</text>
+  <rect x="24" y="74" width="832" height="102" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="98" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">One-Way Radio Wave Travel (8-2A1)</text>
+  <text x="40" y="115" font-size="11.5" fill="var(--svg-muted, #526277)">Single trip from transmitter to target — NO echo return</text>
+  <rect x="52" y="126" width="84" height="32" rx="6" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.14" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="94" y="146" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Ship TX</text>
+  <rect x="470" y="126" width="84" height="32" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.14" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
+  <text x="512" y="146" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Buoy (1 NM)</text>
+  <line x1="142" y1="142" x2="464" y2="142" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e8k02-arr-accent)"/>
+  <text x="303" y="134" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">6.17 µs / NM   (300 m/µs)</text>
+  <rect x="590" y="122" width="244" height="40" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="712" y="139" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">3 NM One-Way Example</text>
+  <text x="712" y="155" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3 × 6.17 = 18.51 µs</text>
+  <rect x="24" y="190" width="832" height="114" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="214" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Two-Way Round-Trip RADAR Echo (8-2A2–8-2A6)</text>
+  <text x="40" y="231" font-size="11.5" fill="var(--svg-muted, #526277)">Outgoing pulse + returning echo = 1 RADAR Mile</text>
+  <rect x="52" y="246" width="84" height="36" rx="6" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.14" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="94" y="268" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Ship TX/RX</text>
+  <rect x="470" y="246" width="84" height="36" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.14" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
+  <text x="512" y="268" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Target (1 NM)</text>
+  <line x1="142" y1="256" x2="464" y2="256" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e8k02-arr-accent)"/>
+  <text x="303" y="249" font-size="10.5" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Out: 6.17 µs</text>
+  <line x1="464" y1="274" x2="142" y2="274" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#e8k02-arr-teal)"/>
+  <text x="303" y="290" font-size="10.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Back: 6.17 µs</text>
+  <rect x="590" y="236" width="244" height="54" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.09" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="712" y="258" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">12.34 µs / NM (RADAR Mile)</text>
+  <text x="712" y="278" font-size="11" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Metric: 150 meters / µs (8-2A3)</text>
+  <rect x="24" y="318" width="264" height="80" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="342" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">5 NM Echo Time (8-2A4)</text>
+  <text x="156" y="372" font-size="14" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5 × 12.34 = 61.7 µs</text>
+  <rect x="308" y="318" width="264" height="80" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="324" y="342" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">10 NM Echo Time (8-2A5)</text>
+  <text x="440" y="372" font-size="14" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">10 × 12.34 = 123.4 µs</text>
+  <rect x="592" y="318" width="264" height="80" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="608" y="342" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">308.5 µs Delay → Range</text>
+  <text x="724" y="372" font-size="14" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">308.5 ÷ 12.34 = 25 NM</text>
+</svg>

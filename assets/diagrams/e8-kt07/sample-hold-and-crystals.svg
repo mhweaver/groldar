@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" role="img" aria-label="Sample-and-Hold, Crystal Diodes &amp; Active Pull-Up" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Sample-and-Hold, Crystal Diodes &amp; Active Pull-Up</title>
+  <desc>Sample-and-hold block chain (buffers, switch, holding capacitor), silicon crystal diode lead-foil handling and 3 mA current, and TTL/CMOS active pull-up outputs.</desc>
+
+  <defs>
+    <marker id="e8k07-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k07-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k07-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k07-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Sample-and-Hold, Crystal Diodes &amp; Active Pull-Up</text>
+  <text x="28" y="54" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">ADC front-end architecture, microwave silicon crystal precautions, and TTL/CMOS output stages (8-7A2–8-7A5)</text>
+  <rect x="24" y="72" width="832" height="148" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Sample-and-Hold Circuit Architecture (8-7A2)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Freezes a changing analog video voltage steady while the ADC converts it</text>
+  <polygon points="74,132 74,182 134,157" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="96" y="161" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Buf</text>
+  <text x="104" y="200" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Input Buffer</text>
+  <line x1="48" y1="157" x2="74" y2="157" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="134" y1="157" x2="220" y2="157" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <circle cx="220" cy="157" r="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <circle cx="290" cy="157" r="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <line x1="224" y1="155" x2="282" y2="136" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <text x="255" y="126" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Analog Switch</text>
+  <text x="255" y="200" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Sample / Hold Control</text>
+  <line x1="294" y1="157" x2="430" y2="157" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="365" y1="157" x2="365" y2="176" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="347" y1="176" x2="383" y2="176" stroke="var(--svg-amber, #b45309)" stroke-width="2.6"/>
+  <line x1="347" y1="184" x2="383" y2="184" stroke="var(--svg-amber, #b45309)" stroke-width="2.6"/>
+  <line x1="365" y1="184" x2="365" y2="198" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="353" y1="198" x2="377" y2="198" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="416" y="186" font-size="10" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">C_H (Hold Cap)</text>
+  <polygon points="430,132 430,182 490,157" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="452" y="161" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Buf</text>
+  <text x="460" y="200" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Output Buffer / Amp</text>
+  <line x1="490" y1="157" x2="556" y2="157" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e8k07-arr-accent)"/>
+  <rect x="560" y="135" width="268" height="44" rx="6" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.10" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="694" y="154" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">To Analog-to-Digital Converter (ADC)</text>
+  <text x="694" y="170" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Buffers + Switch + Holding Cap + Amps</text>
+  <rect x="24" y="236" width="404" height="162" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="260" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Microwave Silicon Crystal Diode (8-7A4, 8-7A5)</text>
+  <text x="40" y="277" font-size="11.5" fill="var(--svg-muted, #526277)">Point-contact mixer/detector diode in waveguide mount</text>
+  <rect x="66" y="294" width="134" height="40" rx="8" fill="var(--svg-grid, #dce4ef)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <rect x="86" y="294" width="94" height="40" fill="var(--svg-amber, #b45309)" fill-opacity="0.22" stroke="var(--svg-amber, #b45309)" stroke-width="1.4" stroke-dasharray="4,2"/>
+  <text x="133" y="318" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Lead Foil Wrap</text>
+  <text x="222" y="298" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• Static sensitive → wrap in lead foil</text>
+  <text x="222" y="318" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• Very low current rating (8-7A4)</text>
+  <text x="222" y="338" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">• Typical mixer current: 3 mA (8-7A5)</text>
+  <text x="226" y="376" font-size="10" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Never test a microwave crystal with a standard ohmmeter!</text>
+  <rect x="452" y="236" width="404" height="162" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="468" y="260" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">TTL vs. CMOS NAND Output (8-7A3)</text>
+  <text x="468" y="277" font-size="11.5" fill="var(--svg-muted, #526277)">Both drive outputs HIGH and LOW actively (no pull-up resistor needed)</text>
+  <rect x="476" y="290" width="166" height="62" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="559" y="312" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">TTL Totem-Pole</text>
+  <text x="559" y="329" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Upper NPN pulls HIGH</text>
+  <text x="559" y="343" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Lower NPN pulls LOW</text>
+  <rect x="664" y="290" width="166" height="62" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="747" y="312" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">CMOS Complementary</text>
+  <text x="747" y="329" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Upper PMOS pulls HIGH</text>
+  <text x="747" y="343" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Lower NMOS pulls LOW</text>
+  <text x="654" y="376" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Both Have Active Pull-Up Characteristics (8-7A3)</text>
+</svg>
