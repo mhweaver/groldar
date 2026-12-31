@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 4 | 114 | 0 | 0 | 0 |
+| Element 3 | 118 | 2 | 116 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **11** | **194** | **0** | **0** | **0** |
+| **Total** | **205** | **9** | **196** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (114/118 drafted or further)
+## Element 3 (116/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -177,13 +177,13 @@ python3 scripts/progress.py --write
 | KT 82: Types of Transmissions | `content/element-3/kt-82-types-of-transmissions.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 83: Coding and Multiplexing | `content/element-3/kt-83-coding-and-multiplexing.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 84: Signal Processing, Software and Codes | `content/element-3/kt-84-signal-processing-software-and-codes.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement N: Marine** | `content/element-3/subelement-n/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement N: Marine** | `content/element-3/subelement-n/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 85: VHF | `content/element-3/kt-85-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 86: MF-HF, SSB-SITOR | `content/element-3/kt-86-mf-hf-ssb-sitor.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 87: Survival Craft Equipment: VHF, SARTs & EPIRBs | `content/element-3/kt-87-survival-craft-equipment-vhf-sarts-epirbs.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 88: FAX, NAVTEX | `content/element-3/kt-88-fax-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 89: NMEA Data | `content/element-3/kt-89-nmea-data.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement O: RADAR** | `content/element-3/subelement-o/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement O: RADAR** | `content/element-3/subelement-o/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 90: RADAR Theory | `content/element-3/kt-90-radar-theory.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 91: Components | `content/element-3/kt-91-components.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 92: Range, Pulse Width & Repetition Rate | `content/element-3/kt-92-range-pulse-width-repetition-rate.md` | `draft` | [x] | [ ] | [ ] | [ ] |
