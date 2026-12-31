@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410" role="img" aria-label="ARPA / CAS Collision Avoidance Display and Sensor Inputs" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>ARPA / CAS Collision Avoidance Display and Sensor Inputs</title>
+  <desc>Radar display showing tracked target vectors (speed and course), CPA dashed line, trial maneuver projection, valid GPS/gyro/speed-log inputs with LOG OUT alarm, and excluded anemometer.</desc>
+
+  <defs>
+    <marker id="e8d36-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8d36-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8d36-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8d36-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">ARPA / CAS Collision Avoidance Display &amp; Sensor Inputs</text>
+  <text x="28" y="54" font-size="10.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Target vectors (course &amp; speed), CPA, Trial Maneuver mode, LOG OUT alarm, and non-inputs (8-36D1–D6)</text>
+  <rect x="24" y="72" width="466" height="314" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">ARPA Bridge Display (8-36D2, D4–D6)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Acquires &amp; tracks targets — does NOT auto-steer the vessel</text>
+  <circle cx="236" cy="236" r="114" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <circle cx="236" cy="236" r="75.2" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <circle cx="236" cy="236" r="37.6" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <circle cx="236" cy="236" r="5" fill="var(--svg-accent, #0f4c81)"/>
+  <line x1="236" y1="236" x2="236" y2="192" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e8d36-arr-accent)"/>
+  <text x="226" y="252" font-size="8.6" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="end">Own Ship</text>
+  <circle cx="304" cy="176" r="5" fill="var(--svg-teal, #0d7a6f)"/>
+  <line x1="304" y1="176" x2="256" y2="218" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4" marker-end="url(#e8d36-arr-teal)"/>
+  <line x1="256" y1="218" x2="220" y2="250" stroke="var(--svg-amber, #b45309)" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="236" y1="236" x2="246" y2="227" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <text x="312" y="174" font-size="9.0" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Target 1</text>
+  <text x="266" y="232" font-size="9.0" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">CPA</text>
+  <circle cx="176" cy="196" r="5" fill="var(--svg-amber, #b45309)"/>
+  <line x1="176" y1="196" x2="152" y2="154" stroke="var(--svg-amber, #b45309)" stroke-width="2.2" marker-end="url(#e8d36-arr-amber)"/>
+  <text x="162" y="212" font-size="8.8" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Target 2</text>
+  <line x1="236" y1="236" x2="278" y2="282" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#e8d36-arr-amber)"/>
+  <text x="370" y="208" font-size="9.0" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Vector Length = Speed</text>
+  <text x="370" y="222" font-size="9.0" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Vector Direction = Course</text>
+  <text x="370" y="236" font-size="8.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(8-36D6)</text>
+  <text x="370" y="272" font-size="9.0" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">CPA = Closest Point</text>
+  <text x="370" y="286" font-size="8.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">of Approach (8-36D4)</text>
+  <text x="370" y="318" font-size="9.0" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Trial Mode = Assess</text>
+  <text x="370" y="332" font-size="8.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">proposed maneuvers</text>
+  <text x="370" y="345" font-size="8.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(8-36D2)</text>
+  <rect x="506" y="72" width="370" height="314" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="522" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">ARPA Sensor Inputs &amp; Alarms (8-36D1, D3)</text>
+  <text x="522" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Required navigation feeds vs. excluded weather sensors</text>
+  <rect x="526" y="132" width="330" height="36" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.3"/>
+  <text x="542" y="154" font-size="10.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">✓  GPS / Electronic Position Input</text>
+  <rect x="526" y="176" width="330" height="36" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.3"/>
+  <text x="542" y="198" font-size="10.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">✓  Gyrocompass Heading Input</text>
+  <rect x="526" y="220" width="330" height="66" rx="6" fill="var(--svg-amber, #b45309)" fill-opacity="0.10" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="542" y="241" font-size="10.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">✓  Doppler Speed Log Input</text>
+  <text x="542" y="259" font-size="9.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Alarm: Speed doesn&#x27;t auto-update →</text>
+  <text x="542" y="275" font-size="9.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">&quot;LOG OUT&quot; displayed on ARPA (8-36D1)</text>
+  <rect x="526" y="304" width="330" height="58" rx="6" fill="var(--svg-red, #b91c1c)" fill-opacity="0.09" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="542" y="328" font-size="10.4" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">✗  Wind Velocity From Anemometer</text>
+  <text x="542" y="347" font-size="9.2" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">NOT an ARPA input! (8-36D3)</text>
+</svg>

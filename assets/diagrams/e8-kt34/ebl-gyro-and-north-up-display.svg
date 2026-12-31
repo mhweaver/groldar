@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" role="img" aria-label="Bridge Azimuth Presentation: North-Up Display, Heading Flasher, and EBL" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Bridge Azimuth Presentation: North-Up Display, Heading Flasher, and EBL</title>
+  <desc>Compass rose diagram showing True North at 000°, ship&#x27;s heading flasher at 055° driven by gyrocompass, and dashed EBL intersecting a target at 130°.</desc>
+
+  <defs>
+    <marker id="e8d34-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8d34-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8d34-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8d34-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Bridge Azimuth: North-Up Display, Heading Flasher &amp; EBL</text>
+  <text x="28" y="54" font-size="10.3" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">True Bearing puts True North at top (000°), stabilized by ship&#x27;s gyrocompass heading with Electronic Bearing Line (8-34D1–D6)</text>
+  <rect x="24" y="72" width="514" height="314" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">North-Up (True Bearing) PPI Compass Rose</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">True North locked at top of screen (000°) (8-34D5, D6)</text>
+  <circle cx="278" cy="240" r="126" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <circle cx="278" cy="240" r="83.2" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <circle cx="278" cy="240" r="41.6" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <line x1="278.0" y1="124.0" x2="278.0" y2="114.0" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <line x1="309.3" y1="123.1" x2="310.6" y2="118.3" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="336.0" y1="139.5" x2="341.0" y2="130.9" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="363.6" y1="154.4" x2="367.1" y2="150.9" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="378.5" y1="182.0" x2="387.1" y2="177.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="394.9" y1="208.7" x2="399.7" y2="207.4" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="394.0" y1="240.0" x2="404.0" y2="240.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.6"/>
+  <line x1="394.9" y1="271.3" x2="399.7" y2="272.6" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="378.5" y1="298.0" x2="387.1" y2="303.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="363.6" y1="325.6" x2="367.1" y2="329.1" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="336.0" y1="340.5" x2="341.0" y2="349.1" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="309.3" y1="356.9" x2="310.6" y2="361.7" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="278.0" y1="356.0" x2="278.0" y2="366.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.6"/>
+  <line x1="246.7" y1="356.9" x2="245.4" y2="361.7" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="220.0" y1="340.5" x2="215.0" y2="349.1" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="192.4" y1="325.6" x2="188.9" y2="329.1" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="177.5" y1="298.0" x2="168.9" y2="303.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="161.1" y1="271.3" x2="156.3" y2="272.6" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="162.0" y1="240.0" x2="152.0" y2="240.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.6"/>
+  <line x1="161.1" y1="208.7" x2="156.3" y2="207.4" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="177.5" y1="182.0" x2="168.9" y2="177.0" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="192.4" y1="154.4" x2="188.9" y2="150.9" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="220.0" y1="139.5" x2="215.0" y2="130.9" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <line x1="246.7" y1="123.1" x2="245.4" y2="118.3" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.0"/>
+  <text x="278" y="106" font-size="10.0" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">000° (TRUE NORTH)</text>
+  <text x="414" y="244" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">090°</text>
+  <text x="278" y="382" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">180°</text>
+  <text x="142" y="244" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">270°</text>
+  <line x1="278" y1="240" x2="381.2" y2="167.7" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.6"/>
+  <text x="389.21315758041294" y="163.7293690197682" font-size="9.2" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">055° Heading</text>
+  <text x="389.21315758041294" y="175.7293690197682" font-size="9.0" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Flasher</text>
+  <line x1="278" y1="240" x2="374.5" y2="321.0" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4" stroke-dasharray="6,4"/>
+  <circle cx="340.8" cy="292.7" r="5.5" fill="var(--svg-teal, #0d7a6f)"/>
+  <text x="382.5215998329912" y="322.99123882050395" font-size="9.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">130° EBL</text>
+  <text x="382.5215998329912" y="334.99123882050395" font-size="8.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Target Ship</text>
+  <circle cx="278" cy="240" r="5" fill="var(--svg-amber, #b45309)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.5"/>
+  <text x="270" y="256" font-size="8.6" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="end">Own Ship</text>
+  <rect x="554" y="72" width="302" height="314" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="570" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Azimuth Inputs &amp; Exam Rules</text>
+  <text x="570" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">How the bridge unit calculates bearings</text>
+  <rect x="574" y="132" width="262" height="68" rx="7" fill="var(--svg-amber, #b45309)" fill-opacity="0.10" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="705" y="154" font-size="11.0" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Ship&#x27;s Gyrocompass Input</text>
+  <text x="705" y="172" font-size="9.4" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Supplies vessel&#x27;s own heading</text>
+  <text x="705" y="187" font-size="8.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Required for azimuth &amp; stabilization (8-34D3, D4)</text>
+  <line x1="574" y1="166" x2="540" y2="166" stroke="var(--svg-amber, #b45309)" stroke-width="2.2" marker-end="url(#e8d34-arr-amber)"/>
+  <rect x="574" y="214" width="262" height="68" rx="7" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.09" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="705" y="236" font-size="10.6" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Heading Flasher (True Bearing)</text>
+  <text x="705" y="254" font-size="9.2" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Shows vessel&#x27;s own course relative to</text>
+  <text x="705" y="269" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">True North at top of screen (8-34D5, D6)</text>
+  <rect x="574" y="296" width="262" height="68" rx="7" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="705" y="318" font-size="10.6" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Electronic Bearing Line (EBL)</text>
+  <text x="705" y="336" font-size="9.2" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Line from own vessel to specific target</text>
+  <text x="705" y="351" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Measures target bearing (8-34D1, D2)</text>
+</svg>

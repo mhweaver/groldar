@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410" role="img" aria-label="Parallel CRT Display Drive Architecture: Video vs. Sweep" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Parallel CRT Display Drive Architecture: Video vs. Sweep</title>
+  <desc>Dual-track schematic separating the Video Amplifier path (3 valid inputs, no resolver, composite video to CRT cathode) from the Sweep Generator/Amplifier path driving 2 CRT deflection coils.</desc>
+
+  <defs>
+    <marker id="e8d30-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8d30-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8d30-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8d30-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Parallel CRT Display Drive: Video Path vs. Sweep Path</text>
+  <text x="28" y="54" font-size="10.3" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Composite video drives the CRT cathode (brightness) while sweep amplifier drives 2 deflection coils (beam position) (8-30D1–D6)</text>
+  <rect x="24" y="72" width="608" height="150" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Upper Track — VIDEO (Brightness Control)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">3 inputs combined into composite video → CRT cathode (8-30D1, D2, D6)</text>
+  <rect x="40" y="122" width="168" height="24" rx="4" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.12" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.2"/>
+  <text x="124" y="138" font-size="9.2" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">✓ Low-Level Video (8-30D1)</text>
+  <rect x="40" y="152" width="168" height="24" rx="4" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.12" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.2"/>
+  <text x="124" y="168" font-size="9.2" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">✓ Fixed Range Rings</text>
+  <rect x="40" y="182" width="168" height="24" rx="4" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.12" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.2"/>
+  <text x="124" y="198" font-size="9.2" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">✓ Variable Range Rings</text>
+  <line x1="208" y1="134" x2="254" y2="152" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5" marker-end="url(#e8d30-arr-teal)"/>
+  <line x1="208" y1="164" x2="254" y2="164" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5" marker-end="url(#e8d30-arr-teal)"/>
+  <line x1="208" y1="194" x2="254" y2="176" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5" marker-end="url(#e8d30-arr-teal)"/>
+  <rect x="258" y="134" width="164" height="60" rx="7" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.08" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="340.0" y="156" font-size="10.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Video Amplifier</text>
+  <text x="340.0" y="173" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Composite video (8-30D6)</text>
+  <rect x="444" y="176" width="174" height="36" rx="5" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.3" stroke-dasharray="4,2"/>
+  <text x="531" y="191" font-size="9.2" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">✗ Resolver Signal</text>
+  <text x="531" y="205" font-size="8.4" font-weight="400" fill="var(--svg-red, #b91c1c)" text-anchor="middle">NOT a video input (8-30D2)</text>
+  <line x1="422" y1="156" x2="674" y2="156" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e8d30-arr-accent)"/>
+  <text x="531" y="146" font-size="9.0" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Composite Video → Cathode</text>
+  <rect x="24" y="236" width="608" height="150" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="260" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Lower Track — SWEEP (Beam Position Control)</text>
+  <text x="40" y="277" font-size="11.5" fill="var(--svg-muted, #526277)">Sweep generator drives sweep amp → 2 orthogonal deflection coils (8-30D3–D5)</text>
+  <rect x="40" y="294" width="138" height="56" rx="7" fill="var(--svg-amber, #b45309)" fill-opacity="0.08" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="109.0" y="316" font-size="10.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Synchronizer</text>
+  <text x="109.0" y="333" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">&amp; Antenna Resolver</text>
+  <line x1="178" y1="322" x2="212" y2="322" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e8d30-arr-amber)"/>
+  <rect x="216" y="294" width="164" height="56" rx="7" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.08" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="298.0" y="316" font-size="10.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Sweep Generator</text>
+  <text x="298.0" y="333" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Drive signal (8-30D5)</text>
+  <line x1="380" y1="322" x2="414" y2="322" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#e8d30-arr-teal)"/>
+  <rect x="418" y="294" width="168" height="56" rx="7" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.08" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="502.0" y="316" font-size="10.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Sweep Amplifier</text>
+  <text x="502.0" y="333" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Drives coils (8-30D3)</text>
+  <path d="M 586 322 L 694 322 L 694 252" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e8d30-arr-accent)"/>
+  <text x="644" y="338" font-size="8.8" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">X &amp; Y Current</text>
+  <rect x="648" y="72" width="228" height="314" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="664" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">CRT Display Tube</text>
+  <text x="664" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Where both tracks meet</text>
+  <path d="M 672 206 L 734 206 L 806 146 L 842 146 L 842 290 L 806 290 L 734 234 L 672 234 Z" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="2"/>
+  <rect x="676" y="213" width="22" height="14" rx="2" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1"/>
+  <line x1="687" y1="156" x2="687" y2="210" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#e8d30-arr-accent)"/>
+  <text x="712" y="198" font-size="8.8" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Cathode</text>
+  <rect x="716" y="192" width="28" height="14" rx="3" fill="var(--svg-amber, #b45309)" fill-opacity="0.35" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
+  <rect x="716" y="234" width="28" height="14" rx="3" fill="var(--svg-amber, #b45309)" fill-opacity="0.35" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
+  <text x="762" y="316" font-size="10.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">2 Deflection Coils</text>
+  <text x="762" y="332" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">X &amp; Y Yoke Around Neck</text>
+  <text x="762" y="347" font-size="9.0" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(8-30D4)</text>
+  <line x1="698" y1="220" x2="836" y2="178" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" stroke-dasharray="4,2"/>
+  <line x1="698" y1="220" x2="836" y2="262" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.2" stroke-dasharray="3,3" opacity="0.5"/>
+  <line x1="842" y1="148" x2="842" y2="288" stroke="var(--svg-teal, #0d7a6f)" stroke-width="4"/>
+  <text x="808" y="134" font-size="8.8" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">PPI Screen</text>
+</svg>

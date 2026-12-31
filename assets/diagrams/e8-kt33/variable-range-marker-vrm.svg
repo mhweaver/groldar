@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img" aria-label="Variable Range Marker (VRM) Display and Hardware Path" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Variable Range Marker (VRM) Display and Hardware Path</title>
+  <desc>Diagram showing a PPI scope with fixed range rings and one dashed adjustable VRM ring touching a moving target, alongside the potentiometer -&gt; shift register -&gt; video amplifier -&gt; display chain.</desc>
+
+  <defs>
+    <marker id="e8d33-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8d33-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8d33-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8d33-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="400" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Variable Range Marker (VRM): Display &amp; Hardware Path</text>
+  <text x="28" y="54" font-size="10.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Single adjustable dashed ring controlled by potentiometer &amp; shift register, calibrated against fixed rings (8-33D1–D6)</text>
+  <rect x="24" y="72" width="410" height="306" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">PPI Display With VRM (8-33D2, D3, D6)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Solid fixed rings (2, 4, 6 NM) + 1 adjustable dashed VRM ring</text>
+  <circle cx="204" cy="236" r="108" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <circle cx="204" cy="236" r="100" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.3"/>
+  <circle cx="204" cy="236" r="67" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.3"/>
+  <circle cx="204" cy="236" r="33" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.3"/>
+  <text x="204" y="200" font-size="8.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2 NM</text>
+  <text x="204" y="166" font-size="8.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4 NM</text>
+  <text x="204" y="132" font-size="8.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">6 NM</text>
+  <circle cx="204" cy="236" r="79" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.6" stroke-dasharray="7,4"/>
+  <circle cx="204" cy="236" r="3.5" fill="var(--svg-accent, #0f4c81)"/>
+  <circle cx="268" cy="190" r="5" fill="var(--svg-teal, #0d7a6f)"/>
+  <line x1="273" y1="186" x2="322" y2="156" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4" marker-end="url(#e8d33-arr-teal)"/>
+  <text x="328" y="152" font-size="9.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Moving Target</text>
+  <text x="328" y="165" font-size="8.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4.73 NM (8-33D6)</text>
+  <line x1="283" y1="236" x2="322" y2="236" stroke="var(--svg-amber, #b45309)" stroke-width="1.4"/>
+  <text x="326" y="232" font-size="9.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">VRM: Single</text>
+  <text x="326" y="245" font-size="8.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Adjustable Ring</text>
+  <text x="326" y="258" font-size="8.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(8-33D2)</text>
+  <rect x="44" y="346" width="370" height="24" rx="5" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1"/>
+  <text x="229" y="362" font-size="9.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Calibrate: Align min &amp; max with fixed rings (8-33D3)</text>
+  <rect x="450" y="72" width="406" height="306" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="466" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">VRM Hardware &amp; Signal Path (8-33D1, D4, D5)</text>
+  <text x="466" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Analog knob sets digital delay feeding the composite video chain</text>
+  <rect x="486" y="132" width="334" height="54" rx="7" fill="var(--svg-amber, #b45309)" fill-opacity="0.10" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="653" y="154" font-size="10.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Panel Control: Variable Resistor / Potentiometer</text>
+  <text x="653" y="172" font-size="9.2" font-weight="400" fill="var(--svg-amber, #b45309)" text-anchor="middle">Adjusts VRM ring radius &amp; digital readout (8-33D4)</text>
+  <line x1="653" y1="186" x2="653" y2="210" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-end="url(#e8d33-arr-amber)"/>
+  <rect x="486" y="214" width="334" height="54" rx="7" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="653" y="236" font-size="10.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">VRM Digital Circuit: Shift Register</text>
+  <text x="653" y="254" font-size="9.2" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Important digital component for delayed ring pulse (8-33D5)</text>
+  <line x1="653" y1="268" x2="653" y2="292" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#e8d33-arr-teal)"/>
+  <rect x="486" y="296" width="166" height="54" rx="7" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.10" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="569" y="319" font-size="10.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Video Amplifier</text>
+  <text x="569" y="336" font-size="9.2" font-weight="400" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Input (8-33D1)</text>
+  <line x1="652" y1="323" x2="684" y2="323" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e8d33-arr-accent)"/>
+  <rect x="688" y="296" width="132" height="54" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="754" y="319" font-size="10.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">CRT / Display</text>
+  <text x="754" y="336" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Renders ring</text>
+</svg>

@@ -32,8 +32,8 @@ python3 scripts/progress.py --write
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
 | Element 3 | 118 | 18 | 100 | 0 | 0 | 0 |
-| Element 8 | 57 | 29 | 28 | 0 | 0 | 0 |
-| **Total** | **205** | **47** | **158** | **0** | **0** | **0** |
+| Element 8 | 57 | 19 | 38 | 0 | 0 | 0 |
+| **Total** | **205** | **37** | **168** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -198,7 +198,7 @@ python3 scripts/progress.py --write
 | KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 8 (28/57 drafted or further)
+## Element 8 (38/57 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -235,16 +235,16 @@ python3 scripts/progress.py --write
 | KT 27: Interference Issues | `content/element-8/kt-27-interference-issues.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 28: Miscellaneous | `content/element-8/kt-28-miscellaneous.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement D: Display & Control Systems** | `content/element-8/subelement-d/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 29: Displays | `content/element-8/kt-29-displays.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 30: Video Amplifiers and Sweep Circuits | `content/element-8/kt-30-video-amplifiers-and-sweep-circuits.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 31: Timing Circuits | `content/element-8/kt-31-timing-circuits.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 32: Fixed Range Markers | `content/element-8/kt-32-fixed-range-markers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 33: Variable Range Markers | `content/element-8/kt-33-variable-range-markers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 34: EBL, Azimuth and True Bearing | `content/element-8/kt-34-ebl-azimuth-and-true-bearing.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 35: Memory Systems | `content/element-8/kt-35-memory-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 36: ARPA - CAS | `content/element-8/kt-36-arpa-cas.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 37: Display System Power Supplies | `content/element-8/kt-37-display-system-power-supplies.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 38: Miscellaneous | `content/element-8/kt-38-miscellaneous.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 29: Displays | `content/element-8/kt-29-displays.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 30: Video Amplifiers and Sweep Circuits | `content/element-8/kt-30-video-amplifiers-and-sweep-circuits.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 31: Timing Circuits | `content/element-8/kt-31-timing-circuits.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 32: Fixed Range Markers | `content/element-8/kt-32-fixed-range-markers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 33: Variable Range Markers | `content/element-8/kt-33-variable-range-markers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 34: EBL, Azimuth and True Bearing | `content/element-8/kt-34-ebl-azimuth-and-true-bearing.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 35: Memory Systems | `content/element-8/kt-35-memory-systems.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 36: ARPA - CAS | `content/element-8/kt-36-arpa-cas.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 37: Display System Power Supplies | `content/element-8/kt-37-display-system-power-supplies.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 38: Miscellaneous | `content/element-8/kt-38-miscellaneous.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement E: Antenna Systems** | `content/element-8/subelement-e/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 39: Antenna Systems | `content/element-8/kt-39-antenna-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 40: Transmission Lines | `content/element-8/kt-40-transmission-lines.md` | `stub` | [ ] | [ ] | [ ] | [ ] |

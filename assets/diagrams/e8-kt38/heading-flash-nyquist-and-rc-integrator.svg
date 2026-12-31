@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Display &amp; Signal Processing Essentials (Key Topic 38)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Display &amp; Signal Processing Essentials (Key Topic 38)</title>
+  <desc>3x2 summary grid covering heading flash, bearing resolution, digital radar weak-target enhancement, Nyquist &gt;2x sampling, RC integrator triangle wave output, and Doppler discriminator removing stationary objects.</desc>
+
+  <defs>
+    <marker id="e8d38-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8d38-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8d38-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8d38-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Display &amp; Signal Processing Essentials (KT 38)</text>
+  <text x="28" y="54" font-size="10.1" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Heading flash, bearing resolution, DSP weak-target gain, Nyquist &gt;2× sampling, RC integrator &amp; Doppler discriminator (8-38D1–D6)</text>
+  <rect x="24" y="72" width="272" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Heading Flash (8-38D1)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Dead-ahead bow reference line</text>
+  <circle cx="98" cy="170" r="42" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <line x1="98" y1="170" x2="98" y2="128" stroke="var(--svg-amber, #b45309)" stroke-width="3"/>
+  <circle cx="98" cy="170" r="3" fill="var(--svg-accent, #0f4c81)"/>
+  <text x="154" y="160" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Informs operator</text>
+  <text x="154" y="175" font-size="9.8" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">of dead-ahead</text>
+  <text x="154" y="190" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">vessel position</text>
+  <rect x="314" y="72" width="272" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="330" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Bearing Resolution (8-38D4)</text>
+  <text x="330" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Two adjacent targets, same range</text>
+  <path d="M 342 190 A 64 64 0 0 1 432 142" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <circle cx="366" cy="156" r="6" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="402" cy="144" r="6" fill="var(--svg-teal, #0d7a6f)"/>
+  <text x="446" y="158" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Distinguishes</text>
+  <text x="446" y="173" font-size="9.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">2 adjacent targets</text>
+  <text x="446" y="188" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">of equal distance</text>
+  <rect x="604" y="72" width="272" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="620" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Digital Processing (8-38D2)</text>
+  <text x="620" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">DSP boosts faint target echoes</text>
+  <polyline points="624,182 634,174 644,186 654,170 664,184 674,160 684,184 694,176" fill="none" stroke="var(--svg-muted, #526277)" stroke-width="1.5"/>
+  <line x1="702" y1="172" x2="728" y2="172" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#e8d38-arr-accent)"/>
+  <polyline points="734,188 756,188 762,144 768,188 794,188" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <text x="740" y="208" font-size="9.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Enhancement of weak target returns</text>
+  <rect x="24" y="240" width="272" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">4. Nyquist Sampling (8-38D3)</text>
+  <text x="40" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Practical digital anti-aliasing</text>
+  <rect x="48" y="302" width="224" height="50" rx="6" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.10" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="160" y="332" font-size="15.0" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">f_s &gt; 2 × f_max</text>
+  <text x="160" y="372" font-size="9.2" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Greater than 2× highest sampled freq</text>
+  <rect x="314" y="240" width="272" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="330" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">5. RC Integrator (8-38D5)</text>
+  <text x="330" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Square wave (T ≪ RC) → triangle</text>
+  <polyline points="334,344 342,344 342,312 360,312 360,344 378,344 378,312 396,312 396,344" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <line x1="404" y1="328" x2="430" y2="328" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e8d38-arr-amber)"/>
+  <rect x="432" y="314" width="38" height="28" rx="4" fill="var(--svg-amber, #b45309)" fill-opacity="0.14" stroke="var(--svg-amber, #b45309)" stroke-width="1.3"/>
+  <text x="451" y="332" font-size="9.8" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">RC</text>
+  <line x1="470" y1="328" x2="490" y2="328" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#e8d38-arr-teal)"/>
+  <polyline points="494,344 512,312 530,344 548,312 566,344" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <text x="450" y="372" font-size="9.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Output: Triangle Wave</text>
+  <rect x="604" y="240" width="272" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="620" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">6. Remove Stationary (8-38D6)</text>
+  <text x="620" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Doppler discriminator as 2nd detector</text>
+  <rect x="628" y="306" width="102" height="36" rx="5" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.3"/>
+  <text x="679" y="322" font-size="9.0" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">✗ Fixed Bridge</text>
+  <text x="679" y="335" font-size="8.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0 Hz Doppler</text>
+  <rect x="750" y="306" width="102" height="36" rx="5" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.3"/>
+  <text x="801" y="322" font-size="9.0" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">✓ Moving Ship</text>
+  <text x="801" y="335" font-size="8.0" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">±Δf Passed!</text>
+  <text x="740" y="364" font-size="9.4" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Discriminator as 2nd detector</text>
+  <text x="740" y="378" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">eliminates stationary objects</text>
+</svg>

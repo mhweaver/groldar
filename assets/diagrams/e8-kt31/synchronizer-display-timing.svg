@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" role="img" aria-label="RADAR Timing / Synchronizer Signals" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>RADAR Timing / Synchronizer Signals</title>
+  <desc>Schematic showing the timing circuit (synchronizer) outputting a pulse or square wave to both the transmitter modulator and display sweep drive, separated from the independent antenna resolver.</desc>
+
+  <defs>
+    <marker id="e8d31-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8d31-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8d31-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8d31-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="390" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">RADAR Timing Circuit / Synchronizer Distribution</text>
+  <text x="28" y="54" font-size="10.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Master pulse/square-wave trigger driving transmitter modulator and display sweep drive (independent of antenna resolver) (8-31D1–D6)</text>
+  <rect x="24" y="72" width="832" height="186" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Synchronized Signal Paths</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Both transmitter firing and CRT sweep start are locked to the exact same timing pulse</text>
+  <rect x="52" y="136" width="212" height="92" rx="8" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <text x="158" y="160" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Transmitter Modulator</text>
+  <text x="158" y="180" font-size="9.6" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Develops sync pulses for TX</text>
+  <text x="158" y="196" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Primarily affects modulator</text>
+  <text x="158" y="214" font-size="9.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(8-31D1, D4) · Sets PRF</text>
+  <rect x="330" y="128" width="220" height="108" rx="8" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.10" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <text x="440" y="152" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Timing Circuit</text>
+  <text x="440" y="169" font-size="10.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">= Synchronizer (8-31D2)</text>
+  <polyline points="366,204 382,204 382,184 406,184 406,204 434,204 434,184 458,184 458,204 486,204 486,184 510,184 510,204 516,204" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.2"/>
+  <text x="440" y="223" font-size="9.3" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Pulse or Square Wave (8-31D5)</text>
+  <rect x="616" y="136" width="212" height="92" rx="8" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <text x="722" y="160" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Display Sweep Drive</text>
+  <text x="722" y="180" font-size="9.6" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Initiated by Synchronizer</text>
+  <text x="722" y="196" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Starts CRT beam at range = 0</text>
+  <text x="722" y="214" font-size="9.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(8-31D6)</text>
+  <line x1="330" y1="182" x2="269" y2="182" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e8d31-arr-accent)"/>
+  <text x="299" y="173" font-size="8.8" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">TX Sync</text>
+  <line x1="550" y1="182" x2="611" y2="182" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e8d31-arr-accent)"/>
+  <text x="580" y="173" font-size="8.8" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Trigger</text>
+  <line x1="32" y1="274" x2="848" y2="274" stroke="var(--svg-red, #b91c1c)" stroke-width="2" stroke-dasharray="8,5"/>
+  <rect x="330" y="263" width="220" height="22" rx="11" fill="var(--svg-red, #b91c1c)" stroke="var(--svg-red, #b91c1c)" stroke-width="1"/>
+  <text x="440" y="278" font-size="9.2" font-weight="700" fill="#ffffff" text-anchor="middle">NOT CONNECTED TO TIMING</text>
+  <rect x="130" y="298" width="620" height="72" rx="8" fill="var(--svg-red, #b91c1c)" fill-opacity="0.06" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6"/>
+  <line x1="210" y1="354" x2="210" y2="328" stroke="var(--svg-ink, #1b2430)" stroke-width="2.5"/>
+  <line x1="176" y1="328" x2="244" y2="328" stroke="var(--svg-amber, #b45309)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 190 318 A 22 10 0 0 1 230 318" fill="none" stroke="var(--svg-muted, #526277)" stroke-width="1.3" marker-end="url(#e8d31-arr-amber)"/>
+  <text x="276" y="326" font-size="12" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Antenna Mast Scanner &amp; Resolver Output (8-31D3)</text>
+  <text x="276" y="346" font-size="10.2" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Independent mechanical rotation — NOT affected by timing / synchronizer circuit.</text>
+  <text x="276" y="362" font-size="9.3" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Provides azimuth angle (sin θ / cos θ), not pulse repetition timing.</text>
+</svg>

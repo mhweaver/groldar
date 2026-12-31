@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Fixed Range Ring Generator &amp; Spacing Math" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Fixed Range Ring Generator &amp; Spacing Math</title>
+  <desc>Block diagram of the Timer, gated LC oscillator, blocking oscillator, and video amplifier feeding concentric PPI rings, with 4 worked exam cards using f(kHz) ≈ 81 ÷ NM.</desc>
+
+  <defs>
+    <marker id="e8d32-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8d32-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8d32-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8d32-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="400" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Fixed Range Ring Generator &amp; Ring-Spacing Math</text>
+  <text x="28" y="54" font-size="10.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Gated LC oscillator + blocking oscillator pulse shaper controlled by Timer, with f(kHz) ≈ 81 ÷ NM (8-32D1–D6)</text>
+  <rect x="24" y="72" width="852" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Signal Generation Chain (8-32D1, D2)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Timer gates the oscillator at pulse start; blocking oscillator narrows ticks into crisp concentric rings</text>
+  <rect x="44" y="136" width="142" height="74" rx="7" fill="var(--svg-amber, #b45309)" fill-opacity="0.10" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="115" y="161" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Timer</text>
+  <text x="115" y="179" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Determines range</text>
+  <text x="115" y="194" font-size="9.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">markers (8-32D2)</text>
+  <line x1="186" y1="173" x2="218" y2="173" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e8d32-arr-amber)"/>
+  <rect x="222" y="136" width="166" height="74" rx="7" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.09" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="305" y="160" font-size="11.0" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Gated LC Oscillator</text>
+  <text x="305" y="178" font-size="9.6" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">f(kHz) ≈ 81 ÷ R(NM)</text>
+  <text x="305" y="195" font-size="8.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">12.36 μs / round-trip NM</text>
+  <line x1="388" y1="173" x2="420" y2="173" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#e8d32-arr-accent)"/>
+  <rect x="424" y="136" width="174" height="74" rx="7" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="511" y="160" font-size="11.0" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Blocking Oscillator</text>
+  <text x="511" y="178" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Very narrow high-quality</text>
+  <text x="511" y="194" font-size="9.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">ring pulses (8-32D1)</text>
+  <line x1="598" y1="173" x2="630" y2="173" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#e8d32-arr-teal)"/>
+  <rect x="634" y="136" width="96" height="74" rx="7" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.09" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="682" y="166" font-size="11.0" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Video</text>
+  <text x="682" y="182" font-size="11.0" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Amp</text>
+  <line x1="730" y1="173" x2="758" y2="173" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#e8d32-arr-accent)"/>
+  <circle cx="808" cy="173" r="44" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <circle cx="808" cy="173" r="33" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.3"/>
+  <circle cx="808" cy="173" r="22" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.3"/>
+  <circle cx="808" cy="173" r="11" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.3"/>
+  <circle cx="808" cy="173" r="2.5" fill="var(--svg-amber, #b45309)"/>
+  <text x="808" y="229" font-size="9.0" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Fixed Rings</text>
+  <rect x="24" y="256" width="852" height="122" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="280" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Exact Exam Worked Reference: f(kHz) × R(NM) ≈ 80.9 (rounded to 81)</text>
+  <text x="40" y="297" font-size="11.5" fill="var(--svg-muted, #526277)">Use f ≈ 81 ÷ NM or R ≈ 81 ÷ f(kHz) to verify every fixed range-ring problem</text>
+  <rect x="40" y="308" width="196" height="56" rx="6" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.09" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="138.0" y="329" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">27 kHz → 3 NM</text>
+  <text x="138.0" y="344" font-size="8.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">81 ÷ 27 = 3.0 NM</text>
+  <text x="138.0" y="358" font-size="8.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(8-32D3)</text>
+  <rect x="248" y="308" width="196" height="56" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.09" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="346.0" y="329" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">10 NM → 8 kHz</text>
+  <text x="346.0" y="344" font-size="8.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">80.9 ÷ 10 = 8.09 kHz</text>
+  <text x="346.0" y="358" font-size="8.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(8-32D4)</text>
+  <rect x="456" y="308" width="196" height="56" rx="6" fill="var(--svg-amber, #b45309)" fill-opacity="0.09" stroke="var(--svg-amber, #b45309)" stroke-width="1.4"/>
+  <text x="554.0" y="329" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">20 kHz → 4 NM</text>
+  <text x="554.0" y="344" font-size="8.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">80.9 ÷ 20 = 4.04 NM</text>
+  <text x="554.0" y="358" font-size="8.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(8-32D5)</text>
+  <rect x="664" y="308" width="196" height="56" rx="6" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.09" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="762.0" y="329" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0.25 NM → 322 kHz</text>
+  <text x="762.0" y="344" font-size="8.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">80.9 ÷ 0.25 ≈ 323.6 kHz</text>
+  <text x="762.0" y="358" font-size="8.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(8-32D6)</text>
+</svg>
