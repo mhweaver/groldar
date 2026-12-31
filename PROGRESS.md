@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 9 | 109 | 0 | 0 | 0 |
+| Element 3 | 118 | 8 | 110 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **16** | **189** | **0** | **0** | **0** |
+| **Total** | **205** | **15** | **190** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (109/118 drafted or further)
+## Element 3 (110/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -147,7 +147,7 @@ python3 scripts/progress.py --write
 | KT 57: Frequency Modulation | `content/element-3/kt-57-frequency-modulation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 58: SSB Modulation | `content/element-3/kt-58-ssb-modulation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 59: Pulse Modulation | `content/element-3/kt-59-pulse-modulation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement I: Power Sources** | `content/element-3/subelement-i/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement I: Power Sources** | `content/element-3/subelement-i/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 60: Batteries-1 | `content/element-3/kt-60-batteries-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 61: Batteries-2 | `content/element-3/kt-61-batteries-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 62: Motors & Generators | `content/element-3/kt-62-motors-generators.md` | `draft` | [x] | [ ] | [ ] | [ ] |
