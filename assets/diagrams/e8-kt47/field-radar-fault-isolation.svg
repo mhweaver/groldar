@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Field RADAR Fault Isolation Playbook" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Field RADAR Fault Isolation Playbook</title>
+  <desc>Three-by-two grid of shipboard radar fault-isolation cards covering missing magnetron magnet, bearing error, rain leak, high VSWR array termination, dual-radar range disagreement, and high current meter deflection.</desc>
+
+  <defs>
+    <marker id="e8e47-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8e47-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8e47-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8e47-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Field RADAR Fault Isolation Playbook (Key Topic 47)</text>
+  <text x="28" y="54" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Six shipboard symptom-to-root-cause cards covering magnetrons, bearing, rain leaks, VSWR, and range checks (8-47F1–F6)</text>
+  <rect x="24" y="72" width="274" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. No Magnetic Field (8-47F1)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Magnet removed from magnetron</text>
+  <rect x="40" y="134" width="242" height="72" rx="6" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
+  <text x="161" y="164" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Quickly destroys itself</text>
+  <text x="161" y="184" font-size="10.2" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">from excessive current flow</text>
+  <rect x="313" y="72" width="274" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="329" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Bearing Mismatch (8-47F2)</text>
+  <text x="329" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Visual dead-ahead vs. rotated PPI</text>
+  <rect x="329" y="134" width="242" height="72" rx="6" fill="var(--svg-amber, #b45309)" fill-opacity="0.10" stroke="var(--svg-amber, #b45309)" stroke-width="1.4"/>
+  <text x="450" y="164" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">1st Suspect: Incorrect</text>
+  <text x="450" y="184" font-size="10.2" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">antenna position information</text>
+  <rect x="602" y="72" width="274" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="618" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Loss After Rain (8-47F3)</text>
+  <text x="618" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Distant targets vanish post-rain</text>
+  <rect x="618" y="134" width="242" height="72" rx="6" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.10" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="739" y="164" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Leak in waveguide</text>
+  <text x="739" y="184" font-size="10.2" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">or rotary joint</text>
+  <rect x="24" y="244" width="274" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="268" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">4. High VSWR (8-47F4)</text>
+  <text x="40" y="285" font-size="11.5" fill="var(--svg-muted, #526277)">Waveguide &amp; rotary joint test OK</text>
+  <rect x="40" y="306" width="242" height="72" rx="6" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
+  <text x="161" y="336" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Malfunctioning waveguide</text>
+  <text x="161" y="356" font-size="10.2" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">array termination load</text>
+  <rect x="313" y="244" width="274" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="329" y="268" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">5. Dual-Radar Disagreement (8-47F5)</text>
+  <text x="329" y="285" font-size="11.5" fill="var(--svg-muted, #526277)">Two consoles show different NM</text>
+  <rect x="329" y="306" width="242" height="72" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="450" y="336" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Check sweep &amp; timing</text>
+  <text x="450" y="356" font-size="10.2" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">circuits of both indicators</text>
+  <rect x="602" y="244" width="274" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="618" y="268" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">6. High Current Meter (8-47F6)</text>
+  <text x="618" y="285" font-size="11.5" fill="var(--svg-muted, #526277)">Magnetron current pegged high</text>
+  <rect x="618" y="306" width="242" height="72" rx="6" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
+  <text x="739" y="336" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Decrease of magnetic</text>
+  <text x="739" y="356" font-size="10.2" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">field strength</text>
+</svg>

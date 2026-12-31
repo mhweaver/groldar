@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410" role="img" aria-label="Shipboard RADAR Technician Safety Pillars" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Shipboard RADAR Technician Safety Pillars</title>
+  <desc>Two-by-two safety chart highlighting high-voltage capacitor discharge, flammable/explosive cargo checks before TX testing, CRT implosion PPE, and ESD grounding against latent failures.</desc>
+
+  <defs>
+    <marker id="e8e50-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8e50-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8e50-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8e50-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Shipboard RADAR Technician Safety Pillars (Key Topic 50)</text>
+  <text x="28" y="54" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">HV capacitor discharge, flammable cargo clearance, CRT implosion PPE, and latent ESD protection (8-50F1–F6)</text>
+  <rect x="24" y="72" width="416" height="154" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. High-Voltage Capacitors (8-50F3)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Lethal stored energy remains after power-off</text>
+  <rect x="44" y="132" width="376" height="72" rx="6" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
+  <text x="232" y="160" font-size="12" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">⚡ ALWAYS discharge all</text>
+  <text x="232" y="180" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">high-voltage capacitors to ground</text>
+  <text x="232" y="196" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">using an insulated grounding probe before touching.</text>
+  <rect x="460" y="72" width="416" height="154" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="476" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Flammable &amp; Explosive Cargo (8-50F2)</text>
+  <text x="476" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">RF sparks and microwave energy hazard on deck</text>
+  <rect x="480" y="132" width="376" height="72" rx="6" fill="var(--svg-amber, #b45309)" fill-opacity="0.12" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
+  <text x="668" y="160" font-size="12" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Ensure NO explosives or</text>
+  <text x="668" y="180" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">flammable cargo are being loaded</text>
+  <text x="668" y="196" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">before energizing or testing the radar transmitter.</text>
+  <rect x="24" y="240" width="416" height="154" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. CRT Implosion Hazard (8-50F4, F5)</text>
+  <text x="40" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">High-vacuum glass funnel shatters violently if dropped</text>
+  <rect x="44" y="300" width="376" height="72" rx="6" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
+  <text x="232" y="328" font-size="12" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Wear Gloves &amp; Goggles</text>
+  <text x="232" y="348" font-size="10.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">when handling or removing a CRT</text>
+  <text x="232" y="364" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">A dropped CRT may IMPLODE and throw glass.</text>
+  <rect x="460" y="240" width="416" height="154" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="476" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">4. ESD Grounding &amp; Latent Failures (8-50F1, F6)</text>
+  <text x="476" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Protecting modern solid-state radar PCBs</text>
+  <rect x="480" y="300" width="376" height="72" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
+  <text x="668" y="328" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Use ESD Mats &amp; Wrist Straps</text>
+  <text x="668" y="348" font-size="10.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Prevents immediate OR delayed</text>
+  <text x="668" y="364" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">latent failures when radar is critically needed!</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-label="Visual RADAR Screen Fault Diagnosis Gallery" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Visual RADAR Screen Fault Diagnosis Gallery</title>
+  <desc>Six-panel visual reference showing classic radar screen faults: STC blank center, oval range rings, TR slow recovery, concave bent pier, fixed bright ring, and missing rectangular memory block.</desc>
+
+  <defs>
+    <marker id="e8e44-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8e44-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8e44-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8e44-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="440" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Visual RADAR Screen Fault Diagnosis Gallery (Key Topic 44)</text>
+  <text x="28" y="54" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Recognize all six classic bridge display symptoms on sight (8-44F1 through 8-44F6)</text>
+  <rect x="24" y="72" width="274" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Blank Center — STC (8-44F1)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Shrinks on higher range</text>
+  <circle cx="92" cy="168" r="40" fill="var(--svg-ink, #1b2430)" fill-opacity="0.90" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8"/>
+  <circle cx="92" cy="168" r="32" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1" stroke-dasharray="3,2"/>
+  <circle cx="92" cy="168" r="16" fill="var(--svg-surface, #ffffff)" fill-opacity="0.18" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="146" y="152" font-size="9.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Front-Panel Control:</text>
+  <text x="146" y="166" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">STC Misadjusted</text>
+  <text x="146" y="182" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Turn STC down</text>
+  <text x="146" y="195" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">to restore center</text>
+  <rect x="313" y="72" width="274" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="329" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Oval Range Rings (8-44F2)</text>
+  <text x="329" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Stretched ellipse instead of circle</text>
+  <circle cx="381" cy="168" r="40" fill="var(--svg-ink, #1b2430)" fill-opacity="0.90" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8"/>
+  <ellipse cx="381" cy="168" rx="34" ry="20" fill="none" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
+  <ellipse cx="381" cy="168" rx="18" ry="10" fill="none" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
+  <text x="435" y="152" font-size="9.2" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Defective Circuit:</text>
+  <text x="435" y="166" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Sweep Generation</text>
+  <text x="435" y="182" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Horizontal / vertical</text>
+  <text x="435" y="195" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">gain mismatch</text>
+  <rect x="602" y="72" width="274" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="618" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Blank Center — TR (8-44F3)</text>
+  <text x="618" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Persists even with STC off</text>
+  <circle cx="670" cy="168" r="40" fill="var(--svg-ink, #1b2430)" fill-opacity="0.90" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8"/>
+  <circle cx="670" cy="168" r="32" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1" stroke-dasharray="3,2"/>
+  <circle cx="670" cy="168" r="18" fill="var(--svg-surface, #ffffff)" fill-opacity="0.18" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8"/>
+  <text x="724" y="152" font-size="9.2" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Defective Hardware:</text>
+  <text x="724" y="166" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">TR / TRL Cell</text>
+  <text x="724" y="182" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Slow recovery after</text>
+  <text x="724" y="195" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">transmit pulse</text>
+  <rect x="24" y="254" width="274" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="278" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">4. Concave Bent Pier (8-44F4)</text>
+  <text x="40" y="295" font-size="11.5" fill="var(--svg-muted, #526277)">Straight dock bends near center</text>
+  <circle cx="92" cy="350" r="40" fill="var(--svg-ink, #1b2430)" fill-opacity="0.90" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8"/>
+  <path d="M 60 330 Q 92 346 124 330" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.6"/>
+  <line x1="60" y1="330" x2="124" y2="330" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="146" y="334" font-size="9.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Adjustment Fix:</text>
+  <text x="146" y="348" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Waveguide Comp.</text>
+  <text x="146" y="362" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Delay Line</text>
+  <text x="146" y="378" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">(fixes timing offset)</text>
+  <rect x="313" y="254" width="274" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="329" y="278" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">5. Fixed Bright Ring (8-44F5)</text>
+  <text x="329" y="295" font-size="11.5" fill="var(--svg-muted, #526277)">Same radius on all digital ranges</text>
+  <circle cx="381" cy="350" r="40" fill="var(--svg-ink, #1b2430)" fill-opacity="0.90" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8"/>
+  <circle cx="381" cy="350" r="24" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="6"/>
+  <text x="435" y="334" font-size="9.2" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Faulty Digital Part:</text>
+  <text x="435" y="348" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Video Storage RAM</text>
+  <text x="435" y="362" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">or Shift Register</text>
+  <text x="435" y="378" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">(stuck bright bit)</text>
+  <rect x="602" y="254" width="274" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="618" y="278" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">6. Missing Block (8-44F6)</text>
+  <text x="618" y="295" font-size="11.5" fill="var(--svg-muted, #526277)">Rectangular cutout on raster screen</text>
+
+  <rect x="614" y="314" width="104" height="72" rx="4" fill="var(--svg-ink, #1b2430)" fill-opacity="0.90" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8"/>
+  <rect x="636" y="328" width="38" height="28" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6"/>
+  <text x="730" y="334" font-size="9.2" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Faulty Digital Area:</text>
+  <text x="730" y="348" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Memory Area</text>
+  <text x="730" y="362" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Failure</text>
+  <text x="730" y="378" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">(dead RAM block)</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410" role="img" aria-label="RADAR Faults-2 Diagnostic Matrix" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>RADAR Faults-2 Diagnostic Matrix</title>
+  <desc>Two-by-two matrix showing defective AFC crystal bright pie sections, nearby-ship spoking interference, TR malfunction receiver damage, and range-ring oscillator distance errors.</desc>
+
+  <defs>
+    <marker id="e8e45-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8e45-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8e45-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8e45-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">RADAR Faults-2 Matrix: AFC, Spoking, TR &amp; Range Error</text>
+  <text x="28" y="54" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Non-schematic diagnostics for Key Topic 45 (8-45F2, F3, F5, F6) — see Fig. 8F12 above for DAC faults (8-45F1, F4)</text>
+  <rect x="24" y="72" width="416" height="154" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Defective AFC Crystal (8-45F2)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Receiver local oscillator drifts off frequency</text>
+  <circle cx="96" cy="162" r="40" fill="var(--svg-ink, #1b2430)" fill-opacity="0.90" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8"/>
+  <path d="M 96 162 L 96 122 A 40 40 0 0 1 124 134 Z" fill="var(--svg-amber, #b45309)" fill-opacity="0.85"/>
+  <path d="M 96 162 L 130 182 A 40 40 0 0 1 102 202 Z" fill="var(--svg-amber, #b45309)" fill-opacity="0.85"/>
+  <path d="M 96 162 L 64 186 A 40 40 0 0 1 60 144 Z" fill="var(--svg-amber, #b45309)" fill-opacity="0.85"/>
+  <text x="156" y="150" font-size="9.6" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Symptom on PPI:</text>
+  <text x="156" y="168" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Bright Flashing</text>
+  <text x="156" y="184" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Pie Sections</text>
+  <text x="156" y="202" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">AFC crystal fails to lock LO</text>
+  <rect x="460" y="72" width="416" height="154" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="476" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Solid Video Sectors / Spoking (8-45F3)</text>
+  <text x="476" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Radial interference spokes radiating from center</text>
+  <circle cx="532" cy="162" r="40" fill="var(--svg-ink, #1b2430)" fill-opacity="0.90" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8"/>
+  <line x1="532" y1="162" x2="568" y2="150" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" stroke-dasharray="6,3"/>
+  <line x1="532" y1="162" x2="556" y2="192" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" stroke-dasharray="6,3"/>
+  <line x1="532" y1="162" x2="498" y2="144" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" stroke-dasharray="6,3"/>
+  <line x1="532" y1="162" x2="512" y2="194" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="592" y="150" font-size="9.6" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">First Thing to Check:</text>
+  <text x="592" y="168" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Interference From</text>
+  <text x="592" y="184" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Nearby Ships</text>
+  <text x="592" y="202" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">(running same radar band)</text>
+  <rect x="24" y="240" width="416" height="154" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. TR Tube Malfunction (8-45F5)</text>
+  <text x="40" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Duplexer fails to isolate receiver during TX pulse</text>
+  <rect x="46" y="304" width="84" height="36" rx="5" fill="var(--svg-red, #b91c1c)" fill-opacity="0.16" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
+  <text x="88" y="326" font-size="9.8" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">TX Pulse</text>
+  <line x1="130" y1="322" x2="174" y2="322" stroke="var(--svg-red, #b91c1c)" stroke-width="2.4" marker-end="url(#e8e45-arr-red)"/>
+  <text x="152" y="314" font-size="8.8" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Leak!</text>
+  <rect x="180" y="304" width="84" height="36" rx="5" fill="var(--svg-amber, #b45309)" fill-opacity="0.14" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
+  <text x="222" y="326" font-size="9.8" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">RX Mixer</text>
+  <text x="280" y="316" font-size="9.6" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Result:</text>
+  <text x="280" y="333" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">The Receiver</text>
+  <text x="280" y="349" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Might Be Damaged</text>
+  <rect x="460" y="240" width="416" height="154" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="476" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">4. Lighthouse Distance Error (8-45F6)</text>
+  <text x="476" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Known landmark plotted at wrong range vs. rings</text>
+  <circle cx="532" cy="330" r="40" fill="var(--svg-ink, #1b2430)" fill-opacity="0.90" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8"/>
+  <circle cx="532" cy="330" r="24" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <circle cx="532" cy="330" r="12" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <circle cx="556" cy="316" r="4" fill="var(--svg-red, #b91c1c)"/>
+  <text x="592" y="316" font-size="9.6" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Suspect Circuit:</text>
+  <text x="592" y="334" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Range Ring</text>
+  <text x="592" y="350" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Oscillator</text>
+  <text x="592" y="368" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">(calibrates fixed range spacing)</text>
+</svg>

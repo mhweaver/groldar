@@ -32,8 +32,8 @@ python3 scripts/progress.py --write
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
 | Element 3 | 118 | 18 | 100 | 0 | 0 | 0 |
-| Element 8 | 57 | 19 | 38 | 0 | 0 | 0 |
-| **Total** | **205** | **37** | **168** | **0** | **0** | **0** |
+| Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
+| **Total** | **205** | **25** | **180** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -198,7 +198,7 @@ python3 scripts/progress.py --write
 | KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 8 (38/57 drafted or further)
+## Element 8 (50/57 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -246,16 +246,16 @@ python3 scripts/progress.py --write
 | KT 37: Display System Power Supplies | `content/element-8/kt-37-display-system-power-supplies.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 38: Miscellaneous | `content/element-8/kt-38-miscellaneous.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement E: Antenna Systems** | `content/element-8/subelement-e/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 39: Antenna Systems | `content/element-8/kt-39-antenna-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 40: Transmission Lines | `content/element-8/kt-40-transmission-lines.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 41: Antenna to Display Interface | `content/element-8/kt-41-antenna-to-display-interface.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 42: Waveguides-1 | `content/element-8/kt-42-waveguides-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 43: Waveguides-2 | `content/element-8/kt-43-waveguides-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 39: Antenna Systems | `content/element-8/kt-39-antenna-systems.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 40: Transmission Lines | `content/element-8/kt-40-transmission-lines.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 41: Antenna to Display Interface | `content/element-8/kt-41-antenna-to-display-interface.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 42: Waveguides-1 | `content/element-8/kt-42-waveguides-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 43: Waveguides-2 | `content/element-8/kt-43-waveguides-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement F: Installation, Maintenance & Repair** | `content/element-8/subelement-f/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 44: Equipment Faults-1 | `content/element-8/kt-44-equipment-faults-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 45: Equipment Faults-2 | `content/element-8/kt-45-equipment-faults-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 46: Equipment Faults-3 | `content/element-8/kt-46-equipment-faults-3.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 47: Equipment Faults-4 | `content/element-8/kt-47-equipment-faults-4.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 48: Maintenance | `content/element-8/kt-48-maintenance.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 49: Installation | `content/element-8/kt-49-installation.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 50: Safety | `content/element-8/kt-50-safety.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 44: Equipment Faults-1 | `content/element-8/kt-44-equipment-faults-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 45: Equipment Faults-2 | `content/element-8/kt-45-equipment-faults-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 46: Equipment Faults-3 | `content/element-8/kt-46-equipment-faults-3.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 47: Equipment Faults-4 | `content/element-8/kt-47-equipment-faults-4.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 48: Maintenance | `content/element-8/kt-48-maintenance.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 49: Installation | `content/element-8/kt-49-installation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 50: Safety | `content/element-8/kt-50-safety.md` | `draft` | [x] | [ ] | [ ] | [ ] |
