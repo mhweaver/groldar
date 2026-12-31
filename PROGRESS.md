@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 1 | 117 | 0 | 0 | 0 |
+| Element 3 | 118 | 0 | 118 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **8** | **197** | **0** | **0** | **0** |
+| **Total** | **205** | **7** | **198** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (117/118 drafted or further)
+## Element 3 (118/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -194,7 +194,7 @@ python3 scripts/progress.py --write
 | KT 96: INMARSAT Communications Systems-1 | `content/element-3/kt-96-inmarsat-communications-systems-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 97: INMARSAT Communications Systems-2 | `content/element-3/kt-97-inmarsat-communications-systems-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 98: GPS | `content/element-3/kt-98-gps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement Q: SAFETY** | `content/element-3/subelement-q/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement Q: SAFETY** | `content/element-3/subelement-q/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
