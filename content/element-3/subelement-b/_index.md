@@ -4,10 +4,36 @@ element: 3
 subelement: "B"
 subelement_title: "Electrical Math"
 weight: 2
-status: "stub"
-summary: "Overview of Electrical Math covering 10 Key Topics (KT 9–18, 60 official FCC questions)."
+status: "draft"
+summary: "Quantitative tools for commercial radio servicing—Ohm's Law limits, frequency and phase geometry, AC power triangles, exponential time constants, complex impedance, and bench design calculations."
 sources:
-  - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement B: Electrical Math — Key Topics 9 through 18)"
+  - "2009 FCC Commercial Element 3 Question Pool (Subelement B: Key Topics 9–18)"
+  - "U.S. Navy NEETS Module 1 — Introduction to Matter, Energy, and Direct Current (NAVEDTRA 14173)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 3 — Introduction to Circuit Protection, Control, and Measurement (NAVEDTRA 14175)"
 ---
 
-> **DRAFT · Stub.** Original overview prose for **Subelement B: Electrical Math** (Element 3, Key Topics 9–18) has not been drafted yet. Select any Key Topic below to study or practice its official FCC questions.
+Physical intuition tells you *which way* a circuit responds; electrical math tells you *whether it survives*. On a commercial service bench, you cannot guess whether a dropping resistor will overheat, whether a transmitter frequency counter is within legal tolerance, or how much current a mismatched reactive load will draw. Subelement B (**Key Topics 9 through 18**) builds the quantitative toolkit that turns Subelement A's physical principles into exact numbers you can measure and verify.
+
+## How the Pieces Connect
+
+The ten Key Topics in Subelement B follow a deliberate mathematical progression—starting with steady DC circuits, adding time and phase, and ending with full AC complex impedance and practical design formulas:
+
+### 1. DC Circuits and Component Survival Limits (KT 9, KT 10)
+Ohm's Law ($E = IR$) and Kirchhoff's Voltage Law are the bedrock of circuit analysis, but here they are used as practical engineering constraints rather than abstract algebra. You first apply them to scale analog meters with multiplier resistors and drop excess supply voltage across series relay coils (KT 9). Then you bring power dissipation ($P = E^2 / R$) into the picture to find the maximum safe voltage a resistor can withstand, identify the weakest-link voltage ceiling in parallel branches, and relate RF power to peak-to-peak oscilloscope traces (KT 10).
+
+### 2. Frequency, Period, and Phase Angle (KT 11, KT 12)
+Once a signal alternates, two new dimensions appear: *how fast* it repeats and *where* it sits in its cycle. Frequency and period are exact reciprocals, harmonics are integer multiples of the fundamental, and crystal reference accuracy scales directly in parts per million (KT 11)—essential when checking commercial transmitters against FCC frequency-tolerance rules. Mapping a sine wave to degrees and radians lets you calculate its exact instantaneous voltage at any moment and read phase lead or lag between two waveforms on a dual-trace oscilloscope (KT 12).
+
+### 3. Exponential Timing and AC Power Geometry (KT 13, KT 14, KT 15)
+Combining resistance with capacitance or inductance produces two complementary behaviors depending on whether the circuit is responding to a sudden step or a steady sine wave:
+
+- **In the time domain (KT 14, KT 15):** Voltage and current cannot jump instantaneously across capacitors or inductors. Instead, they follow universal exponential curves governed by a single time constant ($\tau = RC$ or $\tau = L/R$), reaching 63.2% of their change in one time constant and settling effectively complete at $5\tau$ (KT 14). Because $\tau$ depends on the *product* $RC$, combining identical resistors and capacitors in matched series or parallel networks cancels out the scaling factors and preserves the exact same time constant (KT 15)—a classic design insight for increasing voltage or power ratings without changing circuit timing.
+- **In the steady-state AC domain (KT 13):** Reactance shifts current out of phase with voltage by an angle $\theta$. That phase angle forms the AC power triangle, where the power factor ($\cos\theta$) reveals what fraction of the apparent power drawn from a supply is actually converted into real work.
+
+### 4. Complex Impedance and Everyday Bench Math (KT 16, KT 17, KT 18)
+Working with AC phase angles one triangle at a time becomes tedious fast. **Complex impedance** solves that problem by packaging resistance and reactance into a single quantity with two interchangeable views: **rectangular form** ($R \pm jX$) makes adding series components effortless (KT 16), while **polar form** ($|Z|\angle\theta$) immediately shows total opposition and phase angle for Ohm's Law division and parallel networks (KT 17). Finally, Key Topic 18 brings the whole subelement back to the workbench—calculating Zener regulator bias midpoints, transformer turns ratios for impedance matching, percent power-supply regulation, and conductance.
+
+## What to Keep in Mind While Studying
+
+Don't treat these ten chapters as separate formulas to cram. Notice how every AC calculation is just Ohm's Law extended with angle and time: $R$ generalizes to $Z$, phase angle $\theta$ controls both polar impedance and power factor, and exponential time constants reappear later in filter roll-offs, AVC/AGC attack-and-release times, and radar sweep circuits. Practice every calculation with a scientific calculator so sign conventions ($+jX_L$ versus $-jX_C$) and degree/radian modes become second nature.

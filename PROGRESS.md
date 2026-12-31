@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 16 | 102 | 0 | 0 | 0 |
+| Element 3 | 118 | 15 | 103 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **23** | **182** | **0** | **0** | **0** |
+| **Total** | **205** | **22** | **183** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (102/118 drafted or further)
+## Element 3 (103/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -89,7 +89,7 @@ python3 scripts/progress.py --write
 | KT 06: Electrical Measurements | `content/element-3/kt-06-electrical-measurements.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 07: Waveforms | `content/element-3/kt-07-waveforms.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 08: Conduction | `content/element-3/kt-08-conduction.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement B: Electrical Math** | `content/element-3/subelement-b/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement B: Electrical Math** | `content/element-3/subelement-b/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 09: Ohm’s Law-1 | `content/element-3/kt-09-ohms-law-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 10: Ohm’s Law-2 | `content/element-3/kt-10-ohms-law-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 11: Frequency | `content/element-3/kt-11-frequency.md` | `draft` | [x] | [ ] | [ ] | [ ] |
