@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" aria-label="GMDSS Sea Areas A1 through A4" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>GMDSS Sea Areas A1 through A4</title>
+  <desc>Diagram illustrating the four GMDSS Sea Areas moving offshore from shore RCC/SAR: Area A1 (VHF Ch 70 DSC), Area A2 (MF 2187.5 kHz DSC), Area A3 (recognized mobile satellite coverage), and Area A4 (polar regions outside A1-A3 using HF DSC and 406 MHz EPIRB).</desc>
+
+  <defs>
+    <marker id="e1kt12-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e1kt12-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e1kt12-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e1kt12-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="290" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="20" y="18" width="720" height="254" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="42" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">GMDSS Sea Areas &amp; Primary Alerting Bands</text>
+  <text x="36" y="59" font-size="11.5" fill="var(--svg-muted, #526277)">Range-based architecture linking ships in distress with shore SAR authorities &amp; nearby shipping</text>
+  <rect x="40" y="96" width="76" height="122" rx="6" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.3"/>
+  <text x="78" y="148" font-size="11" font-weight="800" fill="var(--svg-ink, #1b2430)" text-anchor="middle">SHORE</text>
+  <text x="78" y="163" font-size="9.8" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">RCC / SAR</text>
+  <text x="78" y="178" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Coast Stn</text>
+  <rect x="124" y="96" width="134" height="122" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <rect x="124" y="96" width="134" height="28" rx="7" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.16"/>
+  <rect x="124" y="116" width="134" height="8" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.16"/>
+  <text x="191.0" y="115" font-size="11.5" font-weight="800" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">AREA A1</text>
+  <text x="191.0" y="143" font-size="10.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">~20–30 nm</text>
+  <text x="191.0" y="160" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">VHF Coast Stn</text>
+  <line x1="136" y1="170" x2="246" y2="170" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="191.0" y="188" font-size="9.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Ch 70 DSC</text>
+  <text x="191.0" y="205" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Ch 16 Voice</text>
+  <rect x="264" y="96" width="140" height="122" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <rect x="264" y="96" width="140" height="28" rx="7" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.16"/>
+  <rect x="264" y="116" width="140" height="8" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.16"/>
+  <text x="334.0" y="115" font-size="11.5" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">AREA A2</text>
+  <text x="334.0" y="143" font-size="10.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">~100–150 nm</text>
+  <text x="334.0" y="160" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">MF Coast Stn</text>
+  <line x1="276" y1="170" x2="392" y2="170" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="334.0" y="188" font-size="9.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2187.5 kHz DSC</text>
+  <text x="334.0" y="205" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2182 kHz Voice</text>
+  <rect x="410" y="96" width="162" height="122" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <rect x="410" y="96" width="162" height="28" rx="7" fill="var(--svg-amber, #b45309)" fill-opacity="0.16"/>
+  <rect x="410" y="116" width="162" height="8" fill="var(--svg-amber, #b45309)" fill-opacity="0.16"/>
+  <text x="491.0" y="115" font-size="11.5" font-weight="800" fill="var(--svg-amber, #b45309)" text-anchor="middle">AREA A3</text>
+  <text x="491.0" y="143" font-size="10.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">~76°N to 76°S</text>
+  <text x="491.0" y="160" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Satellite Coverage</text>
+  <line x1="422" y1="170" x2="560" y2="170" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="491.0" y="188" font-size="9.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Inmarsat / Iridium*</text>
+  <text x="491.0" y="205" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">MF/HF Backup</text>
+  <rect x="578" y="96" width="142" height="122" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6"/>
+  <rect x="578" y="96" width="142" height="28" rx="7" fill="var(--svg-red, #b91c1c)" fill-opacity="0.16"/>
+  <rect x="578" y="116" width="142" height="8" fill="var(--svg-red, #b91c1c)" fill-opacity="0.16"/>
+  <text x="649.0" y="115" font-size="11.5" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="middle">AREA A4</text>
+  <text x="649.0" y="143" font-size="10.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Polar (&gt;76°)</text>
+  <text x="649.0" y="160" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Outside A1–A3</text>
+  <line x1="590" y1="170" x2="708" y2="170" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="649.0" y="188" font-size="9.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">HF DSC / NBDP</text>
+  <text x="649.0" y="205" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">406 MHz EPIRB</text>
+  <line x1="78" y1="80" x2="649" y2="80" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5" stroke-dasharray="5,4" marker-start="url(#e1kt12-arr-accent)" marker-end="url(#e1kt12-arr-accent)"/>
+  <rect x="242" y="68" width="256" height="20" rx="4" fill="var(--svg-surface, #ffffff)"/>
+  <text x="370" y="82" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Automated Distress Alerting: Shore ↔ Nearby Ships</text>
+  <text x="40" y="240" font-size="10.2" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="start">Applies to: SOLAS ships ≥ 300 gross tons &amp; passenger ships (&gt; 12 passengers) on international voyages.</text>
+  <text x="40" y="256" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">*Geostationary Inmarsat covers ~76°N–76°S (A3); IMO later added Iridium polar satellite coverage. U.S. has not declared Area A2.</text>
+</svg>

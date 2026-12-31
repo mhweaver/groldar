@@ -29,12 +29,12 @@ python3 scripts/progress.py --write
 
 | Element | Total Pages | Stub | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Element 1 | 29 | 15 | 14 | 0 | 0 | 0 |
+| Element 1 | 29 | 14 | 15 | 0 | 0 | 0 |
 | Element 3 | 118 | 117 | 1 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **204** | **189** | **15** | **0** | **0** | **0** |
+| **Total** | **204** | **188** | **16** | **0** | **0** | **0** |
 
-## Element 1 (14/29 drafted or further)
+## Element 1 (15/29 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -52,7 +52,7 @@ python3 scripts/progress.py --write
 | KT 09: Operating Procedures-2 | `content/element-1/kt-09-operating-procedures-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 10: Distress Communications | `content/element-1/kt-10-distress-communications.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 11: Urgency and Safety Communications | `content/element-1/kt-11-urgency-and-safety-communications.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| KT 12: GMDSS | `content/element-1/kt-12-gmdss.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 12: GMDSS | `content/element-1/kt-12-gmdss.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement C: Equipment Operations** | `content/element-1/subelement-c/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 13: VHF Equipment Controls | `content/element-1/kt-13-vhf-equipment-controls.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 14: VHF Channel Selection | `content/element-1/kt-14-vhf-channel-selection.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
