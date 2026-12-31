@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 18 | 100 | 0 | 0 | 0 |
+| Element 3 | 118 | 17 | 101 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **25** | **180** | **0** | **0** | **0** |
+| **Total** | **205** | **24** | **181** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,11 +75,11 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (100/118 drafted or further)
+## Element 3 (101/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Element 3 Overview** | `content/element-3/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Element 3 Overview** | `content/element-3/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement A: Principles** | `content/element-3/subelement-a/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 01: Electrical Elements | `content/element-3/kt-01-electrical-elements.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 02: Magnetism | `content/element-3/kt-02-magnetism.md` | `draft` | [x] | [ ] | [ ] | [ ] |
