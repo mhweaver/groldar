@@ -97,6 +97,8 @@ Unapproved pages display a `DRAFT · <Stage>` badge (`DRAFT · Stub`, `DRAFT · 
 
 Section index files (`content/element-<N>/_index.md`) accept `title`, `element`, `weight`, `status`, optional `exam_meta`, optional `summary`, and optional `sources`. Optional subelement index files (`content/element-<N>/subelement-<a>/_index.md`) accept `title`, `element`, `subelement`, `subelement_title`, `weight`, `status`, optional `summary`, and optional `sources` — when present, element pages, chapter breadcrumbs, and the sidebar automatically link to them.
 
+Standalone guide pages (`content/<slug>.md`, without `element` and `key_topic`) render cleanly as top-level articles with `Home › <Title>` breadcrumbs, optional `kicker`, `status` badge and review pipeline, optional `sources`, and `← Home` / optional `Next →` (`next_page`, `next_label`) bottom navigation.
+
 ---
 
 ## Configuration Params (`[params]`)
@@ -113,9 +115,12 @@ All params are lowercase `snake_case` (except the legacy keys `shortTitle`, `des
 | `hero_eyebrow` | `"Open-Source Study Guide & Interactive Textbook"` | Eyebrow label above the home `<h1>` |
 | `featured_page` | *(optional)* | Path passed to `site.GetPage` for the primary CTA button on home |
 | `featured_label` | `"Start Reading: <Title> →"` | Label for the primary CTA button |
+| `secondary_page` | *(optional)* | Path passed to `site.GetPage` for an optional secondary internal CTA button on home |
+| `secondary_label` | `"<Title> →"` | Label for the secondary CTA button |
 | `home_callout_title` | *(optional)* | Heading for the optional info callout on home (omitted if both title and body unset) |
 | `home_callout_body` | *(optional)* | HTML body for the optional info callout (`safeHTML`) |
 | `home_nav_label` | `"Overview & Study Plan"` | Label for the home link at the top of the sidebar |
+| `[[params.guide_pages]]` | `[]` | Array of standalone guide links rendered beneath Home in the sidebar: `page`, optional `label` |
 | `filter_placeholder` | `"Filter topic or Q-ID…"` | Placeholder text for the sidebar live filter input |
 | `default_open_element` | *(unset)* | Numeric element `num` expanded by default on the home page |
 | `element_grid_aria_label` | `"Study Elements"` | `aria-label` on the home element card grid |

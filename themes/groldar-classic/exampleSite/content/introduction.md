@@ -1,0 +1,21 @@
+---
+title: "Introduction & Demo Guide"
+kicker: "Guide Overview"
+weight: 1
+status: "draft"
+next_page: "/element-1"
+next_label: "Demo Element 1: Content Features"
+summary: "Demonstrates a standalone guide page separate from the home page, with its own breadcrumb, review strip, sources box, and bottom navigation."
+sources:
+  - "groldar-classic single layout (themes/groldar-classic/layouts/_default/single.html)"
+  - "groldar-classic sidebar partial (themes/groldar-classic/layouts/partials/sidebar.html)"
+---
+
+This standalone page demonstrates how `groldar-classic` renders top-level guide pages (`content/<slug>.md`) that do not belong to a specific Element or Key Topic.
+
+## What Changes on a Standalone Guide Page
+
+- The breadcrumb reads **Home › Introduction & Demo Guide** without Element, Subelement, or Key Topic segments.
+- Optional `kicker`, `status`, and `review-pipeline` display cleanly at the top while question-count badges and the **Mark as Studied** button are omitted.
+- Sidebar links configured via `[[params.guide_pages]]` appear directly beneath the Home link with a live status dot reflecting the page's editorial stage.
+- Bottom navigation offers **← Home** and an optional **Next →** link configured via `next_page` and `next_label`.

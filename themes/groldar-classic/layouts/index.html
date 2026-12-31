@@ -10,6 +10,11 @@
         <a class="btn primary" href="{{ .RelPermalink }}">{{ site.Params.featured_label | default (printf "Start Reading: %s →" .Title) }}</a>
         {{ end }}
       {{ end }}
+      {{ with site.Params.secondary_page }}
+        {{ with site.GetPage . }}
+        <a class="btn" href="{{ .RelPermalink }}">{{ site.Params.secondary_label | default (printf "%s →" .Title) }}</a>
+        {{ end }}
+      {{ end }}
       {{ with site.Params.repoURL }}
       <a class="btn" href="{{ . }}" target="_blank" rel="noopener">View Source on GitHub</a>
       {{ end }}
