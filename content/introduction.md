@@ -67,7 +67,15 @@ The rules below come from 47 CFR Part 13; always confirm current procedures with
 - **Question badges.** Inline `Q` badges point to specific pool questions where a concept is taught. Official wording is never retyped in the prose; it is shown directly from the pool data.
 - **Practice quiz.** Each chapter ends with an interactive quiz drawn from the official pool, with an answer key.
 - **Progress.** Use **Mark as Studied** at the end of a chapter to track your place in your browser.
-- **Draft stages.** Pages carry a **DRAFT** badge until a human reviewer approves them. The stages are Drafted, AI Fact-Checked, AI Reviewed, and Human Approved, so you can judge how much scrutiny a page has received.
+- **Draft stages.** Pages carry a **DRAFT** badge until a human reviewer approves them; see *The Role of AI in This Project* below.
+
+## Practice Exams: Use HamStudy
+
+This guide deliberately has no practice-exam feature. For that, [hamstudy.org](https://hamstudy.org) is an excellent free resource: it offers unlimited practice exams and a study mode that adapts to you as you go. It is highly recommended, and its existence is the main reason this project does not duplicate it. Read the chapters here to understand the material, then drill the pools there.
+
+## The Role of AI in This Project
+
+AI writes the first drafts of the prose and creates the graphics. A human then reviews the work. The status of every page is shown at the top of the page: the **DRAFT** badge and the four-step strip (Drafted, AI Fact-Checked, AI Reviewed, Human Approved) show how far a page has progressed. Once a human approves a page, the DRAFT indicators disappear. Until then, treat the content with appropriate caution and verify anything critical against the sources listed at the bottom of each page.
 
 ## A Note on Currency
 
