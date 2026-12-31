@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 14 | 104 | 0 | 0 | 0 |
+| Element 3 | 118 | 13 | 105 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **21** | **184** | **0** | **0** | **0** |
+| **Total** | **205** | **20** | **185** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (104/118 drafted or further)
+## Element 3 (105/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -111,7 +111,7 @@ python3 scripts/progress.py --write
 | KT 26: Transistors-2 | `content/element-3/kt-26-transistors-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 27: Light Emitting Diodes | `content/element-3/kt-27-light-emitting-diodes.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 28: Devices | `content/element-3/kt-28-devices.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement D: Circuits** | `content/element-3/subelement-d/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement D: Circuits** | `content/element-3/subelement-d/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 29: R-L-C Circuits | `content/element-3/kt-29-r-l-c-circuits.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 30: Op Amps | `content/element-3/kt-30-op-amps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 31: Phase Locked Loops (PLLs); Voltage Controlled Oscillators (VCOs); Mixers | `content/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
