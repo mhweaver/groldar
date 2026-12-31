@@ -2,20 +2,22 @@
 title: "Circuits-1"
 element: 8
 subelement: "A"
-subelement_title: "RADAR Principles & Circuits"
+subelement_title: "RADAR Principles"
 key_topic: 9
 weight: 9
 status: "stub"
-summary: "Stub chapter covering blocking oscillators, radar microprocessor block diagrams, and phantastron ramp circuits."
+summary: "Practice all 6 official FCC questions (8-9A1–8-9A6) for Circuits-1 while full textbook prose is in progress."
 questions:
   - "8-9A1"
   - "8-9A2"
   - "8-9A3"
+  - "8-9A4"
+  - "8-9A5"
+  - "8-9A6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (updated 6 March 2024, Key Topic 9 — sample fixture)"
-  - "U.S. Navy NEETS Module 9 (NAVEDTRA 14181) & Module 18 (NAVEDTRA 14190)"
+  - "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024) (Subelement A, Key Topic 9 — 8-9A1 through 8-9A6)"
 ---
 
-> **Status: Stub.** Full narrative prose and original timing/microprocessor SVG diagrams will be authored after the live site structure review. The sample quiz below pulls directly from `data/pools/element8.json`.
+> **Status: Stub.** Full original textbook prose and diagrams for **Circuits-1** (Element 8, Subelement A: RADAR Principles, Key Topic 9) are coming soon. All 6 official FCC exam questions (8-9A1–8-9A6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

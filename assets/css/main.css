@@ -425,15 +425,34 @@ a:hover { color: var(--accent-hover); }
   background: var(--accent-soft);
   color: var(--accent);
 }
-.nav-el { margin-bottom: 12px; }
-.nav-el-header {
+.nav-el { margin-bottom: 8px; }
+summary.nav-el-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 5px 8px;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: 7px;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
 }
+summary.nav-el-header::-webkit-details-marker { display: none; }
+summary.nav-el-header::before {
+  content: "▸";
+  font-size: 11px;
+  color: var(--text-muted);
+  transition: transform 0.15s ease;
+  flex-shrink: 0;
+  width: 12px;
+  text-align: center;
+}
+details.nav-el[open] > summary.nav-el-header::before {
+  transform: rotate(90deg);
+}
+summary.nav-el-header:hover { background: var(--surface-2); }
 .nav-el-link {
+  flex: 1;
+  min-width: 0;
   font-size: 11.5px;
   font-weight: 800;
   text-transform: uppercase;
@@ -450,17 +469,42 @@ a:hover { color: var(--accent-hover); }
   border: 1px solid var(--border);
   border-radius: 999px;
   padding: 1px 7px;
+  flex-shrink: 0;
 }
 .nav-sub {
-  margin: 2px 0 6px 8px;
+  margin: 2px 0 4px 10px;
   border-left: 2px solid var(--border);
-  padding-left: 8px;
+  padding-left: 6px;
 }
-.nav-sub-title {
+summary.nav-sub-title {
+  display: flex;
+  align-items: center;
+  gap: 5px;
   font-size: 12px;
   font-weight: 700;
   color: var(--text-muted);
-  padding: 3px 6px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+summary.nav-sub-title::-webkit-details-marker { display: none; }
+summary.nav-sub-title::before {
+  content: "▸";
+  font-size: 10px;
+  color: var(--text-muted);
+  transition: transform 0.15s ease;
+  flex-shrink: 0;
+  width: 10px;
+  text-align: center;
+}
+details.nav-sub[open] > summary.nav-sub-title::before {
+  transform: rotate(90deg);
+}
+summary.nav-sub-title:hover {
+  background: var(--surface-2);
+  color: var(--text);
 }
 .nav-topic-list {
   list-style: none;

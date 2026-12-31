@@ -22,7 +22,7 @@
         id="nav-filter"
         class="search-input"
         type="search"
-        placeholder="Filter topic or Q-ID (e.g. 3-2A1)…"
+        placeholder="Filter topic or Q-ID (e.g. 8-50F6)…"
         autocomplete="off"
       >
     </div>
@@ -40,6 +40,10 @@
     </a>
 
     {{ $currentRel := .RelPermalink }}
+    {{ $currentSection := .Section }}
+    {{ $currentSub := default "" .Params.subelement }}
+    {{ $isHome := .IsHome }}
+
     {{ range $el := $elements }}
       {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
       {{ $pages := slice }}
@@ -47,13 +51,14 @@
         {{ $pages = $sectionPage.RegularPages.ByWeight }}
       {{ end }}
       {{ $drafted := where $pages "Params.status" "in" (slice "draft" "verified") }}
-      <div class="nav-el" data-el-group="{{ $el.num }}">
-        <div class="nav-el-header">
+      {{ $elOpen := or (eq $currentSection $el.section) (and $isHome (eq $el.num 3)) }}
+      <details class="nav-el" data-el-group="{{ $el.num }}"{{ if $elOpen }} open{{ end }}>
+        <summary class="nav-el-header">
           <a href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}" class="nav-el-link{{ if and $sectionPage (eq $currentRel $sectionPage.RelPermalink) }} active{{ end }}">
             {{ $el.short }}
           </a>
           <span class="nav-count" title="{{ len $drafted }} drafted/verified of {{ $el.examTopics }} exam key topics">{{ len $drafted }}/{{ $el.examTopics }}</span>
-        </div>
+        </summary>
 
         {{ if gt (len $pages) 0 }}
           {{ $subKeys := slice }}
@@ -68,8 +73,9 @@
             {{ $parts := split $sk "|" }}
             {{ $subCode := index $parts 0 }}
             {{ $subTitle := index $parts 1 }}
-            <div class="nav-sub">
-              <div class="nav-sub-title">Subelement {{ $subCode }}: {{ $subTitle }}</div>
+            {{ $subOpen := and (eq $currentSection $el.section) (eq $currentSub $subCode) }}
+            <details class="nav-sub"{{ if $subOpen }} open{{ end }}>
+              <summary class="nav-sub-title">Subelement {{ $subCode }}: {{ $subTitle }}</summary>
               <ul class="nav-topic-list">
                 {{ range $p := $pages }}
                   {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
@@ -95,12 +101,12 @@
                   {{ end }}
                 {{ end }}
               </ul>
-            </div>
+            </details>
           {{ end }}
         {{ else }}
           <div class="nav-empty-el">No key topics scaffolded yet.</div>
         {{ end }}
-      </div>
+      </details>
     {{ end }}
     <div class="nav-no-results" id="nav-no-results" hidden>No matching topics found.</div>
   </nav>

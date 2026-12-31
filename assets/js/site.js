@@ -153,9 +153,11 @@
       group.querySelectorAll(".nav-sub").forEach((sub) => {
         const hasVisible = Array.from(sub.querySelectorAll(".nav-topic-item")).some((li) => !li.hidden);
         sub.hidden = !hasVisible;
+        if (q && hasVisible) sub.open = true;
       });
 
       group.hidden = groupVisible === 0;
+      if ((q || activeEl === elNum) && groupVisible > 0) group.open = true;
       totalVisible += groupVisible;
     });
 
