@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" aria-label="Vertical Whip vs. Long Wire Radiation Patterns and Antenna Tuner" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Vertical Whip vs. Long Wire Radiation Patterns and Antenna Tuner</title>
+  <desc>Horizontal plane comparison showing a vertical whip antenna&#x27;s circular omnidirectional radiation pattern versus a long-wire antenna&#x27;s directional lobes, plus a block diagram of an antenna tuner electrically matching a transceiver to a fixed-length whip.</desc>
+
+  <defs>
+    <marker id="e1kt19-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e1kt19-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e1kt19-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e1kt19-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="290" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="20" y="18" width="250" height="254" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="42" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Vertical Whip (Top View)</text>
+  <text x="36" y="59" font-size="11.5" fill="var(--svg-muted, #526277)">Omnidirectional circular pattern</text>
+  <circle cx="145" cy="162" r="26" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="145" cy="162" r="52" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="145" cy="162" r="76" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="145" cy="162" r="66" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.16" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <circle cx="145" cy="162" r="6" fill="var(--svg-ink, #1b2430)" stroke="var(--svg-surface, #ffffff)" stroke-width="1.5"/>
+  <text x="145" y="88" font-size="9.6" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Equal gain</text>
+  <text x="145" y="250" font-size="10.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Circular pattern (360°)</text>
+  <rect x="285" y="18" width="240" height="254" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="301" y="42" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Long Wire (Top View)</text>
+  <text x="301" y="59" font-size="11.5" fill="var(--svg-muted, #526277)">Directional lobes; nulls off ends</text>
+  <circle cx="405" cy="162" r="36" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="405" cy="162" r="70" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="331" y1="162" x2="479" y2="162" stroke="var(--svg-core-stroke, #475569)" stroke-width="2.4"/>
+  <polygon points="405.0,162.0 407.3,161.8 410.7,161.0 414.7,159.4 418.7,157.0 422.6,153.8 426.1,149.8 429.0,145.2 431.2,140.1 432.5,134.5 432.8,128.9 432.2,123.2 430.5,117.8 427.9,112.8 424.5,108.4 420.3,104.9 415.5,102.2 410.4,100.6 405.0,100.0 399.6,100.6 394.5,102.2 389.7,104.9 385.5,108.4 382.1,112.8 379.5,117.8 377.8,123.2 377.2,128.9 377.5,134.5 378.8,140.1 381.0,145.2 383.9,149.8 387.4,153.8 391.3,157.0 395.3,159.4 399.3,161.0 402.7,161.8 405.0,162.0" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.16" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <polygon points="405.0,162.0 407.3,162.2 410.7,163.0 414.7,164.6 418.7,167.0 422.6,170.2 426.1,174.2 429.0,178.8 431.2,183.9 432.5,189.5 432.8,195.1 432.2,200.8 430.5,206.2 427.9,211.2 424.5,215.6 420.3,219.1 415.5,221.8 410.4,223.4 405.0,224.0 399.6,223.4 394.5,221.8 389.7,219.1 385.5,215.6 382.1,211.2 379.5,206.2 377.8,200.8 377.2,195.1 377.5,189.5 378.8,183.9 381.0,178.8 383.9,174.2 387.4,170.2 391.3,167.0 395.3,164.6 399.3,163.0 402.7,162.2 405.0,162.0" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.16" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="405" y="88" font-size="9.4" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Stronger broadside</text>
+  <text x="405" y="250" font-size="10.2" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">Uneven coverage by heading</text>
+  <rect x="540" y="18" width="200" height="254" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="556" y="42" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Antenna Tuner Role</text>
+  <text x="556" y="59" font-size="11.5" fill="var(--svg-muted, #526277)">Electrical matching only</text>
+  <rect x="564" y="80" width="152" height="42" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="640.0" y="98" font-size="10.5" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">MF/HF Transceiver</text>
+  <text x="640.0" y="112" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">50 Ω RF output</text>
+  <line x1="640.0" y1="122" x2="640.0" y2="142" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6" marker-end="url(#e1kt19-arr-accent)"/>
+  <rect x="564" y="142" width="152" height="46" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
+  <text x="640.0" y="160" font-size="10.5" font-weight="800" fill="var(--svg-amber, #b45309)" text-anchor="middle">Antenna Tuner</text>
+  <text x="640.0" y="174" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Alters electrical Z (L/C)</text>
+  <line x1="640.0" y1="188" x2="640.0" y2="208" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6" marker-end="url(#e1kt19-arr-accent)"/>
+  <rect x="564" y="208" width="152" height="42" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
+  <text x="640.0" y="226" font-size="10.5" font-weight="800" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Vertical Whip</text>
+  <text x="640.0" y="240" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Fixed physical length</text>
+  <text x="640" y="263" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Vertically polarized over seawater</text>
+</svg>

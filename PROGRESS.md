@@ -29,12 +29,12 @@ python3 scripts/progress.py --write
 
 | Element | Total Pages | Stub | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Element 1 | 29 | 6 | 23 | 0 | 0 | 0 |
+| Element 1 | 29 | 5 | 24 | 0 | 0 | 0 |
 | Element 3 | 118 | 117 | 1 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **204** | **180** | **24** | **0** | **0** | **0** |
+| **Total** | **204** | **179** | **25** | **0** | **0** | **0** |
 
-## Element 1 (23/29 drafted or further)
+## Element 1 (24/29 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -61,7 +61,7 @@ python3 scripts/progress.py --write
 | KT 17: Equipment Tests | `content/element-1/kt-17-equipment-tests.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 18: Equipment Faults | `content/element-1/kt-18-equipment-faults.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement D: Other Equipment** | `content/element-1/subelement-d/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| KT 19: Antennas | `content/element-1/kt-19-antennas.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 19: Antennas | `content/element-1/kt-19-antennas.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 20: Power Sources | `content/element-1/kt-20-power-sources.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 21: EPIRBs | `content/element-1/kt-21-epirbs.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 22: SARTs | `content/element-1/kt-22-sarts.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
