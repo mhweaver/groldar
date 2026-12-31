@@ -84,7 +84,7 @@ subelement: "A"
 subelement_title: "Core Concepts"
 key_topic: 1
 weight: 1
-status: "draft" # stub | draft | verified
+status: "draft" # stub | draft | fact-checked | ai-reviewed | approved
 summary: "One-sentence summary shown on Element listing pages."
 questions:
   - "1-1A1"
@@ -93,7 +93,9 @@ sources:
 ---
 ```
 
-Section index files (`content/element-<N>/_index.md`) accept `title`, `element`, `weight`, and optional `exam_meta`.
+Unapproved pages display a `DRAFT · <Stage>` badge (`DRAFT · Stub`, `DRAFT · Drafted`, `DRAFT · AI Fact-Checked`, `DRAFT · AI Reviewed`) and a 4-step editorial review strip (`Drafted` → `AI Fact-Checked` → `AI Reviewed` → `Human Approved`). Setting `status: "approved"` (legacy `"verified"` is normalized to `"approved"`) removes all draft indicators from the page.
+
+Section index files (`content/element-<N>/_index.md`) accept `title`, `element`, `weight`, `status`, optional `exam_meta`, optional `summary`, and optional `sources`. Optional subelement index files (`content/element-<N>/subelement-<a>/_index.md`) accept `title`, `element`, `subelement`, `subelement_title`, `weight`, `status`, optional `summary`, and optional `sources` — when present, element pages, chapter breadcrumbs, and the sidebar automatically link to them.
 
 ---
 

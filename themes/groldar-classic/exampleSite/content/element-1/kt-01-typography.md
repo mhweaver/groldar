@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Core Content Components"
 key_topic: 1
 weight: 1
-status: "verified"
+status: "approved"
 summary: "Tests headings, emphasis, links, nested lists, blockquotes, tables, code blocks, horizontal rules, and footnotes."
 sources:
   - "groldar-classic theme stylesheet (themes/groldar-classic/assets/css/main.css)"

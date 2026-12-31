@@ -1,75 +1,222 @@
 {{ define "main" }}
-<div class="reader">
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="{{ "" | relURL }}">Home</a>
-    <span aria-hidden="true">›</span>
-    <span>{{ .Title }}</span>
-  </nav>
-
-  <header class="topic-header">
-    <div>
-      <h1>{{ .Title }}</h1>
-      {{ with .Params.exam_meta }}
-        <p class="el-meta">{{ . }}</p>
+{{ $isSubelement := and .Params.subelement (not .Params.key_topic) }}
+{{ if $isSubelement }}
+  {{ $parent := .Parent }}
+  {{ $pages := slice }}
+  {{ if $parent }}
+    {{ $pages = where $parent.RegularPages.ByWeight "Params.subelement" .Params.subelement }}
+  {{ end }}
+  {{ $qTotal := 0 }}
+  {{ range $p := $pages }}
+    {{ with $p.Params.questions }}
+      {{ $qTotal = add $qTotal (len .) }}
+    {{ end }}
+  {{ end }}
+  <article class="reader">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ "" | relURL }}">Home</a>
+      <span aria-hidden="true">›</span>
+      {{ if $parent }}
+        <a href="{{ $parent.RelPermalink }}">{{ $parent.Title }}</a>
+        <span aria-hidden="true">›</span>
       {{ end }}
-    </div>
-    {{ with .Params.element }}
-      {{ $pool := index hugo.Data.pools (printf "element%v" .) }}
-      {{ if $pool }}
+      <span>Subelement {{ .Params.subelement }}{{ with .Params.subelement_title }}: {{ . }}{{ end }}</span>
+    </nav>
+
+    <header class="topic-header">
+      <div>
+        <p class="topic-kicker">Element {{ .Params.element }} &middot; Subelement {{ .Params.subelement }}</p>
+        <h1>{{ .Title }}</h1>
+      </div>
+      <div class="topic-meta">
+        {{ partial "status-badge.html" . }}
         <span class="stat-pill">
-          Canonical Pool: <strong>{{ len $pool.questions }}</strong> Qs{{ if $pool.is_sample_fixture }} (sample){{ end }}
+          {{ len $pages }} Key {{ if eq (len $pages) 1 }}Topic{{ else }}Topics{{ end }}
+          {{ if gt $qTotal 0 }}&middot; <strong>{{ $qTotal }}</strong> {{ site.Params.question_count_label | default "questions" }}{{ end }}
         </span>
-      {{ end }}
-    {{ end }}
-  </header>
+      </div>
+    </header>
 
-  {{ with .Content }}
-  <div class="prose-card">{{ . }}</div>
-  {{ end }}
+    {{ partial "review-pipeline.html" . }}
 
-  {{ $pages := .RegularPages.ByWeight }}
-  {{ if gt (len $pages) 0 }}
-    {{ $subKeys := slice }}
-    {{ range $p := $pages }}
-      {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
-      {{ if not (in $subKeys $sk) }}
-        {{ $subKeys = $subKeys | append $sk }}
-      {{ end }}
+    {{ with .Content }}
+    <div class="prose-card chapter-body">{{ . }}</div>
     {{ end }}
 
-    {{ range $sk := $subKeys }}
-      {{ $parts := split $sk "|" }}
-      {{ $subCode := index $parts 0 }}
-      {{ $subTitle := index $parts 1 }}
-      <section class="subelement-list">
-        <h2>Subelement {{ $subCode }}: {{ $subTitle }}</h2>
-        <div class="topic-list-grid">
-          {{ range $p := $pages }}
-            {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
-            {{ if eq $psk $sk }}
-              {{ $status := default "stub" $p.Params.status }}
-              <a class="topic-row" href="{{ $p.RelPermalink }}">
-                <div class="topic-row-main">
-                  <span class="topic-row-kt">Key Topic {{ $p.Params.key_topic }}</span>
-                  <span class="topic-row-title">{{ $p.Title }}</span>
-                  {{ with $p.RawSummary }}
-                    <span class="topic-row-summary">{{ . }}</span>
-                  {{ end }}
-                </div>
-                <div class="topic-row-meta">
-                  <span class="status-badge status-{{ $status }}">{{ $status }}</span>
-                  {{ with $p.Params.questions }}
-                    <span class="qcount-badge">{{ len . }} Qs</span>
-                  {{ end }}
-                </div>
-              </a>
-            {{ end }}
+    {{ if gt (len $pages) 0 }}
+    <section class="subelement-list">
+      <h2>Key Topics in Subelement {{ .Params.subelement }}</h2>
+      <div class="topic-list-grid">
+        {{ range $p := $pages }}
+          <a class="topic-row" href="{{ $p.RelPermalink }}">
+            <div class="topic-row-main">
+              <span class="topic-row-kt">Key Topic {{ $p.Params.key_topic }}</span>
+              <span class="topic-row-title">{{ $p.Title }}</span>
+              {{ with $p.RawSummary }}
+                <span class="topic-row-summary">{{ . }}</span>
+              {{ end }}
+            </div>
+            <div class="topic-row-meta">
+              {{ partial "status-badge.html" $p }}
+              {{ with $p.Params.questions }}
+                <span class="qcount-badge">{{ len . }} Qs</span>
+              {{ end }}
+            </div>
+          </a>
+        {{ end }}
+      </div>
+    </section>
+    {{ end }}
+
+    {{ with .Params.sources }}
+    <aside class="sources-box" aria-label="{{ site.Params.sources_aria_label | default "Reference sources" }}">
+      <h2>{{ site.Params.sources_heading | default "Reference Sources" }}</h2>
+      <ul>
+        {{ range . }}
+          <li>{{ . }}</li>
+        {{ end }}
+      </ul>
+    </aside>
+    {{ end }}
+
+    {{ if $parent }}
+      {{ $siblings := where $parent.Sections.ByWeight "Params.subelement" "!=" nil }}
+      {{ $prev := false }}
+      {{ $next := false }}
+      {{ $found := false }}
+      {{ range $siblings }}
+        {{ if $found }}
+          {{ if not $next }}{{ $next = . }}{{ end }}
+        {{ else if eq .RelPermalink $.RelPermalink }}
+          {{ $found = true }}
+        {{ else }}
+          {{ $prev = . }}
+        {{ end }}
+      {{ end }}
+
+      <nav class="topic-nav" aria-label="Subelement navigation">
+        {{ if $prev }}
+          <a class="nav-card-btn nav-prev" href="{{ $prev.RelPermalink }}">
+            <span class="nav-dir">← Previous Subelement</span>
+            <span class="nav-name">{{ $prev.Title }}</span>
+          </a>
+        {{ else }}
+          <a class="nav-card-btn nav-prev" href="{{ $parent.RelPermalink }}">
+            <span class="nav-dir">← Element Overview</span>
+            <span class="nav-name">{{ $parent.Title }}</span>
+          </a>
+        {{ end }}
+
+        {{ if $next }}
+          <a class="nav-card-btn nav-next" href="{{ $next.RelPermalink }}">
+            <span class="nav-dir">Next Subelement →</span>
+            <span class="nav-name">{{ $next.Title }}</span>
+          </a>
+        {{ else }}
+          <span class="nav-spacer"></span>
+        {{ end }}
+      </nav>
+    {{ end }}
+  </article>
+{{ else }}
+  <div class="reader">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ "" | relURL }}">Home</a>
+      <span aria-hidden="true">›</span>
+      <span>{{ .Title }}</span>
+    </nav>
+
+    <header class="topic-header">
+      <div>
+        <h1>{{ .Title }}</h1>
+        {{ with .Params.exam_meta }}
+          <p class="el-meta">{{ . }}</p>
+        {{ end }}
+      </div>
+      <div class="topic-meta">
+        {{ partial "status-badge.html" . }}
+        {{ with .Params.element }}
+          {{ $pool := index hugo.Data.pools (printf "element%v" .) }}
+          {{ if $pool }}
+            <span class="stat-pill">
+              Canonical Pool: <strong>{{ len $pool.questions }}</strong> Qs{{ if $pool.is_sample_fixture }} (sample){{ end }}
+            </span>
           {{ end }}
-        </div>
-      </section>
+        {{ end }}
+      </div>
+    </header>
+
+    {{ partial "review-pipeline.html" . }}
+
+    {{ with .Content }}
+    <div class="prose-card chapter-body">{{ . }}</div>
     {{ end }}
-  {{ else }}
-    <p class="muted-note">No Key Topic chapters have been created for this Element yet.</p>
-  {{ end }}
-</div>
+
+    {{ $pages := .RegularPages.ByWeight }}
+    {{ if gt (len $pages) 0 }}
+      {{ $subKeys := slice }}
+      {{ range $p := $pages }}
+        {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+        {{ if not (in $subKeys $sk) }}
+          {{ $subKeys = $subKeys | append $sk }}
+        {{ end }}
+      {{ end }}
+
+      {{ range $sk := $subKeys }}
+        {{ $parts := split $sk "|" }}
+        {{ $subCode := index $parts 0 }}
+        {{ $subTitle := index $parts 1 }}
+        {{ $subPage := site.GetPage (printf "/%s/subelement-%s" $.Section (lower $subCode)) }}
+        <section class="subelement-list">
+          {{ if $subPage }}
+            <div class="subelement-head">
+              <h2><a href="{{ $subPage.RelPermalink }}">Subelement {{ $subCode }}: {{ $subTitle }}</a></h2>
+              {{ partial "status-badge.html" $subPage }}
+            </div>
+            {{ with $subPage.RawSummary }}
+              <p class="subelement-summary">{{ . }}</p>
+            {{ end }}
+          {{ else }}
+            <h2>Subelement {{ $subCode }}: {{ $subTitle }}</h2>
+          {{ end }}
+          <div class="topic-list-grid">
+            {{ range $p := $pages }}
+              {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+              {{ if eq $psk $sk }}
+                <a class="topic-row" href="{{ $p.RelPermalink }}">
+                  <div class="topic-row-main">
+                    <span class="topic-row-kt">Key Topic {{ $p.Params.key_topic }}</span>
+                    <span class="topic-row-title">{{ $p.Title }}</span>
+                    {{ with $p.RawSummary }}
+                      <span class="topic-row-summary">{{ . }}</span>
+                    {{ end }}
+                  </div>
+                  <div class="topic-row-meta">
+                    {{ partial "status-badge.html" $p }}
+                    {{ with $p.Params.questions }}
+                      <span class="qcount-badge">{{ len . }} Qs</span>
+                    {{ end }}
+                  </div>
+                </a>
+              {{ end }}
+            {{ end }}
+          </div>
+        </section>
+      {{ end }}
+    {{ else }}
+      <p class="muted-note">No Key Topic chapters have been created for this Element yet.</p>
+    {{ end }}
+
+    {{ with .Params.sources }}
+    <aside class="sources-box" aria-label="{{ site.Params.sources_aria_label | default "Reference sources" }}">
+      <h2>{{ site.Params.sources_heading | default "Reference Sources" }}</h2>
+      <ul>
+        {{ range . }}
+          <li>{{ . }}</li>
+        {{ end }}
+      </ul>
+    </aside>
+    {{ end }}
+  </div>
+{{ end }}
 {{ end }}

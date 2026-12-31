@@ -42,7 +42,7 @@
       {{ if $sectionPage }}
         {{ $pages = $sectionPage.RegularPages.ByWeight }}
       {{ end }}
-      {{ $drafted := where $pages "Params.status" "in" (slice "draft" "verified") }}
+      {{ $drafted := where $pages "Params.status" "in" (slice "draft" "fact-checked" "ai-reviewed" "approved" "verified") }}
       <article class="el-card">
         <div class="el-card-top">
           <span class="el-pill">Element {{ $el.num }}</span>

@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Navigation & Reading Flow"
 key_topic: 1
 weight: 1
-status: "verified"
+status: "approved"
 summary: "Walkthrough of sidebar search, element filter tabs, breadcrumbs, prev/next cards, dark mode, studied persistence, mobile drawer, and print CSS."
 sources:
   - "groldar-classic client script (themes/groldar-classic/assets/js/site.js)"

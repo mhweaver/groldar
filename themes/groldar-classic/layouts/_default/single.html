@@ -1,6 +1,9 @@
 {{ define "main" }}
 {{ $tid := printf "E%v-KT%v" .Params.element .Params.key_topic }}
-{{ $status := default "stub" .Params.status }}
+{{ $subPage := false }}
+{{ with .Params.subelement }}
+  {{ $subPage = site.GetPage (printf "/%s/subelement-%s" $.Section (lower .)) }}
+{{ end }}
 <article class="reader" data-topic-page="{{ $tid }}">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="{{ "" | relURL }}">Home</a>
@@ -9,7 +12,11 @@
       <a href="{{ .RelPermalink }}">{{ .Title }}</a>
       <span aria-hidden="true">›</span>
     {{ end }}
-    <span>Subelement {{ .Params.subelement }}{{ with .Params.subelement_title }}: {{ . }}{{ end }}</span>
+    {{ if $subPage }}
+      <a href="{{ $subPage.RelPermalink }}">Subelement {{ .Params.subelement }}{{ with .Params.subelement_title }}: {{ . }}{{ end }}</a>
+    {{ else }}
+      <span>Subelement {{ .Params.subelement }}{{ with .Params.subelement_title }}: {{ . }}{{ end }}</span>
+    {{ end }}
     <span aria-hidden="true">›</span>
     <span>Key Topic {{ .Params.key_topic }}</span>
   </nav>
@@ -20,7 +27,7 @@
       <h1 class="topic-title">{{ .Title }}</h1>
     </div>
     <div class="topic-meta">
-      <span class="status-badge status-{{ $status }}">{{ $status }}</span>
+      {{ partial "status-badge.html" . }}
       {{ with .Params.questions }}
         <span class="qcount-badge">{{ len . }} {{ site.Params.question_count_label | default "questions" }}</span>
       {{ end }}
@@ -30,6 +37,8 @@
       </button>
     </div>
   </header>
+
+  {{ partial "review-pipeline.html" . }}
 
   <div class="chapter-body">
     {{ .Content }}

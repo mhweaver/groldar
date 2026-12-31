@@ -53,7 +53,7 @@
         {{ $sectionNames = $sectionNames | append .section }}
       {{ end }}
       {{ $allPages := where site.RegularPages "Section" "in" $sectionNames }}
-      {{ $drafted := where $allPages "Params.status" "in" (slice "draft" "verified") }}
+      {{ $drafted := where $allPages "Params.status" "in" (slice "draft" "fact-checked" "ai-reviewed" "approved" "verified") }}
       {{ $totalQuestions := 0 }}
       {{ with hugo.Data.pools }}
         {{ $pools := . }}
@@ -63,7 +63,7 @@
           {{ end }}
         {{ end }}
       {{ end }}
-      <span class="stat-pill" id="global-progress" title="Drafted or verified Key Topics and studied progress">
+      <span class="stat-pill" id="global-progress" title="Drafted, reviewed, or approved Key Topics and studied progress">
         Topics: <strong>{{ len $drafted }}</strong>/{{ len $allPages }}
         &middot; Studied: <strong id="studied-count">0</strong>
       </span>

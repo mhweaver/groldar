@@ -1,5 +1,6 @@
 {{ $elements := site.Params.elements | default (slice) }}
 {{ $defaultOpen := site.Params.default_open_element }}
+{{ $draftedStatuses := slice "draft" "fact-checked" "ai-reviewed" "approved" "verified" }}
 
 <aside id="sidebar-drawer" class="sidebar" aria-label="Study Guide Navigation">
   <div class="sidebar-header-mobile">
@@ -49,15 +50,23 @@
       {{ if $sectionPage }}
         {{ $pages = $sectionPage.RegularPages.ByWeight }}
       {{ end }}
-      {{ $drafted := where $pages "Params.status" "in" (slice "draft" "verified") }}
+      {{ $drafted := where $pages "Params.status" "in" $draftedStatuses }}
       {{ $examTopics := default (len $pages) $el.exam_topics }}
       {{ $elOpen := or (eq $currentSection $el.section) (and $isHome (ne $defaultOpen nil) (eq (printf "%v" $el.num) (printf "%v" $defaultOpen))) }}
+      {{ $elStatus := "stub" }}
+      {{ if $sectionPage }}
+        {{ $rawEl := lower (default "stub" $sectionPage.Params.status) }}
+        {{ $elStatus = cond (eq $rawEl "verified") "approved" $rawEl }}
+      {{ end }}
       <details class="nav-el" data-el-group="{{ $el.num }}"{{ if $elOpen }} open{{ end }}>
         <summary class="nav-el-header">
-          <a href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}" class="nav-el-link{{ if and $sectionPage (eq $currentRel $sectionPage.RelPermalink) }} active{{ end }}">
+          {{ if $sectionPage }}
+            <span class="status-dot status-{{ $elStatus }}" title="Status: {{ $elStatus }}" aria-hidden="true"></span>
+          {{ end }}
+          <a href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}" class="nav-el-link{{ if and $sectionPage (eq $currentRel $sectionPage.RelPermalink) }} active{{ end }}"{{ if and $sectionPage (eq $currentRel $sectionPage.RelPermalink) }} aria-current="page"{{ end }}>
             {{ $el.short }}
           </a>
-          <span class="nav-count" title="{{ len $drafted }} drafted/verified of {{ $examTopics }} exam key topics">{{ len $drafted }}/{{ $examTopics }}</span>
+          <span class="nav-count" title="{{ len $drafted }} drafted or further along of {{ $examTopics }} exam key topics">{{ len $drafted }}/{{ $examTopics }}</span>
         </summary>
 
         {{ if gt (len $pages) 0 }}
@@ -73,9 +82,22 @@
             {{ $parts := split $sk "|" }}
             {{ $subCode := index $parts 0 }}
             {{ $subTitle := index $parts 1 }}
+            {{ $subPage := site.GetPage (printf "/%s/subelement-%s" $el.section (lower $subCode)) }}
             {{ $subOpen := and (eq $currentSection $el.section) (eq $currentSub $subCode) }}
+            {{ $subStatus := "stub" }}
+            {{ if $subPage }}
+              {{ $rawSub := lower (default "stub" $subPage.Params.status) }}
+              {{ $subStatus = cond (eq $rawSub "verified") "approved" $rawSub }}
+            {{ end }}
             <details class="nav-sub"{{ if $subOpen }} open{{ end }}>
-              <summary class="nav-sub-title">Subelement {{ $subCode }}: {{ $subTitle }}</summary>
+              <summary class="nav-sub-title">
+                {{ if $subPage }}
+                  <span class="status-dot status-{{ $subStatus }}" title="Status: {{ $subStatus }}" aria-hidden="true"></span>
+                  <a href="{{ $subPage.RelPermalink }}" class="nav-sub-link{{ if eq $currentRel $subPage.RelPermalink }} active{{ end }}"{{ if eq $currentRel $subPage.RelPermalink }} aria-current="page"{{ end }}>Subelement {{ $subCode }}: {{ $subTitle }}</a>
+                {{ else }}
+                  <span>Subelement {{ $subCode }}: {{ $subTitle }}</span>
+                {{ end }}
+              </summary>
               <ul class="nav-topic-list">
                 {{ range $p := $pages }}
                   {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
@@ -85,7 +107,8 @@
                     {{ with $p.Params.questions }}
                       {{ $qJoined = delimit . " " }}
                     {{ end }}
-                    {{ $status := default "stub" $p.Params.status }}
+                    {{ $rawStatus := lower (default "stub" $p.Params.status) }}
+                    {{ $status := cond (eq $rawStatus "verified") "approved" $rawStatus }}
                     <li class="nav-topic-item" data-search="{{ lower (printf "%s %s key topic %v %s" $p.Title $subTitle $p.Params.key_topic $qJoined) }}">
                       <a
                         class="nav-topic{{ if eq $currentRel $p.RelPermalink }} active{{ end }}"
@@ -93,7 +116,7 @@
                         data-topic-id="{{ $tid }}"
                         {{ if eq $currentRel $p.RelPermalink }}aria-current="page"{{ end }}
                       >
-                        <span class="status-dot status-{{ $status }}" title="Status: {{ $status }}" aria-label="{{ $status }}"></span>
+                        <span class="status-dot status-{{ $status }}" title="Status: {{ $status }}" aria-hidden="true"></span>
                         <span class="nav-topic-label">KT {{ $p.Params.key_topic }}: {{ $p.Title }}</span>
                         <span class="nav-topic-check" data-check-for="{{ $tid }}" aria-label="Studied" hidden>✓</span>
                       </a>
@@ -112,8 +135,10 @@
   </nav>
 
   <div class="sidebar-footer">
-    <span class="legend-item"><span class="status-dot status-verified"></span> verified</span>
-    <span class="legend-item"><span class="status-dot status-draft"></span> draft</span>
-    <span class="legend-item"><span class="status-dot status-stub"></span> stub</span>
+    <span class="legend-item"><span class="status-dot status-approved" aria-hidden="true"></span> approved</span>
+    <span class="legend-item"><span class="status-dot status-ai-reviewed" aria-hidden="true"></span> ai-reviewed</span>
+    <span class="legend-item"><span class="status-dot status-fact-checked" aria-hidden="true"></span> fact-checked</span>
+    <span class="legend-item"><span class="status-dot status-draft" aria-hidden="true"></span> draft</span>
+    <span class="legend-item"><span class="status-dot status-stub" aria-hidden="true"></span> stub</span>
   </div>
 </aside>

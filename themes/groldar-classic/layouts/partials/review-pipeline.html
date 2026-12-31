@@ -1,0 +1,42 @@
+{{- $raw := lower (default "stub" .Params.status) -}}
+{{- $status := cond (eq $raw "verified") "approved" $raw -}}
+{{- if ne $status "approved" -}}
+  {{- $rank := 0 -}}
+  {{- if eq $status "draft" -}}
+    {{- $rank = 1 -}}
+  {{- else if eq $status "fact-checked" -}}
+    {{- $rank = 2 -}}
+  {{- else if eq $status "ai-reviewed" -}}
+    {{- $rank = 3 -}}
+  {{- end -}}
+  {{- $stages := slice
+    (dict "step" 1 "label" "Drafted")
+    (dict "step" 2 "label" "AI Fact-Checked")
+    (dict "step" 3 "label" "AI Reviewed")
+    (dict "step" 4 "label" "Human Approved")
+  -}}
+  <div class="review-pipeline">
+    <span class="review-pipeline-label">Review Stage</span>
+    <ol class="review-steps" role="list">
+      {{- range $stages -}}
+        {{- $cls := "review-step-pending" -}}
+        {{- $sym := "○" -}}
+        {{- $sr := "Pending" -}}
+        {{- if le .step $rank -}}
+          {{- $cls = "review-step-done" -}}
+          {{- $sym = "✓" -}}
+          {{- $sr = "Complete" -}}
+        {{- else if eq .step (add $rank 1) -}}
+          {{- $cls = "review-step-next" -}}
+          {{- $sym = "→" -}}
+          {{- $sr = "Next step" -}}
+        {{- end -}}
+        <li class="review-step {{ $cls }}"{{ if eq .step (add $rank 1) }} aria-current="step"{{ end }}>
+          <span class="review-step-icon" aria-hidden="true">{{ $sym }}</span>
+          <span class="review-step-text">{{ .label }}</span>
+          <span class="sr-only"> ({{ $sr }})</span>
+        </li>
+      {{- end -}}
+    </ol>
+  </div>
+{{- end -}}

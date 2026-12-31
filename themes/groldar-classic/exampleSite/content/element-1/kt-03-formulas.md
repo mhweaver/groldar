@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Core Content Components"
 key_topic: 3
 weight: 3
-status: "draft"
+status: "fact-checked"
 summary: "Demonstrates the formula shortcode with all combinations of optional label and note parameters."
 sources:
   - "groldar-classic formula shortcode (themes/groldar-classic/layouts/shortcodes/formula.html)"

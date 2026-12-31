@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Core Content Components"
 key_topic: 2
 weight: 2
-status: "draft"
+status: "ai-reviewed"
 summary: "Demonstrates inline q popover badges (plain, citation, figure) and the interactive pool-quiz panel."
 questions:
   - "1-2A1"
