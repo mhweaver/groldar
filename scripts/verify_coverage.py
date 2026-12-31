@@ -125,13 +125,32 @@ def validate(repo_root: Path, require_complete: bool = False) -> int:
         print(f"[ERROR] Failed loading pools: {exc}", file=sys.stderr)
         return 1
 
-    # Track stems >= 30 chars for anti-retype hygiene check
+    # Track stems >= 30 chars for anti-retype hygiene check & validate figure assets
     stem_index: list[tuple[str, str]] = []
     for el, (_, qmap) in pools.items():
         for qid, q in qmap.items():
             norm = _norm_for_stem_check(q["question"])
             if len(norm) >= 30:
                 stem_index.append((qid, norm))
+            fig_label = q.get("figure")
+            fig_img = q.get("figure_image")
+            if fig_label and not fig_img:
+                errors.append(
+                    f"data/pools/element{el}.json: question `{qid}` references {fig_label!r} "
+                    "but is missing `figure_image`"
+                )
+            elif fig_img and not fig_label:
+                errors.append(
+                    f"data/pools/element{el}.json: question `{qid}` sets `figure_image`={fig_img!r} "
+                    "but is missing `figure`"
+                )
+            if fig_img:
+                asset_path = repo_root / "assets" / fig_img
+                if not asset_path.is_file():
+                    errors.append(
+                        f"data/pools/element{el}.json: question `{qid}` `figure_image`={fig_img!r} "
+                        f"does not exist at {asset_path.relative_to(repo_root)}"
+                    )
 
     covered_by_el: dict[int, dict[str, list[str]]] = {1: defaultdict(list), 3: defaultdict(list), 8: defaultdict(list)}
     status_counts: dict[int, dict[str, int]] = {

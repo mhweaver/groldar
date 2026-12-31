@@ -42,6 +42,15 @@
       {{ with $q.figure }}<span class="q-pop-cfr">Ref: {{ . }}</span>{{ end }}
     </div>
     <p class="q-card-stem">{{ $q.question }}</p>
+    {{ with $q.figure_image }}
+      {{- $figRes := resources.Get . -}}
+      {{- if not $figRes -}}
+        {{- errorf "pool-quiz: figure asset %q for question %s not found under assets/ (in %s)" . $q.id $.Page.File.Path -}}
+      {{- end -}}
+      <figure class="q-figure">
+        <img src="{{ $figRes.RelPermalink }}" alt="Official FCC {{ $q.figure }} for question {{ $q.id }}" width="{{ $figRes.Width }}" height="{{ $figRes.Height }}" loading="lazy">
+      </figure>
+    {{ end }}
     <div class="choices" role="group" aria-label="Answer choices for {{ $q.id }}">
       {{ range $letter := (slice "A" "B" "C" "D") }}
       <button type="button" class="choice-btn" data-choice="{{ $letter }}">
