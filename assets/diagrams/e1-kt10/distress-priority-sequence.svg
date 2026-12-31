@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" role="img" aria-label="Maritime Communication Priority Hierarchy and MAYDAY Message Sequence" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Maritime Communication Priority Hierarchy and MAYDAY Message Sequence</title>
+  <desc>Four-tier maritime priority ladder from Distress (MAYDAY) through Urgency (PAN-PAN), Safety (SECURITE), and Routine traffic, paired with the four-step radiotelephone MAYDAY call and message sequence.</desc>
+
+  <defs>
+    <marker id="e1kt10-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e1kt10-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e1kt10-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e1kt10-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="310" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="20" y="18" width="330" height="274" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="42" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Maritime Priority Hierarchy</text>
+  <text x="36" y="59" font-size="11.5" fill="var(--svg-muted, #526277)">47 CFR § 80.91 — Highest priority at top</text>
+  <rect x="40" y="74" width="290" height="44" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8"/>
+  <rect x="40" y="74" width="8" height="44" rx="4" fill="var(--svg-red, #b91c1c)"/>
+  <text x="58" y="92" font-size="11.2" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="start">1. DISTRESS  —  MAYDAY (×3)</text>
+  <text x="58" y="107" font-size="10.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Grave &amp; imminent danger; immediate help</text>
+  <rect x="40" y="128" width="290" height="44" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <rect x="40" y="128" width="8" height="44" rx="4" fill="var(--svg-amber, #b45309)"/>
+  <text x="58" y="146" font-size="11.2" font-weight="800" fill="var(--svg-amber, #b45309)" text-anchor="start">2. URGENCY  —  PAN-PAN (×3)</text>
+  <text x="58" y="161" font-size="10.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Very urgent safety of vessel or person</text>
+  <rect x="40" y="182" width="290" height="44" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <rect x="40" y="182" width="8" height="44" rx="4" fill="var(--svg-teal, #0d7a6f)"/>
+  <text x="58" y="200" font-size="11.2" font-weight="800" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">3. SAFETY  —  SECURITE (×3)</text>
+  <text x="58" y="215" font-size="10.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Important nav or weather warning</text>
+  <rect x="40" y="236" width="290" height="40" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <rect x="40" y="236" width="8" height="40" rx="4" fill="var(--svg-accent, #0f4c81)"/>
+  <text x="58" y="254" font-size="11.2" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="start">4. ROUTINE  —  Working Traffic</text>
+  <text x="58" y="269" font-size="10.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Normal ship-to-ship &amp; shore comms</text>
+  <rect x="370" y="18" width="370" height="274" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="386" y="42" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">MAYDAY Call &amp; Message Sequence</text>
+  <text x="386" y="59" font-size="11.5" fill="var(--svg-muted, #526277)">47 CFR § 80.320 — Speak slowly &amp; distinctly</text>
+  <rect x="392" y="74" width="326" height="40" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="400" y="83" width="54" height="22" rx="4" fill="var(--svg-red, #b91c1c)" fill-opacity="0.16" stroke="var(--svg-red, #b91c1c)" stroke-width="0.9"/>
+  <text x="427" y="98" font-size="9.5" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="middle">STEP 1</text>
+  <text x="464" y="92" font-size="11.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Distress Signal</text>
+  <text x="464" y="106" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">&quot;MAYDAY, MAYDAY, MAYDAY&quot;</text>
+  <line x1="555" y1="114" x2="555" y2="124" stroke="var(--svg-muted, #526277)" stroke-width="1.5" marker-end="url(#e1kt10-arr-accent)"/>
+  <rect x="392" y="124" width="326" height="40" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="400" y="133" width="54" height="22" rx="4" fill="var(--svg-red, #b91c1c)" fill-opacity="0.16" stroke="var(--svg-red, #b91c1c)" stroke-width="0.9"/>
+  <text x="427" y="148" font-size="9.5" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="middle">STEP 2</text>
+  <text x="464" y="142" font-size="11.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Station Identity</text>
+  <text x="464" y="156" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">&quot;This is [vessel name / call sign] (×3)&quot;</text>
+  <line x1="555" y1="164" x2="555" y2="174" stroke="var(--svg-muted, #526277)" stroke-width="1.5" marker-end="url(#e1kt10-arr-accent)"/>
+  <rect x="392" y="174" width="326" height="40" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="400" y="183" width="54" height="22" rx="4" fill="var(--svg-amber, #b45309)" fill-opacity="0.16" stroke="var(--svg-amber, #b45309)" stroke-width="0.9"/>
+  <text x="427" y="198" font-size="9.5" font-weight="800" fill="var(--svg-amber, #b45309)" text-anchor="middle">STEP 3</text>
+  <text x="464" y="192" font-size="11.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Position &amp; Hazard</text>
+  <text x="464" y="206" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Lat/Lon + nature of distress + help needed</text>
+  <line x1="555" y1="214" x2="555" y2="224" stroke="var(--svg-muted, #526277)" stroke-width="1.5" marker-end="url(#e1kt10-arr-accent)"/>
+  <rect x="392" y="224" width="326" height="40" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="400" y="233" width="54" height="22" rx="4" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.16" stroke="var(--svg-teal, #0d7a6f)" stroke-width="0.9"/>
+  <text x="427" y="248" font-size="9.5" font-weight="800" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">STEP 4</text>
+  <text x="464" y="242" font-size="11.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Rescue Details</text>
+  <text x="464" y="256" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">POB, vessel length/color/type, wait for ack</text>
+  <text x="555" y="280" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Repeat call &amp; message at intervals until acknowledged</text>
+</svg>
