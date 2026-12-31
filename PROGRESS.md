@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 7 | 111 | 0 | 0 | 0 |
+| Element 3 | 118 | 6 | 112 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **14** | **191** | **0** | **0** | **0** |
+| **Total** | **205** | **13** | **192** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (111/118 drafted or further)
+## Element 3 (112/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -157,7 +157,7 @@ python3 scripts/progress.py --write
 | KT 65: Frequency and Bandwidth | `content/element-3/kt-65-frequency-and-bandwidth.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 66: Transmission Lines | `content/element-3/kt-66-transmission-lines.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 67: Effective Radiated Power | `content/element-3/kt-67-effective-radiated-power.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement K: Aircraft** | `content/element-3/subelement-k/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement K: Aircraft** | `content/element-3/subelement-k/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 68: Distance Measuring Equipment | `content/element-3/kt-68-distance-measuring-equipment.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 69: VHF Omnidirectional Range (VOR) | `content/element-3/kt-69-vhf-omnidirectional-range-vor.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 70: Instrument Landing System (ILS) | `content/element-3/kt-70-instrument-landing-system-ils.md` | `draft` | [x] | [ ] | [ ] | [ ] |

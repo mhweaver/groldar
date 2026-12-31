@@ -4,10 +4,31 @@ element: 3
 subelement: "K"
 subelement_title: "Aircraft"
 weight: 11
-status: "stub"
-summary: "Overview of Aircraft covering 6 Key Topics (KT 68–73, 36 official FCC questions)."
+status: "draft"
+summary: "How airborne navigation, instrument landing, surveillance transponders, and specialized airframe antennas and 400 Hz power systems work together in commercial aviation."
 sources:
-  - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement K: Aircraft — Key Topics 68 through 73)"
+  - "2009 FCC Commercial Element 3 Question Pool (Subelement K: Key Topics 68–73)"
+  - "47 CFR Part 87 — Aviation Services (§ 87.73)"
+  - "FAA Instrument Flying Handbook (FAA-H-8083-15B) and Aviation Maintenance Technician Handbook (public domain)"
 ---
 
-> **DRAFT · Stub.** Original overview prose for **Subelement K: Aircraft** (Element 3, Key Topics 68–73) has not been drafted yet. Select any Key Topic below to study or practice its official FCC questions.
+Aviation electronics is one of the primary real-world domains authorized by a GROL under **47 CFR Part 87** (§ 87.73). When an airliner descends through solid cloud cover toward a busy airport, radio does far more than carry voice to Air Traffic Control—it tells the flight crew their exact bearing, distance, and descent path while simultaneously reporting the aircraft's identity and altitude to controllers and nearby traffic. Subelement K (**Key Topics 68 through 73**) connects those airborne navigation, surveillance, and airframe systems into one operational picture.
+
+## How the Pieces Connect
+
+Look at these six Key Topics through the lens of the three problems avionics must solve from takeoff to touchdown:
+
+### 1. En-Route Positioning — Bearing and Distance (KT 68, KT 69, KT 71)
+To fix a position on a chart from a ground station, a pilot needs **azimuth** (which direction) and **range** (how far). **VOR** (KT 69) supplies precision azimuth relative to Magnetic North by measuring the phase angle between a 30 Hz FM reference signal and a rotating 30 Hz AM variable signal—applying the exact phase-comparison physics you studied in Subelement B. Paired with VOR on the same cockpit tuner, **DME** (KT 68) supplies slant-range distance by timing round-trip UHF pulse pairs in the 962–1213 MHz band and subtracting a standardized 50 µs ground-station turnaround delay. At lower frequencies, **LF/MF ADF** (KT 71) provides long-range over-the-horizon groundwave bearings, though skywave reflections introduce classic **night effect** bearing wander after dark.
+
+### 2. Precision Approach and Traffic Surveillance (KT 70, KT 71)
+En-route navigation gets an aircraft near the airport; landing in zero visibility demands tighter lateral and vertical guidance. The **Instrument Landing System (ILS)** (KT 70) layers three separate radio cues onto one approach: overlapping 90 Hz and 150 Hz **localizer** lobes align the nose with the runway centerline, a paired UHF **glideslope** defines the descent angle, and 75 MHz **Outer, Middle, and Inner marker beacons** mark fixed checkpoints down final approach.
+
+At the same time, ATC and surrounding aircraft must know exactly where this airplane sits in three-dimensional airspace. **ATCRBS Mode C** transponders (KT 71) reply on 1090 MHz to 1030 MHz ground interrogations using pulse-position modulation to report squawk code and pressure altitude, while **Mode S** adds discrete aircraft addressing to support airborne **TCAS** collision-avoidance coordination.
+
+### 3. Integrating Radios Into a Flying Airframe (KT 72, KT 73)
+Mounting a dozen radio systems onto an aluminum or composite fuselage brings unique engineering rules. Key Topic 72 maps the commercial avionics spectrum—from 75 MHz marker beacons and VHF voice up through L-band transponders and microwave radio altimeters—directly to the specialized low-drag antennas required for each band. Key Topic 73 links those radios to airframe-wide design choices: why aircraft AC power runs at **400 Hz** (drastically cutting transformer core weight), why VOR/LOC antennas are horizontally polarized, how **SELCAL** lets transoceanic crews silence noisy HF static until called selectively, and why ground technicians enforce strict standoff safety around energized airborne weather radar.
+
+## What to Keep in Mind While Studying
+
+As you move through Key Topics 68–73, notice how avionics reuses every electronics principle from earlier subelements—phase comparison in VOR, pulse round-trip timing in DME and Mode C transponders, modulation balance in ILS, and polarization/antenna matching across the fuselage. Grouping the systems by *flight phase* (en route, approach, surveillance, airframe support) makes their frequencies and functions far easier to retain than memorizing an isolated table.
