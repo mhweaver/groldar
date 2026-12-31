@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-label="RADAR Equipment, ARPA and Safety" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>RADAR Equipment, ARPA and Safety</title>
+  <desc>2x2 overview of TWT magnetic beam focusing, magnetron care, 5.0 mW/cm² microwave safety limit, and ARPA sensor inputs.</desc>
+
+  <defs>
+    <marker id="e3k94-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k94-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k94-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k94-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="860" height="440" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">RADAR Equipment: TWT, Magnetron Care, ARPA &amp; Safety</text>
+  <text x="28" y="54" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">TWT beam focusing, magnetron handling, 5.0 mW/cm² limit, and ARPA sensor inputs (3-94O1–3-94O6)</text>
+  <rect x="24" y="72" width="396" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">TWT Magnetic Beam Focusing (3-94O1)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Permanent magnets squeeze the electron beam straight</text>
+  <rect x="64" y="134" width="316" height="58" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <line x1="88" y1="163" x2="356" y2="163" stroke="var(--svg-red, #b91c1c)" stroke-width="3" marker-end="url(#e3k94-arr-red)"/>
+  <text x="222" y="149" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">N → S  Permanent Magnet Field  → N</text>
+  <text x="222" y="182" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Prevents electron beam from spreading</text>
+  <text x="222" y="222" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">RF helix amplifies weak microwave signal along tube</text>
+  <rect x="440" y="72" width="396" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="456" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Magnetron Magnet Care (3-94O4)</text>
+  <text x="456" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Protect the permanent magnet from demagnetizing</text>
+  <text x="466" y="142" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">✗  No steel / metal tools near magnet</text>
+  <text x="466" y="165" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">✗  No excessive heat (Curie loss)</text>
+  <text x="466" y="188" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">✗  No mechanical shocks or blows</text>
+  <text x="466" y="218" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Note: TR tuning protects the receiver (not magnet).</text>
+  <rect x="24" y="256" width="396" height="160" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="280" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">RADAR Testing &amp; Microwave Safety (3-94O2, O5)</text>
+  <text x="40" y="297" font-size="11.5" fill="var(--svg-muted, #526277)">Verify clear deck before energizing the transmitter</text>
+  <rect x="44" y="310" width="218" height="72" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="153" y="333" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">1st Step Before Testing:</text>
+  <text x="153" y="351" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Assure NO personnel are</text>
+  <text x="153" y="367" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">in front of the antenna!</text>
+  <rect x="278" y="310" width="122" height="72" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8"/>
+  <text x="339" y="338" font-size="18" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">5.0</text>
+  <text x="339" y="357" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">mW/cm²</text>
+  <text x="339" y="373" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">U.S. Limit</text>
+  <rect x="440" y="256" width="396" height="160" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="456" y="280" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">ARPA Collision Avoidance (3-94O3, O6)</text>
+  <text x="456" y="297" font-size="11.5" fill="var(--svg-muted, #526277)">Automatic RADAR Plotting Aid sensor inputs</text>
+  <text x="466" y="326" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">✓  Gyrocompass (heading)</text>
+  <text x="466" y="348" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">✓  Speed log / indicator</text>
+  <text x="466" y="370" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">✓  Nav position receiver (GPS)</text>
+  <rect x="462" y="380" width="352" height="24" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
+  <text x="638" y="396" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">✗  Anemometer (wind gauge) is NOT an ARPA input</text>
+</svg>

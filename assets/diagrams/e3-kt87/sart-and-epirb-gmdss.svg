@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" aria-label="9 GHz SART and 406 MHz EPIRB" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>9 GHz SART and 406 MHz EPIRB</title>
+  <desc>Comparison of a 9 GHz X-band SART producing 12 equally spaced dots on radar and a 406 MHz satellite EPIRB transmitting a unique hexadecimal ID.</desc>
+
+  <defs>
+    <marker id="e3k87-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k87-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k87-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k87-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="860" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">GMDSS Survival Craft Locating: 9 GHz SART &amp; 406 MHz EPIRB</text>
+  <text x="28" y="54" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Radar-interrogated 12-dot SART return vs. satellite-relayed unique Hex ID EPIRB beacon (3-87N1–3-87N6)</text>
+  <rect x="24" y="72" width="396" height="322" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">9 GHz X-Band SART (3-87N1–N3)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Standby until interrogated by a ship/aircraft 9 GHz radar</text>
+  <circle cx="176" cy="240" r="108" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <circle cx="176" cy="240" r="72" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <circle cx="176" cy="240" r="36" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <line x1="68" y1="240" x2="284" y2="240" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <line x1="176" y1="132" x2="176" y2="348" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <circle cx="187.3" cy="228.7" r="3.2" fill="var(--svg-red, #b91c1c)"/>
+  <circle cx="192.8" cy="223.2" r="3.2" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="198.3" cy="217.7" r="3.2" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="203.9" cy="212.1" r="3.2" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="209.4" cy="206.6" r="3.2" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="214.9" cy="201.1" r="3.2" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="220.4" cy="195.6" r="3.2" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="225.9" cy="190.1" r="3.2" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="231.4" cy="184.6" r="3.2" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="236.9" cy="179.1" r="3.2" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="242.5" cy="173.5" r="3.2" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="248.0" cy="168.0" r="3.2" fill="var(--svg-teal, #0d7a6f)"/>
+  <text x="344" y="182" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">12 Equally</text>
+  <text x="344" y="198" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Spaced Dots</text>
+  <text x="344" y="218" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Extending</text>
+  <text x="344" y="232" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">outward from</text>
+  <text x="344" y="246" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">liferaft target</text>
+  <text x="222" y="374" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Responds ONLY to 9 GHz X-band RADAR (3-87N2)</text>
+  <rect x="440" y="72" width="396" height="322" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="456" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">406 MHz Satellite EPIRB (3-87N4–N6)</text>
+  <text x="456" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Primary GMDSS locating source with unique Hex ID</text>
+  <rect x="602" y="136" width="72" height="28" rx="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <rect x="562" y="141" width="36" height="18" rx="2" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.2"/>
+  <rect x="678" y="141" width="36" height="18" rx="2" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.2"/>
+  <text x="638" y="154" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">SARSAT</text>
+  <rect x="492" y="276" width="112" height="58" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="548" y="300" font-size="12" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">406 MHz</text>
+  <text x="548" y="318" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">EPIRB Beacon</text>
+  <line x1="560" y1="274" x2="622" y2="168" stroke="var(--svg-red, #b91c1c)" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#e3k87-arr-red)"/>
+  <text x="548" y="212" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Unique Hex ID</text>
+  <text x="548" y="226" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Digital Burst</text>
+  <line x1="656" y1="168" x2="720" y2="274" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e3k87-arr-accent)"/>
+  <rect x="676" y="276" width="128" height="58" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="740" y="300" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">LUT → RCC</text>
+  <text x="740" y="318" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">ID + Position</text>
+  <text x="638" y="374" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Identifies vessel &amp; determines beacon position (3-87N6)</text>
+</svg>

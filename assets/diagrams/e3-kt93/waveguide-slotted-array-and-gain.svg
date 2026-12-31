@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-label="Shipboard Microwave Waveguides and RADAR Antennas" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Shipboard Microwave Waveguides and RADAR Antennas</title>
+  <desc>2x2 diagram showing rectangular waveguide E-field &amp; probe/J-hook coupling, slotted waveguide array, gain vs beamwidth, and +6 dB frequency doubling rule.</desc>
+
+  <defs>
+    <marker id="e3k93-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k93-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k93-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k93-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="860" height="440" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Shipboard Microwave Waveguides &amp; RADAR Antennas</text>
+  <text x="28" y="54" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">E/H fields, probe &amp; J-hook coupling, slotted array, beamwidth vs. gain, and +6 dB dish rule (3-93O1–3-93O6)</text>
+  <rect x="24" y="72" width="396" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Rectangular Waveguide Coupling (3-93O2, O5, O6)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">E &amp; H fields propagate inside hollow walls</text>
+  <rect x="66" y="132" width="312" height="62" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <line x1="158" y1="186" x2="158" y2="140" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8" marker-end="url(#e3k93-arr-red)"/>
+  <line x1="222" y1="140" x2="222" y2="186" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8" marker-end="url(#e3k93-arr-red)"/>
+  <line x1="286" y1="186" x2="286" y2="140" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8" marker-end="url(#e3k93-arr-red)"/>
+  <line x1="100" y1="118" x2="100" y2="164" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.5"/>
+  <text x="100" y="212" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Thin Wire Probe</text>
+  <path d="M 342 118 L 342 162 Q 342 178 326 178 Q 312 178 312 164" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <text x="334" y="212" font-size="10" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">J-Hook (Extract)</text>
+  <text x="222" y="228" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">E-fields (vertical) &amp; H-field loops inside walls</text>
+  <rect x="440" y="72" width="396" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="456" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Slotted Waveguide Array (3-93O4)</text>
+  <text x="456" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Common shipboard rotating marine RADAR scanner</text>
+  <rect x="476" y="148" width="324" height="32" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <line x1="490" y1="154" x2="502" y2="174" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <line x1="535" y1="154" x2="523" y2="174" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <line x1="556" y1="154" x2="568" y2="174" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <line x1="601" y1="154" x2="589" y2="174" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <line x1="622" y1="154" x2="634" y2="174" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <line x1="667" y1="154" x2="655" y2="174" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <line x1="688" y1="154" x2="700" y2="174" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <line x1="733" y1="154" x2="721" y2="174" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <line x1="754" y1="154" x2="766" y2="174" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <text x="638" y="206" font-size="10.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Alternating slanted slots radiate sharp fan beam</text>
+  <text x="638" y="226" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Lightweight, low wind drag, high aperture efficiency</text>
+  <rect x="24" y="256" width="396" height="160" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="280" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Gain vs. Beamwidth (3-93O3)</text>
+  <text x="40" y="297" font-size="11.5" fill="var(--svg-muted, #526277)">Increasing antenna gain narrows the beamwidth</text>
+  <ellipse cx="164" cy="350" rx="88" ry="34" fill="var(--svg-amber, #b45309)" fill-opacity="0.14" stroke="var(--svg-amber, #b45309)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <ellipse cx="218" cy="350" rx="142" ry="12" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.22" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <circle cx="76" cy="350" r="4" fill="var(--svg-ink, #1b2430)"/>
+  <text x="146" y="312" font-size="10" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Low Gain (Wide)</text>
+  <text x="286" y="332" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">High Gain (Narrow)</text>
+  <text x="222" y="400" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Gain ↑  →  Beamwidth DECREASES ↓</text>
+  <rect x="440" y="256" width="396" height="160" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="456" y="280" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Parabolic Dish Frequency Doubling (3-93O1)</text>
+  <text x="456" y="297" font-size="11.5" fill="var(--svg-muted, #526277)">Gain ∝ f² — doubling frequency multiplies gain by 4×</text>
+  <path d="M 526 306 Q 486 346 526 386" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="3"/>
+  <line x1="506" y1="346" x2="546" y2="346" stroke="var(--svg-muted, #526277)" stroke-width="1.5"/>
+  <circle cx="546" cy="346" r="4" fill="var(--svg-red, #b91c1c)"/>
+  <text x="606" y="334" font-size="16" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">f  →  2f</text>
+  <text x="606" y="356" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">4× Power Gain</text>
+  <text x="606" y="376" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">10 log₁₀(4) = +6 dB</text>
+  <text x="638" y="400" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Same dish diameter at 2× frequency = +6 dB gain</text>
+</svg>

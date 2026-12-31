@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" width="860" height="390" role="img" aria-label="INMARSAT Maritime Terminal Family Compared" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>INMARSAT Maritime Terminal Family Compared</title>
+  <desc>Four-column comparison of INMARSAT-C, Mini-M, INMARSAT-M, and high-speed INMARSAT-B / M4 / Fleet terminals.</desc>
+
+  <defs>
+    <marker id="e3k97-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k97-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k97-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k97-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="860" height="390" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">INMARSAT Maritime Terminal Family Compared</text>
+  <text x="28" y="54" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Smallest omnidirectional dome (left) to largest high-speed stabilized dish (right) (3-97P1–3-97P6)</text>
+  <rect x="24" y="78" width="192" height="284" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <rect x="24" y="78" width="192" height="46" rx="8" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.12"/>
+  <text x="120.0" y="100" font-size="13" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">INMARSAT-C</text>
+  <text x="120.0" y="116" font-size="9.8" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-97P1, P5</text>
+  <text x="120.0" y="152" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Small Omni Dome</text>
+  <text x="120.0" y="170" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">NO stabilization needed</text>
+  <line x1="40" y1="188" x2="200" y2="188" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="120.0" y="218" font-size="11" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Store-and-Forward</text>
+  <text x="120.0" y="246" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Routine &amp; Distress</text>
+  <text x="120.0" y="274" font-size="10.8" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">NO Voice</text>
+  <text x="120.0" y="306" font-size="10.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Low-rate text/MSI</text>
+  <rect x="230.6" y="78" width="192" height="284" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <rect x="230.6" y="78" width="192" height="46" rx="8" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.12"/>
+  <text x="326.6" y="100" font-size="13" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Mini-M</text>
+  <text x="326.6" y="116" font-size="9.8" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-97P2</text>
+  <text x="326.6" y="152" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Compact Dish</text>
+  <text x="326.6" y="170" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Uses Spot Beams</text>
+  <line x1="246.6" y1="188" x2="406.6" y2="188" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="326.6" y="218" font-size="11" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Small Craft Comms</text>
+  <text x="326.6" y="246" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Voice / Fax / Data</text>
+  <text x="326.6" y="274" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Portable/Yacht</text>
+  <text x="326.6" y="306" font-size="10.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Lower power draw</text>
+  <rect x="437.2" y="78" width="192" height="284" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <rect x="437.2" y="78" width="192" height="46" rx="8" fill="var(--svg-amber, #b45309)" fill-opacity="0.12"/>
+  <text x="533.2" y="100" font-size="13" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">INMARSAT-M</text>
+  <text x="533.2" y="116" font-size="9.8" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-97P6</text>
+  <text x="533.2" y="152" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Mid-Size Dish</text>
+  <text x="533.2" y="170" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Stabilized gimbal</text>
+  <line x1="453.2" y1="188" x2="613.2" y2="188" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="533.2" y="218" font-size="11" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Voice: 6.2 kbps</text>
+  <text x="533.2" y="246" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Data: 2.4 kbps</text>
+  <text x="533.2" y="274" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Fax: 2.4 kbps</text>
+  <text x="533.2" y="306" font-size="10.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Supports E-mail</text>
+  <rect x="643.8" y="78" width="192" height="284" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8"/>
+  <rect x="643.8" y="78" width="192" height="46" rx="8" fill="var(--svg-red, #b91c1c)" fill-opacity="0.12"/>
+  <text x="739.8" y="100" font-size="13" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">B / M4 / Fleet</text>
+  <text x="739.8" y="116" font-size="9.8" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-97P3, P4, P5</text>
+  <text x="739.8" y="152" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Large Stabilized Dish</text>
+  <text x="739.8" y="170" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">High-gain directional</text>
+  <line x1="659.8" y1="188" x2="819.8" y2="188" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="739.8" y="218" font-size="11" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">B Voice: 16 kbps</text>
+  <text x="739.8" y="246" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">B Fax: 14.4 kbps</text>
+  <text x="739.8" y="274" font-size="10.8" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">HSD: 64 / 54 kbps</text>
+  <text x="739.8" y="306" font-size="10.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Trio: B, M4, Fleet</text>
+  <text x="430" y="380" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Antenna size &amp; data speed increase from left (INMARSAT-C) to right (INMARSAT-B / M4 / Fleet) →</text>
+</svg>

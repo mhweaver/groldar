@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" aria-label="INMARSAT Geostationary Constellation" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>INMARSAT Geostationary Constellation</title>
+  <desc>Equatorial ring showing AOR-W (54W), AOR-E (15.5W), IOR (64.5E), and POR (178E) at 22,177 miles with 70N-70S coverage and terminal cards.</desc>
+
+  <defs>
+    <marker id="e3k96-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k96-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k96-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k96-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="860" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">INMARSAT Geostationary Constellation (22,177 mi)</text>
+  <text x="28" y="54" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Four classic ocean region longitudes, ~70°N–70°S coverage, antennas, and blockage (3-96P1–3-96P6)</text>
+  <rect x="24" y="72" width="812" height="174" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Equatorial Geostationary Ring @ 22,177 Miles (3-96P1, P2, P5)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Covers nearly all navigable waters (~70° N to ~70° S) — excludes extreme polar caps</text>
+  <rect x="44" y="132" width="772" height="72" rx="6" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.10" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.2"/>
+  <line x1="44" y1="168" x2="816" y2="168" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="62" y="146" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="start">70° N</text>
+  <text x="62" y="198" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="start">70° S</text>
+  <text x="798" y="163" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end">0° Eq.</text>
+  <circle cx="172" cy="168" r="22" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <text x="172" y="165" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">AOR-W</text>
+  <text x="172" y="179" font-size="9.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">54° W</text>
+  <circle cx="338" cy="168" r="22" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="338" y="165" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">AOR-E</text>
+  <text x="338" y="179" font-size="9.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">15.5° W</text>
+  <circle cx="524" cy="168" r="22" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
+  <text x="524" y="165" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">IOR</text>
+  <text x="524" y="179" font-size="9.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">64.5° E</text>
+  <circle cx="706" cy="168" r="22" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="2"/>
+  <text x="706" y="165" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">POR</text>
+  <text x="706" y="179" font-size="9.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">178° E</text>
+  <text x="430" y="228" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Classic four INMARSAT satellite longitudes (3-96P5)  •  Altitude = 22,177 mi (3-96P1)</text>
+  <rect x="24" y="264" width="258" height="132" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="40" y="290" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">INMARSAT-C Antenna</text>
+  <text x="266" y="290" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-96P3</text>
+  <text x="40" y="322" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Omnidirectional Dome</text>
+  <text x="40" y="344" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Small masthead unit — no</text>
+  <text x="40" y="362" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">mechanical stabilization needed</text>
+  <rect x="301" y="264" width="258" height="132" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="317" y="290" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">INMARSAT-B Voice</text>
+  <text x="543" y="290" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-96P4</text>
+  <text x="317" y="322" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Digitized via CODECs</text>
+  <text x="317" y="344" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Stabilized parabolic dish</text>
+  <text x="317" y="362" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">for high-efficiency digital voice</text>
+  <rect x="578" y="264" width="258" height="132" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6"/>
+  <text x="594" y="290" font-size="12.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Link Blockage</text>
+  <text x="820" y="290" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-96P6</text>
+  <text x="594" y="322" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">ALL OF THESE Block:</text>
+  <text x="594" y="344" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Ship mast shadow, below-</text>
+  <text x="594" y="362" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">horizon, or beyond radius</text>
+</svg>

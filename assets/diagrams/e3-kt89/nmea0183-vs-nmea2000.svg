@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-label="NMEA 0183 vs NMEA 2000" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>NMEA 0183 vs NMEA 2000</title>
+  <desc>Comparison of NMEA 0183 single-end Talker shield grounding and NMEA 2000 terminated CAN backbone topology.</desc>
+
+  <defs>
+    <marker id="e3k89-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k89-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k89-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k89-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="860" height="440" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Marine Data Networking: NMEA 0183 vs. NMEA 2000</text>
+  <text x="28" y="54" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Single-end Talker shield ground vs. bi-directional backbone topology (3-89N1–3-89N6)</text>
+  <rect x="24" y="72" width="812" height="134" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">NMEA 0183 Shield Grounding (3-89N2)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Ground the cable shield ONLY at the Talker end — open/unterminated at Listener to prevent ground loops</text>
+  <rect x="64" y="128" width="150" height="50" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="139" y="150" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Talker (GPS)</text>
+  <text x="139" y="166" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">TX + / −</text>
+  <rect x="646" y="128" width="150" height="50" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="721" y="150" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Listener (VHF DSC)</text>
+  <text x="721" y="166" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">RX + / −</text>
+  <line x1="214" y1="145" x2="646" y2="145" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <line x1="214" y1="158" x2="646" y2="158" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <rect x="252" y="138" width="356" height="28" rx="14" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <line x1="262" y1="166" x2="262" y2="182" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <line x1="250" y1="182" x2="274" y2="182" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <line x1="254" y1="187" x2="270" y2="187" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <line x1="258" y1="192" x2="266" y2="192" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
+  <text x="336" y="190" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Grounded at Talker ONLY</text>
+  <text x="584" y="190" font-size="10" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Open / Insulated</text>
+  <rect x="24" y="224" width="812" height="194" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="248" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">NMEA 2000 Bi-Directional Multi-TX / Multi-RX Backbone (3-89N1, N3–N6)</text>
+  <text x="40" y="265" font-size="11.5" fill="var(--svg-muted, #526277)">Controller Area Network (CAN) trunk terminated at both ends with 120 Ω resistors</text>
+  <line x1="92" y1="298" x2="768" y2="298" stroke="var(--svg-accent, #0f4c81)" stroke-width="4"/>
+  <rect x="44" y="284" width="52" height="28" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="70" y="302" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">120 Ω</text>
+  <rect x="764" y="284" width="52" height="28" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="790" y="302" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">120 Ω</text>
+  <line x1="182" y1="298" x2="182" y2="322" stroke="var(--svg-amber, #b45309)" stroke-width="2.2"/>
+  <rect x="122" y="322" width="120" height="44" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="182" y="341" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">12 V Power Tee</text>
+  <text x="182" y="356" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">End-Powered (N5)</text>
+  <line x1="352" y1="298" x2="352" y2="322" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <rect x="292" y="322" width="120" height="44" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="352" y="341" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">GPS Receiver</text>
+  <text x="352" y="356" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Active TX/RX</text>
+  <line x1="520" y1="298" x2="520" y2="322" stroke="var(--svg-red, #b91c1c)" stroke-width="2.2" stroke-dasharray="4,3"/>
+  <rect x="460" y="322" width="120" height="44" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8"/>
+  <text x="520" y="341" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Failed Device ✗</text>
+  <text x="520" y="356" font-size="9.5" font-weight="400" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Others keep working!</text>
+  <line x1="686" y1="298" x2="686" y2="322" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <rect x="626" y="322" width="120" height="44" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="686" y="341" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Chartplotter</text>
+  <text x="686" y="356" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Active TX/RX</text>
+  <text x="182" y="398" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">1 LEN = 50 mA (3-89N4)</text>
+  <text x="436" y="398" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Single Location = End-Powered (3-89N5)</text>
+  <text x="686" y="398" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Max End Drop = 1.5 V (3-89N6)</text>
+</svg>

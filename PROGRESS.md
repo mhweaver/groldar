@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 34 | 84 | 0 | 0 | 0 |
+| Element 3 | 118 | 18 | 100 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **205** | **91** | **114** | **0** | **0** | **0** |
+| **Total** | **205** | **75** | **130** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (84/118 drafted or further)
+## Element 3 (100/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -178,25 +178,25 @@ python3 scripts/progress.py --write
 | KT 83: Coding and Multiplexing | `content/element-3/kt-83-coding-and-multiplexing.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 84: Signal Processing, Software and Codes | `content/element-3/kt-84-signal-processing-software-and-codes.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement N: Marine** | `content/element-3/subelement-n/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 85: VHF | `content/element-3/kt-85-vhf.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 86: MF-HF, SSB-SITOR | `content/element-3/kt-86-mf-hf-ssb-sitor.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 87: Survival Craft Equipment: VHF, SARTs & EPIRBs | `content/element-3/kt-87-survival-craft-equipment-vhf-sarts-epirbs.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 88: FAX, NAVTEX | `content/element-3/kt-88-fax-navtex.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 89: NMEA Data | `content/element-3/kt-89-nmea-data.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 85: VHF | `content/element-3/kt-85-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 86: MF-HF, SSB-SITOR | `content/element-3/kt-86-mf-hf-ssb-sitor.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 87: Survival Craft Equipment: VHF, SARTs & EPIRBs | `content/element-3/kt-87-survival-craft-equipment-vhf-sarts-epirbs.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 88: FAX, NAVTEX | `content/element-3/kt-88-fax-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 89: NMEA Data | `content/element-3/kt-89-nmea-data.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement O: RADAR** | `content/element-3/subelement-o/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 90: RADAR Theory | `content/element-3/kt-90-radar-theory.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 91: Components | `content/element-3/kt-91-components.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 92: Range, Pulse Width & Repetition Rate | `content/element-3/kt-92-range-pulse-width-repetition-rate.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 93: Antennas & Waveguides | `content/element-3/kt-93-antennas-waveguides.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 94: RADAR Equipment | `content/element-3/kt-94-radar-equipment.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 90: RADAR Theory | `content/element-3/kt-90-radar-theory.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 91: Components | `content/element-3/kt-91-components.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 92: Range, Pulse Width & Repetition Rate | `content/element-3/kt-92-range-pulse-width-repetition-rate.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 93: Antennas & Waveguides | `content/element-3/kt-93-antennas-waveguides.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 94: RADAR Equipment | `content/element-3/kt-94-radar-equipment.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement P: Satellite** | `content/element-3/subelement-p/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 95: Low Earth Orbit Systems | `content/element-3/kt-95-low-earth-orbit-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 96: INMARSAT Communications Systems-1 | `content/element-3/kt-96-inmarsat-communications-systems-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 97: INMARSAT Communications Systems-2 | `content/element-3/kt-97-inmarsat-communications-systems-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 98: GPS | `content/element-3/kt-98-gps.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 95: Low Earth Orbit Systems | `content/element-3/kt-95-low-earth-orbit-systems.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 96: INMARSAT Communications Systems-1 | `content/element-3/kt-96-inmarsat-communications-systems-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 97: INMARSAT Communications Systems-2 | `content/element-3/kt-97-inmarsat-communications-systems-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 98: GPS | `content/element-3/kt-98-gps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement Q: SAFETY** | `content/element-3/subelement-q/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
 ## Element 8 (0/57 drafted or further)
 
