@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 2 | 116 | 0 | 0 | 0 |
+| Element 3 | 118 | 1 | 117 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **9** | **196** | **0** | **0** | **0** |
+| **Total** | **205** | **8** | **197** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (116/118 drafted or further)
+## Element 3 (117/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -189,7 +189,7 @@ python3 scripts/progress.py --write
 | KT 92: Range, Pulse Width & Repetition Rate | `content/element-3/kt-92-range-pulse-width-repetition-rate.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 93: Antennas & Waveguides | `content/element-3/kt-93-antennas-waveguides.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 94: RADAR Equipment | `content/element-3/kt-94-radar-equipment.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement P: Satellite** | `content/element-3/subelement-p/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement P: Satellite** | `content/element-3/subelement-p/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 95: Low Earth Orbit Systems | `content/element-3/kt-95-low-earth-orbit-systems.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 96: INMARSAT Communications Systems-1 | `content/element-3/kt-96-inmarsat-communications-systems-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 97: INMARSAT Communications Systems-2 | `content/element-3/kt-97-inmarsat-communications-systems-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
