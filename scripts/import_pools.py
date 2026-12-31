@@ -28,26 +28,51 @@ ELEMENT_META: dict[int, dict[str, str]] = {
     1: {
         "title": "Basic Radio Law and Operating Practice (MROP)",
         "source_url": "https://www.fcc.gov/sites/default/files/Element%201_0.pdf",
+        "source_label": "2009 FCC Commercial Element 1 Question Pool (approved 25 June 2009)",
+        "pool_date": "2009-06-25",
     },
     3: {
         "title": "General Radiotelephone Operator License (GROL)",
-        "source_url": "https://www.fcc.gov/wireless/bureau-divisions/mobility-division/commercial-radio-operator-license-program/examinations",
+        "source_url": "https://www.fcc.gov/sites/default/files/Element%203_0.pdf",
+        "source_label": "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009)",
+        "pool_date": "2009-06-25",
     },
     8: {
         "title": "Ship Radar Endorsement",
         "source_url": "https://www.fcc.gov/sites/default/files/Element%208%20Question%20Pool%20updated%2003062024.pdf",
+        "source_label": "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)",
+        "pool_date": "2024-03-06",
     },
 }
 
-SUBELEMENT_RE = re.compile(r"^Subelement\s+([A-Z])\s*[–—\-:]\s*(.+?)\s*$", re.IGNORECASE)
+# Windows Symbol font Private Use Area (PUA) mappings found in FCC PDFs
+PUA_MAP = str.maketrans(
+    {
+        "\uf070": "π",
+        "\uf06d": "μ",
+        "\uf0b0": "°",
+        "\uf0b1": "±",
+        "\uf057": "Ω",
+        "\uf0d6": "√",
+        "\uf0b4": "×",
+        "\uf0b8": "÷",
+    }
+)
+
+SUBELEMENT_RE = re.compile(r"^Subelement\s+(?:[138]-?)?([A-Z])\s*[–—\-:]\s*(.+?)\s*$", re.IGNORECASE)
+SUBELEMENT_TAIL_RE = re.compile(r"\s*[:–—\-]\s*\d+\s+Key\s+Topics.*$", re.IGNORECASE)
 KEY_TOPIC_RE = re.compile(r"^Key\s+Topic\s+(\d+)\s*[–—\-:]\s*(.+?)\s*$", re.IGNORECASE)
-QUESTION_RE = re.compile(r"^([138]-\d+[A-Z]\d+)\s+(.+)$")
-CHOICE_RE = re.compile(r"^([A-D])\.\s+(.*)$")
-ANSWER_PAIR_RE = re.compile(r"\b([138]-\d+[A-Z]\d+)\s*:\s*([A-D])\b")
+# Allow missing hyphen only when first digit matches element (e.g. "13A3" -> "1-3A3")
+QUESTION_RE = re.compile(r"^([138])-?(\d+[A-Z]\d+)\s+(.+)$")
+CHOICE_PRIMARY_RE = re.compile(r"^\s*([A-D])[.,]\s+(.*)$")
+CHOICE_FALLBACK_RE = re.compile(r"^\s{2,}([A-D])\s+(.*)$")
+CHOICE_COL_SPLIT_RE = re.compile(r"\s{3,}(?=[C-D][.,]\s+)")
+# Answer key pair: supports "1-3A3 D", "13B1: C", "1-10B6 A", "8-24C1: B", "3-14B1: B)"
+ANSWER_PAIR_RE = re.compile(r"(?:^|\s)(?:([138])-)?(\d+[A-Z]\d+)\s*:?\s+([A-D])\)?(?=\s|$)")
 FIGURE_RE = re.compile(r"\b(Fig(?:ure)?\.?\s*\d+[A-Z]\d+)\b", re.IGNORECASE)
 CFR_RE = re.compile(r"(47\s+CFR\s+§?\s*\d+\.\d+(?:\([a-z0-9]+\))*)", re.IGNORECASE)
 PAGE_NOISE_RE = re.compile(
-    r"^(?:Page\s+\d+(?:\s+of\s+\d+)?|\d{4}\s+FCC\s+Commercial\s+Element\s+\d+.*|FCC\s+Commercial\s+Element\s+\d+.*|Answer\s+Key:?)\s*$",
+    r"^(?:\[?END\s+OF\s+PROPOSED\b.*|Page\s*\d+(?:\s+of\s+\d+)?|\d{4}\s+FCC\s+Commercial\s+Element\s+\d+.*|FCC\s+Commercial\s+Element\s+\d+.*)\s*$",
     re.IGNORECASE,
 )
 
@@ -94,16 +119,78 @@ def _parse_id_parts(qid: str) -> tuple[int, int, str, int]:
     return int(m.group(1)), int(m.group(2)), m.group(3), int(m.group(4))
 
 
+def _normalize_qid(el_prefix: str | None, rest: str, element: int) -> str | None:
+    if el_prefix is not None:
+        if int(el_prefix) != element:
+            return None
+        qid = f"{el_prefix}-{rest}"
+    else:
+        qid = f"{element}-{rest}"
+    if not re.match(r"^[138]-\d+[A-Z]\d+$", qid):
+        return None
+    return qid
+
+
+def _split_and_store_choices(raw_after_letter: str, first_letter: str, choices: dict[str, str]) -> str:
+    """Store a choice and any side-by-side second column (e.g., C./D.) on the same line."""
+    segments = CHOICE_COL_SPLIT_RE.split(raw_after_letter)
+    choices[first_letter] = segments[0].strip()
+    last_letter = first_letter
+    for seg in segments[1:]:
+        m2 = re.match(r"^([C-D])[.,]\s+(.*)$", seg.strip())
+        if m2:
+            letter2 = m2.group(1)
+            choices[letter2] = m2.group(2).strip()
+            last_letter = letter2
+        else:
+            choices[last_letter] += " " + seg.strip()
+    return last_letter
+
+
+def _is_next_expected_letter(letter: str, choices: dict[str, str]) -> bool:
+    if letter in choices:
+        return False
+    order = ("A", "B", "C", "D")
+    idx = order.index(letter)
+    return idx == 0 or order[idx - 1] in choices
+
+
 def parse_pool_text(raw_text: str, element: int, source_label: str) -> dict[str, Any]:
     """Parse FCC Commercial Operator Question Pool text into canonical JSON dict."""
-    text = raw_text.replace("\r\n", "\n").replace("\r", "\n").replace("\f", "\n")
+    text = raw_text.translate(PUA_MAP).replace("\r\n", "\n").replace("\r", "\n").replace("\f", "\n")
     lines = text.split("\n")
 
-    # Pass 1: collect all answer key mappings anywhere in the document.
+    # Pass 1: collect Answer Key mappings strictly from Answer Key blocks.
     answer_key: dict[str, str] = {}
-    for line in lines:
-        for qid, letter in ANSWER_PAIR_RE.findall(line):
-            answer_key[qid] = letter
+    in_ak_scan = False
+    for raw_line in lines:
+        line = raw_line.strip()
+        if not line:
+            continue
+        if re.match(r"^Answer\s+Key\s*:?", line, re.IGNORECASE):
+            in_ak_scan = True
+            ak_body = re.sub(r"^Answer\s+Key\s*:?\s*", "", line, flags=re.IGNORECASE)
+            for el_p, rest, ans in ANSWER_PAIR_RE.findall(ak_body):
+                qid = _normalize_qid(el_p or None, rest, element)
+                if qid:
+                    answer_key[qid] = ans
+            continue
+        if in_ak_scan:
+            if PAGE_NOISE_RE.match(line):
+                in_ak_scan = False
+                continue
+            if SUBELEMENT_RE.match(line) or KEY_TOPIC_RE.match(line):
+                in_ak_scan = False
+                continue
+            matches = ANSWER_PAIR_RE.findall(line)
+            leftover = ANSWER_PAIR_RE.sub("", line).strip(" ,;|.)")
+            if matches and leftover == "":
+                for el_p, rest, ans in matches:
+                    qid = _normalize_qid(el_p or None, rest, element)
+                    if qid:
+                        answer_key[qid] = ans
+            else:
+                in_ak_scan = False
 
     # Pass 2: parse Subelement / Key Topic headers, question stems, and choices A-D.
     current_sub = "A"
@@ -147,17 +234,21 @@ def parse_pool_text(raw_text: str, element: int, source_label: str) -> dict[str,
         if PAGE_NOISE_RE.match(line):
             continue
 
-        # Answer-key lines only contain ID: Letter pairs
-        stripped_pairs = ANSWER_PAIR_RE.sub("", line).strip(" ,;|.")
-        if in_answer_key and stripped_pairs == "":
-            continue
+        if in_answer_key:
+            leftover = ANSWER_PAIR_RE.sub("", line).strip(" ,;|.")
+            if leftover == "":
+                continue
+            # Exit answer key mode if a header or question resumes
+            if not (SUBELEMENT_RE.match(line) or KEY_TOPIC_RE.match(line) or QUESTION_RE.match(line)):
+                continue
 
         sub_m = SUBELEMENT_RE.match(line)
         if sub_m:
             flush_current()
             in_answer_key = False
             current_sub = sub_m.group(1).upper()
-            current_sub_title = _clean_ws(sub_m.group(2))
+            raw_sub_title = _clean_ws(sub_m.group(2))
+            current_sub_title = _clean_ws(SUBELEMENT_TAIL_RE.sub("", raw_sub_title))
             continue
 
         kt_m = KEY_TOPIC_RE.match(line)
@@ -169,59 +260,71 @@ def parse_pool_text(raw_text: str, element: int, source_label: str) -> dict[str,
             continue
 
         q_m = QUESTION_RE.match(line)
-        if q_m and not ANSWER_PAIR_RE.fullmatch(line):
-            qid = q_m.group(1)
-            q_el, q_kt, q_sub, _ = _parse_id_parts(qid)
-            if q_el != element:
+        if q_m and not (ANSWER_PAIR_RE.fullmatch(line)):
+            el_digit, rest, stem_start = q_m.group(1), q_m.group(2), q_m.group(3)
+            # Only accept missing hyphen when the leading digit matches this element
+            if int(el_digit) == element and ("-" in line[: len(el_digit) + 1] or re.match(r"^\d+[A-Z]\d+$", rest)):
+                qid = f"{el_digit}-{rest}"
+                q_el, q_kt, q_sub, _ = _parse_id_parts(qid)
+                flush_current()
+                in_answer_key = False
+                current_q = {
+                    "id": qid,
+                    "element": q_el,
+                    "subelement": q_sub,
+                    "subelement_title": current_sub_title if q_sub == current_sub else "",
+                    "key_topic": q_kt,
+                    "key_topic_title": current_kt_title if q_kt == current_kt else "",
+                    "question": stem_start,
+                    "choices": {},
+                    "answer": answer_key.get(qid, ""),
+                    "cfr_citation": None,
+                    "figure": None,
+                }
+                current_choice = None
                 continue
-            flush_current()
-            in_answer_key = False
-            current_q = {
-                "id": qid,
-                "element": q_el,
-                "subelement": q_sub,
-                "subelement_title": current_sub_title if q_sub == current_sub else "",
-                "key_topic": q_kt,
-                "key_topic_title": current_kt_title if q_kt == current_kt else "",
-                "question": q_m.group(2),
-                "choices": {},
-                "answer": answer_key.get(qid, ""),
-                "cfr_citation": None,
-                "figure": None,
-            }
-            current_choice = None
-            continue
-
-        if in_answer_key:
-            # Skip leftover answer-key tokens until a new header/question starts
-            if stripped_pairs == "":
-                continue
-            # If non-answer prose resumes after page footer, exit answer-key mode only on header/question above
-            continue
 
         if current_q is None:
             continue
 
-        c_m = CHOICE_RE.match(line)
-        if c_m:
-            letter = c_m.group(1)
-            current_q["choices"][letter] = c_m.group(2)
-            current_choice = letter
+        c_m = CHOICE_PRIMARY_RE.match(raw_line)
+        if c_m and _is_next_expected_letter(c_m.group(1), current_q["choices"]):
+            current_choice = _split_and_store_choices(c_m.group(2), c_m.group(1), current_q["choices"])
+            continue
+
+        c_fb = CHOICE_FALLBACK_RE.match(raw_line)
+        if c_fb and _is_next_expected_letter(c_fb.group(1), current_q["choices"]):
+            current_choice = _split_and_store_choices(c_fb.group(2), c_fb.group(1), current_q["choices"])
             continue
 
         if current_choice:
+            # Handle wrapped two-column choices rare case? Most wrapped choices are single-column.
             current_q["choices"][current_choice] += " " + line
         else:
             current_q["question"] += " " + line
 
     flush_current()
 
+    # Backfill subelement/key_topic titles if any question appeared before a header change
+    sub_titles: dict[str, str] = {}
+    kt_titles: dict[int, str] = {}
+    for q in questions_by_id.values():
+        if q["subelement_title"]:
+            sub_titles[q["subelement"]] = q["subelement_title"]
+        if q["key_topic_title"]:
+            kt_titles[q["key_topic"]] = q["key_topic_title"]
+    for q in questions_by_id.values():
+        if not q["subelement_title"]:
+            q["subelement_title"] = sub_titles.get(q["subelement"], "")
+        if not q["key_topic_title"]:
+            q["key_topic_title"] = kt_titles.get(q["key_topic"], "")
+
     # Attach answers and validate
     questions = sorted(
         questions_by_id.values(),
         key=lambda q: (
-            _parse_id_parts(q["id"])[2],
             _parse_id_parts(q["id"])[1],
+            _parse_id_parts(q["id"])[2],
             _parse_id_parts(q["id"])[3],
         ),
     )
@@ -238,21 +341,21 @@ def parse_pool_text(raw_text: str, element: int, source_label: str) -> dict[str,
     if missing_choices:
         raise ValueError(
             f"Element {element}: incomplete A-D choices for {len(missing_choices)} questions: "
-            f"{', '.join(missing_choices[:10])}"
+            f"{', '.join(missing_choices[:15])}"
         )
     if missing_answers:
         raise ValueError(
             f"Element {element}: missing official answer key for {len(missing_answers)} questions: "
-            f"{', '.join(missing_answers[:10])}"
+            f"{', '.join(missing_answers[:15])}"
         )
 
     meta = ELEMENT_META[element]
     return {
         "element": element,
         "title": meta["title"],
-        "source": source_label,
+        "source": source_label or meta["source_label"],
         "source_url": meta["source_url"],
-        "pool_date": "",
+        "pool_date": meta["pool_date"],
         "is_sample_fixture": False,
         "questions": questions,
     }
@@ -277,38 +380,61 @@ def _find_pool_file(input_dir: Path, element: int) -> Path | None:
 
 
 def run_self_test() -> int:
-    sample = """
-2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009)
-Subelement A – RADAR Principles & Circuits
-Key Topic 9 – Circuits-1
-8-9A1 Blocking oscillators operate on the formula of:
-A. T = R x C.
-B. I = E/R.
-C. By using the receiver's AGC.
-D. None of the above are correct.
+    sample_e3 = """
+FCC Commercial Element 3 Question Pool (approved 25 June 2009)
+Subelement B – Principles: 8 Key Topics, 8 Exam Questions
+Key Topic 10: Ohm’s Law-2
 
-8-9A2 The block diagram of a typical RADAR system microprocessor is shown in Fig. 8A2.
-Choose the most correct statement regarding this system.
-A. The ALU is used for address decoding.
-B. The Memory and I/O communicate with peripherals.
-C. The control unit executes arithmetic manipulations.
-D. The internal bus is used simultaneously by all units.
+3-10B1 What is the peak-to-peak RF voltage on the 50 ohm output of a 100 watt transmitter?
+   A. 70 volts.                               C. 140 volts.
+   B. 100 volts.                              D. 200 volts.
 
-Answer Key:
-8-9A1: A   8-9A2: B
+3-10B2 Which formula uses \uf070?
+   A. XL = 2\uf070 f L
+   B. I = E / R
+   C. P = I * E
+   D, None of the above.
+
+Answer Key:     10B1: C       3-10B2: A
+
+2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009)         Page104
 """
-    parsed = parse_pool_text(sample, element=8, source_label="self-test fixture")
-    assert parsed["element"] == 8
-    assert parsed["is_sample_fixture"] is False
-    assert len(parsed["questions"]) == 2
-    q1, q2 = parsed["questions"]
-    assert q1["id"] == "8-9A1" and q1["answer"] == "A"
-    assert q1["subelement"] == "A" and q1["key_topic"] == 9
-    assert q1["key_topic_title"] == "Circuits-1"
-    assert q2["id"] == "8-9A2" and q2["answer"] == "B"
-    assert q2["figure"] == "Fig. 8A2"
-    assert q2["choices"]["B"] == "The Memory and I/O communicate with peripherals."
-    print("import_pools.py self-test PASSED (2/2 sample questions parsed and validated).")
+    p3 = parse_pool_text(sample_e3, element=3, source_label="self-test E3")
+    assert len(p3["questions"]) == 2
+    q1, q2 = p3["questions"]
+    assert q1["id"] == "3-10B1" and q1["answer"] == "C"
+    assert q1["subelement_title"] == "Principles"
+    assert q1["choices"] == {
+        "A": "70 volts.",
+        "B": "100 volts.",
+        "C": "140 volts.",
+        "D": "200 volts.",
+    }
+    assert q2["id"] == "3-10B2" and q2["answer"] == "A"
+    assert "π" in q2["question"] and "π" in q2["choices"]["A"]
+    assert q2["choices"]["D"] == "None of the above."
+
+    sample_e1 = """
+Subelement A – Basic Radio Law
+Key Topic 3: Watchkeeping
+
+13A3 What channel must all compulsory, non-GMDSS vessels monitor at all times in the open sea?
+   A. Channel 8.
+   B. Channel 70.
+   C. Channel 6.
+   D No other channel than 16.
+
+Answer Key:     1-3A3 D
+
+[END OF PROPOSED 2009 FCC COMMERCIAL ELEMENT 1 QUESTION POOL]
+"""
+    p1 = parse_pool_text(sample_e1, element=1, source_label="self-test E1")
+    assert len(p1["questions"]) == 1
+    assert p1["questions"][0]["id"] == "1-3A3"
+    assert p1["questions"][0]["answer"] == "D"
+    assert p1["questions"][0]["choices"]["D"] == "No other channel than 16."
+
+    print("import_pools.py self-test PASSED (2-col choices, PUA symbols, missing hyphen/colon/prefix, comma & no-punct choices).")
     return 0
 
 
@@ -333,7 +459,7 @@ def main() -> int:
             print(f"[SKIP] Element {el}: no file found in {args.input_dir}/ (expected element{el}.pdf or .txt)")
             continue
         raw_text = extract_text_from_file(pool_file)
-        data = parse_pool_text(raw_text, element=el, source_label=pool_file.name)
+        data = parse_pool_text(raw_text, element=el, source_label=ELEMENT_META[el]["source_label"])
         out_path = args.output_dir / f"element{el}.json"
         out_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"[OK] Element {el}: wrote {len(data['questions'])} questions -> {out_path}")
