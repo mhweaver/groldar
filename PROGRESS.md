@@ -32,8 +32,8 @@ python3 scripts/progress.py --write
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
 | Element 3 | 118 | 0 | 118 | 0 | 0 | 0 |
-| Element 8 | 57 | 4 | 53 | 0 | 0 | 0 |
-| **Total** | **205** | **4** | **201** | **0** | **0** | **0** |
+| Element 8 | 57 | 3 | 54 | 0 | 0 | 0 |
+| **Total** | **205** | **3** | **202** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -198,7 +198,7 @@ python3 scripts/progress.py --write
 | KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 8 (53/57 drafted or further)
+## Element 8 (54/57 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -223,7 +223,7 @@ python3 scripts/progress.py --write
 | KT 16: TR - ATR - Circulators - Directional Couplers-2 | `content/element-8/kt-16-tr-atr-circulators-directional-couplers-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 17: Timer - Trigger - Synchronizer Circuits | `content/element-8/kt-17-timer-trigger-synchronizer-circuits.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 18: Power Supplies | `content/element-8/kt-18-power-supplies.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement C: Receiving Systems** | `content/element-8/subelement-c/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement C: Receiving Systems** | `content/element-8/subelement-c/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 19: Receiving Systems | `content/element-8/kt-19-receiving-systems.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 20: Mixers | `content/element-8/kt-20-mixers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 21: Local Oscillators | `content/element-8/kt-21-local-oscillators.md` | `draft` | [x] | [ ] | [ ] | [ ] |
