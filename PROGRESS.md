@@ -32,8 +32,8 @@ python3 scripts/progress.py --write
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
 | Element 3 | 118 | 0 | 118 | 0 | 0 | 0 |
-| Element 8 | 57 | 3 | 54 | 0 | 0 | 0 |
-| **Total** | **205** | **3** | **202** | **0** | **0** | **0** |
+| Element 8 | 57 | 1 | 56 | 0 | 0 | 0 |
+| **Total** | **205** | **1** | **204** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -198,7 +198,7 @@ python3 scripts/progress.py --write
 | KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 8 (54/57 drafted or further)
+## Element 8 (56/57 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -234,7 +234,7 @@ python3 scripts/progress.py --write
 | KT 26: Power Supplies | `content/element-8/kt-26-power-supplies.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 27: Interference Issues | `content/element-8/kt-27-interference-issues.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 28: Miscellaneous | `content/element-8/kt-28-miscellaneous.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement D: Display & Control Systems** | `content/element-8/subelement-d/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement D: Display & Control Systems** | `content/element-8/subelement-d/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 29: Displays | `content/element-8/kt-29-displays.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 30: Video Amplifiers and Sweep Circuits | `content/element-8/kt-30-video-amplifiers-and-sweep-circuits.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 31: Timing Circuits | `content/element-8/kt-31-timing-circuits.md` | `draft` | [x] | [ ] | [ ] | [ ] |
@@ -245,7 +245,7 @@ python3 scripts/progress.py --write
 | KT 36: ARPA - CAS | `content/element-8/kt-36-arpa-cas.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 37: Display System Power Supplies | `content/element-8/kt-37-display-system-power-supplies.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 38: Miscellaneous | `content/element-8/kt-38-miscellaneous.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement E: Antenna Systems** | `content/element-8/subelement-e/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement E: Antenna Systems** | `content/element-8/subelement-e/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 39: Antenna Systems | `content/element-8/kt-39-antenna-systems.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 40: Transmission Lines | `content/element-8/kt-40-transmission-lines.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 41: Antenna to Display Interface | `content/element-8/kt-41-antenna-to-display-interface.md` | `draft` | [x] | [ ] | [ ] | [ ] |
