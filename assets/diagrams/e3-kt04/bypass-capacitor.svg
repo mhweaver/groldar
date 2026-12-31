@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="Bypass capacitor shunting AC signals to ground while preserving DC bias" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Bypass capacitor shunting AC signals to ground while preserving DC bias</title>
+  <desc>Schematic of a circuit node carrying DC plus unwanted AC: DC passes horizontally through resistor R while AC diverts downward through C_bypass to ground because capacitive reactance is low for AC and infinite for DC.</desc>
+
+  <defs>
+    <marker id="bp-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="bp-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="bp-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="bp-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="340" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="380.0" y="26" font-size="15" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Bypass Capacitor Shunting AC Signals to Ground</text>
+  <text x="380.0" y="46" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Blocks steady DC (X_C = ∞) while giving AC/RF noise a low-impedance path to ground (3-4A4)</text>
+  <rect x="20" y="62" width="720" height="258" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">DC Bias Rail / Emitter Node With Shunt Bypass Capacitor</text>
+  <text x="36" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Separating AC ripple from steady DC</text>
+  <line x1="68" y1="176" x2="466" y2="176" stroke="var(--svg-ink, #1b2430)" stroke-width="2.4"/>
+  <line x1="556" y1="176" x2="684" y2="176" stroke="var(--svg-ink, #1b2430)" stroke-width="2.4"/>
+  <text x="68" y="132" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Input Node:</text>
+  <text x="68" y="149" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">DC + Unwanted AC</text>
+  <line x1="72" y1="162" x2="668" y2="162" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.8" marker-end="url(#bp-arr-teal)"/>
+  <text x="586" y="146" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">DC Current (Blocked by C)</text>
+  <text x="586" y="196" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">X_C = ∞ at 0 Hz → stays on rail</text>
+  <polyline points="76.0,194.0 79.8,198.2 83.6,201.1 87.4,202.0 91.2,200.5 95.0,197.1 98.8,192.7 102.6,188.8 106.4,186.4 110.2,186.2 114.0,188.4 117.8,192.2 121.6,196.5 125.4,200.1 129.2,201.9 133.0,201.4 136.8,198.7 140.6,194.6 144.4,190.3 148.2,187.2 152.0,186.0 155.8,187.2 159.6,190.4 163.4,194.7 167.2,198.7 171.0,201.4 174.8,201.9 178.6,200.1 182.4,196.4 186.2,192.1 190.0,188.3 193.8,186.2 197.6,186.4 201.4,188.8 205.2,192.8 209.0,197.1 212.8,200.5 216.6,202.0 220.4,201.1 224.2,198.1 228.0,193.9 231.8,189.8 235.6,186.8 239.4,186.0 243.2,187.6 247.0,191.0 250.8,195.3 254.6,199.3 258.4,201.6 262.2,201.8 266.0,199.6 269.8,195.8 273.6,191.4 277.4,187.9 281.2,186.1 285.0,186.6 288.8,189.4 292.6,193.5 296.4,197.7 300.2,200.9 308.2,198.2 310.7,202.4 310.5,206.6 307.6,210.8 303.2,215.0 299.2,219.2 297.1,223.4 297.8,227.6 301.1,231.8 305.5,236.0 309.3,240.2 311.0,244.4 309.8,248.6 306.2,252.8 301.8,257.0 298.2,261.2 297.0,265.4 298.7,269.6 302.5,273.8 306.9,278.0 310.2,282.2" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.4" marker-end="url(#bp-arr-amber)"/>
+  <circle cx="336" cy="176" r="4.5" fill="var(--svg-ink, #1b2430)"/>
+  <line x1="336" y1="176" x2="336" y2="220" stroke="var(--svg-ink, #1b2430)" stroke-width="2.4"/>
+  <line x1="314" y1="220" x2="358" y2="220" stroke="var(--svg-accent, #0f4c81)" stroke-width="3.6"/>
+  <line x1="314" y1="234" x2="358" y2="234" stroke="var(--svg-accent, #0f4c81)" stroke-width="3.6"/>
+  <line x1="336" y1="234" x2="336" y2="274" stroke="var(--svg-ink, #1b2430)" stroke-width="2.4"/>
+  <line x1="314" y1="274" x2="358" y2="274" stroke="var(--svg-ink, #1b2430)" stroke-width="2.6"/>
+  <line x1="322" y1="282" x2="350" y2="282" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <line x1="330" y1="290" x2="342" y2="290" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <text x="336" y="308" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Ground</text>
+  <text x="368" y="224" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">C_bypass</text>
+  <text x="368" y="240" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Low Impedance: X_C = 1 / (2πfC)</text>
+  <text x="368" y="256" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">AC / RF shunted safely to ground</text>
+  <text x="304" y="228" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="end">DC</text>
+  <text x="304" y="242" font-size="11" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="end">blocked</text>
+  <path d="M 466 176 L 476 164 L 490 188 L 504 164 L 518 188 L 532 164 L 546 188 L 556 176" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="511" y="208" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">R (Bias / Load)</text>
+  <text x="684" y="180" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">DC out</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="Conductor cross-sectional area versus resistance and metal conductivity ranking" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Conductor cross-sectional area versus resistance and metal conductivity ranking</title>
+  <desc>Left panel compares two equal-length copper wires showing that halving cross-sectional area from A to A over 2 doubles resistance from R to 2R. Right panel ranks silver 106 percent, copper 100 percent, aluminum 61 percent, iron 17 percent, and lead 8 percent IACS.</desc>
+
+  <defs>
+    <marker id="wc-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="wc-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="wc-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="wc-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="340" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="380.0" y="26" font-size="15" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Conductor Cross-Sectional Area vs. Resistance &amp; Metal Conductivity</text>
+  <text x="380.0" y="46" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Halving area doubles resistance (R = ρL/A) · Descending conductivity ranking (3-8A3, 3-8A4)</text>
+  <rect x="20" y="62" width="352" height="258" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Cross-Sectional Area vs. Resistance</text>
+  <text x="36" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Equal length (L) · Same copper resistivity (ρ)</text>
+  <line x1="68" y1="126" x2="226" y2="126" stroke="var(--svg-muted, #526277)" stroke-width="1.3"/>
+  <line x1="68" y1="121" x2="68" y2="131" stroke="var(--svg-muted, #526277)" stroke-width="1.3"/>
+  <line x1="226" y1="121" x2="226" y2="131" stroke="var(--svg-muted, #526277)" stroke-width="1.3"/>
+  <text x="147" y="121" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Equal Length (L)</text>
+  <rect x="68" y="138" width="158" height="44" rx="4" fill="var(--svg-amber, #b45309)" opacity="0.22" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <ellipse cx="68" cy="160" rx="11" ry="22" fill="var(--svg-amber, #b45309)" opacity="0.38" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <ellipse cx="226" cy="160" rx="11" ry="22" fill="var(--svg-amber, #b45309)" opacity="0.28" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="147" y="164" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Area = A</text>
+  <text x="250" y="157" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Resistance</text>
+  <text x="250" y="173" font-size="13" font-weight="800" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">= R</text>
+  <rect x="68" y="216" width="158" height="22" rx="3" fill="var(--svg-amber, #b45309)" opacity="0.22" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8"/>
+  <ellipse cx="68" cy="227" rx="8" ry="11" fill="var(--svg-amber, #b45309)" opacity="0.38" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8"/>
+  <ellipse cx="226" cy="227" rx="8" ry="11" fill="var(--svg-amber, #b45309)" opacity="0.28" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8"/>
+  <text x="147" y="231" font-size="11.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Area = A / 2</text>
+  <text x="250" y="223" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Resistance</text>
+  <text x="250" y="239" font-size="12" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">= 2R (&quot;Doubled&quot;)</text>
+  <rect x="44" y="262" width="304" height="40" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="196" y="286" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">R = ρ · L / A   (half area → 2× R)</text>
+  <rect x="388" y="62" width="352" height="258" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="404" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Descending Conductivity (Best → Worst)</text>
+  <text x="404" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Relative conductivity (% IACS, copper = 100%)</text>
+  <text x="468" y="140" font-size="11.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="end">Silver</text>
+  <rect x="478" y="127" width="186.0" height="18" rx="3" fill="var(--svg-teal, #0d7a6f)"/>
+  <text x="672.0" y="140" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">106%</text>
+  <text x="708.0" y="140" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Best Conductor</text>
+  <text x="468" y="176" font-size="11.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="end">Copper</text>
+  <rect x="478" y="163" width="175.5" height="18" rx="3" fill="var(--svg-accent, #0f4c81)"/>
+  <text x="661.4716981132076" y="176" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">100%</text>
+  <text x="468" y="212" font-size="11.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="end">Aluminum</text>
+  <rect x="478" y="199" width="107.0" height="18" rx="3" fill="var(--svg-accent, #0f4c81)"/>
+  <text x="593.0377358490566" y="212" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">61%</text>
+  <text x="468" y="248" font-size="11.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="end">Iron</text>
+  <rect x="478" y="235" width="29.8" height="18" rx="3" fill="var(--svg-amber, #b45309)"/>
+  <text x="515.8301886792453" y="248" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">17%</text>
+  <text x="468" y="284" font-size="11.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="end">Lead</text>
+  <rect x="478" y="271" width="14.0" height="18" rx="3" fill="var(--svg-red, #b91c1c)"/>
+  <text x="500.0377358490566" y="284" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">8%</text>
+  <text x="536.0377358490566" y="284" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Poorest in Group</text>
+  <text x="564" y="306" font-size="10.8" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Order: Silver &gt; Copper &gt; Aluminum &gt; Iron &gt; Lead</text>
+</svg>

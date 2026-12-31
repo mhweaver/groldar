@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img" aria-label="AC power triangle connecting true, reactive, and apparent power" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>AC power triangle connecting true, reactive, and apparent power</title>
+  <desc>Right triangle with horizontal True Power P in Watts, vertical Reactive Power Q in VAR, hypotenuse Apparent Power S in VA equal to V_ac times I_ac, phase angle theta at the origin, and key power triangle equations.</desc>
+
+  <defs>
+    <marker id="pt-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="pt-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="pt-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="pt-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="360" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="380.0" y="26" font-size="15" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">AC Power Triangle: True, Reactive, and Apparent Power</text>
+  <text x="380.0" y="46" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Geometric relationship between Watts (P), VAR (Q), and Volt-Amperes (S) (3-1A1, 3-1A2, 3-1A6)</text>
+  <rect x="20" y="62" width="720" height="278" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Right-Triangle Relationship in AC Circuits</text>
+  <text x="36" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Phase angle θ separates in-phase true power from out-of-phase reactive power</text>
+  <rect x="42" y="114" width="212" height="106" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="56" y="134" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Key Power Equations</text>
+  <text x="56" y="155" font-size="11.2" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">S = V_RMS × I_RMS   (VA)</text>
+  <text x="56" y="173" font-size="11.2" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P = S × cos(θ)      (W)</text>
+  <text x="56" y="191" font-size="11.2" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Q = S × sin(θ)      (VAR)</text>
+  <text x="56" y="209" font-size="11.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">S² = P² + Q²</text>
+  <polygon points="190,286 526,286 526,132" fill="var(--svg-bg, #f8fafd)" stroke="none"/>
+  <polyline points="510,286 510,270 526,270" fill="none" stroke="var(--svg-muted, #526277)" stroke-width="1.4"/>
+  <path d="M 248,286 A 58 58 0 0 0 242.7 261.8" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="260" y="274" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Phase Angle θ</text>
+  <line x1="190" y1="286" x2="522" y2="286" stroke="var(--svg-teal, #0d7a6f)" stroke-width="3.2" marker-end="url(#pt-arr-teal)"/>
+  <text x="358.0" y="308" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">True Power (P) — Watts (W)</text>
+  <text x="358.0" y="324" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">In-phase · Dissipated as heat / real work</text>
+  <line x1="526" y1="286" x2="526" y2="136" stroke="var(--svg-amber, #b45309)" stroke-width="3.2" marker-end="url(#pt-arr-amber)"/>
+  <text x="542" y="195.0" font-size="12.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Reactive Power (Q)</text>
+  <text x="542" y="213.0" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">VAR (volt-amps reactive)</text>
+  <text x="542" y="229.0" font-size="11" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="start">Out-of-phase (L &amp; C)</text>
+  <text x="542" y="245.0" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Stored &amp; returned, not dissipated</text>
+  <line x1="190" y1="286" x2="522" y2="134" stroke="var(--svg-accent, #0f4c81)" stroke-width="3.6" marker-end="url(#pt-arr-accent)"/>
+  <g transform="translate(344.0,193.0) rotate(-24.62)"><text x="0" y="0" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Apparent Power (S) — VA</text><text x="0" y="15" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">V_ac × I_ac (meter product)</text></g>
+  <circle cx="190" cy="286" r="4.5" fill="var(--svg-ink, #1b2430)"/>
+</svg>

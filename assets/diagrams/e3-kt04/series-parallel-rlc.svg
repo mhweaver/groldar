@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="Combining inductors in series and capacitors in parallel" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Combining inductors in series and capacitors in parallel</title>
+  <desc>Left panel shows two inductors L1 and L2 in series summing to LT equals L1 plus L2. Right panel shows three capacitors C1, C2, and C3 in parallel summing to CT equals C1 plus C2 plus C3.</desc>
+
+  <defs>
+    <marker id="rlc-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="rlc-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="rlc-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="rlc-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="340" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="380.0" y="26" font-size="15" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Combining Inductors in Series and Capacitors in Parallel</text>
+  <text x="380.0" y="46" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Inductors in series add like resistors · Capacitors in parallel add like plate areas (3-4A1, 3-4A5)</text>
+  <rect x="20" y="62" width="352" height="258" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Inductors in Series — Like Resistors</text>
+  <text x="36" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">No mutual magnetic coupling assumed</text>
+  <line x1="60" y1="166" x2="96" y2="166" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <path d="M 96 166 C 96 144, 114 144, 114 166 C 114 144, 132 144, 132 166 C 132 144, 150 144, 150 166 C 150 144, 168 144, 168 166" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="168" y1="166" x2="216" y2="166" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <path d="M 216 166 C 216 144, 234 144, 234 166 C 234 144, 252 144, 252 166 C 252 144, 270 144, 270 166 C 270 144, 288 144, 288 166" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="288" y1="166" x2="332" y2="166" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <circle cx="56" cy="166" r="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <circle cx="336" cy="166" r="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="56" y="186" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="336" y="186" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B</text>
+  <text x="132" y="140" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">L₁ = 10 µH</text>
+  <text x="252" y="140" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">L₂ = 22 µH</text>
+  <rect x="44" y="206" width="304" height="94" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="196" y="232" font-size="16.5" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">L_T = L₁ + L₂</text>
+  <text x="196" y="256" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Example: 10 µH + 22 µH = 32 µH</text>
+  <text x="196" y="280" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">More turns in series = larger total inductance</text>
+  <rect x="388" y="62" width="352" height="258" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="404" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Capacitors in Parallel — Opposite of R</text>
+  <text x="404" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Top plates tied together · Bottom plates tied together</text>
+  <line x1="428" y1="128" x2="700" y2="128" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <line x1="428" y1="190" x2="700" y2="190" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <line x1="476" y1="128" x2="476" y2="153" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="476" y1="165" x2="476" y2="190" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="458" y1="153" x2="494" y2="153" stroke="var(--svg-teal, #0d7a6f)" stroke-width="3.2"/>
+  <line x1="458" y1="165" x2="494" y2="165" stroke="var(--svg-teal, #0d7a6f)" stroke-width="3.2"/>
+  <circle cx="476" cy="128" r="3.2" fill="var(--svg-ink, #1b2430)"/>
+  <circle cx="476" cy="190" r="3.2" fill="var(--svg-ink, #1b2430)"/>
+  <text x="476" y="120" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">C₁</text>
+  <text x="498" y="163" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">100 pF</text>
+  <line x1="564" y1="128" x2="564" y2="153" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="564" y1="165" x2="564" y2="190" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="546" y1="153" x2="582" y2="153" stroke="var(--svg-teal, #0d7a6f)" stroke-width="3.2"/>
+  <line x1="546" y1="165" x2="582" y2="165" stroke="var(--svg-teal, #0d7a6f)" stroke-width="3.2"/>
+  <circle cx="564" cy="128" r="3.2" fill="var(--svg-ink, #1b2430)"/>
+  <circle cx="564" cy="190" r="3.2" fill="var(--svg-ink, #1b2430)"/>
+  <text x="564" y="120" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">C₂</text>
+  <text x="586" y="163" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">100 pF</text>
+  <line x1="652" y1="128" x2="652" y2="153" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="652" y1="165" x2="652" y2="190" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="634" y1="153" x2="670" y2="153" stroke="var(--svg-teal, #0d7a6f)" stroke-width="3.2"/>
+  <line x1="634" y1="165" x2="670" y2="165" stroke="var(--svg-teal, #0d7a6f)" stroke-width="3.2"/>
+  <circle cx="652" cy="128" r="3.2" fill="var(--svg-ink, #1b2430)"/>
+  <circle cx="652" cy="190" r="3.2" fill="var(--svg-ink, #1b2430)"/>
+  <text x="652" y="120" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">C₃</text>
+  <text x="674" y="163" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">47 pF</text>
+  <rect x="412" y="206" width="304" height="94" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="564" y="232" font-size="16.5" font-weight="800" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C_T = C₁ + C₂ + C₃</text>
+  <text x="564" y="256" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">100 pF ∥ 100 pF ∥ 47 pF = 247 pF</text>
+  <text x="564" y="280" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">More plate area in parallel = larger capacitance</text>
+</svg>

@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 117 | 1 | 0 | 0 | 0 |
+| Element 3 | 118 | 110 | 8 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **205** | **174** | **31** | **0** | **0** | **0** |
+| **Total** | **205** | **167** | **38** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,20 +75,20 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (1/118 drafted or further)
+## Element 3 (8/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | **Element 3 Overview** | `content/element-3/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | **Subelement A: Principles** | `content/element-3/subelement-a/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 01: Electrical Elements | `content/element-3/kt-01-electrical-elements.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 01: Electrical Elements | `content/element-3/kt-01-electrical-elements.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 02: Magnetism | `content/element-3/kt-02-magnetism.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| KT 03: Materials | `content/element-3/kt-03-materials.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 04: Resistance, Capacitance & Inductance | `content/element-3/kt-04-resistance-capacitance-inductance.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 05: Semi-conductors | `content/element-3/kt-05-semi-conductors.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 06: Electrical Measurements | `content/element-3/kt-06-electrical-measurements.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 07: Waveforms | `content/element-3/kt-07-waveforms.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 08: Conduction | `content/element-3/kt-08-conduction.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 03: Materials | `content/element-3/kt-03-materials.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 04: Resistance, Capacitance & Inductance | `content/element-3/kt-04-resistance-capacitance-inductance.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 05: Semi-conductors | `content/element-3/kt-05-semi-conductors.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 06: Electrical Measurements | `content/element-3/kt-06-electrical-measurements.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 07: Waveforms | `content/element-3/kt-07-waveforms.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 08: Conduction | `content/element-3/kt-08-conduction.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement B: Electrical Math** | `content/element-3/subelement-b/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 09: Ohm’s Law-1 | `content/element-3/kt-09-ohms-law-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 10: Ohm’s Law-2 | `content/element-3/kt-10-ohms-law-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" role="img" aria-label="Junction diode ratings and MOSFET internal Zener gate protection" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Junction diode ratings and MOSFET internal Zener gate protection</title>
+  <desc>Left panel plots a junction diode I-V curve showing max forward current limited by junction temperature and reverse PIV breakdown voltage. Right panel shows an N-channel MOSFET with built-in back-to-back Zener diodes protecting the gate oxide from static overvoltage.</desc>
+
+  <defs>
+    <marker id="dm-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="dm-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="dm-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="dm-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="350" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="380.0" y="26" font-size="15" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Junction Diode Ratings (PIV &amp; Max I_F) and MOSFET Gate Protection</text>
+  <text x="380.0" y="46" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Safe diode operating envelope and built-in back-to-back Zener ESD clamping (3-5A1, 3-5A2, 3-5A3)</text>
+  <rect x="20" y="62" width="360" height="268" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Junction Diode I–V Curve</text>
+  <text x="36" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Limits set by breakdown voltage and junction heat</text>
+  <line x1="48" y1="224" x2="358" y2="224" stroke="var(--svg-muted, #526277)" stroke-width="1.6"/>
+  <line x1="216" y1="118" x2="216" y2="312" stroke="var(--svg-muted, #526277)" stroke-width="1.6"/>
+  <text x="358" y="239" font-size="11" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+V</text>
+  <text x="48" y="239" font-size="11" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−V</text>
+  <text x="222" y="128" font-size="10.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="start">+I (Forward)</text>
+  <text x="222" y="308" font-size="10.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="start">−I (Reverse)</text>
+  <line x1="216" y1="146" x2="354" y2="146" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <text x="286" y="140" font-size="10.3" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Max Forward Current</text>
+  <text x="294" y="160" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(Junction temp limit)</text>
+  <line x1="92" y1="196" x2="92" y2="306" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <text x="96" y="290" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">PIV Breakdown Limit</text>
+  <text x="96" y="303" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">(Peak Inverse Voltage)</text>
+  <path d="M 84 304 L 92 230 Q 94 225 104 225 L 216 224 L 238 223 Q 250 222 254 198 L 260 146" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="3" stroke-linecap="round"/>
+  <text x="248" y="239" font-size="10.3" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0.7 V</text>
+  <text x="152" y="214" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Reverse Bias</text>
+  <text x="308" y="210" font-size="10.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Forward Bias</text>
+  <rect x="396" y="62" width="344" height="268" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="412" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Protected N-Channel MOSFET</text>
+  <text x="412" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Internal Zener diodes guard thin gate oxide</text>
+  <rect x="462" y="128" width="212" height="162" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="568" y="306" font-size="10.8" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Built-in Zener Gate Protection (Clamps ESD)</text>
+  <line x1="422" y1="226" x2="558" y2="226" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <text x="420" y="216" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Gate (G)</text>
+  <line x1="558" y1="184" x2="558" y2="246" stroke="var(--svg-accent, #0f4c81)" stroke-width="3"/>
+  <text x="564" y="174" font-size="10.2" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Gate Oxide</text>
+  <line x1="572" y1="184" x2="572" y2="198" stroke="var(--svg-ink, #1b2430)" stroke-width="3"/>
+  <line x1="572" y1="208" x2="572" y2="222" stroke="var(--svg-ink, #1b2430)" stroke-width="3"/>
+  <line x1="572" y1="232" x2="572" y2="246" stroke="var(--svg-ink, #1b2430)" stroke-width="3"/>
+  <polyline points="572,190 618,190 618,144 654,144" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <text x="658" y="148" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Drain (D)</text>
+  <polyline points="572,240 618,240 618,274 654,274" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <line x1="574" y1="215" x2="618" y2="215" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="618" y1="215" x2="618" y2="240" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <polygon points="574,215 586,209 586,221" fill="var(--svg-ink, #1b2430)"/>
+  <text x="658" y="278" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Source (S)</text>
+  <circle cx="508" cy="226" r="3" fill="var(--svg-teal, #0d7a6f)"/>
+  <line x1="508" y1="226" x2="508" y2="236" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <polygon points="500,236 516,236 508,248" fill="var(--svg-teal, #0d7a6f)"/>
+  <polyline points="498,245 500,248 516,248 518,251" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <polygon points="500,262 516,262 508,250" fill="var(--svg-teal, #0d7a6f)"/>
+  <line x1="508" y1="262" x2="508" y2="274" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <line x1="508" y1="274" x2="618" y2="274" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <circle cx="618" cy="274" r="3" fill="var(--svg-teal, #0d7a6f)"/>
+  <text x="494" y="253" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="end">Zeners</text>
+</svg>

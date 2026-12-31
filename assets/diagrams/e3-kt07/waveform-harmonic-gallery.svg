@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="Sine, square, and sawtooth waveforms and their harmonic frequency spectra" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Sine, square, and sawtooth waveforms and their harmonic frequency spectra</title>
+  <desc>Three rows pair time-domain waveforms with frequency-domain bar charts from 1f to 7f: sine wave shows only 1f, square wave shows odd harmonics 1f 3f 5f 7f, and sawtooth wave shows all even and odd harmonics 1f through 7f.</desc>
+
+  <defs>
+    <marker id="wh-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="wh-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="wh-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="wh-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="380.0" y="26" font-size="15" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Sine, Square, and Sawtooth Waveforms &amp; Their Harmonic Content</text>
+  <text x="380.0" y="46" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Time-domain shape dictates which integer multiples of fundamental (f) appear (3-7A3 through 3-7A6)</text>
+  <text x="210" y="72" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Time Domain</text>
+  <text x="552" y="72" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Frequency Spectrum (Harmonics 1f–7f)</text>
+  <rect x="20" y="82" width="720" height="98" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="108" font-size="13" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Sine Wave</text>
+  <text x="36" y="125" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Pure single frequency</text>
+  <line x1="198" y1="132" x2="372" y2="132" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <polyline points="198.0,132.0 200.2,127.6 202.3,123.3 204.5,119.3 206.7,115.5 208.9,112.2 211.1,109.3 213.2,107.1 215.4,105.4 217.6,104.3 219.8,104.0 221.9,104.3 224.1,105.4 226.3,107.1 228.4,109.3 230.6,112.2 232.8,115.5 235.0,119.3 237.2,123.3 239.3,127.6 241.5,132.0 243.7,136.4 245.8,140.7 248.0,144.7 250.2,148.5 252.4,151.8 254.6,154.7 256.7,156.9 258.9,158.6 261.1,159.7 263.2,160.0 265.4,159.7 267.6,158.6 269.8,156.9 271.9,154.7 274.1,151.8 276.3,148.5 278.5,144.7 280.6,140.7 282.8,136.4 285.0,132.0 287.2,127.6 289.4,123.3 291.5,119.3 293.7,115.5 295.9,112.2 298.1,109.3 300.2,107.1 302.4,105.4 304.6,104.3 306.8,104.0 308.9,104.3 311.1,105.4 313.3,107.1 315.4,109.3 317.6,112.2 319.8,115.5 322.0,119.3 324.1,123.3 326.3,127.6 328.5,132.0 330.7,136.4 332.9,140.7 335.0,144.7 337.2,148.5 339.4,151.8 341.5,154.7 343.7,156.9 345.9,158.6 348.1,159.7 350.2,160.0 352.4,159.7 354.6,158.6 356.8,156.9 359.0,154.7 361.1,151.8 363.3,148.5 365.5,144.7 367.6,140.7 369.8,136.4 372.0,132.0" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.6"/>
+  <line x1="396" y1="94" x2="396" y2="168" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <line x1="414" y1="152" x2="716" y2="152" stroke="var(--svg-ink, #1b2430)" stroke-width="1.3"/>
+  <rect x="425" y="106.0" width="18" height="46.0" rx="2" fill="var(--svg-accent, #0f4c81)"/>
+  <text x="434" y="165" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1f</text>
+  <line x1="472" y1="152" x2="484" y2="152" stroke="var(--svg-grid, #dce4ef)" stroke-width="2"/>
+  <text x="478" y="165" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2f</text>
+  <line x1="516" y1="152" x2="528" y2="152" stroke="var(--svg-grid, #dce4ef)" stroke-width="2"/>
+  <text x="522" y="165" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3f</text>
+  <line x1="560" y1="152" x2="572" y2="152" stroke="var(--svg-grid, #dce4ef)" stroke-width="2"/>
+  <text x="566" y="165" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4f</text>
+  <line x1="604" y1="152" x2="616" y2="152" stroke="var(--svg-grid, #dce4ef)" stroke-width="2"/>
+  <text x="610" y="165" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5f</text>
+  <line x1="648" y1="152" x2="660" y2="152" stroke="var(--svg-grid, #dce4ef)" stroke-width="2"/>
+  <text x="654" y="165" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">6f</text>
+  <line x1="692" y1="152" x2="704" y2="152" stroke="var(--svg-grid, #dce4ef)" stroke-width="2"/>
+  <text x="698" y="165" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">7f</text>
+  <text x="566" y="100" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Fundamental (1f) only</text>
+  <rect x="20" y="194" width="720" height="98" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="220" font-size="13" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Square Wave</text>
+  <text x="36" y="237" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">50% duty · T/2 high, T/2 low</text>
+  <line x1="198" y1="244" x2="372" y2="244" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <path d="M 198 244 L 198 216 L 241.5 216 L 241.5 272 L 285.0 272 L 285.0 216 L 328.5 216 L 328.5 272 L 372 272 L 372 244" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6" stroke-linejoin="miter"/>
+  <text x="219.75" y="211" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">T/2</text>
+  <text x="263.25" y="284" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">T/2</text>
+  <line x1="396" y1="206" x2="396" y2="280" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <line x1="414" y1="264" x2="716" y2="264" stroke="var(--svg-ink, #1b2430)" stroke-width="1.3"/>
+  <rect x="425" y="218.0" width="18" height="46.0" rx="2" fill="var(--svg-teal, #0d7a6f)"/>
+  <text x="434" y="277" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1f</text>
+  <line x1="472" y1="264" x2="484" y2="264" stroke="var(--svg-grid, #dce4ef)" stroke-width="2"/>
+  <text x="478" y="277" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2f</text>
+  <rect x="513" y="248.7" width="18" height="15.3" rx="2" fill="var(--svg-teal, #0d7a6f)"/>
+  <text x="522" y="277" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3f</text>
+  <line x1="560" y1="264" x2="572" y2="264" stroke="var(--svg-grid, #dce4ef)" stroke-width="2"/>
+  <text x="566" y="277" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4f</text>
+  <rect x="601" y="254.8" width="18" height="9.2" rx="2" fill="var(--svg-teal, #0d7a6f)"/>
+  <text x="610" y="277" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5f</text>
+  <line x1="648" y1="264" x2="660" y2="264" stroke="var(--svg-grid, #dce4ef)" stroke-width="2"/>
+  <text x="654" y="277" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">6f</text>
+  <rect x="689" y="257.4" width="18" height="6.6" rx="2" fill="var(--svg-teal, #0d7a6f)"/>
+  <text x="698" y="277" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">7f</text>
+  <text x="566" y="212" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Odd Harmonics Only (1f, 3f, 5f, 7f)</text>
+  <rect x="20" y="306" width="720" height="98" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="332" font-size="13" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Sawtooth Wave</text>
+  <text x="36" y="349" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Slow Rise · Fast Fall</text>
+  <line x1="198" y1="356" x2="372" y2="356" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <path d="M 198 384 L 285.0 328 L 285.0 384 L 372 328 L 372 384" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.6" stroke-linejoin="round"/>
+  <text x="234.54" y="346" font-size="9.2" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Slow Rise</text>
+  <text x="311.0" y="358" font-size="9.2" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="start">Fast Fall</text>
+  <line x1="396" y1="318" x2="396" y2="392" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <line x1="414" y1="376" x2="716" y2="376" stroke="var(--svg-ink, #1b2430)" stroke-width="1.3"/>
+  <rect x="425" y="330.0" width="18" height="46.0" rx="2" fill="var(--svg-amber, #b45309)"/>
+  <text x="434" y="389" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1f</text>
+  <rect x="469" y="353.0" width="18" height="23.0" rx="2" fill="var(--svg-amber, #b45309)"/>
+  <text x="478" y="389" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2f</text>
+  <rect x="513" y="360.7" width="18" height="15.3" rx="2" fill="var(--svg-amber, #b45309)"/>
+  <text x="522" y="389" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3f</text>
+  <rect x="557" y="364.5" width="18" height="11.5" rx="2" fill="var(--svg-amber, #b45309)"/>
+  <text x="566" y="389" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4f</text>
+  <rect x="601" y="366.8" width="18" height="9.2" rx="2" fill="var(--svg-amber, #b45309)"/>
+  <text x="610" y="389" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5f</text>
+  <rect x="645" y="368.3" width="18" height="7.7" rx="2" fill="var(--svg-amber, #b45309)"/>
+  <text x="654" y="389" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">6f</text>
+  <rect x="689" y="369.4" width="18" height="6.6" rx="2" fill="var(--svg-amber, #b45309)"/>
+  <text x="698" y="389" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">7f</text>
+  <text x="566" y="324" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">All Harmonics: Even + Odd (1f–7f)</text>
+</svg>

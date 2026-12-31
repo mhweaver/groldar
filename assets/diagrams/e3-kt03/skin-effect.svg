@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="RF skin effect conductor cross-sections across increasing frequency" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>RF skin effect conductor cross-sections across increasing frequency</title>
+  <desc>Three equal circular wire cross-sections compare uniform DC current flow, outer-ring HF current crowding at 10 MHz, and razor-thin VHF/UHF surface conduction at 500 MHz labeled with skin depth delta proportional to 1 over square root of f.</desc>
+
+  <defs>
+    <marker id="se-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="se-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="se-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="se-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="340" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="380.0" y="26" font-size="15" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">RF Skin Effect Cross-Section: DC vs. HF vs. VHF / UHF</text>
+  <text x="380.0" y="46" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Higher frequency forces AC current to the outer surface · Skin depth δ ∝ 1/√f (3-3A4)</text>
+  <rect x="20" y="62" width="720" height="258" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Increasing Frequency →</text>
+  <text x="36" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Cross-section of identical round copper conductors</text>
+  <line x1="234" y1="186" x2="288" y2="186" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4" marker-end="url(#se-arr-teal)"/>
+  <line x1="472" y1="186" x2="526" y2="186" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4" marker-end="url(#se-arr-teal)"/>
+  <text x="152" y="118" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">DC / 60 Hz</text>
+  <circle cx="152" cy="186" r="58" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="152" y="190" font-size="11.5" font-weight="700" fill="var(--svg-surface, #ffffff)" text-anchor="middle">100% area</text>
+  <text x="152" y="266" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Uniform current across</text>
+  <text x="152" y="281" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">entire cross-section</text>
+  <text x="380" y="118" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">HF (~10 MHz)</text>
+  <circle cx="380" cy="186" r="58" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <circle cx="380" cy="186" r="36" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="380" y="183" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Unused</text>
+  <text x="380" y="197" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">core</text>
+  <text x="380" y="266" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Current crowds toward</text>
+  <text x="380" y="281" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">the outer perimeter</text>
+  <text x="608" y="118" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">VHF / UHF (~500 MHz)</text>
+  <circle cx="608" cy="186" r="58" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <circle cx="608" cy="186" r="50" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="608" y="183" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Unused core</text>
+  <text x="608" y="197" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">area</text>
+  <line x1="658" y1="164" x2="658" y2="146" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
+  <line x1="666" y1="164" x2="666" y2="146" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
+  <line x1="658" y1="150" x2="682" y2="150" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
+  <text x="684" y="147" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Skin Depth</text>
+  <text x="684" y="160" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">δ ∝ 1/√f</text>
+  <text x="608" y="266" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Microscopic surface layer;</text>
+  <text x="608" y="281" font-size="11" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">higher effective RF resistance</text>
+  <rect x="190" y="295" width="14" height="14" rx="3" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-ink, #1b2430)" stroke-width="1"/>
+  <text x="210" y="306" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="start">Active Current Path</text>
+  <rect x="378" y="295" width="14" height="14" rx="3" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="398" y="306" font-size="11.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="start">Unused Core Area</text>
+</svg>

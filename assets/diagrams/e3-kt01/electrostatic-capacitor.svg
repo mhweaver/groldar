@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" role="img" aria-label="Electrostatic energy storage inside a parallel-plate capacitor" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Electrostatic energy storage inside a parallel-plate capacitor</title>
+  <desc>Left panel shows a DC voltage source charging two conductive plates separated by a dielectric insulator with vertical electrostatic field lines from positive to negative. Right panel lists E equals one-half C V squared in Joules and contrasts capacitor electrostatic storage with inductor magnetic storage.</desc>
+
+  <defs>
+    <marker id="ec-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="ec-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="ec-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="ec-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="350" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="380.0" y="26" font-size="15" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Electrostatic Energy Storage Inside a Parallel-Plate Capacitor</text>
+  <text x="380.0" y="46" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Energy stored in the electrostatic field between plates · Units: Joules (3-1A3, 3-1A4)</text>
+  <rect x="20" y="62" width="434" height="268" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Parallel-Plate Capacitor (Charged)</text>
+  <text x="36" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">DC voltage separates charge across the dielectric</text>
+  <circle cx="78" cy="212" r="24" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <text x="78" y="207" font-size="15" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+</text>
+  <text x="78" y="228" font-size="16" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−</text>
+  <text x="78" y="252" font-size="11" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">DC Source</text>
+  <text x="78" y="266" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(+V / −V)</text>
+  <polyline points="78,188 78,134 218,134" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <polyline points="78,236 78,290 218,290" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <rect x="160" y="138" width="200" height="20" rx="3" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8"/>
+  <text x="260.0" y="126" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Conductive Plate (+)</text>
+  <rect x="160" y="266" width="200" height="20" rx="3" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8"/>
+  <text x="260.0" y="304" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Conductive Plate (−)</text>
+  <rect x="162" y="160" width="196" height="104" rx="2" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <text x="180" y="153" font-size="13" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+</text>
+  <text x="180" y="281" font-size="14" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−</text>
+  <line x1="180" y1="166" x2="180" y2="254" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#ec-arr-teal)"/>
+  <text x="212" y="153" font-size="13" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+</text>
+  <text x="212" y="281" font-size="14" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−</text>
+  <line x1="212" y1="166" x2="212" y2="254" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#ec-arr-teal)"/>
+  <text x="244" y="153" font-size="13" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+</text>
+  <text x="244" y="281" font-size="14" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−</text>
+  <line x1="244" y1="166" x2="244" y2="254" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#ec-arr-teal)"/>
+  <text x="276" y="153" font-size="13" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+</text>
+  <text x="276" y="281" font-size="14" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−</text>
+  <line x1="276" y1="166" x2="276" y2="254" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#ec-arr-teal)"/>
+  <text x="308" y="153" font-size="13" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+</text>
+  <text x="308" y="281" font-size="14" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−</text>
+  <line x1="308" y1="166" x2="308" y2="254" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#ec-arr-teal)"/>
+  <text x="340" y="153" font-size="13" font-weight="800" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+</text>
+  <text x="340" y="281" font-size="14" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−</text>
+  <line x1="340" y1="166" x2="340" y2="254" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#ec-arr-teal)"/>
+  <text x="370" y="198" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Dielectric</text>
+  <text x="370" y="213" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Insulator</text>
+  <text x="370" y="233" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Electrostatic</text>
+  <text x="370" y="248" font-size="11" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Field Lines</text>
+  <rect x="470" y="62" width="270" height="268" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="486" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Energy Formula &amp; Units</text>
+  <text x="486" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Comparing passive reactive storage</text>
+  <rect x="488" y="118" width="234" height="62" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="605" y="146" font-size="19" font-weight="800" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">E = ½ · C · V²</text>
+  <text x="605" y="168" font-size="11" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Stored energy in Joules (J)</text>
+  <text x="494" y="202" font-size="11.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">E = energy stored  [Joules, J]</text>
+  <text x="494" y="220" font-size="11.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C = capacitance    [Farads, F]</text>
+  <text x="494" y="238" font-size="11.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">V = plate voltage  [Volts, V]</text>
+  <rect x="488" y="254" width="234" height="28" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.2"/>
+  <text x="605" y="272" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Capacitor → Electrostatic Field (J)</text>
+  <rect x="488" y="289" width="234" height="28" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.2"/>
+  <text x="605" y="307" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Inductor → Magnetic Field (J)</text>
+</svg>
