@@ -30,7 +30,7 @@ sources/
 
 - **Index page:** https://www.fcc.gov/wireless/bureau-divisions/mobility-division/commercial-radio-operator-license-program/examinations
 - **Element 1 (MROP) PDF:** https://www.fcc.gov/sites/default/files/Element%201_0.pdf
-- **Element 3 (GROL) PDF:** Linked from the FCC Examinations page above under *Question Pools and Study Guides → Element 3*
+- **Element 3 (GROL) PDF:** https://www.fcc.gov/sites/default/files/Element%203_0.pdf
 - **Element 8 (Ship Radar Endorsement) PDF:** https://www.fcc.gov/sites/default/files/Element%208%20Question%20Pool%20updated%2003062024.pdf
 
 > **Note:** Some automated clients receive an HTTP 403 challenge from `fcc.gov`. Download the PDFs in your browser, place them in `sources/pools/` as `element1.pdf`, `element3.pdf`, and `element8.pdf`, then run:

@@ -8,7 +8,9 @@
   {{- errorf "diagram shortcode could not find asset %q under assets/ (in %s)" $src .Page.File.Path -}}
 {{- end -}}
 <figure class="diagram-figure">
-  {{ $res.Content | safeHTML }}
+  <div class="diagram-scroll">
+    {{ $res.Content | safeHTML }}
+  </div>
   {{ with $caption }}
   <figcaption>{{ . | markdownify }}</figcaption>
   {{ end }}

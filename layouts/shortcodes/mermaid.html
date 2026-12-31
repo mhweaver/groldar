@@ -1,7 +1,7 @@
 {{- .Page.Store.Set "hasMermaid" true -}}
 {{- $caption := .Get "caption" -}}
 <figure class="diagram-figure">
-  <pre class="mermaid">{{ .Inner | trim "\n\r" }}</pre>
+  <pre class="mermaid">{{ strings.TrimSpace .Inner }}</pre>
   {{- with $caption }}
   <figcaption>{{ . | markdownify }}</figcaption>
   {{- end }}

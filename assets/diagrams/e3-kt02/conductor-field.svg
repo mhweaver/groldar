@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" aria-label="Current flow and magnetic field strength around a straight conductor" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img" aria-label="Current flow and magnetic field strength around a straight conductor" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
   <title>Current flow and magnetic field strength around a straight conductor</title>
   <desc>Three panels compare zero current with no magnetic field, moderate current with spaced concentric flux rings, and high current with dense flux rings deflecting a nearby magnetic compass.</desc>
 
@@ -16,42 +16,42 @@
       <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
     </marker>
   </defs>
-  <rect x="0" y="0" width="760" height="290" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
-  <text x="380.0" y="28" font-size="15" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Current Flow and Magnetic Field Strength Around a Straight Conductor</text>
+  <rect x="0" y="0" width="760" height="320" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="380.0" y="26" font-size="15" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Current Flow and Magnetic Field Strength Around a Straight Conductor</text>
   <text x="380.0" y="46" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">No current = no magnetic field · Higher current = denser concentric flux lines (3-2A1, 3-2A2)</text>
-  <rect x="20" y="62" width="224" height="206" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="20" y="62" width="224" height="238" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="36" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Zero Current (I = 0)</text>
   <text x="36" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Open switch or resting voltage</text>
-  <circle cx="132" cy="168" r="18" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="2"/>
-  <text x="132" y="172" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Cu</text>
-  <text x="132" y="218" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">No concentric flux lines</text>
-  <text x="132" y="236" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Stationary charge alone</text>
-  <text x="132" y="250" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">produces no B-field</text>
-  <rect x="268" y="62" width="224" height="206" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <circle cx="132" cy="186" r="18" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="2"/>
+  <text x="132" y="190" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Cu</text>
+  <text x="132" y="238" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">No concentric flux lines</text>
+  <text x="132" y="258" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Stationary charge alone</text>
+  <text x="132" y="276" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">produces no B-field</text>
+  <rect x="268" y="62" width="224" height="238" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="284" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Low Current (I)</text>
   <text x="284" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Moderate magnetic field</text>
-  <circle cx="380" cy="168" r="36" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" stroke-dasharray="6 4"/>
-  <circle cx="380" cy="168" r="56" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" stroke-dasharray="6 4"/>
-  <path d="M 344 170 L 344 164" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#cf-arr-teal)"/>
-  <path d="M 436 166 L 436 172" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#cf-arr-teal)"/>
-  <circle cx="380" cy="168" r="18" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
-  <circle cx="380" cy="168" r="4.5" fill="var(--svg-surface, #ffffff)"/>
-  <text x="380" y="250" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Current out of page (dot)</text>
-  <rect x="516" y="62" width="224" height="206" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <circle cx="380" cy="186" r="36" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="380" cy="186" r="54" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M 344 188 L 344 182" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#cf-arr-teal)"/>
+  <path d="M 434 184 L 434 190" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#cf-arr-teal)"/>
+  <circle cx="380" cy="186" r="18" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+  <circle cx="380" cy="186" r="4.5" fill="var(--svg-surface, #ffffff)"/>
+  <text x="380" y="280" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Current out of page (dot)</text>
+  <rect x="516" y="62" width="224" height="238" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="532" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. High Current (2I)</text>
   <text x="532" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Stronger, denser flux field</text>
-  <circle cx="612" cy="168" r="30" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.4"/>
-  <circle cx="612" cy="168" r="44" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
-  <circle cx="612" cy="168" r="58" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.9"/>
-  <circle cx="612" cy="168" r="72" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
-  <path d="M 568 170 L 568 164" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#cf-arr-accent)"/>
-  <path d="M 670 166 L 670 172" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#cf-arr-accent)"/>
-  <circle cx="612" cy="168" r="18" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
-  <circle cx="612" cy="168" r="4.5" fill="var(--svg-surface, #ffffff)"/>
-  <circle cx="706" cy="168" r="19" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
-  <polygon points="699,156 710,168 704,170" fill="var(--svg-red, #b91c1c)"/>
-  <polygon points="713,180 702,168 708,166" fill="var(--svg-muted, #526277)"/>
-  <text x="706" y="200" font-size="10" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Compass</text>
-  <text x="706" y="212" font-size="10" font-weight="400" fill="var(--svg-amber, #b45309)" text-anchor="middle">deflected</text>
-  <text x="628" y="250" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Route DC leads away from compasses</text>
+  <circle cx="586" cy="186" r="28" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.4"/>
+  <circle cx="586" cy="186" r="39" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <circle cx="586" cy="186" r="50" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.9"/>
+  <circle cx="586" cy="186" r="60" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <path d="M 547 188 L 547 182" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#cf-arr-accent)"/>
+  <path d="M 636 184 L 636 190" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#cf-arr-accent)"/>
+  <circle cx="586" cy="186" r="17" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+  <circle cx="586" cy="186" r="4.5" fill="var(--svg-surface, #ffffff)"/>
+  <circle cx="692" cy="186" r="20" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <polygon points="685,173 696,186 690,188" fill="var(--svg-red, #b91c1c)"/>
+  <polygon points="699,199 688,186 694,184" fill="var(--svg-muted, #526277)"/>
+  <text x="692" y="220" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Compass</text>
+  <text x="692" y="234" font-size="11" font-weight="400" fill="var(--svg-amber, #b45309)" text-anchor="middle">deflected</text>
+  <text x="628" y="280" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Route DC leads away from compasses</text>
 </svg>

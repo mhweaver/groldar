@@ -46,7 +46,7 @@
       <article class="el-card">
         <div class="el-card-top">
           <span class="el-pill">Element {{ $el.num }}</span>
-          <span class="status-pill">{{ len $drafted }} drafted &middot; {{ len $pages }} pages</span>
+          <span class="status-pill">{{ len $drafted }} drafted &middot; {{ len $pages }} {{ if eq (len $pages) 1 }}page{{ else }}pages{{ end }}</span>
         </div>
         <h2><a href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}">{{ $el.title }}</a></h2>
         <p class="el-meta">{{ $el.examMeta }}</p>

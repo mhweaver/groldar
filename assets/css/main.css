@@ -633,11 +633,12 @@ a:hover { color: var(--accent-hover); }
   padding-top: 12px;
   border-top: 1px solid var(--border);
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
 }
-.text-link { font-size: 13.5px; font-weight: 700; text-decoration: none; }
+.text-link { font-size: 13.5px; font-weight: 700; text-decoration: none; white-space: nowrap; }
 
 /* Section List */
 .subelement-list { margin-bottom: 26px; }
@@ -881,12 +882,22 @@ a:hover { color: var(--accent-hover); }
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
+.diagram-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
 .diagram-figure svg {
   display: block;
   width: 100%;
   height: auto;
   max-width: 100%;
   border-radius: 6px;
+}
+@media (max-width: 640px) {
+  .diagram-scroll svg {
+    min-width: 540px;
+    max-width: none;
+  }
 }
 .diagram-figure figcaption {
   margin-top: 10px;
@@ -913,6 +924,7 @@ a:hover { color: var(--accent-hover); }
   color: var(--accent);
   cursor: pointer;
   vertical-align: baseline;
+  white-space: nowrap;
 }
 .qid-badge:hover,
 .qid-badge[aria-expanded="true"] {
