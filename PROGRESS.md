@@ -32,8 +32,8 @@ python3 scripts/progress.py --write
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
 | Element 3 | 118 | 0 | 118 | 0 | 0 | 0 |
-| Element 8 | 57 | 6 | 51 | 0 | 0 | 0 |
-| **Total** | **205** | **6** | **199** | **0** | **0** | **0** |
+| Element 8 | 57 | 5 | 52 | 0 | 0 | 0 |
+| **Total** | **205** | **5** | **200** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -198,12 +198,12 @@ python3 scripts/progress.py --write
 | KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 8 (51/57 drafted or further)
+## Element 8 (52/57 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | **Element 8 Overview** | `content/element-8/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement A: RADAR Principles** | `content/element-8/subelement-a/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement A: RADAR Principles** | `content/element-8/subelement-a/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 01: Marine RADAR Systems | `content/element-8/kt-01-marine-radar-systems.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 02: Distance and Time | `content/element-8/kt-02-distance-and-time.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 03: Frequency and Wavelength | `content/element-8/kt-03-frequency-and-wavelength.md` | `draft` | [x] | [ ] | [ ] | [ ] |
