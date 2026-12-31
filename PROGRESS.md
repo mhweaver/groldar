@@ -29,12 +29,12 @@ python3 scripts/progress.py --write
 
 | Element | Total Pages | Stub | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Element 1 | 29 | 19 | 10 | 0 | 0 | 0 |
+| Element 1 | 29 | 18 | 11 | 0 | 0 | 0 |
 | Element 3 | 118 | 117 | 1 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **204** | **193** | **11** | **0** | **0** | **0** |
+| **Total** | **204** | **192** | **12** | **0** | **0** | **0** |
 
-## Element 1 (10/29 drafted or further)
+## Element 1 (11/29 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -48,7 +48,7 @@ python3 scripts/progress.py --write
 | KT 06: Miscellaneous Rules & Regulations | `content/element-1/kt-06-miscellaneous-rules-regulations.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement B: Communications Procedures** | `content/element-1/subelement-b/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 07: Bridge-to-Bridge Operations | `content/element-1/kt-07-bridge-to-bridge-operations.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| KT 08: Operating Procedures-1 | `content/element-1/kt-08-operating-procedures-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 08: Operating Procedures-1 | `content/element-1/kt-08-operating-procedures-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 09: Operating Procedures-2 | `content/element-1/kt-09-operating-procedures-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 10: Distress Communications | `content/element-1/kt-10-distress-communications.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 11: Urgency and Safety Communications | `content/element-1/kt-11-urgency-and-safety-communications.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
