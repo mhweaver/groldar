@@ -65,6 +65,16 @@ An optional Gemini API File Search backend adapter is available at `scripts/rag/
 
 ---
 
+## Theme
+
+The site layout lives as a standalone Hugo theme under [`themes/groldar-classic/`](themes/groldar-classic/README.md) with zero external build dependencies and a self-contained `exampleSite/` demo showcasing every component, shortcode, diagram token, and empty state.
+
+- **Theme Demo:** <https://mhweaver.github.io/groldar/themes/groldar-classic/>
+- **Run Demo Locally:** `hugo server --source themes/groldar-classic/exampleSite`
+- **Try Another Theme:** Create `themes/<name>/` and run `hugo server --theme <name>`
+
+---
+
 ## Authoring Workflow & Copyright Hygiene
 
 See [`AGENTS.md`](AGENTS.md) for the full authoring playbook. All prose and vector art must be **100% original** and grounded solely in U.S. government public-domain sources. Never retype official FCC questions into Markdown—reference question IDs with `{{< q "ID" >}}` and end chapters with `{{< pool-quiz >}}`.

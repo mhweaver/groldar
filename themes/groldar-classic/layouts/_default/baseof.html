@@ -1,18 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+{{- $prefix := site.Params.storage_prefix | default "studyguide" -}}
+{{- $elements := site.Params.elements | default (slice) -}}
+<html lang="{{ site.Language.Lang | default "en" }}" data-storage-prefix="{{ $prefix }}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
   <script>
     try {
-      var s = localStorage.getItem("groldar-color-scheme");
+      var s = localStorage.getItem({{ printf "%s-color-scheme" $prefix | jsonify | safeJS }});
       if (s === "light" || s === "dark") {
         document.querySelector('meta[name="color-scheme"]').content = s;
       }
     } catch (e) {}
   </script>
-  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Params.shortTitle }}{{ end }}</title>
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Params.shortTitle | default site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
   <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
   {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
@@ -40,18 +42,25 @@
         </svg>
       </button>
       <a class="brand-link" href="{{ "" | relURL }}">
-        <span class="brand-badge">{{ site.Params.shortTitle }}</span>
-        <span class="brand-title">FCC Commercial Radio Study Guide</span>
+        <span class="brand-badge">{{ site.Params.shortTitle | default site.Title }}</span>
+        <span class="brand-title">{{ site.Params.brand_title | default "Interactive Textbook & Question Pool Guide" }}</span>
       </a>
     </div>
 
     <div class="topbar-right">
-      {{ $allPages := where site.RegularPages "Section" "in" (slice "element-1" "element-3" "element-8") }}
+      {{ $sectionNames := slice }}
+      {{ range $elements }}
+        {{ $sectionNames = $sectionNames | append .section }}
+      {{ end }}
+      {{ $allPages := where site.RegularPages "Section" "in" $sectionNames }}
       {{ $drafted := where $allPages "Params.status" "in" (slice "draft" "verified") }}
       {{ $totalQuestions := 0 }}
-      {{ range (slice "element1" "element3" "element8") }}
-        {{ with index hugo.Data.pools . }}
-          {{ $totalQuestions = add $totalQuestions (len .questions) }}
+      {{ with hugo.Data.pools }}
+        {{ $pools := . }}
+        {{ range $elements }}
+          {{ with index $pools (printf "element%v" .num) }}
+            {{ $totalQuestions = add $totalQuestions (len .questions) }}
+          {{ end }}
         {{ end }}
       {{ end }}
       <span class="stat-pill" id="global-progress" title="Drafted or verified Key Topics and studied progress">

@@ -1,6 +1,7 @@
 (() => {
-  const THEME_KEY = "groldar-color-scheme";
-  const STUDIED_KEY = "groldar_studied";
+  const PREFIX = document.documentElement.dataset.storagePrefix || "studyguide";
+  const THEME_KEY = `${PREFIX}-color-scheme`;
+  const STUDIED_KEY = `${PREFIX}_studied`;
 
   /* ---------------- Color Scheme Toggle ---------------- */
   const metaScheme = document.querySelector('meta[name="color-scheme"]');

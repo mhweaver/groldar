@@ -1,0 +1,23 @@
+{{- $qid := .Get 0 -}}
+{{- if not $qid -}}
+  {{- errorf "Shortcode q requires a question ID (e.g. {{< q \"1-1A1\" >}}) in %s" .Page.File.Path -}}
+{{- end -}}
+{{- $parts := split $qid "-" -}}
+{{- $elNum := index $parts 0 -}}
+{{- $poolKey := printf "element%s" $elNum -}}
+{{- $pool := index hugo.Data.pools $poolKey -}}
+{{- if not $pool -}}
+  {{- errorf "Question pool %q not found for ID %q in %s" $poolKey $qid .Page.File.Path -}}
+{{- end -}}
+{{- $matches := where $pool.questions "id" $qid -}}
+{{- if eq (len $matches) 0 -}}
+  {{- errorf "Question ID %q not found in data/pools/%s.json (referenced in %s)" $qid $poolKey .Page.File.Path -}}
+{{- end -}}
+{{- $q := index $matches 0 -}}
+{{- $popId := printf "qtip-%s-%d" (lower (replace $qid "." "-")) .Ordinal -}}
+{{- $ariaPrefix := site.Params.question_aria_prefix | default "Question" -}}
+{{- $figAlt := "" -}}
+{{- with $q.figure -}}
+  {{- $figAlt = trim (printf "%s %s" (site.Params.figure_alt_prefix | default "") .) " " -}}
+{{- end -}}
+<span class="qid-wrap"><button type="button" class="qid-badge" interestfor="{{ $popId }}" popovertarget="{{ $popId }}" popovertargetaction="show" aria-expanded="false" aria-label="{{ $ariaPrefix }} {{ $qid }}">{{ $qid }}</button><span id="{{ $popId }}" popover="hint" role="tooltip" class="q-popover"><span class="q-pop-head"><span class="q-pop-id">{{ $qid }}</span>{{ with $q.cfr_citation }}<span class="q-pop-cfr">{{ . }}</span>{{ end }}{{ with $q.figure }}<span class="q-pop-cfr">{{ . }}</span>{{ end }}</span><span class="q-pop-stem">{{ $q.question }}</span>{{ with $q.figure_image }}{{- $figRes := resources.Get . -}}{{- if not $figRes -}}{{- errorf "q shortcode: figure asset %q for question %s not found under assets/ (in %s)" . $qid $.Page.File.Path -}}{{- end -}}<span class="q-pop-figure"><img src="{{ $figRes.RelPermalink }}" alt="{{ $figAlt }} for question {{ $qid }}" width="{{ $figRes.Width }}" height="{{ $figRes.Height }}" loading="lazy" fetchpriority="low"></span>{{ end }}<span class="q-pop-choices">{{ range $letter := (slice "A" "B" "C" "D") }}<span><strong>{{ $letter }}.</strong> {{ index $q.choices $letter }}</span>{{ end }}</span><span class="q-pop-foot"><span class="q-pop-note">No answer spoiler</span><a class="q-jump-link" href="#q-{{ $qid }}">Practice in quiz ↓</a></span></span></span>{{- "" -}}

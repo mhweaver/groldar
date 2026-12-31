@@ -1,0 +1,69 @@
+{{ define "main" }}
+<div class="reader home-reader">
+  <section class="hero">
+    <p class="eyebrow">{{ site.Params.hero_eyebrow | default "Open-Source Study Guide & Interactive Textbook" }}</p>
+    <h1>{{ site.Title }}</h1>
+    <p class="hero-lead">{{ site.Params.description }}</p>
+    <div class="hero-actions">
+      {{ with site.Params.featured_page }}
+        {{ with site.GetPage . }}
+        <a class="btn primary" href="{{ .RelPermalink }}">{{ site.Params.featured_label | default (printf "Start Reading: %s →" .Title) }}</a>
+        {{ end }}
+      {{ end }}
+      {{ with site.Params.repoURL }}
+      <a class="btn" href="{{ . }}" target="_blank" rel="noopener">View Source on GitHub</a>
+      {{ end }}
+    </div>
+  </section>
+
+  {{ if or site.Params.home_callout_title site.Params.home_callout_body }}
+  <section class="callout info-callout">
+    {{ with site.Params.home_callout_title }}<h2>{{ . }}</h2>{{ end }}
+    {{ with site.Params.home_callout_body }}<p>{{ . | safeHTML }}</p>{{ end }}
+  </section>
+  {{ end }}
+
+  {{ $elements := site.Params.elements | default (slice) }}
+  {{ if gt (len $elements) 0 }}
+  <section class="element-grid" aria-label="{{ site.Params.element_grid_aria_label | default "Study Elements" }}">
+    {{ range $el := $elements }}
+      {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
+      {{ $pool := false }}
+      {{ with hugo.Data.pools }}
+        {{ $pool = index . (printf "element%v" $el.num) }}
+      {{ end }}
+      {{ $poolCount := 0 }}
+      {{ $isSample := false }}
+      {{ if $pool }}
+        {{ $poolCount = len $pool.questions }}
+        {{ $isSample = $pool.is_sample_fixture }}
+      {{ end }}
+      {{ $pages := slice }}
+      {{ if $sectionPage }}
+        {{ $pages = $sectionPage.RegularPages.ByWeight }}
+      {{ end }}
+      {{ $drafted := where $pages "Params.status" "in" (slice "draft" "verified") }}
+      <article class="el-card">
+        <div class="el-card-top">
+          <span class="el-pill">Element {{ $el.num }}</span>
+          <span class="status-pill">{{ len $drafted }} drafted &middot; {{ len $pages }} {{ if eq (len $pages) 1 }}page{{ else }}pages{{ end }}</span>
+        </div>
+        <h2><a href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}">{{ $el.title }}</a></h2>
+        {{ with $el.exam_meta }}<p class="el-meta">{{ . }}</p>{{ end }}
+        {{ with $el.desc }}<p>{{ . }}</p>{{ end }}
+        <div class="el-card-footer">
+          <span class="pool-note">
+            Pool JSON: <strong>{{ $poolCount }}</strong> Qs{{ if $isSample }} (sample fixture){{ end }}
+          </span>
+          <a class="text-link" href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}">Browse Element {{ $el.num }} →</a>
+        </div>
+      </article>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  {{ with .Content }}
+  <section class="prose-card">{{ . }}</section>
+  {{ end }}
+</div>
+{{ end }}

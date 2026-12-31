@@ -24,7 +24,7 @@
 <section class="quiz-panel" id="self-check-quiz" aria-labelledby="quiz-heading">
   <div class="quiz-header">
     <div>
-      <h2 id="quiz-heading">Self-Check Quiz ({{ len $resolved }} Official FCC Questions)</h2>
+      <h2 id="quiz-heading">Self-Check Quiz ({{ len $resolved }} {{ site.Params.quiz_question_label | default "Questions" }})</h2>
       <p class="quiz-subtitle">Pulled directly from canonical <code>data/pools/{{ $poolKey }}.json</code> — click a choice to check your answer.</p>
     </div>
     <div class="quiz-controls">
@@ -47,8 +47,9 @@
       {{- if not $figRes -}}
         {{- errorf "pool-quiz: figure asset %q for question %s not found under assets/ (in %s)" . $q.id $.Page.File.Path -}}
       {{- end -}}
+      {{- $figAlt := trim (printf "%s %s" (site.Params.figure_alt_prefix | default "") $q.figure) " " -}}
       <figure class="q-figure">
-        <img src="{{ $figRes.RelPermalink }}" alt="Official FCC {{ $q.figure }} for question {{ $q.id }}" width="{{ $figRes.Width }}" height="{{ $figRes.Height }}" loading="lazy">
+        <img src="{{ $figRes.RelPermalink }}" alt="{{ $figAlt }} for question {{ $q.id }}" width="{{ $figRes.Width }}" height="{{ $figRes.Height }}" loading="lazy">
       </figure>
     {{ end }}
     <div class="choices" role="group" aria-label="Answer choices for {{ $q.id }}">
