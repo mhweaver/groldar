@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 12 | 106 | 0 | 0 | 0 |
+| Element 3 | 118 | 11 | 107 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **19** | **186** | **0** | **0** | **0** |
+| **Total** | **205** | **18** | **187** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (106/118 drafted or further)
+## Element 3 (107/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -125,7 +125,7 @@ python3 scripts/progress.py --write
 | KT 38: Memory | `content/element-3/kt-38-memory.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 39: Microprocessors | `content/element-3/kt-39-microprocessors.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 40: Counters, Dividers, Converters | `content/element-3/kt-40-counters-dividers-converters.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement F: Receivers** | `content/element-3/subelement-f/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement F: Receivers** | `content/element-3/subelement-f/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 41: Receiver Theory | `content/element-3/kt-41-receiver-theory.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 42: RF Amplifiers | `content/element-3/kt-42-rf-amplifiers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 43: Oscillators | `content/element-3/kt-43-oscillators.md` | `draft` | [x] | [ ] | [ ] | [ ] |
