@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 13 | 105 | 0 | 0 | 0 |
+| Element 3 | 118 | 12 | 106 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **20** | **185** | **0** | **0** | **0** |
+| **Total** | **205** | **19** | **186** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (105/118 drafted or further)
+## Element 3 (106/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -116,7 +116,7 @@ python3 scripts/progress.py --write
 | KT 30: Op Amps | `content/element-3/kt-30-op-amps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 31: Phase Locked Loops (PLLs); Voltage Controlled Oscillators (VCOs); Mixers | `content/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 32: Schematics | `content/element-3/kt-32-schematics.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement E: Digital Logic** | `content/element-3/subelement-e/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement E: Digital Logic** | `content/element-3/subelement-e/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 33: Types of Logic | `content/element-3/kt-33-types-of-logic.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 34: Logic Gates | `content/element-3/kt-34-logic-gates.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 35: Logic Levels | `content/element-3/kt-35-logic-levels.md` | `draft` | [x] | [ ] | [ ] | [ ] |
