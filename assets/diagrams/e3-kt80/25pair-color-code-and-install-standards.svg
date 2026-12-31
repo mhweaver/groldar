@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480" width="920" height="480" role="img" aria-label="Telecom Multi-Pair Color Codes and Field Installation Standards" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Telecom Multi-Pair Color Codes and Field Installation Standards</title>
+  <desc>100-pair binder groups highlighting green (pairs 51-75), 25-pair matrix highlighting pair 6 (red/blue), and four field installation rules.</desc>
+
+  <defs>
+    <marker id="e3k80-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k80-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k80-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k80-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="480" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Telecom Multi-Pair Color Codes &amp; Field Installation Standards</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">100-pair binder groups, 25-pair matrix, and mobile/tower/rack/marine install rules (3-80L1–3-80L6).</text>
+  <rect x="24" y="72" width="466" height="384" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Telecom Multi-Pair Color Code (3-80L1, L4)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Standard 25-pair &amp; 100-pair binder identification</text>
+  <text x="42" y="134" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">100-Pair Binder Groups (3-80L1):</text>
+  <rect x="42" y="144" width="104" height="46" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.2"/>
+  <text x="94" y="163" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Pairs 1–25</text>
+  <text x="94" y="180" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Blue</text>
+  <rect x="150" y="144" width="104" height="46" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.2"/>
+  <text x="202" y="163" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Pairs 26–50</text>
+  <text x="202" y="180" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Orange</text>
+  <rect x="258" y="144" width="104" height="46" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <text x="310" y="163" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Pairs 51–75</text>
+  <text x="310" y="180" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">GREEN ★</text>
+  <rect x="366" y="144" width="104" height="46" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-muted, #526277)" stroke-width="1.2"/>
+  <text x="418" y="163" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Pairs 76–100</text>
+  <text x="418" y="180" font-size="11" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">Brown</text>
+  <text x="42" y="222" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">25-Pair Matrix — Pair 6 Highlighted (3-80L4):</text>
+  <text x="148.0" y="242" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">Blue</text>
+  <text x="220.0" y="242" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">Orange</text>
+  <text x="292.0" y="242" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">Green</text>
+  <text x="364.0" y="242" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">Brown</text>
+  <text x="436.0" y="242" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">Slate</text>
+  <text x="102" y="271" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end">White</text>
+  <rect x="112" y="250" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="146.0" y="269" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P1</text>
+  <rect x="184" y="250" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="218.0" y="269" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P2</text>
+  <rect x="256" y="250" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="290.0" y="269" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P3</text>
+  <rect x="328" y="250" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="362.0" y="269" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P4</text>
+  <rect x="400" y="250" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="434.0" y="269" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P5</text>
+  <text x="102" y="305" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end">Red</text>
+  <rect x="112" y="284" width="68" height="30" rx="4" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="2.2"/>
+  <text x="146.0" y="303" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P6</text>
+  <rect x="184" y="284" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="218.0" y="303" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P7</text>
+  <rect x="256" y="284" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="290.0" y="303" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P8</text>
+  <rect x="328" y="284" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="362.0" y="303" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P9</text>
+  <rect x="400" y="284" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="434.0" y="303" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P10</text>
+  <text x="102" y="339" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end">Black</text>
+  <rect x="112" y="318" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="146.0" y="337" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P11</text>
+  <rect x="184" y="318" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="218.0" y="337" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P12</text>
+  <rect x="256" y="318" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="290.0" y="337" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P13</text>
+  <rect x="328" y="318" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="362.0" y="337" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P14</text>
+  <rect x="400" y="318" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="434.0" y="337" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P15</text>
+  <text x="102" y="373" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end">Yellow</text>
+  <rect x="112" y="352" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="146.0" y="371" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P16</text>
+  <rect x="184" y="352" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="218.0" y="371" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P17</text>
+  <rect x="256" y="352" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="290.0" y="371" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P18</text>
+  <rect x="328" y="352" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="362.0" y="371" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P19</text>
+  <rect x="400" y="352" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="434.0" y="371" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P20</text>
+  <text x="102" y="407" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end">Violet</text>
+  <rect x="112" y="386" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="146.0" y="405" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P21</text>
+  <rect x="184" y="386" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="218.0" y="405" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P22</text>
+  <rect x="256" y="386" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="290.0" y="405" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P23</text>
+  <rect x="328" y="386" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="362.0" y="405" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P24</text>
+  <rect x="400" y="386" width="68" height="30" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="434.0" y="405" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P25</text>
+  <rect x="42" y="424" width="430" height="22" rx="4" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.2"/>
+  <text x="257" y="439" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Pair 6 = Red / Blue &amp; Blue / Red (3-80L4)</text>
+  <rect x="508" y="72" width="388" height="384" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="524" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Field Installation Rules (3-80L2, L3, L5, L6)</text>
+  <text x="524" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Mobile, tower, equipment rack &amp; marine SSB</text>
+  <rect x="526" y="126" width="352" height="68" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="542" y="148" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Mobile Cable Routing (3-80L2)</text>
+  <text x="542" y="167" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Never interfere with normal vehicle operation</text>
+  <text x="542" y="183" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Keep clear of pedals, steering, and airbags</text>
+  <rect x="526" y="210" width="352" height="68" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6"/>
+  <text x="542" y="232" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Outdoor Tower Cable Ties (3-80L3)</text>
+  <text x="542" y="251" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Do NOT use white / translucent nylon ties</text>
+  <text x="542" y="267" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">UV sunlight causes rapid outdoor deterioration</text>
+  <rect x="526" y="294" width="352" height="68" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="542" y="316" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Equipment Rack Plumb Level (3-80L5)</text>
+  <text x="542" y="335" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Center bubble just inside the bubble lines</text>
+  <text x="542" y="351" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Keep cabinets vertically plumb before anchoring</text>
+  <rect x="526" y="378" width="352" height="68" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="542" y="400" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Marine SSB Backstay Feed (3-80L6)</text>
+  <text x="542" y="419" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Use GTO-15 high-voltage cable (15 kV)</text>
+  <text x="542" y="435" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Insulates high RF voltages from tuner to backstay</text>
+</svg>

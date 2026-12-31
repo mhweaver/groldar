@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="Field Troubleshooting Playbook: Six Practical Scenarios" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Field Troubleshooting Playbook: Six Practical Scenarios</title>
+  <desc>3x2 troubleshooting card grid covering SSB carrier leak, .01 uF EMI bypass capacitor, laptop radio programming, SDR built-in self-test, DSC GPS check, and MMSI activation.</desc>
+
+  <defs>
+    <marker id="e3k81-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k81-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k81-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k81-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="400" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Field Troubleshooting Playbook: Six Practical Scenarios</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">SSB carrier leak, elevator EMI bypass, programming, SDR BIST, and marine DSC/MMSI (3-81L1–3-81L6).</text>
+  <rect x="24" y="72" width="278" height="144" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Marine SSB Carrier Fault (3-81L1)</text>
+  <rect x="40" y="118" width="246" height="80" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6"/>
+  <text x="163" y="152" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Keyed 150 W SSB reads 75 W (no voice)</text>
+  <text x="163" y="172" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Defect causing carrier leak (normal = 0 W)</text>
+  <rect x="321" y="72" width="278" height="144" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="337" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Elevator Tach EMI (3-81L2)</text>
+  <rect x="337" y="118" width="246" height="80" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="460" y="152" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">.01 µF ceramic cap across tach leads</text>
+  <text x="460" y="172" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Shunts RF EMI; leaves low-freq signal intact</text>
+  <rect x="618" y="72" width="278" height="144" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="634" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Radio Programming (3-81L3)</text>
+  <rect x="634" y="118" width="246" height="80" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="757" y="152" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Laptop computer via interface cable</text>
+  <text x="757" y="172" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Common commercial programming method</text>
+  <rect x="24" y="232" width="278" height="144" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="256" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">4. SDR Quick Evaluation (3-81L4)</text>
+  <rect x="40" y="278" width="246" height="80" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="163" y="312" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Built-in self-test (BIST) feature</text>
+  <text x="163" y="332" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Fast overall hardware/firmware check</text>
+  <rect x="321" y="232" width="278" height="144" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="337" y="256" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">5. Verify DSC GPS Feed (3-81L5)</text>
+  <rect x="337" y="278" width="246" height="80" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="460" y="312" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Check lat/lon coordinates on display</text>
+  <text x="460" y="332" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">NEVER press red Distress button to test!</text>
+  <rect x="618" y="232" width="278" height="144" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="634" y="256" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">6. Activate VHF DSC (3-81L6)</text>
+  <rect x="634" y="278" width="246" height="80" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="757" y="312" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Input registered 9-digit MMSI number</text>
+  <text x="757" y="332" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Enables DSC emergency &amp; selective calling</text>
+</svg>

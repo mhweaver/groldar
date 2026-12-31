@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 45 | 73 | 0 | 0 | 0 |
+| Element 3 | 118 | 34 | 84 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **205** | **102** | **103** | **0** | **0** | **0** |
+| **Total** | **205** | **91** | **114** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (73/118 drafted or further)
+## Element 3 (84/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -165,18 +165,18 @@ python3 scripts/progress.py --write
 | KT 72: Aircraft Antenna Systems and Frequencies | `content/element-3/kt-72-aircraft-antenna-systems-and-frequencies.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 73: Equipment Functions | `content/element-3/kt-73-equipment-functions.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement L: Installation, Maintenance & Repair** | `content/element-3/subelement-l/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 74: Indicating Meters | `content/element-3/kt-74-indicating-meters.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 75: Test Equipment | `content/element-3/kt-75-test-equipment.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 76: Oscilloscopes | `content/element-3/kt-76-oscilloscopes.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 77: Specialized Instruments | `content/element-3/kt-77-specialized-instruments.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 78: Measurement Procedures | `content/element-3/kt-78-measurement-procedures.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 79: Repair Procedures | `content/element-3/kt-79-repair-procedures.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 80: Installation Codes & Procedures | `content/element-3/kt-80-installation-codes-procedures.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 81: Troubleshooting | `content/element-3/kt-81-troubleshooting.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 74: Indicating Meters | `content/element-3/kt-74-indicating-meters.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 75: Test Equipment | `content/element-3/kt-75-test-equipment.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 76: Oscilloscopes | `content/element-3/kt-76-oscilloscopes.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 77: Specialized Instruments | `content/element-3/kt-77-specialized-instruments.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 78: Measurement Procedures | `content/element-3/kt-78-measurement-procedures.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 79: Repair Procedures | `content/element-3/kt-79-repair-procedures.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 80: Installation Codes & Procedures | `content/element-3/kt-80-installation-codes-procedures.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 81: Troubleshooting | `content/element-3/kt-81-troubleshooting.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement M: Communications Technology** | `content/element-3/subelement-m/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 82: Types of Transmissions | `content/element-3/kt-82-types-of-transmissions.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 83: Coding and Multiplexing | `content/element-3/kt-83-coding-and-multiplexing.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 84: Signal Processing, Software and Codes | `content/element-3/kt-84-signal-processing-software-and-codes.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 82: Types of Transmissions | `content/element-3/kt-82-types-of-transmissions.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 83: Coding and Multiplexing | `content/element-3/kt-83-coding-and-multiplexing.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 84: Signal Processing, Software and Codes | `content/element-3/kt-84-signal-processing-software-and-codes.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement N: Marine** | `content/element-3/subelement-n/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 85: VHF | `content/element-3/kt-85-vhf.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 86: MF-HF, SSB-SITOR | `content/element-3/kt-86-mf-hf-ssb-sitor.md` | `stub` | [ ] | [ ] | [ ] | [ ] |

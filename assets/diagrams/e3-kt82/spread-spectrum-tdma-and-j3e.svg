@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" role="img" aria-label="Modern Transmission Methods: Spread Spectrum, TDMA, PCS and J3E" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Modern Transmission Methods: Spread Spectrum, TDMA, PCS and J3E</title>
+  <desc>2x2 diagram comparing FHSS and DSSS spread spectrum, TDMA sequential time slots, PCS CDMA/GSM standards, and J3E single-sideband voice emission.</desc>
+
+  <defs>
+    <marker id="e3k82-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k82-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k82-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k82-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="460" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Modern Transmission Methods: Spread Spectrum, TDMA, PCS &amp; J3E</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">FHSS vs. DSSS, sequential TDMA time slots, CDMA/GSM PCS standards, and SSB J3E emission (3-82M1–3-82M6).</text>
+  <rect x="24" y="72" width="428" height="180" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Spread Spectrum Types (3-82M1, M2, M3)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Two principal spread-spectrum modulation techniques</text>
+  <rect x="44" y="128" width="188" height="104" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="138" y="148" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Frequency Hopping (FHSS)</text>
+  <rect x="62" y="198" width="18" height="16" rx="3" fill="var(--svg-accent, #0f4c81)"/>
+  <rect x="94" y="174" width="18" height="16" rx="3" fill="var(--svg-accent, #0f4c81)"/>
+  <rect x="126" y="204" width="18" height="16" rx="3" fill="var(--svg-accent, #0f4c81)"/>
+  <rect x="158" y="166" width="18" height="16" rx="3" fill="var(--svg-accent, #0f4c81)"/>
+  <rect x="190" y="190" width="18" height="16" rx="3" fill="var(--svg-accent, #0f4c81)"/>
+  <text x="138" y="224" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Jumps across channels/sec</text>
+  <rect x="244" y="128" width="188" height="104" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="338" y="148" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Direct Sequence (DSSS)</text>
+  <rect x="262" y="182" width="152" height="24" rx="4" fill="var(--svg-teal, #0d7a6f)" opacity="0.35" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
+  <text x="338" y="198" font-size="9.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">PN-Spread Wideband</text>
+  <text x="338" y="224" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Low power across full band</text>
+  <rect x="468" y="72" width="428" height="180" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="484" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. TDMA Time Division Multiple Access (3-82M4)</text>
+  <text x="484" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Multiple calls share one RF channel in separate time slots</text>
+  <rect x="492" y="144" width="90" height="52" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="537" y="174" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Call 1</text>
+  <rect x="588" y="144" width="90" height="52" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <text x="633" y="174" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Call 2</text>
+  <rect x="684" y="144" width="90" height="52" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
+  <text x="729" y="174" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Call 3</text>
+  <rect x="780" y="144" width="90" height="52" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="825" y="174" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Call 4</text>
+  <text x="682" y="222" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Sequential repeating time slots →</text>
+  <rect x="24" y="268" width="428" height="170" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="292" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. PCS Digital Techniques (3-82M6)</text>
+  <text x="40" y="309" font-size="11.5" fill="var(--svg-muted, #526277)">Two most-used Personal Communications Service methods</text>
+  <rect x="48" y="330" width="180" height="82" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="138" y="362" font-size="16" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">CDMA</text>
+  <text x="138" y="382" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Code Division</text>
+  <text x="138" y="398" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Unique spreading codes</text>
+  <rect x="248" y="330" width="180" height="82" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <text x="338" y="362" font-size="16" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">GSM</text>
+  <text x="338" y="382" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">TDMA Time Slots</text>
+  <text x="338" y="398" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Shared channel slots</text>
+  <rect x="468" y="268" width="428" height="170" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="484" y="292" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">4. ITU Emission J3E — SSB Voice (3-82M5)</text>
+  <text x="484" y="309" font-size="11.5" fill="var(--svg-muted, #526277)">Suppressed carrier + single analog voice sideband</text>
+  <rect x="492" y="324" width="380" height="62" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
+  <line x1="650" y1="336" x2="650" y2="378" stroke="var(--svg-muted, #526277)" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="668,378 684,344 748,344 764,378" fill="var(--svg-amber, #b45309)" opacity="0.28" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="612" y="360" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Carrier
+(suppressed)</text>
+  <text x="716" y="364" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">USB Voice</text>
+  <text x="682" y="408" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">J = SSB supp. carrier  •  3 = 1 analog ch  •  E = telephony</text>
+</svg>

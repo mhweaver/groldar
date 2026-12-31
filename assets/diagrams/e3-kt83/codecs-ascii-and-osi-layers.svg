@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" role="img" aria-label="Digital Voice CODECs, ASCII Data and ISO 7-Layer OSI Stack" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Digital Voice CODECs, ASCII Data and ISO 7-Layer OSI Stack</title>
+  <desc>Diagram showing the ISO 7-layer OSI model highlighting Physical and Link layers alongside digital voice CODECs (GSM RPE, P25 Phase 2 AMBE) and ASCII text exchange.</desc>
+
+  <defs>
+    <marker id="e3k83-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k83-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k83-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k83-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="440" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Digital Voice CODECs, ASCII Data &amp; ISO 7-Layer OSI Stack</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">OSI Physical &amp; Link layers, GSM RPE &amp; P25 Phase 2 AMBE vocoders, and ASCII text exchange (3-83M1–3-83M6).</text>
+  <rect x="24" y="72" width="428" height="346" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">ISO 7-Layer OSI Stack (3-83M4, M6)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Bottom two layers tested on Element 3</text>
+  <rect x="44" y="128" width="388" height="34" rx="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="58" y="150" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">7. Application</text>
+  <rect x="44" y="168" width="388" height="34" rx="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="58" y="190" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">6. Presentation</text>
+  <rect x="44" y="208" width="388" height="34" rx="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="58" y="230" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">5. Session</text>
+  <rect x="44" y="248" width="388" height="34" rx="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="58" y="270" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">4. Transport</text>
+  <rect x="44" y="288" width="388" height="34" rx="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="58" y="310" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">3. Network</text>
+  <rect x="44" y="328" width="388" height="34" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <text x="58" y="350" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">2. Link Layer (3-83M6)</text>
+  <text x="418" y="350" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="end">Frames &amp; flow control</text>
+  <rect x="44" y="368" width="388" height="34" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="58" y="390" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">1. Physical Layer (3-83M4)</text>
+  <text x="418" y="390" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="end">TX bits &amp; handshaking</text>
+  <rect x="468" y="72" width="428" height="346" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="484" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Digital Voice CODECs &amp; ASCII (3-83M1–M3, M5)</text>
+  <text x="484" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Coder/Decoder converts analog voice to digital stream</text>
+  <rect x="492" y="132" width="102" height="54" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <text x="543" y="156" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Analog</text>
+  <text x="543" y="172" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Voice</text>
+  <line x1="594" y1="159" x2="624" y2="159" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e3k83-arr-accent)"/>
+  <rect x="628" y="132" width="118" height="54" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="687" y="156" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">CODEC IC</text>
+  <text x="687" y="172" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Coder / Decoder</text>
+  <line x1="746" y1="159" x2="776" y2="159" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#e3k83-arr-teal)"/>
+  <rect x="780" y="132" width="92" height="54" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="826" y="156" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Digital</text>
+  <text x="826" y="172" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">RF Link</text>
+  <text x="682" y="206" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Enables digital format for encrypted transmission (3-83M1)</text>
+  <rect x="492" y="226" width="182" height="72" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="583" y="254" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">GSM Cellular</text>
+  <text x="583" y="274" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">RPE CODEC</text>
+  <text x="583" y="289" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Regular-Pulse Excited</text>
+  <rect x="690" y="226" width="182" height="72" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="781" y="254" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">P25 Phase 2</text>
+  <text x="781" y="274" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">AMBE CODEC</text>
+  <text x="781" y="289" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">2-slot TDMA digital voice</text>
+  <rect x="492" y="318" width="380" height="76" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="682" y="348" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">ASCII Data Exchange Code (3-83M3)</text>
+  <text x="682" y="368" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Standard code used for computer-to-computer</text>
+  <text x="682" y="383" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">text &amp; data exchange across digital links</text>
+</svg>
