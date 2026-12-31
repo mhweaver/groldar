@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" role="img" aria-label="Three-Tier GMDSS Shipboard Power Architecture" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Three-Tier GMDSS Shipboard Power Architecture</title>
+  <desc>Diagram showing Tier 1 Main Power, Tier 2 Emergency Diesel Generator, and Tier 3 independent Reserve Source of Energy (RSE) battery bank feeding the GMDSS radio installation so distress communications stay alive during a total ship blackout.</desc>
+
+  <defs>
+    <marker id="e1kt20-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e1kt20-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e1kt20-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e1kt20-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="270" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="20" y="18" width="720" height="234" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="42" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Three-Tier GMDSS Shipboard Power Architecture</text>
+  <text x="36" y="59" font-size="11.5" fill="var(--svg-muted, #526277)">47 CFR § 80.1099 — Defense in depth so distress communications survive total ship blackout</text>
+  <rect x="44" y="78" width="196" height="68" rx="8" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="142.0" y="99" font-size="10.2" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">TIER 1: MAIN POWER</text>
+  <text x="142.0" y="117" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Ship&#x27;s Service Generators</text>
+  <text x="142.0" y="133" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Normal underway supply</text>
+  <line x1="240" y1="112.0" x2="282" y2="112.0" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#e1kt20-arr-red)"/>
+  <text x="261" y="105.0" font-size="8.6" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">if fails</text>
+  <rect x="282" y="78" width="196" height="68" rx="8" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="380.0" y="99" font-size="10.2" font-weight="800" fill="var(--svg-amber, #b45309)" text-anchor="middle">TIER 2: EMERGENCY POWER</text>
+  <text x="380.0" y="117" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Emergency Diesel Generator</text>
+  <text x="380.0" y="133" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Backup when main fails</text>
+  <line x1="478" y1="112.0" x2="520" y2="112.0" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#e1kt20-arr-red)"/>
+  <text x="499" y="105.0" font-size="8.6" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">if fails</text>
+  <rect x="520" y="78" width="196" height="68" rx="8" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <text x="618.0" y="99" font-size="10.2" font-weight="800" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">TIER 3: RESERVE (RSE)</text>
+  <text x="618.0" y="117" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Independent Battery Bank</text>
+  <text x="618.0" y="133" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Independent of ship electrical sys</text>
+  <line x1="142" y1="146" x2="142" y2="178" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#e1kt20-arr-accent)"/>
+  <line x1="380" y1="146" x2="380" y2="178" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e1kt20-arr-accent)"/>
+  <line x1="618" y1="146" x2="618" y2="178" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#e1kt20-arr-accent)"/>
+  <rect x="64" y="180" width="632" height="44" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.6"/>
+  <text x="380" y="199" font-size="11.5" font-weight="800" fill="var(--svg-ink, #1b2430)" text-anchor="middle">GMDSS RADIO INSTALLATION — DISTRESS &amp; SAFETY COMMUNICATIONS</text>
+  <text x="380" y="215" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">VHF-DSC  ·  MF/HF-DSC  ·  Inmarsat / Satellite  ·  Emergency Lighting</text>
+  <text x="44" y="242" font-size="9.6" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="start">All newly constructed GMDSS ships require BOTH emergency power AND an independent Reserve Source of Energy (RSE).</text>
+</svg>
