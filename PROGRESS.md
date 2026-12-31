@@ -32,8 +32,8 @@ python3 scripts/progress.py --write
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
 | Element 3 | 118 | 0 | 118 | 0 | 0 | 0 |
-| Element 8 | 57 | 1 | 56 | 0 | 0 | 0 |
-| **Total** | **205** | **1** | **204** | **0** | **0** | **0** |
+| Element 8 | 57 | 0 | 57 | 0 | 0 | 0 |
+| **Total** | **205** | **0** | **205** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -198,7 +198,7 @@ python3 scripts/progress.py --write
 | KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 8 (56/57 drafted or further)
+## Element 8 (57/57 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -251,7 +251,7 @@ python3 scripts/progress.py --write
 | KT 41: Antenna to Display Interface | `content/element-8/kt-41-antenna-to-display-interface.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 42: Waveguides-1 | `content/element-8/kt-42-waveguides-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 43: Waveguides-2 | `content/element-8/kt-43-waveguides-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement F: Installation, Maintenance & Repair** | `content/element-8/subelement-f/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement F: Installation, Maintenance & Repair** | `content/element-8/subelement-f/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 44: Equipment Faults-1 | `content/element-8/kt-44-equipment-faults-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 45: Equipment Faults-2 | `content/element-8/kt-45-equipment-faults-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 46: Equipment Faults-3 | `content/element-8/kt-46-equipment-faults-3.md` | `draft` | [x] | [ ] | [ ] | [ ] |
