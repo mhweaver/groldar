@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 11 | 107 | 0 | 0 | 0 |
+| Element 3 | 118 | 10 | 108 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **18** | **187** | **0** | **0** | **0** |
+| **Total** | **205** | **17** | **188** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (107/118 drafted or further)
+## Element 3 (108/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -136,7 +136,7 @@ python3 scripts/progress.py --write
 | KT 48: Detectors | `content/element-3/kt-48-detectors.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 49: Audio & Squelch Circuits | `content/element-3/kt-49-audio-squelch-circuits.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 50: Receiver Performance | `content/element-3/kt-50-receiver-performance.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement G: Transmitters** | `content/element-3/subelement-g/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement G: Transmitters** | `content/element-3/subelement-g/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 51: Amplifiers-1 | `content/element-3/kt-51-amplifiers-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 52: Amplifiers-2 | `content/element-3/kt-52-amplifiers-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 53: Oscillators & Modulators | `content/element-3/kt-53-oscillators-modulators.md` | `draft` | [x] | [ ] | [ ] | [ ] |

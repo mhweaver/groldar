@@ -4,10 +4,30 @@ element: 3
 subelement: "G"
 subelement_title: "Transmitters"
 weight: 7
-status: "stub"
-summary: "Overview of Transmitters covering 6 Key Topics (KT 51–56, 36 official FCC questions)."
+status: "draft"
+summary: "How commercial transmitters balance efficiency against spectral cleanliness—connecting amplifier conduction classes, modulation stages, resonant output matching, and stability controls."
 sources:
-  - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement G: Transmitters — Key Topics 51 through 56)"
+  - "2009 FCC Commercial Element 3 Question Pool (Subelement G: Key Topics 51–56)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
 ---
 
-> **DRAFT · Stub.** Original overview prose for **Subelement G: Transmitters** (Element 3, Key Topics 51–56) has not been drafted yet. Select any Key Topic below to study or practice its official FCC questions.
+If a receiver fails, only one operator loses the signal; if a **transmitter** misbehaves, tens or thousands of watts of distorted RF can wipe out neighboring maritime, aviation, or public-safety channels. Subelement G (**Key Topics 51 through 56**) explores how commercial transmitters build power cleanly from a low-level oscillator up to the antenna connector—centered on the constant engineering trade-off between **power efficiency** and **spectral purity**.
+
+## How the Pieces Connect
+
+Follow the transmitter from its exciter to its output jack to see why these six Key Topics belong together:
+
+### 1. Conduction Angle: Trading Heat for Linearity (KT 51, KT 52)
+Every RF power amplifier is classified—**Class A, AB, B, or C**—by where its bias point sits relative to cutoff and how much of the 360° input cycle it conducts (KT 51). Conducting all the time (Class A) reproduces an input waveform faithfully but wastes power continuously as heat; conducting for less than half a cycle (Class C) achieves high efficiency but slices the waveform into pulses that rely on a resonant tank to restore a clean sine wave. Key Topic 52 puts numbers on those trade-offs, connecting Class A peak-voltage headroom, Class AB ~50% efficiency power budgets, and exact conduction intervals so you can predict both RF output and heat dissipation.
+
+### 2. Matching the Amplifier to the Modulation (KT 53, KT 55)
+That linearity-versus-efficiency split directly dictates transmitter architecture. Constant-amplitude emissions like **FM and PM**—whose occupied bandwidth is governed by modulation index and Carson's rule (KT 53)—carry their intelligence in frequency or phase rather than envelope height, so they can drive high-efficiency Class C stages cleanly. **Single Sideband (SSB)** (KT 53, KT 55) is the opposite: after canceling the carrier and filtering away one sideband, the remaining signal varies constantly in amplitude. Amplifying SSB demands a **linear** amplifier (Class A or AB) so voice peaks—characterized by their peak-envelope-power (PEP) to average-power ratio into a 50 Ω load—do not clip and splatter across adjacent channels.
+
+### 3. Transforming Impedance and Suppressing Unwanted Products (KT 54, KT 56)
+An amplifier's collector, drain, or plate rarely matches a 50 Ω coaxial feedline directly. Resonant **L, Pi, and Pi-L output networks** (KT 54) solve two problems simultaneously: they transform impedance for maximum power transfer at resonance ($X_C = X_L$) while acting as low-pass filters that attenuate harmonics before they reach the antenna. Key Topic 56 adds the remaining real-world defenses that keep commercial sites clean: **neutralization** to cancel internal feedback that would turn an amplifier into an oscillator, **push-pull** stages to cancel even harmonics, **ferrite isolators** on crowded repeater towers to stop strong outside signals from backing into a PA and creating intermodulation distortion, and **spread-spectrum** techniques that distribute RF energy across wider bandwidths.
+
+## What to Keep in Mind While Studying
+
+Whenever you meet a transmitter stage in Key Topics 51–56, ask two questions: *Does this emission carry information in its amplitude?* (which tells you immediately whether linearity is mandatory), and *Where do the harmonics and unwanted mixing products go?* Notice how Subelement G directly applies the transistor bias states of Subelement C and the resonant networks of Subelement D—and sets the stage for the modulation analysis in **Subelement H**.
