@@ -29,12 +29,12 @@ python3 scripts/progress.py --write
 
 | Element | Total Pages | Stub | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Element 1 | 29 | 2 | 27 | 0 | 0 | 0 |
+| Element 1 | 29 | 1 | 28 | 0 | 0 | 0 |
 | Element 3 | 118 | 117 | 1 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **204** | **176** | **28** | **0** | **0** | **0** |
+| **Total** | **204** | **175** | **29** | **0** | **0** | **0** |
 
-## Element 1 (27/29 drafted or further)
+## Element 1 (28/29 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -65,7 +65,7 @@ python3 scripts/progress.py --write
 | KT 20: Power Sources | `content/element-1/kt-20-power-sources.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 21: EPIRBs | `content/element-1/kt-21-epirbs.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 22: SARTs | `content/element-1/kt-22-sarts.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 
 ## Element 3 (1/118 drafted or further)
