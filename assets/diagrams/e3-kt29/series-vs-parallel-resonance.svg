@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="Series vs. Parallel R-L-C Resonance" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Series vs. Parallel R-L-C Resonance</title>
+  <desc>Comparison of series R-L-C (minimum Z, maximum I, voltage rise) and parallel R-L-C tank (maximum Z, minimum line current, maximum circulating current) at resonance.</desc>
+
+  <defs>
+    <marker id="e3k29-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k29-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k29-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k29-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="500" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="480" y="30" font-size="18" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Series vs. Parallel R-L-C Resonance</text>
+  <text x="480" y="48" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Impedance curves, circulating current, voltage rise, and phase alignment at resonant frequency fᵣ</text>
+  <rect x="24" y="66" width="444" height="360" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="90" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Series R-L-C at Resonance</text>
+  <text x="40" y="107" font-size="11.5" fill="var(--svg-muted, #526277)">Z_min ≈ R (Minimum)  •  Line Current I = Maximum</text>
+  <rect x="492" y="66" width="444" height="360" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="508" y="90" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Parallel R-L-C Tank at Resonance</text>
+  <text x="508" y="107" font-size="11.5" fill="var(--svg-muted, #526277)">Z_max ≈ R_parallel (Maximum)  •  Line Current = Minimum</text>
+  <circle cx="64" cy="175" r="18" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="64" y="179" font-size="18" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">~</text>
+  <text x="64" y="207" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">E_applied</text>
+  <path d="M 64 157 L 64 135 L 122 135" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <path d="M 122 135 l 6 -9 l 10 18 l 10 -18 l 10 18 l 10 -18 l 6 9" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="148" y="120" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">R</text>
+  <line x1="174" y1="135" x2="218" y2="135" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <path d="M 218 135 a 9 9 0 0 1 18 0 a 9 9 0 0 1 18 0 a 9 9 0 0 1 18 0 a 9 9 0 0 1 18 0" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
+  <text x="254" y="120" font-size="12" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">L (X_L)</text>
+  <line x1="290" y1="135" x2="342" y2="135" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="342" y1="121" x2="342" y2="149" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="354" y1="121" x2="354" y2="149" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <text x="348" y="114" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">C (X_C)</text>
+  <path d="M 354 135 L 424 135 L 424 205 L 64 205 L 64 193" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="280" y1="205" x2="210" y2="205" stroke="var(--svg-red, #b91c1c)" stroke-width="2.2" marker-end="url(#e3k29-arr-red)"/>
+  <text x="245" y="222" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">I_max (Limited only by R)</text>
+  <rect x="202" y="156" width="204" height="32" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.2"/>
+  <text x="304" y="170" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">V_L &amp; V_C can EXCEED E_applied</text>
+  <text x="304" y="183" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(Resonance Voltage Rise • X_L = X_C)</text>
+  <line x1="70" y1="390" x2="438" y2="390" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <line x1="70" y1="260" x2="70" y2="390" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <line x1="254" y1="260" x2="254" y2="390" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="254" y="406" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">fᵣ = 1 / (2π√LC)</text>
+  <text x="434" y="406" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end">Frequency →</text>
+  <path d="M 80 278 C 180 286, 209 368, 254 368 C 299 368, 328 286, 428 278" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.6"/>
+  <text x="98" y="275" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">|Z| (Ohms)</text>
+  <text x="264" y="376" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Z_min ≈ R</text>
+  <path d="M 80 376 C 190 374, 216 276, 254 276 C 292 276, 318 374, 428 376" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
+  <text x="254" y="254" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">I_max</text>
+  <circle cx="540" cy="170" r="18" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="540" y="174" font-size="18" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">~</text>
+  <text x="540" y="202" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Source</text>
+  <path d="M 540 152 L 540 126 L 860 126" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <path d="M 540 188 L 540 214 L 860 214" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="572" y1="126" x2="626" y2="126" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2" marker-end="url(#e3k29-arr-teal)"/>
+  <text x="602" y="117" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">I_line = MIN</text>
+  <line x1="665" y1="126" x2="665" y2="146" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <path d="M 665 146 l -8 6 l 16 8 l -16 8 l 16 8 l -16 8 l 8 6" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <line x1="665" y1="190" x2="665" y2="214" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="643" y="174" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">R</text>
+  <line x1="745" y1="126" x2="745" y2="140" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <path d="M 745 140 a 7.5 7.5 0 0 1 0 15 a 7.5 7.5 0 0 1 0 15 a 7.5 7.5 0 0 1 0 15 a 7.5 7.5 0 0 1 0 15" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
+  <line x1="745" y1="200" x2="745" y2="214" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="727" y="174" font-size="12" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">L</text>
+  <line x1="845" y1="126" x2="845" y2="164" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <line x1="832" y1="164" x2="858" y2="164" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="832" y1="176" x2="858" y2="176" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="845" y1="176" x2="845" y2="214" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="867" y="174" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">C</text>
+  <path d="M 768 148 Q 795 133 822 148" fill="none" stroke="var(--svg-red, #b91c1c)" stroke-width="2.1" marker-end="url(#e3k29-arr-red)"/>
+  <path d="M 822 192 Q 795 207 768 192" fill="none" stroke="var(--svg-red, #b91c1c)" stroke-width="2.1" marker-end="url(#e3k29-arr-red)"/>
+  <text x="795" y="168" font-size="10" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">I_circ</text>
+  <text x="795" y="180" font-size="10" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">= MAX</text>
+  <text x="755" y="232" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Internal Circulating Current = MAXIMUM</text>
+  <line x1="538" y1="390" x2="906" y2="390" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <line x1="538" y1="260" x2="538" y2="390" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <line x1="722" y1="260" x2="722" y2="390" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="722" y="406" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">fᵣ = 1 / (2π√LC)</text>
+  <text x="902" y="406" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end">Frequency →</text>
+  <path d="M 548 374 C 658 372, 684 276, 722 276 C 760 276, 786 372, 896 374" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.6"/>
+  <text x="722" y="254" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Z_max ≈ R_parallel</text>
+  <path d="M 548 284 C 648 290, 677 368, 722 368 C 767 368, 796 290, 896 284" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
+  <text x="562" y="279" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">I_line (source)</text>
+  <text x="734" y="376" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">I_line Min</text>
+  <rect x="24" y="442" width="912" height="40" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="480" y="467" font-size="13.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">At Resonance (X_L = X_C): Voltage and Current are IN PHASE  (θ = 0°,  Power Factor = 1.0)</text>
+</svg>

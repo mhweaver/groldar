@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 90 | 28 | 0 | 0 | 0 |
+| Element 3 | 118 | 78 | 40 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **205** | **147** | **58** | **0** | **0** | **0** |
+| **Total** | **205** | **135** | **70** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (28/118 drafted or further)
+## Element 3 (40/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -112,19 +112,19 @@ python3 scripts/progress.py --write
 | KT 27: Light Emitting Diodes | `content/element-3/kt-27-light-emitting-diodes.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 28: Devices | `content/element-3/kt-28-devices.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement D: Circuits** | `content/element-3/subelement-d/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 29: R-L-C Circuits | `content/element-3/kt-29-r-l-c-circuits.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 30: Op Amps | `content/element-3/kt-30-op-amps.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 31: Phase Locked Loops (PLLs); Voltage Controlled Oscillators (VCOs); Mixers | `content/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 32: Schematics | `content/element-3/kt-32-schematics.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 29: R-L-C Circuits | `content/element-3/kt-29-r-l-c-circuits.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 30: Op Amps | `content/element-3/kt-30-op-amps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 31: Phase Locked Loops (PLLs); Voltage Controlled Oscillators (VCOs); Mixers | `content/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 32: Schematics | `content/element-3/kt-32-schematics.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement E: Digital Logic** | `content/element-3/subelement-e/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 33: Types of Logic | `content/element-3/kt-33-types-of-logic.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 34: Logic Gates | `content/element-3/kt-34-logic-gates.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 35: Logic Levels | `content/element-3/kt-35-logic-levels.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 36: Flip-Flops | `content/element-3/kt-36-flip-flops.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 37: Multivibrators | `content/element-3/kt-37-multivibrators.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 38: Memory | `content/element-3/kt-38-memory.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 39: Microprocessors | `content/element-3/kt-39-microprocessors.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 40: Counters, Dividers, Converters | `content/element-3/kt-40-counters-dividers-converters.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 33: Types of Logic | `content/element-3/kt-33-types-of-logic.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 34: Logic Gates | `content/element-3/kt-34-logic-gates.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 35: Logic Levels | `content/element-3/kt-35-logic-levels.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 36: Flip-Flops | `content/element-3/kt-36-flip-flops.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 37: Multivibrators | `content/element-3/kt-37-multivibrators.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 38: Memory | `content/element-3/kt-38-memory.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 39: Microprocessors | `content/element-3/kt-39-microprocessors.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 40: Counters, Dividers, Converters | `content/element-3/kt-40-counters-dividers-converters.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement F: Receivers** | `content/element-3/subelement-f/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 41: Receiver Theory | `content/element-3/kt-41-receiver-theory.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 42: RF Amplifiers | `content/element-3/kt-42-rf-amplifiers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |

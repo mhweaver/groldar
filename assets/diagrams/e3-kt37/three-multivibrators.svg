@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="The Three Multivibrator Families" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>The Three Multivibrator Families</title>
+  <desc>Comparison of astable (0 stable states), monostable (1 stable state), and bistable (2 stable states) multivibrator waveforms.</desc>
+
+  <defs>
+    <marker id="e3k37-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k37-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k37-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k37-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="440" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="480" y="30" font-size="18" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">The Three Multivibrator Families</text>
+  <text x="480" y="48" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Classified by the number of stable output states: Astable (0), Monostable (1), and Bistable (2)</text>
+  <rect x="24" y="72" width="912" height="106" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <rect x="24" y="72" width="8" height="106" rx="3" fill="var(--svg-amber, #b45309)"/>
+  <text x="48" y="102" font-size="15" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Astable (Free-Running)</text>
+  <text x="48" y="122" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">0 Stable States  •  2 Unstable States</text>
+  <text x="48" y="142" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">No trigger needed • Continuous Square Wave</text>
+  <text x="48" y="160" font-size="10.5" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="start">Use: Collector output of CE stage</text>
+  <rect x="430" y="90" width="482" height="70" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="24" y="194" width="912" height="106" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <rect x="24" y="194" width="8" height="106" rx="3" fill="var(--svg-teal, #0d7a6f)"/>
+  <text x="48" y="224" font-size="15" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Monostable (One-Shot)</text>
+  <text x="48" y="244" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">1 Stable State</text>
+  <text x="48" y="264" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">1 trigger → 1 fixed-width pulse → returns LOW</text>
+  <text x="48" y="282" font-size="10.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Use: Pulse stretcher / timer</text>
+  <rect x="430" y="212" width="482" height="70" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="24" y="316" width="912" height="106" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <rect x="24" y="316" width="8" height="106" rx="3" fill="var(--svg-accent, #0f4c81)"/>
+  <text x="48" y="346" font-size="15" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Bistable (Flip-Flop)</text>
+  <text x="48" y="366" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">2 Stable States</text>
+  <text x="48" y="386" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Toggles &amp; latches on each input trigger</text>
+  <text x="48" y="404" font-size="10.5" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Use: 1-bit memory / ÷2 divider</text>
+  <rect x="430" y="334" width="482" height="70" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <path d="M 450 143 L 450 107 L 502 107 L 502 143 L 554 143 L 554 107 L 606 107 L 606 143 L 658 143 L 658 107 L 710 107 L 710 143 L 762 143 L 762 107 L 814 107 L 814 143 L 866 143 L 866 107 L 892 107" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.6"/>
+  <text x="671" y="86" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">No trigger required (oscillates continuously)</text>
+  <path d="M 450 265 L 550 265 L 550 229 L 650 229 L 650 265 L 892 265" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
+  <path d="M 550 277 L 550 266" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8" marker-end="url(#e3k37-arr-teal)"/>
+  <text x="550" y="279" font-size="9" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start"></text>
+  <text x="600" y="225" font-size="9.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Fixed width T</text>
+  <text x="770" y="257" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Returns to stable LOW</text>
+  <path d="M 450 387 L 540 387 L 540 351 L 720 351 L 720 387 L 892 387" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.6"/>
+  <text x="540" y="399" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Trigger 1</text>
+  <text x="720" y="399" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Trigger 2</text>
+  <text x="630" y="347" font-size="9.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Latched HIGH</text>
+  <text x="808" y="379" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Latched LOW</text>
+</svg>

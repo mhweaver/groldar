@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-label="Semiconductor Memory Matrix and Memory Types" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Semiconductor Memory Matrix and Memory Types</title>
+  <desc>16x4 memory cell grid demonstrating 2^4 x 4 = 64 cells, alongside cards summarizing RAM, DRAM, ROM, Program, and I/O.</desc>
+
+  <defs>
+    <marker id="e3k38-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k38-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k38-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k38-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="480" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="480" y="30" font-size="18" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Semiconductor Memory Matrix &amp; Types</text>
+  <text x="480" y="48" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">How 4 address pins and 4 data pins organize 64 memory cells, plus RAM vs. DRAM vs. ROM</text>
+  <rect x="24" y="66" width="480" height="390" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="90" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">16 × 4 Memory Matrix = 64 Cells</text>
+  <text x="40" y="107" font-size="11.5" fill="var(--svg-muted, #526277)">4-Pin Address Bus (2⁴ = 16 Words) × 4-Pin Data Bus (4 Bits)</text>
+  <rect x="528" y="66" width="408" height="390" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="544" y="90" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Memory &amp; System Terms</text>
+  <text x="544" y="107" font-size="11.5" fill="var(--svg-muted, #526277)">Volatility, refresh, and firmware definitions</text>
+  <text x="176" y="139.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0000</text>
+  <rect x="186" y="128" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="128" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="128" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="128" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="155.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0001</text>
+  <rect x="186" y="144" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="144" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="144" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="144" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="171.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0010</text>
+  <rect x="186" y="160" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="160" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="160" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="160" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="187.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0011</text>
+  <rect x="186" y="176" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="176" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="176" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="176" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="203.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0100</text>
+  <rect x="186" y="192" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="192" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="192" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="192" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="219.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0101</text>
+  <rect x="186" y="208" width="56" height="16" fill="var(--svg-teal, #0d7a6f)" opacity="0.28" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="214.0" y="219.5" font-size="9" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <rect x="242" y="208" width="56" height="16" fill="var(--svg-teal, #0d7a6f)" opacity="0.28" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="270.0" y="219.5" font-size="9" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <rect x="298" y="208" width="56" height="16" fill="var(--svg-teal, #0d7a6f)" opacity="0.28" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="326.0" y="219.5" font-size="9" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <rect x="354" y="208" width="56" height="16" fill="var(--svg-teal, #0d7a6f)" opacity="0.28" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="382.0" y="219.5" font-size="9" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="176" y="235.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0110</text>
+  <rect x="186" y="224" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="224" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="224" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="224" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="251.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0111</text>
+  <rect x="186" y="240" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="240" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="240" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="240" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="267.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1000</text>
+  <rect x="186" y="256" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="256" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="256" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="256" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="283.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1001</text>
+  <rect x="186" y="272" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="272" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="272" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="272" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="299.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1010</text>
+  <rect x="186" y="288" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="288" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="288" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="288" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="315.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1011</text>
+  <rect x="186" y="304" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="304" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="304" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="304" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="331.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1100</text>
+  <rect x="186" y="320" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="320" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="320" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="320" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="347.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1101</text>
+  <rect x="186" y="336" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="336" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="336" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="336" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="363.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1110</text>
+  <rect x="186" y="352" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="352" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="352" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="352" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <text x="176" y="379.5" font-size="9" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1111</text>
+  <rect x="186" y="368" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="242" y="368" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="298" y="368" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <rect x="354" y="368" width="56" height="16" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="0.9"/>
+  <line x1="126" y1="128" x2="126" y2="384" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.5"/>
+  <line x1="126" y1="216" x2="142" y2="216" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#e3k38-arr-teal)"/>
+  <text x="78" y="246" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">4-Pin</text>
+  <text x="78" y="262" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Address</text>
+  <text x="78" y="278" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Bus</text>
+  <text x="78" y="298" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2⁴ = 16 rows</text>
+  <line x1="214.0" y1="384" x2="214.0" y2="398" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="214.0" y="410" font-size="9.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">D3</text>
+  <line x1="270.0" y1="384" x2="270.0" y2="398" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="270.0" y="410" font-size="9.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">D2</text>
+  <line x1="326.0" y1="384" x2="326.0" y2="398" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="326.0" y="410" font-size="9.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">D1</text>
+  <line x1="382.0" y1="384" x2="382.0" y2="398" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="382.0" y="410" font-size="9.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">D0</text>
+  <text x="298" y="426" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">4-Pin Data Bus  (4 Bits per Word)</text>
+  <rect x="44" y="408" width="440" height="32" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="264" y="429" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2⁴ × 4  =  16 × 4  =  64 Individual Memory Cells</text>
+  <rect x="548" y="124" width="368" height="68" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="564" y="147" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">RAM (Random Access Memory)</text>
+  <text x="564" y="165" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Read/Write working memory. Volatile — loses all</text>
+  <text x="564" y="179" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">stored data when power is removed.</text>
+  <rect x="548" y="206" width="368" height="68" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.4"/>
+  <text x="564" y="229" font-size="12.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">DRAM (Dynamic RAM)</text>
+  <text x="564" y="247" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Stores bits as tiny capacitor charges; requires</text>
+  <text x="564" y="261" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">continuous periodic REFRESH cycles.</text>
+  <rect x="548" y="288" width="368" height="68" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="564" y="311" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">ROM (Read-Only Memory)</text>
+  <text x="564" y="329" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Non-volatile — retains stored firmware/data</text>
+  <text x="564" y="343" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">permanently even when power is OFF.</text>
+  <rect x="548" y="370" width="368" height="68" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
+  <text x="564" y="393" font-size="12.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Program &amp; I/O</text>
+  <text x="564" y="411" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Program = sequence of instructions; I/O = Input /</text>
+  <text x="564" y="425" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Output data pathways.</text>
+</svg>

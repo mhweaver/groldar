@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" width="960" height="450" role="img" aria-label="Microcontroller Internal Architecture" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Microcontroller Internal Architecture</title>
+  <desc>Block diagram of a microcontroller showing clock, CPU/ALU, watchdog timer, internal data bus, RAM, ROM, I/O, timers, and DAC.</desc>
+
+  <defs>
+    <marker id="e3k39-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k39-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k39-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k39-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="450" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="480" y="30" font-size="18" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Microcontroller (MCU) Internal Architecture</text>
+  <text x="480" y="48" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Clock timing, CPU/ALU, memory (RAM/ROM), data bus, I/O, DAC output, and watchdog timer inside a single package</text>
+  <rect x="34" y="68" width="892" height="354" rx="12" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="54" y="92" font-size="13" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Microcontroller (MCU) Package</text>
+  <rect x="64" y="122" width="162" height="68" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="145.0" y="152.0" font-size="12" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Clock Oscillator</text>
+  <text x="145.0" y="168.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Synchronizes all logic</text>
+  <line x1="226" y1="156" x2="278" y2="156" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-end="url(#e3k39-arr-amber)"/>
+  <rect x="282" y="108" width="330" height="104" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <text x="447" y="130" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">CPU Core (Central Processing Unit)</text>
+  <rect x="312" y="142" width="270" height="54" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <text x="447" y="165" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">ALU — Arithmetical Logic Unit</text>
+  <text x="447" y="183" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Performs math (+, −) &amp; logic (AND, OR, NOT)</text>
+  <rect x="674" y="122" width="214" height="68" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8"/>
+  <text x="781.0" y="152.0" font-size="12" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Watchdog Timer</text>
+  <text x="781.0" y="168.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Auto-resets hung MCU</text>
+  <line x1="674" y1="156" x2="616" y2="156" stroke="var(--svg-red, #b91c1c)" stroke-width="2" marker-end="url(#e3k39-arr-red)"/>
+  <text x="645" y="146" font-size="9.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Reset</text>
+  <rect x="84" y="252" width="792" height="24" rx="5" fill="var(--svg-accent, #0f4c81)" opacity="0.16" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="480" y="268" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Internal Bidirectional Data Bus  (Moves bytes between CPU, Memory &amp; I/O)</text>
+  <line x1="447" y1="212" x2="447" y2="250" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.4" marker-end="url(#e3k39-arr-accent)"/>
+  <line x1="138" y1="276" x2="138" y2="310" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <rect x="64" y="312" width="148" height="72" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="138.0" y="344.0" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">RAM</text>
+  <text x="138.0" y="360.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Volatile data</text>
+  <line x1="308" y1="276" x2="308" y2="310" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <rect x="234" y="312" width="148" height="72" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <text x="308.0" y="344.0" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">ROM / Flash</text>
+  <text x="308.0" y="360.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Stored firmware</text>
+  <line x1="478" y1="276" x2="478" y2="310" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <rect x="404" y="312" width="148" height="72" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="478.0" y="344.0" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">I/O Ports</text>
+  <text x="478.0" y="360.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Input / Output pins</text>
+  <line x1="648" y1="276" x2="648" y2="310" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
+  <rect x="574" y="312" width="148" height="72" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="648.0" y="344.0" font-size="12" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Timers / Serial</text>
+  <text x="648.0" y="360.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Peripherals</text>
+  <line x1="818" y1="276" x2="818" y2="310" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <rect x="744" y="312" width="148" height="72" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <text x="818.0" y="344.0" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">DAC Output</text>
+  <text x="818.0" y="360.0" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Digital → Analog</text>
+  <text x="480" y="408" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Typical radio roles: frequency synthesis control, LCD display driving, DSP setup, and fault-recovery watchdog resets</text>
+</svg>

@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-label="Standard Logic Gate Symbols and Truth Tables" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Standard Logic Gate Symbols and Truth Tables</title>
+  <desc>Visual reference grid of AND, OR, NOT, NAND, NOR, and XOR logic gate symbols with compact truth tables.</desc>
+
+  <defs>
+    <marker id="e3k34-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k34-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k34-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k34-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="470" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="480" y="30" font-size="18" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Standard Logic Gate Symbols &amp; Truth Tables</text>
+  <text x="480" y="48" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">ANSI/IEEE symbols, inversion bubbles, one-line rules, and binary truth tables for the six core gates</text>
+  <rect x="24" y="68" width="294" height="184" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <text x="38" y="92" font-size="14" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">AND Gate</text>
+  <text x="38" y="108" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="start">Y = 1 ONLY if ALL inputs = 1</text>
+  <line x1="46" y1="142" x2="68" y2="142" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="46" y1="166" x2="68" y2="166" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <path d="M 68 130 L 92 130 A 24 24 0 0 1 92 178 L 68 178 Z" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <line x1="116" y1="154" x2="142" y2="154" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <text x="42" y="146" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="42" y="170" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B</text>
+  <text x="146" y="158" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Y</text>
+  <rect x="202" y="128" width="98" height="100" rx="4" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="220" y="142" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="251" y="142" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B</text>
+  <text x="282" y="142" font-size="9.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Y</text>
+  <line x1="202" y1="148" x2="300" y2="148" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="220" y="162" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="251" y="162" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="282" y="162" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <line x1="202" y1="168" x2="300" y2="168" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="220" y="182" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="251" y="182" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="282" y="182" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <line x1="202" y1="188" x2="300" y2="188" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="220" y="202" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="251" y="202" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="282" y="202" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <line x1="202" y1="208" x2="300" y2="208" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="220" y="222" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="251" y="222" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="282" y="222" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <rect x="333" y="68" width="294" height="184" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <text x="347" y="92" font-size="14" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">OR Gate</text>
+  <text x="347" y="108" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="start">Y = 1 if ANY input = 1</text>
+  <line x1="355" y1="142" x2="383" y2="142" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="355" y1="166" x2="383" y2="166" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <path d="M 377 130 Q 391 154 377 178 Q 409 178 425 154 Q 409 130 377 130 Z" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <line x1="425" y1="154" x2="451" y2="154" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <text x="351" y="146" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="351" y="170" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B</text>
+  <text x="455" y="158" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Y</text>
+  <rect x="511" y="128" width="98" height="100" rx="4" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="529" y="142" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="560" y="142" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B</text>
+  <text x="591" y="142" font-size="9.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Y</text>
+  <line x1="511" y1="148" x2="609" y2="148" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="529" y="162" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="560" y="162" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="591" y="162" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <line x1="511" y1="168" x2="609" y2="168" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="529" y="182" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="560" y="182" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="591" y="182" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <line x1="511" y1="188" x2="609" y2="188" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="529" y="202" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="560" y="202" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="591" y="202" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <line x1="511" y1="208" x2="609" y2="208" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="529" y="222" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="560" y="222" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="591" y="222" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <rect x="642" y="68" width="294" height="184" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <text x="656" y="92" font-size="14" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">NOT (Inverter)</text>
+  <text x="656" y="108" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="start">Y = opposite of input A</text>
+  <line x1="664" y1="154" x2="690" y2="154" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <polygon points="690,132 690,176 730,154" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="2.2"/>
+  <circle cx="736" cy="154" r="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
+  <line x1="741" y1="154" x2="760" y2="154" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <text x="660" y="158" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="764" y="158" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Y</text>
+  <rect x="820" y="128" width="98" height="60" rx="4" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="844" y="142" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="892" y="142" font-size="9.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Y</text>
+  <line x1="820" y1="148" x2="918" y2="148" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="844" y="162" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="892" y="162" font-size="10" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <line x1="820" y1="168" x2="918" y2="168" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="844" y="182" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="892" y="182" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <rect x="24" y="268" width="294" height="184" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <text x="38" y="292" font-size="14" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">NAND Gate</text>
+  <text x="38" y="308" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="start">Y = 0 ONLY if ALL inputs = 1</text>
+  <line x1="46" y1="342" x2="68" y2="342" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="46" y1="366" x2="68" y2="366" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <path d="M 68 330 L 90 330 A 24 24 0 0 1 90 378 L 68 378 Z" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="2.2"/>
+  <circle cx="120" cy="354" r="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="2"/>
+  <line x1="125" y1="354" x2="142" y2="354" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <text x="42" y="346" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="42" y="370" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B</text>
+  <text x="146" y="358" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Y</text>
+  <rect x="202" y="328" width="98" height="100" rx="4" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="220" y="342" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="251" y="342" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B</text>
+  <text x="282" y="342" font-size="9.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Y</text>
+  <line x1="202" y1="348" x2="300" y2="348" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="220" y="362" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="251" y="362" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="282" y="362" font-size="10" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <line x1="202" y1="368" x2="300" y2="368" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="220" y="382" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="251" y="382" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="282" y="382" font-size="10" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <line x1="202" y1="388" x2="300" y2="388" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="220" y="402" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="251" y="402" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="282" y="402" font-size="10" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <line x1="202" y1="408" x2="300" y2="408" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="220" y="422" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="251" y="422" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="282" y="422" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <rect x="333" y="268" width="294" height="184" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <text x="347" y="292" font-size="14" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">NOR Gate</text>
+  <text x="347" y="308" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="start">Y = 1 ONLY if ALL inputs = 0</text>
+  <line x1="355" y1="342" x2="383" y2="342" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="355" y1="366" x2="383" y2="366" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <path d="M 377 330 Q 391 354 377 378 Q 407 378 423 354 Q 407 330 377 330 Z" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <circle cx="429" cy="354" r="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <line x1="434" y1="354" x2="451" y2="354" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <text x="351" y="346" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="351" y="370" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B</text>
+  <text x="455" y="358" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Y</text>
+  <rect x="511" y="328" width="98" height="100" rx="4" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="529" y="342" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="560" y="342" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B</text>
+  <text x="591" y="342" font-size="9.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Y</text>
+  <line x1="511" y1="348" x2="609" y2="348" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="529" y="362" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="560" y="362" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="591" y="362" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <line x1="511" y1="368" x2="609" y2="368" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="529" y="382" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="560" y="382" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="591" y="382" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <line x1="511" y1="388" x2="609" y2="388" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="529" y="402" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="560" y="402" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="591" y="402" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <line x1="511" y1="408" x2="609" y2="408" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="529" y="422" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="560" y="422" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="591" y="422" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <rect x="642" y="268" width="294" height="184" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <text x="656" y="292" font-size="14" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">XOR (Exclusive-OR)</text>
+  <text x="656" y="308" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="start">Y = 1 if inputs DIFFER</text>
+  <line x1="664" y1="342" x2="688" y2="342" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="664" y1="366" x2="688" y2="366" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <path d="M 680 330 Q 694 354 680 378" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <path d="M 688 330 Q 702 354 688 378 Q 720 378 736 354 Q 720 330 688 330 Z" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <line x1="736" y1="354" x2="760" y2="354" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <text x="660" y="346" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="660" y="370" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B</text>
+  <text x="764" y="358" font-size="9.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Y</text>
+  <rect x="820" y="328" width="98" height="100" rx="4" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="838" y="342" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="869" y="342" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B</text>
+  <text x="900" y="342" font-size="9.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Y</text>
+  <line x1="820" y1="348" x2="918" y2="348" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="838" y="362" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="869" y="362" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="900" y="362" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <line x1="820" y1="368" x2="918" y2="368" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="838" y="382" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="869" y="382" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="900" y="382" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <line x1="820" y1="388" x2="918" y2="388" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="838" y="402" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="869" y="402" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+  <text x="900" y="402" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <line x1="820" y1="408" x2="918" y2="408" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="838" y="422" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="869" y="422" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
+  <text x="900" y="422" font-size="10" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0</text>
+</svg>
