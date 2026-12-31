@@ -41,7 +41,6 @@
       {{ with $q.cfr_citation }}<span class="q-pop-cfr">{{ . }}</span>{{ end }}
       {{ with $q.figure }}<span class="q-pop-cfr">Ref: {{ . }}</span>{{ end }}
     </div>
-    <p class="q-card-stem">{{ $q.question }}</p>
     {{ with $q.figure_image }}
       {{- $figRes := resources.Get . -}}
       {{- if not $figRes -}}
@@ -52,6 +51,7 @@
         <img src="{{ $figRes.RelPermalink }}" alt="{{ $figAlt }} for question {{ $q.id }}" width="{{ $figRes.Width }}" height="{{ $figRes.Height }}" loading="lazy">
       </figure>
     {{ end }}
+    <p class="q-card-stem">{{ $q.question }}</p>
     <div class="choices" role="group" aria-label="Answer choices for {{ $q.id }}">
       {{ range $letter := (slice "A" "B" "C" "D") }}
       <button type="button" class="choice-btn" data-choice="{{ $letter }}">

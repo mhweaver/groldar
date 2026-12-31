@@ -25,7 +25,7 @@ Click or hover any badge below to inspect the question stem and four choices ins
 
 - **Plain question (no citation or figure):** The end-of-chapter quiz is generated automatically from frontmatter and canonical JSON {{< q "1-2A1" >}}.
 - **Question with `cfr_citation` metadata:** Inline popovers intentionally omit the correct answer so readers can test recall later {{< q "1-2A2" >}}.
-- **Question with `figure` + `figure_image` metadata:** Shows a figure label and inline figure image inside both the popover and the quiz card below; site diagrams use CSS custom properties with light-mode fallbacks to adapt to dark mode automatically {{< q "1-2A3" >}}.
+- **Question with `figure` + `figure_image` metadata:** Shows a figure label and inline figure image above the question text inside both the popover and the quiz card below; site diagrams use CSS custom properties with light-mode fallbacks to adapt to dark mode automatically {{< q "1-2A3" >}}.
 - **Question with `cfr_citation` metadata:** Setting a separate `storage_prefix` keeps the demo site's saved progress isolated from the main site {{< q "1-2A4" >}}.
 
 Each popover includes a **Practice in quiz ↓** anchor that scrolls directly to the corresponding card below.
