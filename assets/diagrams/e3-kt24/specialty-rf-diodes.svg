@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 466" width="880" height="466" role="img" aria-label="Specialty RF Diodes: PIN, Hot-Carrier (Schottky), Varactor, and Tunnel" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Specialty RF Diodes: PIN, Hot-Carrier (Schottky), Varactor, and Tunnel</title>
+  <desc>Four-quadrant datasheet diagram covering PIN RF switch, hot-carrier/Schottky mixer/detector, varactor voltage-variable capacitor, and tunnel diode negative resistance curve.</desc>
+
+  <defs>
+    <marker id="e3kt24-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3kt24-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3kt24-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3kt24-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="466" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="32" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Specialty RF Diodes: PIN, Hot-Carrier (Schottky), Varactor &amp; Tunnel</text>
+  <text x="440" y="52" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Two structural categories: Junction &amp; Point Contact (3-24C3)  •  Four key RF device families</text>
+  <rect x="24" y="72" width="404" height="178" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. PIN Diode — RF Switch (3-24C1)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Wide undoped Intrinsic (I) layer between P and N</text>
+  <rect x="52" y="138" width="54" height="46" rx="4" fill="var(--svg-accent, #0f4c81)" opacity="0.2" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <rect x="106" y="138" width="96" height="46" rx="0" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <rect x="202" y="138" width="54" height="46" rx="4" fill="var(--svg-teal, #0d7a6f)" opacity="0.2" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="79" y="166" font-size="15" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">P</text>
+  <text x="154" y="166" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Intrinsic (I)</text>
+  <text x="229" y="166" font-size="15" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">N</text>
+  <line x1="36" y1="161" x2="52" y2="161" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="256" y1="161" x2="272" y2="161" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="288" y="146" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">DC Forward Bias:</text>
+  <text x="288" y="161" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Low-R RF Switch</text>
+  <text x="288" y="181" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Reverse Bias:</text>
+  <text x="288" y="196" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Open (Low C)</text>
+  <text x="226" y="232" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Does NOT rectify RF — acts as silent T/R switch or attenuator</text>
+  <rect x="452" y="72" width="404" height="178" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="468" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Hot-Carrier / Schottky (3-24C2)</text>
+  <text x="468" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">VHF &amp; UHF mixers and detectors</text>
+  <line x1="478" y1="161" x2="516" y2="161" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <polygon points="516,141 516,181 552,161" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <polyline points="544,136 544,142 552,142 552,180 560,180 560,186" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.4"/>
+  <line x1="552" y1="161" x2="590" y2="161" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <rect x="614" y="138" width="90" height="46" rx="4" fill="var(--svg-core, #cbd5e1)" opacity="0.55" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.5"/>
+  <rect x="704" y="138" width="118" height="46" rx="4" fill="var(--svg-teal, #0d7a6f)" opacity="0.18" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
+  <text x="659" y="165" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Metal</text>
+  <text x="763" y="165" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">N-Silicon</text>
+  <text x="654" y="212" font-size="10.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">No minority-carrier storage → ultra-fast switching</text>
+  <text x="654" y="232" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Low forward drop (~0.2–0.3 V), low noise RF mixing</text>
+  <rect x="24" y="266" width="404" height="178" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="290" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Varactor / Varicap Diode (3-24C5)</text>
+  <text x="40" y="307" font-size="11.5" fill="var(--svg-muted, #526277)">Voltage-controlled capacitance (VCOs, PLLs, AFC)</text>
+  <line x1="46" y1="366" x2="78" y2="366" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <polygon points="78,348 78,384 110,366" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <line x1="110" y1="348" x2="110" y2="384" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
+  <line x1="119" y1="348" x2="119" y2="384" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
+  <line x1="119" y1="366" x2="152" y2="366" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="99" y="408" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Varactor Symbol</text>
+  <line x1="186" y1="406" x2="394" y2="406" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <line x1="186" y1="322" x2="186" y2="406" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <path d="M 196 330 Q 230 378 386 398" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.8"/>
+  <text x="178" y="330" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C</text>
+  <text x="394" y="422" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="end">Reverse Voltage V_R →</text>
+  <text x="294" y="344" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Higher V_R → Wider Gap</text>
+  <text x="294" y="360" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">→ Lower Capacitance (C)</text>
+  <rect x="452" y="266" width="404" height="178" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="468" y="290" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">4. Tunnel (Esaki) Diode (3-24C4, C6)</text>
+  <text x="468" y="307" font-size="11.5" fill="var(--svg-muted, #526277)">Negative resistance → Amplification &amp; Oscillation</text>
+  <line x1="474" y1="366" x2="504" y2="366" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <polygon points="504,348 504,384 536,366" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="2.2"/>
+  <polyline points="528,346 536,346 536,386 528,386" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <line x1="536" y1="366" x2="566" y2="366" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="520" y="408" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Tunnel Symbol</text>
+  <line x1="598" y1="406" x2="824" y2="406" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <line x1="598" y1="318" x2="598" y2="406" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <rect x="646" y="324" width="76" height="82" fill="var(--svg-amber, #b45309)" opacity="0.14"/>
+  <path d="M 598 406 C 618 320, 636 320, 646 332" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.5"/>
+  <path d="M 646 332 C 674 360, 696 382, 722 386" fill="none" stroke="var(--svg-red, #b91c1c)" stroke-width="3.2"/>
+  <path d="M 722 386 C 752 388, 782 356, 808 322" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.5"/>
+  <text x="684" y="336" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Neg. R</text>
+  <text x="684" y="350" font-size="9.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">V↑ → I↓</text>
+  <text x="590" y="326" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">I</text>
+  <text x="824" y="422" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="end">Forward Voltage V →</text>
+  <text x="744" y="436" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Amp &amp; Oscillator (UHF/μW)</text>
+</svg>

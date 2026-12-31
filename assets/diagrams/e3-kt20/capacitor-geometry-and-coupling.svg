@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 466" width="880" height="466" role="img" aria-label="Physical Factors Controlling Capacitance and Coupling vs. Bypass Roles" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Physical Factors Controlling Capacitance and Coupling vs. Bypass Roles</title>
+  <desc>Parallel-plate capacitor geometry diagram illustrating C = ε₀ k A/d alongside series coupling (blocks DC, passes AC) and shunt bypass (signal ground).</desc>
+
+  <defs>
+    <marker id="e3kt20-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3kt20-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3kt20-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3kt20-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="466" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="32" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Capacitor Geometry &amp; Coupling vs. Bypass Functions</text>
+  <text x="440" y="52" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Capacitance depends on physical construction — not applied voltage or stored charge</text>
+  <rect x="24" y="72" width="404" height="370" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Physical Factors (3-20C1)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">C = ε₀ · k · (A / d)</text>
+  <rect x="96" y="160" width="220" height="18" rx="3" fill="var(--svg-accent, #0f4c81)"/>
+  <rect x="96" y="232" width="220" height="18" rx="3" fill="var(--svg-accent, #0f4c81)"/>
+  <rect x="102" y="178" width="208" height="54" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="206" y="209" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Dielectric (constant k)</text>
+  <line x1="206" y1="132" x2="206" y2="160" stroke="var(--svg-ink, #1b2430)" stroke-width="2.5"/>
+  <line x1="206" y1="250" x2="206" y2="278" stroke="var(--svg-ink, #1b2430)" stroke-width="2.5"/>
+  <text x="220" y="146" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Plate Area (A)</text>
+  <line x1="338" y1="178" x2="338" y2="232" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-start="url(#e3kt20-arr-amber)" marker-end="url(#e3kt20-arr-amber)"/>
+  <text x="350" y="209" font-size="14" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">d</text>
+  <text x="350" y="224" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">spacing</text>
+  <rect x="46" y="294" width="360" height="62" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="226" y="321" font-size="16" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C = ε₀ · k · (A / d)</text>
+  <text x="226" y="342" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Area ↑  ⇒  C ↑    •    Dielectric k ↑  ⇒  C ↑    •    Distance d ↑  ⇒  C ↓</text>
+  <rect x="46" y="370" width="360" height="50" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
+  <text x="226" y="392" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Does NOT depend on voltage or stored charge!</text>
+  <text x="226" y="409" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">More voltage stores more charge (Q = C·V), keeping ratio C constant</text>
+  <rect x="452" y="72" width="404" height="370" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="468" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Coupling vs. Bypass Roles (3-20C4, C6)</text>
+  <text x="468" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Reactance X_C = 1 / (2πfC) blocks DC, passes AC</text>
+  <rect x="472" y="148" width="110" height="86" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="527" y="178" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Stage 1</text>
+  <text x="527" y="198" font-size="10.5" font-weight="400" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">DC = +9 V</text>
+  <text x="527" y="216" font-size="10.5" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+ AC Signal</text>
+  <line x1="582" y1="191" x2="646" y2="191" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <line x1="646" y1="168" x2="646" y2="214" stroke="var(--svg-accent, #0f4c81)" stroke-width="3.2"/>
+  <line x1="660" y1="168" x2="660" y2="214" stroke="var(--svg-accent, #0f4c81)" stroke-width="3.2"/>
+  <line x1="660" y1="191" x2="724" y2="191" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <text x="653" y="158" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">C_couple (Series)</text>
+  <text x="653" y="232" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">✕ DC Blocked</text>
+  <path d="M 622 252 q 8 -14 16 0 t 16 0 t 16 0 t 16 0" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <text x="653" y="274" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">✓ AC Signal Passes</text>
+  <rect x="724" y="148" width="112" height="86" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="780" y="178" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Stage 2</text>
+  <text x="780" y="198" font-size="10.5" font-weight="400" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">DC = +1.4 V</text>
+  <text x="780" y="216" font-size="10.5" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+ AC Signal</text>
+  <rect x="472" y="294" width="364" height="126" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="490" y="318" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Shunt Bypass Capacitor (Signal Ground)</text>
+  <line x1="494" y1="344" x2="600" y2="344" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <circle cx="546" cy="344" r="3" fill="var(--svg-ink, #1b2430)"/>
+  <line x1="546" y1="344" x2="546" y2="368" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="530" y1="368" x2="562" y2="368" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.8"/>
+  <line x1="530" y1="378" x2="562" y2="378" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.8"/>
+  <line x1="546" y1="378" x2="546" y2="398" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="534" y1="398" x2="558" y2="398" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="539" y1="404" x2="553" y2="404" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="543" y1="410" x2="549" y2="410" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="622" y="352" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• Wired shunt to ground</text>
+  <text x="622" y="374" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• Holds steady DC bias</text>
+  <text x="622" y="396" font-size="11" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">• Shunts AC/RF to ground</text>
+</svg>

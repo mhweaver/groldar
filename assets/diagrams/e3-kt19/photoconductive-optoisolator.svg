@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 466" width="880" height="466" role="img" aria-label="Photoconductive Effect and Optoisolator / Optocoupler Architecture" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Photoconductive Effect and Optoisolator / Optocoupler Architecture</title>
+  <desc>Comparison of a semiconductor crystal in darkness vs. illumination showing conductivity rise and resistance drop, alongside a light-tight optoisolator/optocoupler IC containing an LED and photosensitive device.</desc>
+
+  <defs>
+    <marker id="e3kt19-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3kt19-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3kt19-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3kt19-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="466" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="32" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Photoconductive Effect &amp; Optoisolator / Optocoupler Architecture</text>
+  <text x="440" y="52" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Photons boost conductivity (lowering resistance) and carry signals across complete galvanic isolation</text>
+  <rect x="24" y="72" width="404" height="370" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Photoconductive Effect (3-19C1, C2, C3, C5)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Illumination creates free electron-hole pairs</text>
+  <rect x="44" y="132" width="170" height="218" rx="8" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.3"/>
+  <text x="129" y="156" font-size="12.5" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">DARKNESS</text>
+  <rect x="74" y="182" width="110" height="84" rx="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.6"/>
+  <line x1="54" y1="224" x2="74" y2="224" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="184" y1="224" x2="204" y2="224" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <circle cx="104" cy="212" r="4" fill="var(--svg-muted, #526277)"/>
+  <circle cx="152" cy="238" r="4" fill="var(--svg-muted, #526277)"/>
+  <text x="129" y="256" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Few free carriers</text>
+  <text x="129" y="294" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Low Conductivity</text>
+  <text x="129" y="314" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">High Resistance</text>
+  <text x="129" y="334" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(e.g. ~1 MΩ CdS)</text>
+  <rect x="236" y="132" width="170" height="218" rx="8" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
+  <text x="321" y="156" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">ILLUMINATED</text>
+  <path d="M 276 162 q 5 4 0 8 t 0 8 l 6 5" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e3kt19-arr-amber)"/>
+  <path d="M 302 162 q 5 4 0 8 t 0 8 l 6 5" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e3kt19-arr-amber)"/>
+  <path d="M 328 162 q 5 4 0 8 t 0 8 l 6 5" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e3kt19-arr-amber)"/>
+  <rect x="266" y="186" width="110" height="80" rx="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <line x1="246" y1="226" x2="266" y2="226" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="376" y1="226" x2="396" y2="226" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <circle cx="284" cy="206" r="3.8" fill="var(--svg-accent, #0f4c81)"/>
+  <circle cx="304" cy="218" r="3.8" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="324" cy="204" r="3.8" fill="var(--svg-accent, #0f4c81)"/>
+  <circle cx="344" cy="216" r="3.8" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="360" cy="208" r="3.8" fill="var(--svg-accent, #0f4c81)"/>
+  <circle cx="292" cy="236" r="3.8" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="316" cy="240" r="3.8" fill="var(--svg-accent, #0f4c81)"/>
+  <circle cx="336" cy="234" r="3.8" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="356" cy="242" r="3.8" fill="var(--svg-accent, #0f4c81)"/>
+  <text x="321" y="258" font-size="9.5" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Many free e⁻/h⁺ pairs</text>
+  <text x="321" y="294" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Conductivity ↑</text>
+  <text x="321" y="314" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Resistance ↓</text>
+  <text x="321" y="334" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(e.g. ~few hundred Ω)</text>
+  <rect x="44" y="366" width="362" height="56" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="225" y="390" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Photoconductive ≠ Photovoltaic (Solar Cell)</text>
+  <text x="225" y="409" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Changes resistance / conductivity under light; needs external bias</text>
+  <rect x="452" y="72" width="404" height="370" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="468" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Optoisolator = Optocoupler (3-19C4, C6)</text>
+  <text x="468" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">LED + photosensitive device in light-tight package</text>
+  <rect x="518" y="138" width="272" height="196" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-core-stroke, #475569)" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="654" y="158" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Light-Tight Package (2.5–5 kV Isolation)</text>
+  <rect x="646" y="172" width="16" height="148" fill="var(--svg-grid, #dce4ef)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="654" y="349" font-size="10.5" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="middle">No copper wire crosses barrier</text>
+  <line x1="474" y1="196" x2="564" y2="196" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="564" y1="196" x2="564" y2="288" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="474" y1="288" x2="564" y2="288" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <polygon points="548,226 580,226 564,254" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <line x1="548" y1="254" x2="580" y2="254" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <text x="496" y="189" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Pin 1 (+)</text>
+  <text x="496" y="304" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Pin 2 (GND A)</text>
+  <text x="564" y="314" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">LED Emitter</text>
+  <path d="M 588 228 q 6 -5 12 0 t 12 0 t 12 0 l 66 0" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-end="url(#e3kt19-arr-amber)"/>
+  <path d="M 588 244 q 6 -5 12 0 t 12 0 t 12 0 l 66 0" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-end="url(#e3kt19-arr-amber)"/>
+  <text x="654" y="212" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">IR Light</text>
+  <line x1="726" y1="214" x2="726" y2="270" stroke="var(--svg-teal, #0d7a6f)" stroke-width="3"/>
+  <line x1="726" y1="228" x2="764" y2="196" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="764" y1="196" x2="832" y2="196" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="726" y1="256" x2="764" y2="288" stroke="var(--svg-ink, #1b2430)" stroke-width="2" marker-end="url(#e3kt19-arr-teal)"/>
+  <line x1="764" y1="288" x2="832" y2="288" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="806" y="189" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Pin 4 (C)</text>
+  <text x="806" y="304" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Pin 3 (GND B)</text>
+  <text x="738" y="314" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Photosensitive</text>
+  <text x="738" y="326" font-size="10" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Device</text>
+  <rect x="472" y="366" width="364" height="56" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="654" y="390" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">NMEA 0183 Ports  •  SMPS Feedback  •  PTT Interfaces</text>
+  <text x="654" y="409" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Breaks ground loops &amp; blocks surges between separate power rails</text>
+</svg>

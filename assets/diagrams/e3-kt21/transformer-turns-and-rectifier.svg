@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 466" width="880" height="466" role="img" aria-label="Transformers: Turns Ratio, Winding Resistance, and Full-Wave 2:1 Ripple Frequency" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Transformers: Turns Ratio, Winding Resistance, and Full-Wave 2:1 Ripple Frequency</title>
+  <desc>Transformer step-up schematic with primary PF capacitor, multi-secondary DC resistance bar comparison, and single-phase full-wave rectifier 2:1 frequency doubling.</desc>
+
+  <defs>
+    <marker id="e3kt21-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3kt21-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3kt21-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3kt21-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="466" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="32" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Transformers: Turns Ratio, Winding Resistance &amp; 2:1 Rectifier Ripple</text>
+  <text x="440" y="52" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Voltage scales directly with turns ratio; full-wave rectification doubles ripple frequency</text>
+  <rect x="24" y="72" width="412" height="180" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Turns Ratio &amp; Primary PF Cap (3-21C1, C2, C3, C6)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">E_s / E_p = N_s / N_p</text>
+  <line x1="56" y1="154" x2="94" y2="154" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="94" y1="140" x2="94" y2="168" stroke="var(--svg-amber, #b45309)" stroke-width="2.6"/>
+  <line x1="104" y1="140" x2="104" y2="168" stroke="var(--svg-amber, #b45309)" stroke-width="2.6"/>
+  <line x1="104" y1="154" x2="154" y2="154" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="99" y="132" font-size="10" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">PF Cap</text>
+  <line x1="56" y1="214" x2="154" y2="214" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="72" y="188" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">20 VAC</text>
+  <text x="72" y="202" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">N_p = 200</text>
+  <path d="M 154 154 C 170 154 170 174 154 174 C 170 174 170 194 154 194 C 170 194 170 214 154 214" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.5"/>
+  <line x1="184" y1="144" x2="184" y2="224" stroke="var(--svg-core-stroke, #475569)" stroke-width="2.4"/>
+  <line x1="192" y1="144" x2="192" y2="224" stroke="var(--svg-core-stroke, #475569)" stroke-width="2.4"/>
+  <path d="M 222 142 C 206 142 206 159 222 159 C 206 159 206 176 222 176 C 206 176 206 193 222 193 C 206 193 206 210 222 210 C 206 210 206 227 222 227" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.5"/>
+  <line x1="222" y1="142" x2="264" y2="142" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="222" y1="227" x2="264" y2="227" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="276" y="178" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">50 VAC</text>
+  <text x="276" y="194" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">N_s = 500</text>
+  <text x="276" y="214" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Step-Up:</text>
+  <text x="276" y="229" font-size="10.5" font-weight="400" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">N_s &gt; N_p</text>
+  <text x="350" y="150" font-size="10.5" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">200→500</text>
+  <text x="350" y="166" font-size="10.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">20V→50V</text>
+  <rect x="24" y="266" width="412" height="176" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="290" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Multi-Secondary Ohmmeter Test (3-21C5)</text>
+  <text x="40" y="307" font-size="11.5" fill="var(--svg-muted, #526277)">More voltage = more turns = longer wire = higher DC R</text>
+  <text x="46" y="337" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5.0 V</text>
+  <rect x="108" y="322" width="96" height="22" rx="4" fill="var(--svg-teal, #0d7a6f)" opacity="0.85"/>
+  <text x="214" y="337" font-size="10.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Fewest turns → Lowest R</text>
+  <text x="46" y="375" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">12.6 V</text>
+  <rect x="108" y="360" width="150" height="22" rx="4" fill="var(--svg-accent, #0f4c81)" opacity="0.85"/>
+  <text x="268" y="375" font-size="10.5" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Medium turns → Medium R</text>
+  <text x="46" y="413" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">150 V</text>
+  <rect x="108" y="398" width="240" height="22" rx="4" fill="var(--svg-red, #b91c1c)" opacity="0.85"/>
+  <text x="116" y="413" font-size="10.5" font-weight="600" fill="var(--svg-surface, #ffffff)" text-anchor="start">Most turns → Highest DC R</text>
+  <rect x="456" y="72" width="400" height="370" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="472" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Single-Phase Full-Wave Rectifier (3-21C4)</text>
+  <text x="472" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Output ripple frequency : Input frequency = 2 : 1</text>
+  <text x="476" y="146" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Input AC  (f_in = 60 Hz — 1 full cycle)</text>
+  <line x1="476" y1="196" x2="834" y2="196" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.5"/>
+  <path d="M 484 196 C 534 118, 608 118, 658 196 C 708 274, 782 274, 832 196" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.8"/>
+  <text x="571" y="166" font-size="10.5" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">+ half</text>
+  <text x="745" y="240" font-size="10.5" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="middle">− half</text>
+  <line x1="658" y1="226" x2="658" y2="256" stroke="var(--svg-amber, #b45309)" stroke-width="2.2" marker-end="url(#e3kt21-arr-amber)"/>
+  <rect x="576" y="258" width="164" height="28" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
+  <text x="658" y="276" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Full-Wave Bridge</text>
+  <line x1="658" y1="286" x2="658" y2="310" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2" marker-end="url(#e3kt21-arr-teal)"/>
+  <text x="476" y="326" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Output DC Ripple  (f_out = 120 Hz — 2 pulses)</text>
+  <line x1="476" y1="388" x2="834" y2="388" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.5"/>
+  <path d="M 484 388 C 534 316, 608 316, 658 388 C 708 316, 782 316, 832 388" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.8"/>
+  <text x="571" y="368" font-size="10.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Pulse 1</text>
+  <text x="745" y="368" font-size="10.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Pulse 2</text>
+  <rect x="538" y="399" width="240" height="30" rx="15" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="658" y="419" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">f_out : f_in  =  2 : 1</text>
+</svg>

@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 100 | 18 | 0 | 0 | 0 |
+| Element 3 | 118 | 90 | 28 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **205** | **157** | **48** | **0** | **0** | **0** |
+| **Total** | **205** | **147** | **58** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (18/118 drafted or further)
+## Element 3 (28/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -101,16 +101,16 @@ python3 scripts/progress.py --write
 | KT 17: Impedance Networks-2 | `content/element-3/kt-17-impedance-networks-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 18: Calculations | `content/element-3/kt-18-calculations.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement C: Components** | `content/element-3/subelement-c/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 19: Photoconductive Devices | `content/element-3/kt-19-photoconductive-devices.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 20: Capacitors | `content/element-3/kt-20-capacitors.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 21: Transformers | `content/element-3/kt-21-transformers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 22: Voltage Regulators, Zener Diodes | `content/element-3/kt-22-voltage-regulators-zener-diodes.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 23: SCRs, Triacs | `content/element-3/kt-23-scrs-triacs.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 24: Diodes | `content/element-3/kt-24-diodes.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 25: Transistors-1 | `content/element-3/kt-25-transistors-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 26: Transistors-2 | `content/element-3/kt-26-transistors-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 27: Light Emitting Diodes | `content/element-3/kt-27-light-emitting-diodes.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 28: Devices | `content/element-3/kt-28-devices.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 19: Photoconductive Devices | `content/element-3/kt-19-photoconductive-devices.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 20: Capacitors | `content/element-3/kt-20-capacitors.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 21: Transformers | `content/element-3/kt-21-transformers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 22: Voltage Regulators, Zener Diodes | `content/element-3/kt-22-voltage-regulators-zener-diodes.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 23: SCRs, Triacs | `content/element-3/kt-23-scrs-triacs.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 24: Diodes | `content/element-3/kt-24-diodes.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 25: Transistors-1 | `content/element-3/kt-25-transistors-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 26: Transistors-2 | `content/element-3/kt-26-transistors-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 27: Light Emitting Diodes | `content/element-3/kt-27-light-emitting-diodes.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 28: Devices | `content/element-3/kt-28-devices.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement D: Circuits** | `content/element-3/subelement-d/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 29: R-L-C Circuits | `content/element-3/kt-29-r-l-c-circuits.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 30: Op Amps | `content/element-3/kt-30-op-amps.md` | `stub` | [ ] | [ ] | [ ] | [ ] |

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 466" width="880" height="466" role="img" aria-label="SCR vs. TRIAC Architecture and AC Phase Control" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>SCR vs. TRIAC Architecture and AC Phase Control</title>
+  <desc>Comparison of a single SCR, two SCRs in inverse-parallel sharing an AC load, and a TRIAC equivalent with Gate, Anode 1, and Anode 2.</desc>
+
+  <defs>
+    <marker id="e3kt23-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3kt23-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3kt23-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3kt23-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="466" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="32" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">SCR vs. TRIAC: Terminals, Inverse-Parallel Pair &amp; AC Phase Control</text>
+  <text x="440" y="52" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">SCRs control one half-cycle; inverse-parallel SCRs or a single TRIAC control full-wave AC</text>
+  <rect x="24" y="72" width="266" height="370" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Single SCR (3-23C2, C6)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Unidirectional latch (light dimmer)</text>
+  <line x1="157" y1="138" x2="157" y2="236" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <polygon points="135,172 179,172 157,204" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.4"/>
+  <line x1="135" y1="204" x2="179" y2="204" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.6"/>
+  <polyline points="170,204 196,222 222,222" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.2"/>
+  <text x="170" y="146" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Anode (A)</text>
+  <text x="170" y="238" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Cathode (K)</text>
+  <text x="224" y="226" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Gate (G)</text>
+  <rect x="44" y="274" width="226" height="142" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="157" y="296" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Positive Half-Cycle Only</text>
+  <line x1="60" y1="358" x2="254" y2="358" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.5"/>
+  <path d="M 64 358 Q 110 296 156 358 Q 202 412 248 358" fill="none" stroke="var(--svg-core, #cbd5e1)" stroke-width="1.6" stroke-dasharray="3,3"/>
+  <path d="M 110 358 L 110 327 Q 134 328 156 358 L 248 358" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.8"/>
+  <text x="157" y="400" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Anode • Cathode • Gate</text>
+  <rect x="307" y="72" width="266" height="370" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="323" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Inverse-Parallel SCRs (3-23C1)</text>
+  <text x="323" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Safely distributes AC power load</text>
+  <line x1="440" y1="138" x2="440" y2="158" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <line x1="392" y1="158" x2="488" y2="158" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <line x1="392" y1="158" x2="392" y2="258" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <line x1="488" y1="158" x2="488" y2="258" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <line x1="392" y1="258" x2="488" y2="258" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <line x1="440" y1="258" x2="440" y2="274" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <polygon points="374,192 410,192 392,222" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <line x1="374" y1="222" x2="410" y2="222" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.4"/>
+  <text x="354" y="210" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">SCR 1</text>
+  <text x="354" y="224" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(+ half)</text>
+  <polygon points="470,222 506,222 488,192" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <line x1="470" y1="192" x2="506" y2="192" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <text x="530" y="210" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">SCR 2</text>
+  <text x="530" y="224" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(− half)</text>
+  <rect x="327" y="278" width="226" height="138" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="440" y="304" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Parallel, Reverse Polarity</text>
+  <text x="440" y="330" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">• SCR 1 conducts + half-cycle</text>
+  <text x="440" y="352" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">• SCR 2 conducts − half-cycle</text>
+  <text x="440" y="376" font-size="11" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">• Each carries 50% of AC load</text>
+  <text x="440" y="400" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">No current hogging!</text>
+  <rect x="590" y="72" width="266" height="370" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="606" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">TRIAC (3-23C3, C4, C5)</text>
+  <text x="606" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">2 opposing SCRs, 1 common gate</text>
+  <line x1="723" y1="138" x2="723" y2="236" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <polygon points="695,172 729,172 712,204" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <polygon points="717,204 751,204 734,172" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <line x1="695" y1="172" x2="751" y2="172" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="695" y1="204" x2="751" y2="204" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <polyline points="738,204 762,222 786,222" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.2"/>
+  <text x="736" y="146" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Anode 2 (MT2)</text>
+  <text x="736" y="238" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Anode 1 (MT1)</text>
+  <text x="788" y="226" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Gate</text>
+  <rect x="610" y="274" width="226" height="142" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="723" y="296" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Both AC Half-Cycles Controlled</text>
+  <line x1="626" y1="358" x2="820" y2="358" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.5"/>
+  <path d="M 630 358 Q 676 296 722 358 Q 768 418 814 358" fill="none" stroke="var(--svg-core, #cbd5e1)" stroke-width="1.6" stroke-dasharray="3,3"/>
+  <path d="M 676 358 L 676 327 Q 700 328 722 358 M 768 358 L 768 389 Q 792 388 814 358" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.8"/>
+  <text x="723" y="404" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Gate • Anode 1 • Anode 2</text>
+</svg>
