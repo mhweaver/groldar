@@ -29,12 +29,12 @@ python3 scripts/progress.py --write
 
 | Element | Total Pages | Stub | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Element 1 | 29 | 24 | 5 | 0 | 0 | 0 |
+| Element 1 | 29 | 23 | 6 | 0 | 0 | 0 |
 | Element 3 | 118 | 117 | 1 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **204** | **198** | **6** | **0** | **0** | **0** |
+| **Total** | **204** | **197** | **7** | **0** | **0** | **0** |
 
-## Element 1 (5/29 drafted or further)
+## Element 1 (6/29 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -43,7 +43,7 @@ python3 scripts/progress.py --write
 | KT 01: Equipment Requirements | `content/element-1/kt-01-equipment-requirements.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 02: License Requirements | `content/element-1/kt-02-license-requirements.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 03: Watchkeeping | `content/element-1/kt-03-watchkeeping.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| KT 04: Logkeeping | `content/element-1/kt-04-logkeeping.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 04: Logkeeping | `content/element-1/kt-04-logkeeping.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 05: Log Entries | `content/element-1/kt-05-log-entries.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 06: Miscellaneous Rules & Regulations | `content/element-1/kt-06-miscellaneous-rules-regulations.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | **Subelement B: Communications Procedures** | `content/element-1/subelement-b/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
