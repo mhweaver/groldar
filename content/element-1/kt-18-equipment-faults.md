@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 1 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 18 — 1-18C1 through 1-18C6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Equipment Faults** (Element 1, Subelement C: Equipment Operations, Key Topic 18) are coming soon. All 6 official FCC exam questions (1-18C1–1-18C6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Equipment Faults** (Element 1, Subelement C: Equipment Operations, Key Topic 18) are coming soon. All 6 official FCC exam questions (1-18C1–1-18C6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

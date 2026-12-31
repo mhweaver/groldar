@@ -3,14 +3,17 @@
 
 Validates:
   1. Canonical question pool JSON files under data/pools/element{1,3,8}.json.
-  2. Required YAML frontmatter on every content/element-{1,3,8}/*.md page.
-  3. Every frontmatter question ID and inline {{< q "..." >}} shortcode resolves to
-     a real question ID in the matching Element pool JSON.
-  4. Inline {{< q "..." >}} IDs are declared in that page's frontmatter `questions`.
-  5. No duplicate question IDs assigned across multiple pages in the same Element.
-  6. Non-stub pages include {{< pool-quiz >}}.
-  7. Copyright / authoring hygiene: no verbatim official question stem (>= 30 chars)
-     is pasted into Markdown prose outside shortcodes.
+  2. Required YAML frontmatter and 5-stage `status` on every Element, Subelement,
+     and Key Topic page under content/element-{1,3,8}/.
+  3. Every subelement defined in the pool has a corresponding
+     content/element-{el}/subelement-{code}/_index.md page with no duplicates.
+  4. Every Key Topic frontmatter question ID and inline {{< q "..." >}} shortcode
+     resolves to a real question ID in the matching Element pool JSON.
+  5. Inline {{< q "..." >}} IDs are declared in that page's frontmatter `questions`.
+  6. No duplicate question IDs assigned across multiple pages in the same Element.
+  7. Non-stub Key Topic pages include {{< pool-quiz >}}.
+  8. Copyright / authoring hygiene: no verbatim official question stem (>= 30 chars)
+     is pasted into Markdown prose outside shortcodes on any page.
 
 Uses Python 3.12 stdlib only (no third-party YAML dependency required).
 """
@@ -26,8 +29,11 @@ from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-REQUIRED_KEYS = ("title", "element", "subelement", "key_topic", "status", "questions", "sources")
-VALID_STATUSES = {"stub", "draft", "verified"}
+KT_REQUIRED_KEYS = ("title", "element", "subelement", "key_topic", "status", "questions", "sources")
+EL_REQUIRED_KEYS = ("title", "element", "status")
+SUB_REQUIRED_KEYS = ("title", "element", "subelement", "subelement_title", "weight", "status")
+VALID_STATUSES = ("stub", "draft", "fact-checked", "ai-reviewed", "approved")
+DRAFTED_STATUSES = {"draft", "fact-checked", "ai-reviewed", "approved"}
 INLINE_Q_RE = re.compile(r'\{\{<\s*q\s+"([^"]+)"\s*>\}\}')
 POOL_QUIZ_RE = re.compile(r"\{\{<\s*pool-quiz\s*>\}\}")
 SHORTCODE_RE = re.compile(r"\{\{<.*?>\}\}", re.DOTALL)
@@ -113,6 +119,20 @@ def _norm_for_stem_check(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
 
 
+def _check_retype(rel: Path, body: str, stem_index: list[tuple[str, str]], errors: list[str]) -> None:
+    body_no_sc = _norm_for_stem_check(SHORTCODE_RE.sub(" ", body))
+    for qid, norm_stem in stem_index:
+        if norm_stem in body_no_sc:
+            errors.append(
+                f"{rel}: appears to retype official FCC question `{qid}` verbatim in Markdown; "
+                f"use {{{{< q \"{qid}\" >}}}} and {{{{< pool-quiz >}}}} instead"
+            )
+
+
+def _format_counts(counts: dict[str, int]) -> str:
+    return "/".join(str(counts[s]) for s in VALID_STATUSES)
+
+
 def validate(repo_root: Path, require_complete: bool = False) -> int:
     pools_dir = repo_root / "data" / "pools"
     content_dir = repo_root / "content"
@@ -127,8 +147,10 @@ def validate(repo_root: Path, require_complete: bool = False) -> int:
 
     # Track stems >= 30 chars for anti-retype hygiene check & validate figure assets
     stem_index: list[tuple[str, str]] = []
+    pool_subelements: dict[int, set[str]] = {1: set(), 3: set(), 8: set()}
     for el, (_, qmap) in pools.items():
         for qid, q in qmap.items():
+            pool_subelements[el].add(str(q["subelement"]))
             norm = _norm_for_stem_check(q["question"])
             if len(norm) >= 30:
                 stem_index.append((qid, norm))
@@ -153,18 +175,47 @@ def validate(repo_root: Path, require_complete: bool = False) -> int:
                     )
 
     covered_by_el: dict[int, dict[str, list[str]]] = {1: defaultdict(list), 3: defaultdict(list), 8: defaultdict(list)}
-    status_counts: dict[int, dict[str, int]] = {
-        1: {"stub": 0, "draft": 0, "verified": 0},
-        3: {"stub": 0, "draft": 0, "verified": 0},
-        8: {"stub": 0, "draft": 0, "verified": 0},
-    }
+    el_counts: dict[int, dict[str, int]] = {el: {s: 0 for s in VALID_STATUSES} for el in (1, 3, 8)}
+    sub_counts: dict[int, dict[str, int]] = {el: {s: 0 for s in VALID_STATUSES} for el in (1, 3, 8)}
+    kt_counts: dict[int, dict[str, int]] = {el: {s: 0 for s in VALID_STATUSES} for el in (1, 3, 8)}
 
     for el in (1, 3, 8):
         el_dir = content_dir / f"element-{el}"
         if not el_dir.exists():
+            errors.append(f"content/element-{el}: directory is missing")
             continue
+
+        # 1. Element overview _index.md
+        el_index = el_dir / "_index.md"
+        if not el_index.is_file():
+            errors.append(f"content/element-{el}/_index.md: missing Element index page")
+        else:
+            rel = el_index.relative_to(repo_root)
+            try:
+                fm, body = parse_frontmatter(el_index.read_text(encoding="utf-8"))
+            except ValueError as exc:
+                errors.append(f"{rel}: {exc}")
+            else:
+                for key in EL_REQUIRED_KEYS:
+                    if key not in fm:
+                        errors.append(f"{rel}: missing required frontmatter key `{key}`")
+                if fm.get("element") != el:
+                    errors.append(f"{rel}: frontmatter element={fm.get('element')!r} does not match element-{el}")
+                status = fm.get("status")
+                if status not in VALID_STATUSES:
+                    errors.append(f"{rel}: invalid status={status!r} (expected one of {list(VALID_STATUSES)})")
+                else:
+                    el_counts[el][status] += 1
+                    if status in DRAFTED_STATUSES and not fm.get("sources"):
+                        warnings.append(f"{rel}: `{status}` page has empty or missing `sources` list")
+                _check_retype(rel, body, stem_index, errors)
+
+        # 2. Subelement _index.md pages & Key Topic pages
+        seen_subs: dict[str, list[str]] = defaultdict(list)
+        _, qmap = pools[el]
+
         for md_path in sorted(el_dir.rglob("*.md")):
-            if md_path.name == "_index.md":
+            if md_path == el_index:
                 continue
             rel = md_path.relative_to(repo_root)
             raw = md_path.read_text(encoding="utf-8")
@@ -174,8 +225,37 @@ def validate(repo_root: Path, require_complete: bool = False) -> int:
                 errors.append(f"{rel}: {exc}")
                 continue
 
-            # Required keys
-            for key in REQUIRED_KEYS:
+            is_sub_page = md_path.name == "_index.md"
+            if is_sub_page:
+                for key in SUB_REQUIRED_KEYS:
+                    if key not in fm:
+                        errors.append(f"{rel}: missing required frontmatter key `{key}`")
+                if fm.get("element") != el:
+                    errors.append(f"{rel}: frontmatter element={fm.get('element')!r} does not match element-{el}")
+                sub = str(fm.get("subelement", "")).strip()
+                if sub:
+                    expected_dir = f"subelement-{sub.lower()}"
+                    if md_path.parent.parent != el_dir or md_path.parent.name != expected_dir:
+                        errors.append(
+                            f"{rel}: expected subelement page path content/element-{el}/{expected_dir}/_index.md"
+                        )
+                    if sub not in pool_subelements[el]:
+                        errors.append(f"{rel}: subelement `{sub}` not found in data/pools/element{el}.json")
+                    seen_subs[sub].append(str(rel))
+                status = fm.get("status")
+                if status not in VALID_STATUSES:
+                    errors.append(f"{rel}: invalid status={status!r} (expected one of {list(VALID_STATUSES)})")
+                else:
+                    sub_counts[el][status] += 1
+                    if status in DRAFTED_STATUSES and not fm.get("sources"):
+                        warnings.append(f"{rel}: `{status}` page has empty or missing `sources` list")
+                if "sources" in fm and not isinstance(fm["sources"], list):
+                    errors.append(f"{rel}: frontmatter `sources` must be a YAML list")
+                _check_retype(rel, body, stem_index, errors)
+                continue
+
+            # Key Topic page
+            for key in KT_REQUIRED_KEYS:
                 if key not in fm:
                     errors.append(f"{rel}: missing required frontmatter key `{key}`")
 
@@ -185,9 +265,9 @@ def validate(repo_root: Path, require_complete: bool = False) -> int:
 
             status = fm.get("status")
             if status not in VALID_STATUSES:
-                errors.append(f"{rel}: invalid status={status!r} (expected one of {sorted(VALID_STATUSES)})")
+                errors.append(f"{rel}: invalid status={status!r} (expected one of {list(VALID_STATUSES)})")
             else:
-                status_counts[el][status] += 1
+                kt_counts[el][status] += 1
 
             fm_questions = fm.get("questions", [])
             if not isinstance(fm_questions, list):
@@ -199,7 +279,6 @@ def validate(repo_root: Path, require_complete: bool = False) -> int:
                 errors.append(f"{rel}: frontmatter `sources` must be a YAML list")
 
             # Validate frontmatter question IDs
-            _, qmap = pools[el]
             fm_q_set: set[str] = set()
             seen_in_page: set[str] = set()
             for qid in fm_questions:
@@ -224,7 +303,7 @@ def validate(repo_root: Path, require_complete: bool = False) -> int:
                     )
 
             # Check non-stub pages
-            if status in {"draft", "verified"}:
+            if status in DRAFTED_STATUSES:
                 if not POOL_QUIZ_RE.search(body):
                     errors.append(f"{rel}: `{status}` page must end with {{{{< pool-quiz >}}}} shortcode")
                 uncited = sorted(fm_q_set - inline_set)
@@ -235,20 +314,24 @@ def validate(repo_root: Path, require_complete: bool = False) -> int:
                 if not fm_sources:
                     warnings.append(f"{rel}: `{status}` page has empty `sources` list")
 
-            # Copyright/retype hygiene: detect verbatim canonical stems pasted in Markdown body
-            body_no_sc = _norm_for_stem_check(SHORTCODE_RE.sub(" ", body))
-            for qid, norm_stem in stem_index:
-                if norm_stem in body_no_sc:
-                    errors.append(
-                        f"{rel}: appears to retype official FCC question `{qid}` verbatim in Markdown; "
-                        f"use {{{{< q \"{qid}\" >}}}} and {{{{< pool-quiz >}}}} instead"
-                    )
+            _check_retype(rel, body, stem_index, errors)
+
+        # Ensure every pool subelement has exactly one page
+        missing_subs = sorted(pool_subelements[el] - set(seen_subs.keys()))
+        for sub in missing_subs:
+            errors.append(
+                f"Element {el}: missing subelement page content/element-{el}/subelement-{sub.lower()}/_index.md"
+            )
+        for sub, paths in sorted(seen_subs.items()):
+            if len(paths) > 1:
+                errors.append(f"Element {el}: duplicate subelement `{sub}` pages: {', '.join(paths)}")
 
     # Duplicate coverage across pages & coverage summary
-    print("GROLDAR Question Pool Coverage Report")
-    print("=" * 72)
-    print(f"{'Element':<12} {'Pool':>6} {'Covered':>8} {'Missing':>8} {'Dupes':>6}  {'Pages (stub/draft/verified)'}")
-    print("-" * 72)
+    print("GROLDAR Question Pool & Editorial Workflow Report")
+    print("=" * 94)
+    stage_hdr = "/".join(VALID_STATUSES)
+    print(f"{'Element':<11} {'Pool':>5} {'Cov':>5} {'Miss':>5} {'Dup':>4}  {'El'}          {'Sub'}           {'KT (' + stage_hdr + ')'}")
+    print("-" * 94)
 
     for el in (1, 3, 8):
         payload, qmap = pools[el]
@@ -261,15 +344,14 @@ def validate(repo_root: Path, require_complete: bool = False) -> int:
         if require_complete and missing_ids:
             errors.append(f"Element {el}: {len(missing_ids)} missing question(s): {', '.join(missing_ids[:10])}")
 
-        sc = status_counts[el]
         tag = f"Element {el}" + ("*" if payload.get("is_sample_fixture") else "")
         print(
-            f"{tag:<12} {total:>6} {len(covered_ids):>8} {len(missing_ids):>8} {len(dupes):>6}  "
-            f"{sc['stub']}/{sc['draft']}/{sc['verified']}"
+            f"{tag:<11} {total:>5} {len(covered_ids):>5} {len(missing_ids):>5} {len(dupes):>4}  "
+            f"{_format_counts(el_counts[el]):<12} {_format_counts(sub_counts[el]):<14} {_format_counts(kt_counts[el])}"
         )
 
-    print("-" * 72)
-    print("* indicates starter sample fixture (run scripts/import_pools.py after dropping full FCC PDFs).")
+    print("-" * 94)
+    print(f"Stage order: {stage_hdr}")
 
     if warnings:
         print(f"\nWarnings ({len(warnings)}):")

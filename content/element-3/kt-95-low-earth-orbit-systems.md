@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement P, Key Topic 95 — 3-95P1 through 3-95P6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Low Earth Orbit Systems** (Element 3, Subelement P: Satellite, Key Topic 95) are coming soon. All 6 official FCC exam questions (3-95P1–3-95P6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Low Earth Orbit Systems** (Element 3, Subelement P: Satellite, Key Topic 95) are coming soon. All 6 official FCC exam questions (3-95P1–3-95P6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

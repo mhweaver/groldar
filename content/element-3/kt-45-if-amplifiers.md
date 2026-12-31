@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement F, Key Topic 45 — 3-45F1 through 3-45F6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **IF Amplifiers** (Element 3, Subelement F: Receivers, Key Topic 45) are coming soon. All 6 official FCC exam questions (3-45F1–3-45F6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **IF Amplifiers** (Element 3, Subelement F: Receivers, Key Topic 45) are coming soon. All 6 official FCC exam questions (3-45F1–3-45F6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024) (Subelement E, Key Topic 40 — 8-40E1 through 8-40E6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Transmission Lines** (Element 8, Subelement E: Antenna Systems, Key Topic 40) are coming soon. All 6 official FCC exam questions (8-40E1–8-40E6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Transmission Lines** (Element 8, Subelement E: Antenna Systems, Key Topic 40) are coming soon. All 6 official FCC exam questions (8-40E1–8-40E6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

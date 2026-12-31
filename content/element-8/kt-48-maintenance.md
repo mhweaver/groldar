@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024) (Subelement F, Key Topic 48 — 8-48F1 through 8-48F6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Maintenance** (Element 8, Subelement F: Installation, Maintenance & Repair, Key Topic 48) are coming soon. All 6 official FCC exam questions (8-48F1–8-48F6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Maintenance** (Element 8, Subelement F: Installation, Maintenance & Repair, Key Topic 48) are coming soon. All 6 official FCC exam questions (8-48F1–8-48F6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

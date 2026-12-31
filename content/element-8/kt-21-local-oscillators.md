@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024) (Subelement C, Key Topic 21 — 8-21C1 through 8-21C6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Local Oscillators** (Element 8, Subelement C: Receiving Systems, Key Topic 21) are coming soon. All 6 official FCC exam questions (8-21C1–8-21C6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Local Oscillators** (Element 8, Subelement C: Receiving Systems, Key Topic 21) are coming soon. All 6 official FCC exam questions (8-21C1–8-21C6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

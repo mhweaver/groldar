@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 25 — 3-25C1 through 3-25C6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Transistors-1** (Element 3, Subelement C: Components, Key Topic 25) are coming soon. All 6 official FCC exam questions (3-25C1–3-25C6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Transistors-1** (Element 3, Subelement C: Components, Key Topic 25) are coming soon. All 6 official FCC exam questions (3-25C1–3-25C6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

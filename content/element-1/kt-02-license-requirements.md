@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 1 Question Pool (approved 25 June 2009) (Subelement A, Key Topic 2 — 1-2A1 through 1-2A6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **License Requirements** (Element 1, Subelement A: Rules & Regulations, Key Topic 2) are coming soon. All 6 official FCC exam questions (1-2A1–1-2A6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **License Requirements** (Element 1, Subelement A: Rules & Regulations, Key Topic 2) are coming soon. All 6 official FCC exam questions (1-2A1–1-2A6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

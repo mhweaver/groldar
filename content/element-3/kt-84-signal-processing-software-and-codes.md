@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement M, Key Topic 84 — 3-84M1 through 3-84M6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Signal Processing, Software and Codes** (Element 3, Subelement M: Communications Technology, Key Topic 84) are coming soon. All 6 official FCC exam questions (3-84M1–3-84M6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Signal Processing, Software and Codes** (Element 3, Subelement M: Communications Technology, Key Topic 84) are coming soon. All 6 official FCC exam questions (3-84M1–3-84M6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

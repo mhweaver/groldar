@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 1 Question Pool (approved 25 June 2009) (Subelement B, Key Topic 9 — 1-9B1 through 1-9B6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Operating Procedures-2** (Element 1, Subelement B: Communications Procedures, Key Topic 9) are coming soon. All 6 official FCC exam questions (1-9B1–1-9B6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Operating Procedures-2** (Element 1, Subelement B: Communications Procedures, Key Topic 9) are coming soon. All 6 official FCC exam questions (1-9B1–1-9B6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

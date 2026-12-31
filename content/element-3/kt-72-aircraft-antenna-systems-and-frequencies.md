@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement K, Key Topic 72 — 3-72K1 through 3-72K6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Aircraft Antenna Systems and Frequencies** (Element 3, Subelement K: Aircraft, Key Topic 72) are coming soon. All 6 official FCC exam questions (3-72K1–3-72K6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Aircraft Antenna Systems and Frequencies** (Element 3, Subelement K: Aircraft, Key Topic 72) are coming soon. All 6 official FCC exam questions (3-72K1–3-72K6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

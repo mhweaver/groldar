@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 1 Question Pool (approved 25 June 2009) (Subelement D, Key Topic 19 — 1-19D1 through 1-19D6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Antennas** (Element 1, Subelement D: Other Equipment, Key Topic 19) are coming soon. All 6 official FCC exam questions (1-19D1–1-19D6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Antennas** (Element 1, Subelement D: Other Equipment, Key Topic 19) are coming soon. All 6 official FCC exam questions (1-19D1–1-19D6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

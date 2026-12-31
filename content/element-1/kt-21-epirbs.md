@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 1 Question Pool (approved 25 June 2009) (Subelement D, Key Topic 21 — 1-21D1 through 1-21D6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **EPIRBs** (Element 1, Subelement D: Other Equipment, Key Topic 21) are coming soon. All 6 official FCC exam questions (1-21D1–1-21D6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **EPIRBs** (Element 1, Subelement D: Other Equipment, Key Topic 21) are coming soon. All 6 official FCC exam questions (1-21D1–1-21D6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

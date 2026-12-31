@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement B, Key Topic 17 — 3-17B1 through 3-17B6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Impedance Networks-2** (Element 3, Subelement B: Electrical Math, Key Topic 17) are coming soon. All 6 official FCC exam questions (3-17B1–3-17B6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Impedance Networks-2** (Element 3, Subelement B: Electrical Math, Key Topic 17) are coming soon. All 6 official FCC exam questions (3-17B1–3-17B6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

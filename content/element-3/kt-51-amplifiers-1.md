@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement G, Key Topic 51 — 3-51G1 through 3-51G6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Amplifiers-1** (Element 3, Subelement G: Transmitters, Key Topic 51) are coming soon. All 6 official FCC exam questions (3-51G1–3-51G6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Amplifiers-1** (Element 3, Subelement G: Transmitters, Key Topic 51) are coming soon. All 6 official FCC exam questions (3-51G1–3-51G6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

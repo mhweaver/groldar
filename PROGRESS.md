@@ -1,0 +1,254 @@
+# GROLDAR Editorial Progress Tracker
+
+Generated directly from YAML frontmatter `status:` fields by `python3 scripts/progress.py --write`. Do not edit checkmarks by hand — update the page's frontmatter and rerun the generator.
+
+## Workflow Stages (Strict Order)
+
+1. `stub` — Needs prose drafted (`DRAFT · Stub`)
+2. `draft` — Prose drafted; needs AI fact-check (`DRAFT · Drafted`)
+3. `fact-checked` — AI fact-checked; needs AI review (`DRAFT · AI Fact-Checked`)
+4. `ai-reviewed` — AI reviewed; needs human review/approval (`DRAFT · AI Reviewed`)
+5. `approved` — Human reviewed & approved (all `DRAFT` indicators removed)
+
+## Resuming Work
+
+```bash
+# Check the next Element 1 page(s) awaiting prose drafting
+python3 scripts/progress.py --element 1 --stage draft --next --limit 5
+
+# Check the next page(s) awaiting AI fact-check, AI review, or human approval
+python3 scripts/progress.py --element 1 --stage fact-checked --next --limit 5
+python3 scripts/progress.py --element 1 --stage ai-reviewed --next --limit 5
+python3 scripts/progress.py --element 1 --stage approved --next --limit 5
+
+# Regenerate this file after updating frontmatter
+python3 scripts/progress.py --write
+```
+
+## Summary
+
+| Element | Total Pages | Stub | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Element 1 | 29 | 29 | 0 | 0 | 0 | 0 |
+| Element 3 | 118 | 117 | 1 | 0 | 0 | 0 |
+| Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
+| **Total** | **204** | **203** | **1** | **0** | **0** | **0** |
+
+## Element 1 (0/29 drafted or further)
+
+| Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| **Element 1 Overview** | `content/element-1/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement A: Rules & Regulations** | `content/element-1/subelement-a/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 01: Equipment Requirements | `content/element-1/kt-01-equipment-requirements.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 02: License Requirements | `content/element-1/kt-02-license-requirements.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 03: Watchkeeping | `content/element-1/kt-03-watchkeeping.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 04: Logkeeping | `content/element-1/kt-04-logkeeping.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 05: Log Entries | `content/element-1/kt-05-log-entries.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 06: Miscellaneous Rules & Regulations | `content/element-1/kt-06-miscellaneous-rules-regulations.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement B: Communications Procedures** | `content/element-1/subelement-b/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 07: Bridge-to-Bridge Operations | `content/element-1/kt-07-bridge-to-bridge-operations.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 08: Operating Procedures-1 | `content/element-1/kt-08-operating-procedures-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 09: Operating Procedures-2 | `content/element-1/kt-09-operating-procedures-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 10: Distress Communications | `content/element-1/kt-10-distress-communications.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 11: Urgency and Safety Communications | `content/element-1/kt-11-urgency-and-safety-communications.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 12: GMDSS | `content/element-1/kt-12-gmdss.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement C: Equipment Operations** | `content/element-1/subelement-c/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 13: VHF Equipment Controls | `content/element-1/kt-13-vhf-equipment-controls.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 14: VHF Channel Selection | `content/element-1/kt-14-vhf-channel-selection.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 15: MF-HF Equipment Controls | `content/element-1/kt-15-mf-hf-equipment-controls.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 16: MF-HF Frequency & Emission Selection | `content/element-1/kt-16-mf-hf-frequency-emission-selection.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 17: Equipment Tests | `content/element-1/kt-17-equipment-tests.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 18: Equipment Faults | `content/element-1/kt-18-equipment-faults.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement D: Other Equipment** | `content/element-1/subelement-d/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 19: Antennas | `content/element-1/kt-19-antennas.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 20: Power Sources | `content/element-1/kt-20-power-sources.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 21: EPIRBs | `content/element-1/kt-21-epirbs.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 22: SARTs | `content/element-1/kt-22-sarts.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+
+## Element 3 (1/118 drafted or further)
+
+| Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| **Element 3 Overview** | `content/element-3/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement A: Principles** | `content/element-3/subelement-a/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 01: Electrical Elements | `content/element-3/kt-01-electrical-elements.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 02: Magnetism | `content/element-3/kt-02-magnetism.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 03: Materials | `content/element-3/kt-03-materials.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 04: Resistance, Capacitance & Inductance | `content/element-3/kt-04-resistance-capacitance-inductance.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 05: Semi-conductors | `content/element-3/kt-05-semi-conductors.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 06: Electrical Measurements | `content/element-3/kt-06-electrical-measurements.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 07: Waveforms | `content/element-3/kt-07-waveforms.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 08: Conduction | `content/element-3/kt-08-conduction.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement B: Electrical Math** | `content/element-3/subelement-b/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 09: Ohm’s Law-1 | `content/element-3/kt-09-ohms-law-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 10: Ohm’s Law-2 | `content/element-3/kt-10-ohms-law-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 11: Frequency | `content/element-3/kt-11-frequency.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 12: Waveforms | `content/element-3/kt-12-waveforms.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 13: Power Relationships | `content/element-3/kt-13-power-relationships.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 14: RC Time Constants-1 | `content/element-3/kt-14-rc-time-constants-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 15: RC Time Constants-2 | `content/element-3/kt-15-rc-time-constants-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 16: Impedance Networks-1 | `content/element-3/kt-16-impedance-networks-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 17: Impedance Networks-2 | `content/element-3/kt-17-impedance-networks-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 18: Calculations | `content/element-3/kt-18-calculations.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement C: Components** | `content/element-3/subelement-c/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 19: Photoconductive Devices | `content/element-3/kt-19-photoconductive-devices.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 20: Capacitors | `content/element-3/kt-20-capacitors.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 21: Transformers | `content/element-3/kt-21-transformers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 22: Voltage Regulators, Zener Diodes | `content/element-3/kt-22-voltage-regulators-zener-diodes.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 23: SCRs, Triacs | `content/element-3/kt-23-scrs-triacs.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 24: Diodes | `content/element-3/kt-24-diodes.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 25: Transistors-1 | `content/element-3/kt-25-transistors-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 26: Transistors-2 | `content/element-3/kt-26-transistors-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 27: Light Emitting Diodes | `content/element-3/kt-27-light-emitting-diodes.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 28: Devices | `content/element-3/kt-28-devices.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement D: Circuits** | `content/element-3/subelement-d/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 29: R-L-C Circuits | `content/element-3/kt-29-r-l-c-circuits.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 30: Op Amps | `content/element-3/kt-30-op-amps.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 31: Phase Locked Loops (PLLs); Voltage Controlled Oscillators (VCOs); Mixers | `content/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 32: Schematics | `content/element-3/kt-32-schematics.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement E: Digital Logic** | `content/element-3/subelement-e/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 33: Types of Logic | `content/element-3/kt-33-types-of-logic.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 34: Logic Gates | `content/element-3/kt-34-logic-gates.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 35: Logic Levels | `content/element-3/kt-35-logic-levels.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 36: Flip-Flops | `content/element-3/kt-36-flip-flops.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 37: Multivibrators | `content/element-3/kt-37-multivibrators.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 38: Memory | `content/element-3/kt-38-memory.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 39: Microprocessors | `content/element-3/kt-39-microprocessors.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 40: Counters, Dividers, Converters | `content/element-3/kt-40-counters-dividers-converters.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement F: Receivers** | `content/element-3/subelement-f/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 41: Receiver Theory | `content/element-3/kt-41-receiver-theory.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 42: RF Amplifiers | `content/element-3/kt-42-rf-amplifiers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 43: Oscillators | `content/element-3/kt-43-oscillators.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 44: Mixers | `content/element-3/kt-44-mixers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 45: IF Amplifiers | `content/element-3/kt-45-if-amplifiers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 46: Filters and IF Amplifiers | `content/element-3/kt-46-filters-and-if-amplifiers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 47: Filters | `content/element-3/kt-47-filters.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 48: Detectors | `content/element-3/kt-48-detectors.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 49: Audio & Squelch Circuits | `content/element-3/kt-49-audio-squelch-circuits.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 50: Receiver Performance | `content/element-3/kt-50-receiver-performance.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement G: Transmitters** | `content/element-3/subelement-g/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 51: Amplifiers-1 | `content/element-3/kt-51-amplifiers-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 52: Amplifiers-2 | `content/element-3/kt-52-amplifiers-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 53: Oscillators & Modulators | `content/element-3/kt-53-oscillators-modulators.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 54: Resonance - Tuning Networks | `content/element-3/kt-54-resonance-tuning-networks.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 55: SSB Transmitters | `content/element-3/kt-55-ssb-transmitters.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 56: Technology | `content/element-3/kt-56-technology.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement H: Modulation** | `content/element-3/subelement-h/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 57: Frequency Modulation | `content/element-3/kt-57-frequency-modulation.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 58: SSB Modulation | `content/element-3/kt-58-ssb-modulation.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 59: Pulse Modulation | `content/element-3/kt-59-pulse-modulation.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement I: Power Sources** | `content/element-3/subelement-i/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 60: Batteries-1 | `content/element-3/kt-60-batteries-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 61: Batteries-2 | `content/element-3/kt-61-batteries-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 62: Motors & Generators | `content/element-3/kt-62-motors-generators.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement J: Antennas** | `content/element-3/subelement-j/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 63: Antenna Theory | `content/element-3/kt-63-antenna-theory.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 64: Voltage, Current and Power Relationships | `content/element-3/kt-64-voltage-current-and-power-relationships.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 65: Frequency and Bandwidth | `content/element-3/kt-65-frequency-and-bandwidth.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 66: Transmission Lines | `content/element-3/kt-66-transmission-lines.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 67: Effective Radiated Power | `content/element-3/kt-67-effective-radiated-power.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement K: Aircraft** | `content/element-3/subelement-k/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 68: Distance Measuring Equipment | `content/element-3/kt-68-distance-measuring-equipment.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 69: VHF Omnidirectional Range (VOR) | `content/element-3/kt-69-vhf-omnidirectional-range-vor.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 70: Instrument Landing System (ILS) | `content/element-3/kt-70-instrument-landing-system-ils.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 71: Automatic Direction Finding Equipment (ADF) & Transponders | `content/element-3/kt-71-automatic-direction-finding-equipment-adf-transponders.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 72: Aircraft Antenna Systems and Frequencies | `content/element-3/kt-72-aircraft-antenna-systems-and-frequencies.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 73: Equipment Functions | `content/element-3/kt-73-equipment-functions.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement L: Installation, Maintenance & Repair** | `content/element-3/subelement-l/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 74: Indicating Meters | `content/element-3/kt-74-indicating-meters.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 75: Test Equipment | `content/element-3/kt-75-test-equipment.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 76: Oscilloscopes | `content/element-3/kt-76-oscilloscopes.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 77: Specialized Instruments | `content/element-3/kt-77-specialized-instruments.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 78: Measurement Procedures | `content/element-3/kt-78-measurement-procedures.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 79: Repair Procedures | `content/element-3/kt-79-repair-procedures.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 80: Installation Codes & Procedures | `content/element-3/kt-80-installation-codes-procedures.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 81: Troubleshooting | `content/element-3/kt-81-troubleshooting.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement M: Communications Technology** | `content/element-3/subelement-m/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 82: Types of Transmissions | `content/element-3/kt-82-types-of-transmissions.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 83: Coding and Multiplexing | `content/element-3/kt-83-coding-and-multiplexing.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 84: Signal Processing, Software and Codes | `content/element-3/kt-84-signal-processing-software-and-codes.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement N: Marine** | `content/element-3/subelement-n/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 85: VHF | `content/element-3/kt-85-vhf.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 86: MF-HF, SSB-SITOR | `content/element-3/kt-86-mf-hf-ssb-sitor.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 87: Survival Craft Equipment: VHF, SARTs & EPIRBs | `content/element-3/kt-87-survival-craft-equipment-vhf-sarts-epirbs.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 88: FAX, NAVTEX | `content/element-3/kt-88-fax-navtex.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 89: NMEA Data | `content/element-3/kt-89-nmea-data.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement O: RADAR** | `content/element-3/subelement-o/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 90: RADAR Theory | `content/element-3/kt-90-radar-theory.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 91: Components | `content/element-3/kt-91-components.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 92: Range, Pulse Width & Repetition Rate | `content/element-3/kt-92-range-pulse-width-repetition-rate.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 93: Antennas & Waveguides | `content/element-3/kt-93-antennas-waveguides.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 94: RADAR Equipment | `content/element-3/kt-94-radar-equipment.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement P: Satellite** | `content/element-3/subelement-p/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 95: Low Earth Orbit Systems | `content/element-3/kt-95-low-earth-orbit-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 96: INMARSAT Communications Systems-1 | `content/element-3/kt-96-inmarsat-communications-systems-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 97: INMARSAT Communications Systems-2 | `content/element-3/kt-97-inmarsat-communications-systems-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 98: GPS | `content/element-3/kt-98-gps.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement Q: SAFETY** | `content/element-3/subelement-q/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+
+## Element 8 (0/57 drafted or further)
+
+| Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| **Element 8 Overview** | `content/element-8/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement A: RADAR Principles** | `content/element-8/subelement-a/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 01: Marine RADAR Systems | `content/element-8/kt-01-marine-radar-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 02: Distance and Time | `content/element-8/kt-02-distance-and-time.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 03: Frequency and Wavelength | `content/element-8/kt-03-frequency-and-wavelength.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 04: Power, Pulse Width, PRR | `content/element-8/kt-04-power-pulse-width-prr.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 05: Range, Pulse Width, PRF | `content/element-8/kt-05-range-pulse-width-prf.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 06: Pulse Width - Pulse Repetition Rates | `content/element-8/kt-06-pulse-width-pulse-repetition-rates.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 07: Components-1 | `content/element-8/kt-07-components-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 08: Components-2 | `content/element-8/kt-08-components-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 09: Circuits-1 | `content/element-8/kt-09-circuits-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 10: Circuits-2 | `content/element-8/kt-10-circuits-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement B: Transmitting Systems** | `content/element-8/subelement-b/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 11: Transmitting Systems | `content/element-8/kt-11-transmitting-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 12: Magnetrons | `content/element-8/kt-12-magnetrons.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 13: Modulation | `content/element-8/kt-13-modulation.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 14: Pulse Forming Networks Modulation | `content/element-8/kt-14-pulse-forming-networks-modulation.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 15: TR - ATR - Circulators - Directional Couplers-1 | `content/element-8/kt-15-tr-atr-circulators-directional-couplers-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 16: TR - ATR - Circulators - Directional Couplers-2 | `content/element-8/kt-16-tr-atr-circulators-directional-couplers-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 17: Timer - Trigger - Synchronizer Circuits | `content/element-8/kt-17-timer-trigger-synchronizer-circuits.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 18: Power Supplies | `content/element-8/kt-18-power-supplies.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement C: Receiving Systems** | `content/element-8/subelement-c/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 19: Receiving Systems | `content/element-8/kt-19-receiving-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 20: Mixers | `content/element-8/kt-20-mixers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 21: Local Oscillators | `content/element-8/kt-21-local-oscillators.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 22: Amplifiers | `content/element-8/kt-22-amplifiers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 23: Detectors - Video Amplifiers | `content/element-8/kt-23-detectors-video-amplifiers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 24: Automatic Frequency Control - AFC | `content/element-8/kt-24-automatic-frequency-control-afc.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 25: Sea Clutter - STC | `content/element-8/kt-25-sea-clutter-stc.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 26: Power Supplies | `content/element-8/kt-26-power-supplies.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 27: Interference Issues | `content/element-8/kt-27-interference-issues.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 28: Miscellaneous | `content/element-8/kt-28-miscellaneous.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement D: Display & Control Systems** | `content/element-8/subelement-d/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 29: Displays | `content/element-8/kt-29-displays.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 30: Video Amplifiers and Sweep Circuits | `content/element-8/kt-30-video-amplifiers-and-sweep-circuits.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 31: Timing Circuits | `content/element-8/kt-31-timing-circuits.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 32: Fixed Range Markers | `content/element-8/kt-32-fixed-range-markers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 33: Variable Range Markers | `content/element-8/kt-33-variable-range-markers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 34: EBL, Azimuth and True Bearing | `content/element-8/kt-34-ebl-azimuth-and-true-bearing.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 35: Memory Systems | `content/element-8/kt-35-memory-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 36: ARPA - CAS | `content/element-8/kt-36-arpa-cas.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 37: Display System Power Supplies | `content/element-8/kt-37-display-system-power-supplies.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 38: Miscellaneous | `content/element-8/kt-38-miscellaneous.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement E: Antenna Systems** | `content/element-8/subelement-e/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 39: Antenna Systems | `content/element-8/kt-39-antenna-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 40: Transmission Lines | `content/element-8/kt-40-transmission-lines.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 41: Antenna to Display Interface | `content/element-8/kt-41-antenna-to-display-interface.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 42: Waveguides-1 | `content/element-8/kt-42-waveguides-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 43: Waveguides-2 | `content/element-8/kt-43-waveguides-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement F: Installation, Maintenance & Repair** | `content/element-8/subelement-f/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 44: Equipment Faults-1 | `content/element-8/kt-44-equipment-faults-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 45: Equipment Faults-2 | `content/element-8/kt-45-equipment-faults-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 46: Equipment Faults-3 | `content/element-8/kt-46-equipment-faults-3.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 47: Equipment Faults-4 | `content/element-8/kt-47-equipment-faults-4.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 48: Maintenance | `content/element-8/kt-48-maintenance.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 49: Installation | `content/element-8/kt-49-installation.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 50: Safety | `content/element-8/kt-50-safety.md` | `stub` | [ ] | [ ] | [ ] | [ ] |

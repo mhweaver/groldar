@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Generate idempotent stub pages for every Key Topic across Elements 1, 3, and 8.
+"""Generate idempotent stub pages for every Element, Subelement, and Key Topic.
 
-Reads canonical question pools from `data/pools/element{1,3,8}.json` and writes
-`content/element-{1,3,8}/kt-{kt:02d}-{slug}.md` with full frontmatter and
-`{{< pool-quiz >}}` so every official FCC question is immediately accessible.
+Reads canonical question pools from `data/pools/element{1,3,8}.json` and ensures:
+  - `content/element-{1,3,8}/_index.md` includes a 5-stage `status:` field.
+  - `content/element-{1,3,8}/subelement-{code}/_index.md` exists for every subelement.
+  - `content/element-{1,3,8}/kt-{kt:02d}-{slug}.md` exists for every Key Topic.
 
 Safety:
-  - Never overwrites or removes existing pages with status `draft` or `verified`.
-  - Replaces outdated partial `status: "stub"` files (including removing a stub
-    with an old filename slug when generating the canonical filename).
+  - Never overwrites or removes existing pages with status `draft`, `fact-checked`,
+    `ai-reviewed`, or `approved`.
+  - Replaces outdated partial `status: "stub"` Key Topic files (including removing a
+    stub with an old filename slug when generating the canonical filename).
 
 Usage:
   python3 scripts/scaffold_stubs.py
@@ -25,7 +27,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
-from verify_coverage import parse_frontmatter  # noqa: E402
+from verify_coverage import DRAFTED_STATUSES, parse_frontmatter  # noqa: E402
 
 
 def slugify(title: str) -> str:
@@ -45,6 +47,61 @@ def _question_sort_key(qid: str) -> tuple[int, str, int]:
     if not m:
         return (999, "Z", 999)
     return (int(m.group(1)), m.group(2), int(m.group(3)))
+
+
+def ensure_element_status(content_dir: Path, element: int) -> bool:
+    el_index = content_dir / "_index.md"
+    if not el_index.is_file():
+        return False
+    raw = el_index.read_text(encoding="utf-8")
+    fm, _ = parse_frontmatter(raw)
+    if "status" in fm:
+        return False
+    end = raw.find("\n---\n", 4)
+    if end == -1:
+        return False
+    updated = raw[:end] + '\nstatus: "stub"' + raw[end:]
+    el_index.write_text(updated, encoding="utf-8")
+    return True
+
+
+def build_subelement_stub_markdown(
+    *,
+    element: int,
+    subelement: str,
+    subelement_title: str,
+    weight: int,
+    kt_min: int,
+    kt_max: int,
+    kt_count: int,
+    q_count: int,
+    source_label: str,
+) -> str:
+    title = f"Subelement {subelement}: {subelement_title}"
+    summary = (
+        f"Overview of {subelement_title} covering {kt_count} Key Topics "
+        f"(KT {kt_min}–{kt_max}, {q_count} official FCC questions)."
+    )
+    source_entry = (
+        f"{source_label} (Subelement {subelement}: {subelement_title} — "
+        f"Key Topics {kt_min} through {kt_max})"
+    )
+    return (
+        "---\n"
+        f"title: {yaml_quote(title)}\n"
+        f"element: {element}\n"
+        f"subelement: {yaml_quote(subelement)}\n"
+        f"subelement_title: {yaml_quote(subelement_title)}\n"
+        f"weight: {weight}\n"
+        'status: "stub"\n'
+        f"summary: {yaml_quote(summary)}\n"
+        "sources:\n"
+        f"  - {yaml_quote(source_entry)}\n"
+        "---\n\n"
+        f"> **DRAFT · Stub.** Original overview prose for **Subelement {subelement}: {subelement_title}** "
+        f"(Element {element}, Key Topics {kt_min}–{kt_max}) has not been drafted yet. "
+        "Select any Key Topic below to study or practice its official FCC questions.\n"
+    )
 
 
 def build_stub_markdown(
@@ -80,7 +137,7 @@ def build_stub_markdown(
         "sources:\n"
         f"  - {yaml_quote(source_entry)}\n"
         "---\n\n"
-        f"> **Status: Stub.** Full original textbook prose and diagrams for **{title}** "
+        f"> **DRAFT · Stub.** Full original textbook prose and diagrams for **{title}** "
         f"(Element {element}, Subelement {subelement}: {subelement_title}, Key Topic {key_topic}) "
         f"are coming soon. All {len(qids)} official FCC exam questions ({q_first}–{q_last}) "
         "are available right now in the interactive quiz below.\n\n"
@@ -88,7 +145,7 @@ def build_stub_markdown(
     )
 
 
-def scaffold_element(repo_root: Path, element: int) -> tuple[int, int, int]:
+def scaffold_element(repo_root: Path, element: int) -> tuple[int, int, int, int, int]:
     pool_path = repo_root / "data" / "pools" / f"element{element}.json"
     content_dir = repo_root / "content" / f"element-{element}"
     content_dir.mkdir(parents=True, exist_ok=True)
@@ -96,7 +153,44 @@ def scaffold_element(repo_root: Path, element: int) -> tuple[int, int, int]:
     pool = json.loads(pool_path.read_text(encoding="utf-8"))
     source_label = pool.get("source", f"FCC Commercial Element {element} Question Pool")
 
-    # Index existing non-_index.md files by key_topic
+    el_updated = 1 if ensure_element_status(content_dir, element) else 0
+
+    # Group questions by subelement and key_topic
+    by_sub: dict[str, list[dict]] = defaultdict(list)
+    grouped: dict[int, list[dict]] = defaultdict(list)
+    for q in pool["questions"]:
+        by_sub[str(q["subelement"])].append(q)
+        grouped[int(q["key_topic"])].append(q)
+
+    # Scaffold subelement _index.md pages
+    sub_written = 0
+    for weight, sub in enumerate(sorted(by_sub.keys()), start=1):
+        sub_qs = by_sub[sub]
+        sub_title = sub_qs[0]["subelement_title"]
+        kts = sorted({int(q["key_topic"]) for q in sub_qs})
+        sub_dir = content_dir / f"subelement-{sub.lower()}"
+        sub_dir.mkdir(parents=True, exist_ok=True)
+        sub_index = sub_dir / "_index.md"
+        if sub_index.exists():
+            fm, _ = parse_frontmatter(sub_index.read_text(encoding="utf-8"))
+            if str(fm.get("status", "stub")) in DRAFTED_STATUSES:
+                continue
+        rendered = build_subelement_stub_markdown(
+            element=element,
+            subelement=sub,
+            subelement_title=sub_title,
+            weight=weight,
+            kt_min=kts[0],
+            kt_max=kts[-1],
+            kt_count=len(kts),
+            q_count=len(sub_qs),
+            source_label=source_label,
+        )
+        if not sub_index.exists() or sub_index.read_text(encoding="utf-8") != rendered:
+            sub_index.write_text(rendered, encoding="utf-8")
+            sub_written += 1
+
+    # Index existing Key Topic files by key_topic
     existing_by_kt: dict[int, list[tuple[Path, str]]] = defaultdict(list)
     for md in sorted(content_dir.glob("*.md")):
         if md.name == "_index.md":
@@ -106,11 +200,6 @@ def scaffold_element(repo_root: Path, element: int) -> tuple[int, int, int]:
         status = str(fm.get("status", "stub"))
         if isinstance(kt, int):
             existing_by_kt[kt].append((md, status))
-
-    # Group pool questions by key_topic
-    grouped: dict[int, list[dict]] = defaultdict(list)
-    for q in pool["questions"]:
-        grouped[int(q["key_topic"])].append(q)
 
     written = 0
     preserved = 0
@@ -124,7 +213,7 @@ def scaffold_element(repo_root: Path, element: int) -> tuple[int, int, int]:
         kt_title = qs[0]["key_topic_title"]
 
         existing = existing_by_kt.get(kt, [])
-        protected = [p for p, st in existing if st in {"draft", "verified"}]
+        protected = [p for p, st in existing if st in DRAFTED_STATUSES]
         if protected:
             preserved += 1
             continue
@@ -152,20 +241,30 @@ def scaffold_element(repo_root: Path, element: int) -> tuple[int, int, int]:
             target_path.write_text(rendered, encoding="utf-8")
             written += 1
 
-    return written, preserved, removed
+    return el_updated, sub_written, written, preserved, removed
 
 
 def main() -> int:
+    total_el = 0
+    total_sub = 0
     total_written = 0
     total_preserved = 0
     total_removed = 0
     for el in (1, 3, 8):
-        w, p, r = scaffold_element(REPO_ROOT, el)
-        print(f"[OK] Element {el}: wrote/updated {w} stub(s), preserved {p} draft/verified, removed {r} old stub(s)")
+        e, s, w, p, r = scaffold_element(REPO_ROOT, el)
+        print(
+            f"[OK] Element {el}: element_status={e}, subelements={s}, "
+            f"kt_written={w}, kt_preserved={p}, kt_removed={r}"
+        )
+        total_el += e
+        total_sub += s
         total_written += w
         total_preserved += p
         total_removed += r
-    print(f"\nDone: {total_written} stub(s) written, {total_preserved} preserved, {total_removed} removed.")
+    print(
+        f"\nDone: {total_el} element(s), {total_sub} subelement(s), "
+        f"{total_written} KT stub(s) written, {total_preserved} preserved, {total_removed} removed."
+    )
     return 0
 
 

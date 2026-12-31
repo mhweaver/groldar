@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 1 Question Pool (approved 25 June 2009) (Subelement D, Key Topic 20 — 1-20D1 through 1-20D6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Power Sources** (Element 1, Subelement D: Other Equipment, Key Topic 20) are coming soon. All 6 official FCC exam questions (1-20D1–1-20D6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Power Sources** (Element 1, Subelement D: Other Equipment, Key Topic 20) are coming soon. All 6 official FCC exam questions (1-20D1–1-20D6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

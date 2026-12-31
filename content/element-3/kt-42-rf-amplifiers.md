@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement F, Key Topic 42 — 3-42F1 through 3-42F6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **RF Amplifiers** (Element 3, Subelement F: Receivers, Key Topic 42) are coming soon. All 6 official FCC exam questions (3-42F1–3-42F6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **RF Amplifiers** (Element 3, Subelement F: Receivers, Key Topic 42) are coming soon. All 6 official FCC exam questions (3-42F1–3-42F6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

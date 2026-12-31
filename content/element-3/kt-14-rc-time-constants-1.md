@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement B, Key Topic 14 — 3-14B1 through 3-14B6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **RC Time Constants-1** (Element 3, Subelement B: Electrical Math, Key Topic 14) are coming soon. All 6 official FCC exam questions (3-14B1–3-14B6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **RC Time Constants-1** (Element 3, Subelement B: Electrical Math, Key Topic 14) are coming soon. All 6 official FCC exam questions (3-14B1–3-14B6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

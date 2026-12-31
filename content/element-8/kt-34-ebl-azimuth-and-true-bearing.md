@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024) (Subelement D, Key Topic 34 — 8-34D1 through 8-34D6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **EBL, Azimuth and True Bearing** (Element 8, Subelement D: Display & Control Systems, Key Topic 34) are coming soon. All 6 official FCC exam questions (8-34D1–8-34D6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **EBL, Azimuth and True Bearing** (Element 8, Subelement D: Display & Control Systems, Key Topic 34) are coming soon. All 6 official FCC exam questions (8-34D1–8-34D6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

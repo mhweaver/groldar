@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 22 — 3-22C1 through 3-22C6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Voltage Regulators, Zener Diodes** (Element 3, Subelement C: Components, Key Topic 22) are coming soon. All 6 official FCC exam questions (3-22C1–3-22C6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Voltage Regulators, Zener Diodes** (Element 3, Subelement C: Components, Key Topic 22) are coming soon. All 6 official FCC exam questions (3-22C1–3-22C6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

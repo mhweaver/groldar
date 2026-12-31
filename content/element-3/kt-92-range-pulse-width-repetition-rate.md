@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement O, Key Topic 92 — 3-92O1 through 3-92O6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Range, Pulse Width & Repetition Rate** (Element 3, Subelement O: RADAR, Key Topic 92) are coming soon. All 6 official FCC exam questions (3-92O1–3-92O6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Range, Pulse Width & Repetition Rate** (Element 3, Subelement O: RADAR, Key Topic 92) are coming soon. All 6 official FCC exam questions (3-92O1–3-92O6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

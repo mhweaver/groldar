@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024) (Subelement F, Key Topic 44 — 8-44F1 through 8-44F6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Equipment Faults-1** (Element 8, Subelement F: Installation, Maintenance & Repair, Key Topic 44) are coming soon. All 6 official FCC exam questions (8-44F1–8-44F6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Equipment Faults-1** (Element 8, Subelement F: Installation, Maintenance & Repair, Key Topic 44) are coming soon. All 6 official FCC exam questions (8-44F1–8-44F6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024) (Subelement B, Key Topic 16 — 8-16B1 through 8-16B6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **TR - ATR - Circulators - Directional Couplers-2** (Element 8, Subelement B: Transmitting Systems, Key Topic 16) are coming soon. All 6 official FCC exam questions (8-16B1–8-16B6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **TR - ATR - Circulators - Directional Couplers-2** (Element 8, Subelement B: Transmitting Systems, Key Topic 16) are coming soon. All 6 official FCC exam questions (8-16B1–8-16B6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

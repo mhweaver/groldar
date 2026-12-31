@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024) (Subelement A, Key Topic 8 — 8-8A1 through 8-8A6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Components-2** (Element 8, Subelement A: RADAR Principles, Key Topic 8) are coming soon. All 6 official FCC exam questions (8-8A1–8-8A6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Components-2** (Element 8, Subelement A: RADAR Principles, Key Topic 8) are coming soon. All 6 official FCC exam questions (8-8A1–8-8A6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

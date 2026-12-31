@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024) (Subelement B, Key Topic 12 — 8-12B1 through 8-12B6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Magnetrons** (Element 8, Subelement B: Transmitting Systems, Key Topic 12) are coming soon. All 6 official FCC exam questions (8-12B1–8-12B6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Magnetrons** (Element 8, Subelement B: Transmitting Systems, Key Topic 12) are coming soon. All 6 official FCC exam questions (8-12B1–8-12B6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

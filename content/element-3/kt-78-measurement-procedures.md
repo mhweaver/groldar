@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement L, Key Topic 78 — 3-78L1 through 3-78L6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Measurement Procedures** (Element 3, Subelement L: Installation, Maintenance & Repair, Key Topic 78) are coming soon. All 6 official FCC exam questions (3-78L1–3-78L6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Measurement Procedures** (Element 3, Subelement L: Installation, Maintenance & Repair, Key Topic 78) are coming soon. All 6 official FCC exam questions (3-78L1–3-78L6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

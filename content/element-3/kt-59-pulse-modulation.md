@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement H, Key Topic 59 — 3-59H1 through 3-59H6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Pulse Modulation** (Element 3, Subelement H: Modulation, Key Topic 59) are coming soon. All 6 official FCC exam questions (3-59H1–3-59H6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Pulse Modulation** (Element 3, Subelement H: Modulation, Key Topic 59) are coming soon. All 6 official FCC exam questions (3-59H1–3-59H6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

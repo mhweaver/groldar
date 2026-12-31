@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024) (Subelement A, Key Topic 4 — 8-4A1 through 8-4A6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Power, Pulse Width, PRR** (Element 8, Subelement A: RADAR Principles, Key Topic 4) are coming soon. All 6 official FCC exam questions (8-4A1–8-4A6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Power, Pulse Width, PRR** (Element 8, Subelement A: RADAR Principles, Key Topic 4) are coming soon. All 6 official FCC exam questions (8-4A1–8-4A6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

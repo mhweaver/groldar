@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement J, Key Topic 64 — 3-64J1 through 3-64J6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Voltage, Current and Power Relationships** (Element 3, Subelement J: Antennas, Key Topic 64) are coming soon. All 6 official FCC exam questions (3-64J1–3-64J6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Voltage, Current and Power Relationships** (Element 3, Subelement J: Antennas, Key Topic 64) are coming soon. All 6 official FCC exam questions (3-64J1–3-64J6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

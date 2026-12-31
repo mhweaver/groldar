@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement B, Key Topic 13 — 3-13B1 through 3-13B6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Power Relationships** (Element 3, Subelement B: Electrical Math, Key Topic 13) are coming soon. All 6 official FCC exam questions (3-13B1–3-13B6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Power Relationships** (Element 3, Subelement B: Electrical Math, Key Topic 13) are coming soon. All 6 official FCC exam questions (3-13B1–3-13B6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

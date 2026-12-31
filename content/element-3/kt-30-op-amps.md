@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement D, Key Topic 30 — 3-30D1 through 3-30D6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Op Amps** (Element 3, Subelement D: Circuits, Key Topic 30) are coming soon. All 6 official FCC exam questions (3-30D1–3-30D6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Op Amps** (Element 3, Subelement D: Circuits, Key Topic 30) are coming soon. All 6 official FCC exam questions (3-30D1–3-30D6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}

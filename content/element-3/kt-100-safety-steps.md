@@ -18,6 +18,6 @@ sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement Q, Key Topic 100 — 3-100Q1 through 3-100Q6)"
 ---
 
-> **Status: Stub.** Full original textbook prose and diagrams for **Safety Steps** (Element 3, Subelement Q: SAFETY, Key Topic 100) are coming soon. All 6 official FCC exam questions (3-100Q1–3-100Q6) are available right now in the interactive quiz below.
+> **DRAFT · Stub.** Full original textbook prose and diagrams for **Safety Steps** (Element 3, Subelement Q: SAFETY, Key Topic 100) are coming soon. All 6 official FCC exam questions (3-100Q1–3-100Q6) are available right now in the interactive quiz below.
 
 {{< pool-quiz >}}
