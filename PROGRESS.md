@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 10 | 108 | 0 | 0 | 0 |
+| Element 3 | 118 | 9 | 109 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **17** | **188** | **0** | **0** | **0** |
+| **Total** | **205** | **16** | **189** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (108/118 drafted or further)
+## Element 3 (109/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -143,7 +143,7 @@ python3 scripts/progress.py --write
 | KT 54: Resonance - Tuning Networks | `content/element-3/kt-54-resonance-tuning-networks.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 55: SSB Transmitters | `content/element-3/kt-55-ssb-transmitters.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 56: Technology | `content/element-3/kt-56-technology.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement H: Modulation** | `content/element-3/subelement-h/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement H: Modulation** | `content/element-3/subelement-h/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 57: Frequency Modulation | `content/element-3/kt-57-frequency-modulation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 58: SSB Modulation | `content/element-3/kt-58-ssb-modulation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 59: Pulse Modulation | `content/element-3/kt-59-pulse-modulation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
