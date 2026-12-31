@@ -32,8 +32,8 @@ python3 scripts/progress.py --write
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
 | Element 3 | 118 | 0 | 118 | 0 | 0 | 0 |
-| Element 8 | 57 | 5 | 52 | 0 | 0 | 0 |
-| **Total** | **205** | **5** | **200** | **0** | **0** | **0** |
+| Element 8 | 57 | 4 | 53 | 0 | 0 | 0 |
+| **Total** | **205** | **4** | **201** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -198,7 +198,7 @@ python3 scripts/progress.py --write
 | KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 8 (52/57 drafted or further)
+## Element 8 (53/57 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -214,7 +214,7 @@ python3 scripts/progress.py --write
 | KT 08: Components-2 | `content/element-8/kt-08-components-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 09: Circuits-1 | `content/element-8/kt-09-circuits-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 10: Circuits-2 | `content/element-8/kt-10-circuits-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement B: Transmitting Systems** | `content/element-8/subelement-b/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement B: Transmitting Systems** | `content/element-8/subelement-b/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 11: Transmitting Systems | `content/element-8/kt-11-transmitting-systems.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 12: Magnetrons | `content/element-8/kt-12-magnetrons.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 13: Modulation | `content/element-8/kt-13-modulation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
