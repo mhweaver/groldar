@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="Direct FM Generation and Modulation Index vs. Deviation Ratio" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Direct FM Generation and Modulation Index vs. Deviation Ratio</title>
+  <desc>Block diagram of direct FM generation and comparison cards for modulation index and deviation ratio with worked examples.</desc>
+
+  <defs>
+    <marker id="e3k57-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k57-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k57-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k57-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Direct FM Generation &amp; Modulation Index vs. Deviation Ratio</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Direct FM feeds audio straight into the RF oscillator; deviation ratio uses maximum deviation and highest audio frequency.</text>
+  <rect x="24" y="72" width="872" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Direct FM Transmitter Block (3-57H4)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Audio directly varies the oscillator frequency via a varactor diode</text>
+  <rect x="44" y="138" width="126" height="58" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.7"/>
+  <text x="107" y="163" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Mic / Audio</text>
+  <text x="107" y="181" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Input Signal</text>
+  <line x1="170" y1="167" x2="210" y2="167" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2" marker-end="url(#e3k57-arr-teal)"/>
+  <rect x="214" y="134" width="184" height="66" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="306" y="158" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">RF Oscillator / VCO</text>
+  <text x="306" y="175" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">(Varactor Tank)</text>
+  <text x="306" y="191" font-size="9.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Audio drives osc. directly</text>
+  <line x1="398" y1="167" x2="438" y2="167" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k57-arr-accent)"/>
+  <rect x="442" y="138" width="166" height="58" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.7"/>
+  <text x="525" y="163" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Class C Multipliers</text>
+  <text x="525" y="181" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">&amp; Power Amplifier</text>
+  <line x1="608" y1="167" x2="646" y2="167" stroke="var(--svg-amber, #b45309)" stroke-width="2.2" marker-end="url(#e3k57-arr-amber)"/>
+  <rect x="650" y="132" width="224" height="70" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="762" y="148" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">FM Output (Const. Amplitude)</text>
+  <polyline points="662.0,174.0 663.1,164.0 664.2,158.4 665.4,159.7 666.5,167.2 667.6,177.8 668.7,186.6 669.8,190.0 670.9,186.6 672.1,177.8 673.2,167.6 674.3,160.0 675.4,158.2 676.5,162.6 677.6,171.5 678.8,181.3 679.9,188.2 681.0,189.9 682.1,185.8 683.2,177.7 684.3,168.5 685.5,161.1 686.6,158.0 687.7,159.9 688.8,165.9 689.9,174.2 691.1,182.2 692.2,187.9 693.3,190.0 694.4,188.1 695.5,183.0 696.6,176.0 697.8,168.8 698.9,162.8 700.0,159.0 701.1,158.0 702.2,159.7 703.3,163.6 704.5,168.9 705.6,174.7 706.7,180.1 707.8,184.7 708.9,188.0 710.0,189.7 711.2,189.9 712.3,188.8 713.4,186.7 714.5,183.8 715.6,180.5 716.7,177.0 717.9,173.6 719.0,170.4 720.1,167.5 721.2,165.1 722.3,163.1 723.5,161.5 724.6,160.3 725.7,159.4 726.8,158.8 727.9,158.4 729.0,158.1 730.2,158.0 731.3,158.0 732.4,158.0 733.5,158.1 734.6,158.1 735.7,158.1 736.9,158.2 738.0,158.2 739.1,158.1 740.2,158.1 741.3,158.0 742.4,158.0 743.6,158.0 744.7,158.0 745.8,158.1 746.9,158.3 748.0,158.6 749.2,159.0 750.3,159.6 751.4,160.2 752.5,161.1 753.6,162.1 754.7,163.3 755.9,164.6 757.0,166.1 758.1,167.7 759.2,169.4 760.3,171.2 761.4,173.1 762.6,174.9 763.7,176.8 764.8,178.6 765.9,180.3 767.0,181.9 768.1,183.4 769.3,184.7 770.4,185.9 771.5,186.9 772.6,187.8 773.7,188.4 774.8,189.0 776.0,189.4 777.1,189.7 778.2,189.9 779.3,190.0 780.4,190.0 781.6,190.0 782.7,190.0 783.8,189.9 784.9,189.9 786.0,189.8 787.1,189.8 788.3,189.9 789.4,189.9 790.5,189.9 791.6,190.0 792.7,190.0 793.8,190.0 795.0,189.9 796.1,189.6 797.2,189.2 798.3,188.6 799.4,187.7 800.5,186.5 801.7,184.9 802.8,182.9 803.9,180.5 805.0,177.6 806.1,174.4 807.3,171.0 808.4,167.5 809.5,164.2 810.6,161.3 811.7,159.2 812.8,158.1 814.0,158.3 815.1,160.0 816.2,163.3 817.3,167.9 818.4,173.3 819.5,179.1 820.7,184.4 821.8,188.3 822.9,190.0 824.0,189.0 825.1,185.2 826.2,179.2 827.4,172.0 828.5,165.0 829.6,159.9 830.7,158.0 831.8,160.1 832.9,165.8 834.1,173.8 835.2,182.1 836.3,188.1 837.4,190.0 838.5,186.9 839.7,179.5 840.8,170.3 841.9,162.2 843.0,158.1 844.1,159.8 845.2,166.7 846.4,176.5 847.5,185.4 848.6,189.8 849.7,188.0 850.8,180.4 851.9,170.2 853.1,161.4 854.2,158.0 855.3,161.4 856.4,170.2 857.5,180.8 858.6,188.3 859.8,189.6 860.9,184.0 862.0,174.0" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <rect x="24" y="256" width="428" height="146" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="280" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Modulation Index (3-57H5)</text>
+  <text x="40" y="297" font-size="11.5" fill="var(--svg-muted, #526277)">Any instantaneous modulating frequency</text>
+  <rect x="44" y="308" width="388" height="74" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="238" y="336" font-size="17" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">m = Δf / f_m</text>
+  <text x="238" y="360" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Instantaneous Carrier Deviation ÷ Modulating Freq</text>
+  <text x="238" y="375" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Changes whenever audio frequency or loudness changes</text>
+  <rect x="468" y="256" width="428" height="146" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="484" y="280" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Deviation Ratio (3-57H1, H2, H3, H6)</text>
+  <text x="484" y="297" font-size="11.5" fill="var(--svg-muted, #526277)">Worst-case FM system design ratio</text>
+  <rect x="488" y="308" width="388" height="74" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="682" y="334" font-size="16" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">D = Δf_max / f_m(max)</text>
+  <text x="682" y="357" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5 kHz / 3 kHz = 1.66   (3-57H1, H3)</text>
+  <text x="682" y="374" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">7.5 kHz / 3.5 kHz = 2.14   (3-57H2)</text>
+</svg>

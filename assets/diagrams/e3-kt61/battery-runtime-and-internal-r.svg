@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" role="img" aria-label="Battery Runtime Formula and Internal Resistance Equivalent Circuit" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Battery Runtime Formula and Internal Resistance Equivalent Circuit</title>
+  <desc>Battery runtime budget equation with summary table of four exam scenarios alongside an internal resistance equivalent circuit.</desc>
+
+  <defs>
+    <marker id="e3k61-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k61-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k61-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k61-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Battery Runtime Budget &amp; Internal Resistance Equivalent Circuit</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Divide stored watt-hours by total load watts for runtime; always add R_int in series with the external load (3-61I1–3-61I6).</text>
+  <rect x="24" y="72" width="430" height="314" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Emergency Runtime Budget (3-61I1, I3, I4, I6)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Hours = (V × Ah) ÷ Total Load Watts</text>
+  <rect x="44" y="128" width="390" height="54" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="239" y="152" font-size="14.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Runtime (hrs) = (V × Ah) / (P₁ + P₂)</text>
+  <text x="239" y="171" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Convert decimal hours × 60 = minutes</text>
+  <rect x="44" y="198" width="390" height="168" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="44" y="198" width="390" height="30" rx="6" fill="var(--svg-bg, #f8fafd)"/>
+  <text x="60" y="217" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Question</text>
+  <text x="146" y="217" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Stored Wh</text>
+  <text x="248" y="217" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Load W</text>
+  <text x="334" y="217" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Runtime</text>
+  <text x="60" y="250" font-size="11" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-61I1</text>
+  <text x="146" y="250" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">693 Wh</text>
+  <text x="248" y="250" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">375 W</text>
+  <text x="334" y="250" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1.8 hrs</text>
+  <line x1="56" y1="262" x2="422" y2="262" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="60" y="284" font-size="11" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-61I3</text>
+  <text x="146" y="284" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">630 Wh</text>
+  <text x="248" y="284" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">365 W</text>
+  <text x="334" y="284" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1 h 43 m</text>
+  <line x1="56" y1="296" x2="422" y2="296" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="60" y="318" font-size="11" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-61I4</text>
+  <text x="146" y="318" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">600 Wh</text>
+  <text x="248" y="318" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">400 W</text>
+  <text x="334" y="318" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1.5 hrs</text>
+  <line x1="56" y1="330" x2="422" y2="330" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="60" y="352" font-size="11" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-61I6</text>
+  <text x="146" y="352" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">100.8 Wh</text>
+  <text x="248" y="352" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">350 W</text>
+  <text x="334" y="352" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">17 min</text>
+  <rect x="470" y="72" width="426" height="314" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="486" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Internal Resistance Circuit (3-61I2, I5)</text>
+  <text x="486" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">R_int sits in series with external parallel load</text>
+  <rect x="492" y="138" width="210" height="156" rx="8" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="597" y="157" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Real 6 V Battery</text>
+  <rect x="514" y="188" width="70" height="62" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="549" y="215" font-size="14" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">6 V</text>
+  <text x="549" y="234" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Ideal</text>
+  <line x1="549" y1="188" x2="549" y2="174" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="549" y1="174" x2="604" y2="174" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <rect x="604" y="162" width="76" height="24" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6"/>
+  <text x="642" y="178" font-size="10" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">R_int=1.2Ω</text>
+  <line x1="680" y1="174" x2="830" y2="174" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="549" y1="250" x2="549" y2="274" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="549" y1="274" x2="830" y2="274" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="752" y1="174" x2="752" y2="274" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <rect x="724" y="206" width="56" height="36" rx="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="752" y="228" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">12 Ω</text>
+  <line x1="830" y1="174" x2="830" y2="274" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <rect x="802" y="206" width="56" height="36" rx="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="830" y="228" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">12 Ω</text>
+  <text x="791" y="165" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">12 Ω ‖ 12 Ω = 6 Ω</text>
+  <rect x="492" y="310" width="382" height="58" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="683" y="333" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">R_total = 1.2 + 6.0 = 7.2 Ω</text>
+  <text x="683" y="355" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">I = E / (R_int + R_load) = 6 / 7.2 = 0.83 A</text>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" role="img" aria-label="L, Pi, and Pi-L RF Output Matching Networks" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>L, Pi, and Pi-L RF Output Matching Networks</title>
+  <desc>Schematic comparison of L-network (2 parts), Pi-network (3 parts), and Pi-L network (4 parts, greatest harmonic suppression).</desc>
+
+  <defs>
+    <marker id="e3k54-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k54-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k54-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k54-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">RF Output Matching Networks: L, Pi, and Pi-L Topologies</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Adding reactive stages transforms impedance and sharpens low-pass harmonic attenuation (3-54G1–3-54G6).</text>
+  <rect x="24" y="74" width="276" height="268" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="98" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. L-Network (2 Parts)</text>
+  <text x="40" y="115" font-size="11.5" fill="var(--svg-muted, #526277)">1 Inductor + 1 Capacitor (3-54G1)</text>
+  <line x1="48" y1="184" x2="112" y2="184" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="48" y="174" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Z_out</text>
+  <path d="M 112.0 184.0 a 9.3,9.3 0 0 1 18.7,0 a 9.3,9.3 0 0 1 18.7,0 a 9.3,9.3 0 0 1 18.7,0" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <text x="140" y="166" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">L1</text>
+  <line x1="168" y1="184" x2="276" y2="184" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="218" y1="184" x2="218" y2="226" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="207" y1="226" x2="229" y2="226" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="207" y1="234" x2="229" y2="234" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="218" y1="234" x2="218" y2="278" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="209" y1="278" x2="227" y2="278" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <line x1="213" y1="283" x2="223" y2="283" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <line x1="216" y1="288" x2="220" y2="288" stroke="var(--svg-ink, #1b2430)" stroke-width="1.2"/>
+  <text x="234" y="233" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C1</text>
+  <text x="274" y="174" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">50 Ω</text>
+  <rect x="44" y="302" width="236" height="28" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="162" y="320" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Simple, low loss, fixed Q</text>
+  <rect x="316" y="74" width="276" height="268" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="332" y="98" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Pi-Network (3 Parts)</text>
+  <text x="332" y="115" font-size="11.5" fill="var(--svg-muted, #526277)">1 L + 2 C (or 2 L + 1 C) (3-54G2)</text>
+  <line x1="340" y1="184" x2="416" y2="184" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="340" y="174" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Z_out</text>
+  <line x1="382" y1="184" x2="382" y2="226" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="371" y1="226" x2="393" y2="226" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="371" y1="234" x2="393" y2="234" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="382" y1="234" x2="382" y2="278" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="373" y1="278" x2="391" y2="278" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <line x1="377" y1="283" x2="387" y2="283" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <line x1="380" y1="288" x2="384" y2="288" stroke="var(--svg-ink, #1b2430)" stroke-width="1.2"/>
+  <text x="398" y="233" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C1</text>
+  <path d="M 416.0 184.0 a 9.3,9.3 0 0 1 18.7,0 a 9.3,9.3 0 0 1 18.7,0 a 9.3,9.3 0 0 1 18.7,0" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <text x="444" y="166" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">L1</text>
+  <line x1="472" y1="184" x2="568" y2="184" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="508" y1="184" x2="508" y2="226" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="497" y1="226" x2="519" y2="226" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="497" y1="234" x2="519" y2="234" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="508" y1="234" x2="508" y2="278" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="499" y1="278" x2="517" y2="278" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <line x1="503" y1="283" x2="513" y2="283" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <line x1="506" y1="288" x2="510" y2="288" stroke="var(--svg-ink, #1b2430)" stroke-width="1.2"/>
+  <text x="524" y="233" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C2</text>
+  <text x="566" y="174" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">50 Ω</text>
+  <rect x="336" y="302" width="236" height="28" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="454" y="320" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Adjustable Q &amp; wide Z ratio</text>
+  <rect x="608" y="74" width="288" height="268" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="624" y="98" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Pi-L Network (4 Parts)</text>
+  <text x="624" y="115" font-size="11.5" fill="var(--svg-muted, #526277)">2 L + 2 C (3-54G5, 3-54G6)</text>
+  <line x1="630" y1="184" x2="690" y2="184" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="630" y="174" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Z_out</text>
+  <line x1="662" y1="184" x2="662" y2="226" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="651" y1="226" x2="673" y2="226" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="651" y1="234" x2="673" y2="234" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="662" y1="234" x2="662" y2="278" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="653" y1="278" x2="671" y2="278" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <line x1="657" y1="283" x2="667" y2="283" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <line x1="660" y1="288" x2="664" y2="288" stroke="var(--svg-ink, #1b2430)" stroke-width="1.2"/>
+  <text x="678" y="233" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C1</text>
+  <path d="M 690.0 184.0 a 8.0,8.0 0 0 1 16.0,0 a 8.0,8.0 0 0 1 16.0,0 a 8.0,8.0 0 0 1 16.0,0" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <text x="714" y="166" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">L1</text>
+  <line x1="738" y1="184" x2="796" y2="184" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="764" y1="184" x2="764" y2="226" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="753" y1="226" x2="775" y2="226" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="753" y1="234" x2="775" y2="234" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <line x1="764" y1="234" x2="764" y2="278" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="755" y1="278" x2="773" y2="278" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <line x1="759" y1="283" x2="769" y2="283" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <line x1="762" y1="288" x2="766" y2="288" stroke="var(--svg-ink, #1b2430)" stroke-width="1.2"/>
+  <text x="780" y="233" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C2</text>
+  <path d="M 796.0 184.0 a 8.0,8.0 0 0 1 16.0,0 a 8.0,8.0 0 0 1 16.0,0 a 8.0,8.0 0 0 1 16.0,0" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <text x="820" y="166" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">L2</text>
+  <line x1="844" y1="184" x2="876" y2="184" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="874" y="174" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">50 Ω</text>
+  <rect x="628" y="302" width="248" height="28" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="752" y="320" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">★ Greatest Harmonic Suppression</text>
+  <rect x="24" y="356" width="872" height="38" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="275" y="379" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Resonant Frequency Condition:  X_C = X_L  (3-54G3)</text>
+  <line x1="510" y1="364" x2="510" y2="386" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <text x="702" y="379" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Standard TX Matching Trio: L, Pi, &amp; Pi-L (3-54G4)</text>
+</svg>

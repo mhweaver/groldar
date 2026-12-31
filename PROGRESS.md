@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 68 | 50 | 0 | 0 | 0 |
+| Element 3 | 118 | 56 | 62 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **205** | **125** | **80** | **0** | **0** | **0** |
+| **Total** | **205** | **113** | **92** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (50/118 drafted or further)
+## Element 3 (62/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -137,20 +137,20 @@ python3 scripts/progress.py --write
 | KT 49: Audio & Squelch Circuits | `content/element-3/kt-49-audio-squelch-circuits.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 50: Receiver Performance | `content/element-3/kt-50-receiver-performance.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement G: Transmitters** | `content/element-3/subelement-g/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 51: Amplifiers-1 | `content/element-3/kt-51-amplifiers-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 52: Amplifiers-2 | `content/element-3/kt-52-amplifiers-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 53: Oscillators & Modulators | `content/element-3/kt-53-oscillators-modulators.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 54: Resonance - Tuning Networks | `content/element-3/kt-54-resonance-tuning-networks.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 55: SSB Transmitters | `content/element-3/kt-55-ssb-transmitters.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 56: Technology | `content/element-3/kt-56-technology.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 51: Amplifiers-1 | `content/element-3/kt-51-amplifiers-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 52: Amplifiers-2 | `content/element-3/kt-52-amplifiers-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 53: Oscillators & Modulators | `content/element-3/kt-53-oscillators-modulators.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 54: Resonance - Tuning Networks | `content/element-3/kt-54-resonance-tuning-networks.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 55: SSB Transmitters | `content/element-3/kt-55-ssb-transmitters.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 56: Technology | `content/element-3/kt-56-technology.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement H: Modulation** | `content/element-3/subelement-h/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 57: Frequency Modulation | `content/element-3/kt-57-frequency-modulation.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 58: SSB Modulation | `content/element-3/kt-58-ssb-modulation.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 59: Pulse Modulation | `content/element-3/kt-59-pulse-modulation.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 57: Frequency Modulation | `content/element-3/kt-57-frequency-modulation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 58: SSB Modulation | `content/element-3/kt-58-ssb-modulation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 59: Pulse Modulation | `content/element-3/kt-59-pulse-modulation.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement I: Power Sources** | `content/element-3/subelement-i/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 60: Batteries-1 | `content/element-3/kt-60-batteries-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 61: Batteries-2 | `content/element-3/kt-61-batteries-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 62: Motors & Generators | `content/element-3/kt-62-motors-generators.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 60: Batteries-1 | `content/element-3/kt-60-batteries-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 61: Batteries-2 | `content/element-3/kt-61-batteries-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 62: Motors & Generators | `content/element-3/kt-62-motors-generators.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement J: Antennas** | `content/element-3/subelement-j/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 63: Antenna Theory | `content/element-3/kt-63-antenna-theory.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 64: Voltage, Current and Power Relationships | `content/element-3/kt-64-voltage-current-and-power-relationships.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
