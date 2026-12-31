@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="Commercial Repeater ERP System Chain and dB Multiplier Ladder" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Commercial Repeater ERP System Chain and dB Multiplier Ladder</title>
+  <desc>Signal flow chain from transmitter through duplexer loss, feedline loss, and antenna gain to ERP, with a net dB multiplier scale.</desc>
+
+  <defs>
+    <marker id="e3k67-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k67-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k67-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k67-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="340" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Commercial Repeater ERP System Chain &amp; dB Multiplier Ladder</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Sum all stage losses (−dB) and antenna gain (+dB) first, then multiply TX power (3-67J1–3-67J6).</text>
+  <rect x="24" y="72" width="872" height="124" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Repeater Signal-Flow Link Budget</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">ERP = P_TX × 10^(dB_net / 10)</text>
+  <rect x="44" y="124" width="142" height="52" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="115" y="146" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Repeater TX</text>
+  <text x="115" y="163" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P_TX (Watts)</text>
+  <line x1="186" y1="150" x2="212" y2="150" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e3k67-arr-accent)"/>
+  <rect x="216" y="124" width="152" height="52" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6"/>
+  <text x="292" y="146" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Duplexer / Isolator</text>
+  <text x="292" y="163" font-size="10" font-weight="400" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−dB Loss</text>
+  <line x1="368" y1="150" x2="394" y2="150" stroke="var(--svg-red, #b91c1c)" stroke-width="2" marker-end="url(#e3k67-arr-red)"/>
+  <rect x="398" y="124" width="142" height="52" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="469" y="146" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Tower Feedline</text>
+  <text x="469" y="163" font-size="10" font-weight="400" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−dB Loss</text>
+  <line x1="540" y1="150" x2="566" y2="150" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-end="url(#e3k67-arr-amber)"/>
+  <rect x="570" y="124" width="142" height="52" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="641" y="146" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Tower Antenna</text>
+  <text x="641" y="163" font-size="10" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+dB Gain</text>
+  <line x1="712" y1="150" x2="738" y2="150" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#e3k67-arr-teal)"/>
+  <rect x="742" y="124" width="134" height="52" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="809" y="146" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">ERP Output</text>
+  <text x="809" y="163" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Radiated Watts</text>
+  <rect x="24" y="212" width="872" height="108" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="236" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Net dB Power Multiplier Ladder</text>
+  <text x="40" y="253" font-size="11.5" fill="var(--svg-muted, #526277)">Worked example: 50 W TX − 4 dB − 3 dB + 6 dB = −1 dB net → 50 × 0.794 ≈ 39.7 W ERP</text>
+  <line x1="90" y1="278" x2="830" y2="278" stroke="var(--svg-grid, #dce4ef)" stroke-width="3"/>
+  <circle cx="90" cy="278" r="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="2.2"/>
+  <text x="90" y="265" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−3 dB</text>
+  <text x="90" y="300" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">× 0.50</text>
+  <circle cx="238" cy="278" r="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="2.2"/>
+  <text x="238" y="265" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−2 dB</text>
+  <text x="238" y="300" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">× 0.63</text>
+  <circle cx="386" cy="278" r="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="2.2"/>
+  <text x="386" y="265" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">−1 dB</text>
+  <text x="386" y="300" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">× 0.79</text>
+  <circle cx="534" cy="278" r="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <text x="534" y="265" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0 dB</text>
+  <text x="534" y="300" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">× 1.00</text>
+  <circle cx="682" cy="278" r="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <text x="682" y="265" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+1 dB</text>
+  <text x="682" y="300" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">× 1.26</text>
+  <circle cx="830" cy="278" r="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <text x="830" y="265" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">+3 dB</text>
+  <text x="830" y="300" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">× 2.00</text>
+</svg>

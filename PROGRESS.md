@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 56 | 62 | 0 | 0 | 0 |
+| Element 3 | 118 | 45 | 73 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **205** | **113** | **92** | **0** | **0** | **0** |
+| **Total** | **205** | **102** | **103** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (62/118 drafted or further)
+## Element 3 (73/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -152,18 +152,18 @@ python3 scripts/progress.py --write
 | KT 61: Batteries-2 | `content/element-3/kt-61-batteries-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 62: Motors & Generators | `content/element-3/kt-62-motors-generators.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement J: Antennas** | `content/element-3/subelement-j/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 63: Antenna Theory | `content/element-3/kt-63-antenna-theory.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 64: Voltage, Current and Power Relationships | `content/element-3/kt-64-voltage-current-and-power-relationships.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 65: Frequency and Bandwidth | `content/element-3/kt-65-frequency-and-bandwidth.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 66: Transmission Lines | `content/element-3/kt-66-transmission-lines.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 67: Effective Radiated Power | `content/element-3/kt-67-effective-radiated-power.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 63: Antenna Theory | `content/element-3/kt-63-antenna-theory.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 64: Voltage, Current and Power Relationships | `content/element-3/kt-64-voltage-current-and-power-relationships.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 65: Frequency and Bandwidth | `content/element-3/kt-65-frequency-and-bandwidth.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 66: Transmission Lines | `content/element-3/kt-66-transmission-lines.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 67: Effective Radiated Power | `content/element-3/kt-67-effective-radiated-power.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement K: Aircraft** | `content/element-3/subelement-k/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 68: Distance Measuring Equipment | `content/element-3/kt-68-distance-measuring-equipment.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 69: VHF Omnidirectional Range (VOR) | `content/element-3/kt-69-vhf-omnidirectional-range-vor.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 70: Instrument Landing System (ILS) | `content/element-3/kt-70-instrument-landing-system-ils.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 71: Automatic Direction Finding Equipment (ADF) & Transponders | `content/element-3/kt-71-automatic-direction-finding-equipment-adf-transponders.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 72: Aircraft Antenna Systems and Frequencies | `content/element-3/kt-72-aircraft-antenna-systems-and-frequencies.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 73: Equipment Functions | `content/element-3/kt-73-equipment-functions.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 68: Distance Measuring Equipment | `content/element-3/kt-68-distance-measuring-equipment.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 69: VHF Omnidirectional Range (VOR) | `content/element-3/kt-69-vhf-omnidirectional-range-vor.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 70: Instrument Landing System (ILS) | `content/element-3/kt-70-instrument-landing-system-ils.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 71: Automatic Direction Finding Equipment (ADF) & Transponders | `content/element-3/kt-71-automatic-direction-finding-equipment-adf-transponders.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 72: Aircraft Antenna Systems and Frequencies | `content/element-3/kt-72-aircraft-antenna-systems-and-frequencies.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 73: Equipment Functions | `content/element-3/kt-73-equipment-functions.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement L: Installation, Maintenance & Repair** | `content/element-3/subelement-l/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 74: Indicating Meters | `content/element-3/kt-74-indicating-meters.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 75: Test Equipment | `content/element-3/kt-75-test-equipment.md` | `stub` | [ ] | [ ] | [ ] | [ ] |

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="Commercial Aircraft Avionics Frequency and Antenna Placement Map" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Commercial Aircraft Avionics Frequency and Antenna Placement Map</title>
+  <desc>Side profile of a commercial aircraft showing mounting zones and frequency bands for glideslope, VHF comms, ELT, VOR/LOC, marker beacon, transponder, and radio altimeter antennas.</desc>
+
+  <defs>
+    <marker id="e3k72-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k72-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k72-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k72-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Commercial Aircraft Avionics Frequency &amp; Antenna Placement Map</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Key aviation frequency bands and antenna types mapped across a typical airframe (3-72K1–3-72K6, 3-70K4, 3-73K5).</text>
+  <rect x="24" y="72" width="872" height="286" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Airframe Antenna Mounting Zones &amp; Frequency Bands</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Memorize each system&#x27;s band and antenna geometry together</text>
+  <path d="M 190 218 Q 200 192 260 192 L 640 192 L 690 206 L 640 226 L 260 226 Q 200 226 190 218 Z" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="2"/>
+  <polygon points="595,192 660,126 696,126 664,196" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="2"/>
+  <polygon points="390,214 480,214 460,236 370,236" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.6"/>
+  <path d="M 218 202 L 246 202 L 246 212 L 208 212 Z" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.7"/>
+  <circle cx="195" cy="212" r="4" fill="var(--svg-accent, #0f4c81)"/>
+  <line x1="191" y1="212" x2="176" y2="148" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <rect x="44" y="122" width="194" height="44" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="141" y="141" font-size="10.2" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">ILS Glideslope (3-70K4)</text>
+  <text x="141" y="156" font-size="9.4" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">329–335 MHz | Folded Dipole</text>
+  <line x1="360" y1="192" x2="360" y2="178" stroke="var(--svg-teal, #0d7a6f)" stroke-width="3"/>
+  <line x1="360" y1="178" x2="352" y2="152" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <rect x="256" y="122" width="196" height="44" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="354" y="141" font-size="10.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">VHF Comms Blade (3-72K3)</text>
+  <text x="354" y="156" font-size="9.4" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">118.000–136.975 MHz</text>
+  <line x1="510" y1="192" x2="520" y2="170" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <line x1="516" y1="178" x2="520" y2="152" stroke="var(--svg-amber, #b45309)" stroke-width="1.4"/>
+  <rect x="468" y="122" width="176" height="44" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.4"/>
+  <text x="556" y="141" font-size="10.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">ELT Whip (3-72K4)</text>
+  <text x="556" y="156" font-size="9.4" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">121.5 / 243 / 406 MHz</text>
+  <circle cx="678" cy="144" r="4" fill="var(--svg-accent, #0f4c81)"/>
+  <line x1="682" y1="144" x2="700" y2="144" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <rect x="702" y="122" width="176" height="48" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="790" y="141" font-size="10.2" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">VOR / LOC V-Dipole</text>
+  <text x="790" y="156" font-size="9.2" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">108–118 MHz | Horiz. Omni</text>
+  <rect x="278" y="226" width="22" height="8" rx="3" fill="var(--svg-amber, #b45309)"/>
+  <line x1="289" y1="234" x2="180" y2="278" stroke="var(--svg-amber, #b45309)" stroke-width="1.4"/>
+  <rect x="44" y="278" width="248" height="48" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.4"/>
+  <text x="168" y="297" font-size="10.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">ILS Marker Beacon (3-72K2)</text>
+  <text x="168" y="313" font-size="9.4" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">75 MHz | Balanced Loop Canoe</text>
+  <rect x="334" y="226" width="8" height="14" rx="2" fill="var(--svg-teal, #0d7a6f)"/>
+  <line x1="338" y1="240" x2="430" y2="278" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <rect x="314" y="278" width="268" height="48" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="448" y="297" font-size="10.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Mode C Transponder (3-72K6)</text>
+  <text x="448" y="313" font-size="9.4" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1030/1090 MHz | L-Band Monopole Blade</text>
+  <rect x="546" y="226" width="24" height="7" rx="2" fill="var(--svg-accent, #0f4c81)"/>
+  <line x1="558" y1="233" x2="680" y2="278" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <rect x="604" y="278" width="274" height="48" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="741" y="297" font-size="10.2" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Radio Altimeter (3-72K5)</text>
+  <text x="741" y="313" font-size="9.4" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4250–4350 MHz (C-Band)</text>
+  <rect x="24" y="370" width="872" height="32" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="460" y="391" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Mode S / TCAS Phased-Array Interrogation: 1030 MHz Directional Pattern (3-72K1)</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="ADF Groundwave and Night Effect vs ATCRBS Mode C and Mode S" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>ADF Groundwave and Night Effect vs ATCRBS Mode C and Mode S</title>
+  <desc>Comparison of LF/MF ADF groundwave and ionospheric night effect propagation against ATCRBS 1030/1090 MHz PPM transponders and Mode S collision avoidance.</desc>
+
+  <defs>
+    <marker id="e3k71-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k71-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k71-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k71-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="390" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">ADF / NDB Groundwave &amp; Night Effect vs. ATCRBS Mode C / Mode S</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">LF/MF over-the-horizon navigation alongside 1030/1090 MHz PPM transponders and TCAS collision avoidance (3-71K1–3-71K6).</text>
+  <rect x="24" y="72" width="428" height="294" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. ADF / NDB — 190 to 1750 kHz (3-71K1, K2, K6)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Groundwave follows Earth; skywave causes Night Effect</text>
+  <path d="M 52 152 Q 238 118 424 152" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="238" y="128" font-size="10" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Night Ionosphere (Skywave Bounce)</text>
+  <path d="M 48 316 Q 238 242 428 316" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="2.5"/>
+  <line x1="90" y1="298" x2="90" y2="254" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.5"/>
+  <text x="90" y="326" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">NDB</text>
+  <circle cx="384" cy="236" r="6" fill="var(--svg-accent, #0f4c81)"/>
+  <text x="384" y="256" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Aircraft</text>
+  <path d="M 94 256 Q 238 228 378 238" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6" marker-end="url(#e3k71-arr-teal)"/>
+  <text x="238" y="274" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Groundwave follows Earth curvature</text>
+  <text x="238" y="288" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(over-the-horizon, hundreds of miles)</text>
+  <polyline points="94,254 238,142 378,232" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.2" marker-end="url(#e3k71-arr-amber)"/>
+  <text x="238" y="198" font-size="10" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Night Effect: erratic bearing</text>
+  <rect x="44" y="334" width="388" height="22" rx="4" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="238" y="349" font-size="9.6" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">ADF receives 190–1750 kHz; skywave arrives from any direction</text>
+  <rect x="468" y="72" width="428" height="294" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="484" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. ATCRBS Mode C &amp; Mode S (3-71K3, K4, K5)</text>
+  <text x="484" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">1030 MHz interrogation, 1090 MHz PPM reply, collision avoidance</text>
+  <rect x="524" y="294" width="110" height="32" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="579" y="314" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">ATC Radar</text>
+  <rect x="514" y="142" width="130" height="44" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <text x="579" y="161" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Aircraft (TX/RX)</text>
+  <text x="579" y="177" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Mode C / Mode S</text>
+  <line x1="556" y1="292" x2="556" y2="190" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k71-arr-accent)"/>
+  <text x="546" y="238" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1030 MHz</text>
+  <text x="546" y="252" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end">Interrogate</text>
+  <line x1="602" y1="190" x2="602" y2="292" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2" marker-end="url(#e3k71-arr-teal)"/>
+  <text x="612" y="238" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1090 MHz</text>
+  <text x="612" y="252" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Reply (PPM)</text>
+  <rect x="734" y="142" width="138" height="44" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="803" y="161" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Nearby Aircraft</text>
+  <text x="803" y="177" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Mode S / TCAS</text>
+  <line x1="646" y1="164" x2="730" y2="164" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-start="url(#e3k71-arr-amber)" marker-end="url(#e3k71-arr-amber)"/>
+  <text x="688" y="154" font-size="9.6" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Alerts</text>
+  <rect x="488" y="334" width="388" height="22" rx="4" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="682" y="349" font-size="9.6" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Mode C = PPM encoding (3-71K5) | Mode S = collision avoidance (3-71K4)</text>
+</svg>

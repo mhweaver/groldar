@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="Instrument Landing System Localizer, Glideslope and Marker Beacons" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Instrument Landing System Localizer, Glideslope and Marker Beacons</title>
+  <desc>Top-down view of the 90/150 Hz ILS localizer lobes and side profile of the UHF glideslope beam and three 75 MHz marker beacons.</desc>
+
+  <defs>
+    <marker id="e3k70-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k70-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k70-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k70-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Instrument Landing System (ILS): Localizer, Glideslope &amp; Markers</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">90/150 Hz localizer centerline, UHF glideslope folded dipole, and 75 MHz marker beacons (3-70K1–3-70K6).</text>
+  <rect x="24" y="72" width="872" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Top-Down Localizer View — 108.10–111.95 MHz (3-70K1, K3, K5, K6)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Equal 90 Hz and 150 Hz modulation defines the runway centerline (left/right deviation)</text>
+  <rect x="650" y="138" width="160" height="32" rx="2" fill="var(--svg-grid, #dce4ef)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
+  <line x1="658" y1="154" x2="802" y2="154" stroke="var(--svg-surface, #ffffff)" stroke-width="2" stroke-dasharray="10,7"/>
+  <text x="730" y="188" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Runway</text>
+  <line x1="824" y1="132" x2="824" y2="176" stroke="var(--svg-accent, #0f4c81)" stroke-width="3.5"/>
+  <text x="854" y="150" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">LOC</text>
+  <text x="854" y="163" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Array</text>
+  <ellipse cx="420" cy="134" rx="220" ry="26" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.16" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <ellipse cx="420" cy="174" rx="220" ry="26" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.16" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <line x1="120" y1="154" x2="650" y2="154" stroke="var(--svg-amber, #b45309)" stroke-width="2" stroke-dasharray="8,5"/>
+  <text x="330" y="132" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">90 Hz AM Lobe (Left of Course)</text>
+  <text x="330" y="182" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">150 Hz AM Lobe (Right of Course)</text>
+  <text x="165" y="148" font-size="9.8" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">90 Hz = 150 Hz</text>
+  <text x="165" y="169" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">On Centerline</text>
+  <rect x="24" y="240" width="872" height="160" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Side Approach Profile — Glideslope &amp; 75 MHz Marker Beacons (3-70K2, K4)</text>
+  <text x="40" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Aircraft uses a folded dipole antenna for UHF glideslope (329.15–335.00 MHz)</text>
+  <line x1="56" y1="366" x2="864" y2="366" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="120" y1="296" x2="720" y2="366" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.5" marker-end="url(#e3k70-arr-accent)"/>
+  <text x="380" y="314" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">3° Glideslope Beam (329.15–335.00 MHz | Folded Dipole)</text>
+  <rect x="700" y="362" width="120" height="8" fill="var(--svg-ink, #1b2430)"/>
+  <text x="760" y="386" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Touchdown Zone</text>
+  <polygon points="180,366 154,288 206,288" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.14" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.3"/>
+  <text x="180" y="383" font-size="9.8" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Outer (Blue)</text>
+  <text x="180" y="395" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">75 MHz / 400 Hz</text>
+  <polygon points="390,366 364,296 416,296" fill="var(--svg-amber, #b45309)" fill-opacity="0.16" stroke="var(--svg-amber, #b45309)" stroke-width="1.3"/>
+  <text x="390" y="383" font-size="9.8" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Middle (Amber)</text>
+  <text x="390" y="395" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">75 MHz / 1300 Hz</text>
+  <polygon points="600,366 574,312 626,312" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.16" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.3"/>
+  <text x="600" y="383" font-size="9.8" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Inner (White)</text>
+  <text x="600" y="395" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">75 MHz / 3000 Hz</text>
+</svg>

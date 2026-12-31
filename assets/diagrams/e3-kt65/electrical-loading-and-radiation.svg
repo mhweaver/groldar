@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" role="img" aria-label="Electrical Loading, Quarter-Wave Vertical and E+H Fields" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Electrical Loading, Quarter-Wave Vertical and E+H Fields</title>
+  <desc>Diagram comparing quarter-wave vertical omnidirectional reception, orthogonal E and H fields, and series coil versus capacitor loading.</desc>
+
+  <defs>
+    <marker id="e3k65-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k65-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k65-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k65-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Electrical Loading (L vs. C), 1/4-Wave Vertical &amp; E+H Fields</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Omnidirectional vertical reception, perpendicular E and H fields, and series reactive tuning (3-65J1–3-65J6).</text>
+  <rect x="24" y="72" width="428" height="316" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. 1/4-Wave Vertical &amp; E+H Fields (3-65J1, J3)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Equal horizontal reception; orthogonal electric &amp; magnetic waves</text>
+  <circle cx="150" cy="212" r="68" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="150" cy="212" r="46" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <circle cx="150" cy="212" r="5" fill="var(--svg-accent, #0f4c81)"/>
+  <line x1="150" y1="136" x2="150" y2="288" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <line x1="74" y1="212" x2="226" y2="212" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="150" y="128" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">N</text>
+  <text x="150" y="300" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">S</text>
+  <text x="66" y="216" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end">W</text>
+  <text x="234" y="216" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">E</text>
+  <text x="150" y="326" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">1/4-Wave Vertical (3-65J1)</text>
+  <text x="150" y="344" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Omnidirectional horizontal</text>
+  <text x="150" y="358" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">pattern (all directions equal)</text>
+  <line x1="270" y1="212" x2="424" y2="212" stroke="var(--svg-muted, #526277)" stroke-width="1.4" marker-end="url(#e3k65-arr-accent)"/>
+  <line x1="316" y1="212" x2="316" y2="158" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k65-arr-accent)"/>
+  <line x1="316" y1="212" x2="316" y2="266" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k65-arr-accent)"/>
+  <text x="316" y="146" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">E (Electro-Static)</text>
+  <line x1="354" y1="212" x2="386" y2="180" stroke="var(--svg-amber, #b45309)" stroke-width="2.2" marker-end="url(#e3k65-arr-amber)"/>
+  <line x1="354" y1="212" x2="322" y2="244" stroke="var(--svg-amber, #b45309)" stroke-width="2.2" marker-end="url(#e3k65-arr-amber)"/>
+  <text x="390" y="174" font-size="10" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">H (Magnetic)</text>
+  <text x="350" y="326" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">λ/2 Dipole Fields (3-65J3)</text>
+  <text x="350" y="344" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Both Electro-Magnetic (H)</text>
+  <text x="350" y="358" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">&amp; Electro-Static (E) fields</text>
+  <rect x="468" y="72" width="428" height="316" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="484" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Series Reactive Tuning (3-65J2, J4, J5, J6)</text>
+  <text x="484" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Adding inductance vs. capacitance in series with an antenna</text>
+  <rect x="490" y="132" width="384" height="114" rx="8" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="510" y="156" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Add Series COIL / Inductor (3-65J2, J5, J6)</text>
+  <line x1="514" y1="196" x2="536" y2="196" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <path d="M 536 196 C 536 178, 554 178, 554 196 C 554 178, 572 178, 572 196 C 572 178, 590 178, 590 196" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <line x1="590" y1="196" x2="612" y2="196" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <text x="628" y="180" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• Electrically LENGTHENS antenna</text>
+  <text x="628" y="198" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• LOWERS resonant frequency (f_r ↓)</text>
+  <text x="628" y="216" font-size="10.8" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="start">• DECREASES bandwidth (higher Q)</text>
+  <rect x="490" y="260" width="384" height="106" rx="8" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="510" y="284" font-size="12" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Add Series CAPACITOR (3-65J4)</text>
+  <line x1="514" y1="322" x2="554" y2="322" stroke="var(--svg-amber, #b45309)" stroke-width="2.2"/>
+  <line x1="554" y1="306" x2="554" y2="338" stroke="var(--svg-amber, #b45309)" stroke-width="2.8"/>
+  <line x1="570" y1="306" x2="570" y2="338" stroke="var(--svg-amber, #b45309)" stroke-width="2.8"/>
+  <line x1="570" y1="322" x2="612" y2="322" stroke="var(--svg-amber, #b45309)" stroke-width="2.2"/>
+  <text x="628" y="308" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• Electrically SHORTENS antenna</text>
+  <text x="628" y="326" font-size="10.8" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="start">• INCREASES resonant frequency (f_r ↑)</text>
+  <text x="628" y="344" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">• Cancels excess inductive reactance</text>
+</svg>

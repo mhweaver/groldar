@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="Avionics Systems Overview: Equipment Functions and Safety" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Avionics Systems Overview: Equipment Functions and Safety</title>
+  <desc>3x2 summary card grid covering 400 Hz aircraft power, dynamic microphones, HF vs VHF power, ground radar safety, VOR/LOC antenna polarization, and SELCAL alerting.</desc>
+
+  <defs>
+    <marker id="e3k73-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k73-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k73-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k73-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="400" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Avionics Systems Overview: Equipment Functions &amp; Safety</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Six practical aviation equipment facts for Element 3 Key Topic 73 (3-73K1–3-73K6).</text>
+  <rect x="24" y="72" width="278" height="144" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. 400 Hz Aircraft Power (3-73K1)</text>
+  <rect x="40" y="118" width="246" height="80" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="163" y="152" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Smaller &amp; lighter magnetic devices</text>
+  <text x="163" y="172" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(transformers, chokes, and filters)</text>
+  <rect x="321" y="72" width="278" height="144" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="337" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Aviation Microphones (3-73K2)</text>
+  <rect x="337" y="118" width="246" height="80" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="460" y="152" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Predominantly dynamic microphones</text>
+  <text x="460" y="172" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(rugged moving-coil boom headsets)</text>
+  <rect x="618" y="72" width="278" height="144" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="634" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. HF vs. VHF TX Power (3-73K3)</text>
+  <rect x="634" y="118" width="246" height="80" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="757" y="152" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Airborne HF = 100 W (skywave)</text>
+  <text x="757" y="172" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Airborne VHF = 20 W (line-of-sight)</text>
+  <rect x="24" y="232" width="278" height="144" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="256" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">4. Ground Radar Safety (3-73K4)</text>
+  <rect x="40" y="278" width="246" height="80" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6"/>
+  <text x="163" y="312" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Clear personnel ahead of nose dish</text>
+  <text x="163" y="332" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(high-power RF radiation hazard)</text>
+  <rect x="321" y="232" width="278" height="144" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="337" y="256" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">5. VOR / LOC Antenna (3-73K5)</text>
+  <rect x="337" y="278" width="246" height="80" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="460" y="312" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Horizontally polarized V-dipole</text>
+  <text x="460" y="332" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(omnidirectional horizontal reception)</text>
+  <rect x="618" y="232" width="278" height="144" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="634" y="256" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">6. SELCAL Alerting (3-73K6)</text>
+  <rect x="634" y="278" width="246" height="80" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="757" y="312" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Selective 4-tone ground-to-air call</text>
+  <text x="757" y="332" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(no continuous crew audio watch)</text>
+</svg>
