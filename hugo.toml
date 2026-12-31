@@ -18,8 +18,10 @@ disableKinds = ["taxonomy", "term"]
   brand_title = "FCC Commercial Radio Study Guide"
   storage_prefix = "groldar"
   hero_eyebrow = "Open-Source FCC Study Guide & Interactive Textbook"
-  featured_page = "/element-3/kt-02-magnetism"
-  featured_label = "Read Sample Chapter: E3 Key Topic 2 →"
+  featured_page = "/introduction"
+  featured_label = "Read the Introduction & Exam Guide →"
+  secondary_page = "/element-1"
+  secondary_label = "Start Element 1 (MROP) →"
   home_callout_title = "Public-Domain Grounding & Strict Copyright Hygiene"
   home_callout_body = """Every explanation and vector diagram in GROLDAR is <strong>100% original</strong>, grounded exclusively in U.S. government public-domain references: the official FCC Commercial Radio Operator Question Pools, <strong>eCFR Title 47</strong> (Parts 13, 80, and 87), U.S. Navy <strong>NEETS</strong> modules (NAVEDTRA 14173–14196), and <strong>USCG NAVCEN</strong> GMDSS documentation. Official exam questions are never retyped into Markdown—they are pulled at build time directly from canonical JSON under <code>data/pools/</code>."""
   home_nav_label = "Overview & Study Plan"
@@ -32,6 +34,10 @@ disableKinds = ["taxonomy", "term"]
   quiz_question_label = "Official FCC Questions"
   sources_heading = "Public-Domain Reference Sources"
   sources_aria_label = "Authoritative public-domain references"
+
+[[params.guide_pages]]
+  page = "/introduction"
+  label = "Introduction & Exam Guide"
 
 [[params.elements]]
   num = 1

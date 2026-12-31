@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" role="img" aria-label="FCC Commercial License Pathway for Elements 1, 3, and 8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>FCC Commercial License Pathway for Elements 1, 3, and 8</title>
+  <desc>Diagram showing how Written Element 1 grants the Marine Radio Operator Permit (MP), Elements 1 and 3 grant the General Radiotelephone Operator License (PG), and adding Element 8 adds the Ship Radar Endorsement. Bottom row outlines the five-step COLEM exam and FCC Form 605 ULS workflow leading to a lifetime license.</desc>
+
+  <defs>
+    <marker id="intro-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="intro-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="intro-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="intro-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="310" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <rect x="20" y="18" width="720" height="174" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="42" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">FCC Commercial License Pathway (Elements 1, 3, and 8)</text>
+  <text x="36" y="59" font-size="11.5" fill="var(--svg-muted, #526277)">Each written exam builds cumulative operating and maintenance privileges</text>
+  <rect x="38" y="76" width="206" height="98" rx="8" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <rect x="38" y="76" width="206" height="24" rx="8" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.16"/>
+  <rect x="38" y="92" width="206" height="8" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.16"/>
+  <text x="141.0" y="92" font-size="10" font-weight="800" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">ELEMENT 1</text>
+  <text x="141.0" y="117" font-size="12" font-weight="800" fill="var(--svg-ink, #1b2430)" text-anchor="middle">MROP (MP)</text>
+  <text x="141.0" y="132" font-size="9.6" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">24 Qs · 18 to pass (75%)</text>
+  <line x1="52" y1="140" x2="230" y2="140" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="141.0" y="155" font-size="9.6" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Maritime radio law &amp; ops</text>
+  <text x="141.0" y="168" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Operating only — no repairs</text>
+  <line x1="244" y1="125.0" x2="277" y2="125.0" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8" marker-end="url(#intro-arr-accent)"/>
+  <text x="260.5" y="118.0" font-size="8.6" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">add</text>
+  <rect x="277" y="76" width="206" height="98" rx="8" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <rect x="277" y="76" width="206" height="24" rx="8" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.16"/>
+  <rect x="277" y="92" width="206" height="8" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.16"/>
+  <text x="380.0" y="92" font-size="10" font-weight="800" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">ELEMENTS 1 + 3</text>
+  <text x="380.0" y="117" font-size="12" font-weight="800" fill="var(--svg-ink, #1b2430)" text-anchor="middle">GROL (PG)</text>
+  <text x="380.0" y="132" font-size="9.6" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">100 Qs · 75 to pass (75%)</text>
+  <line x1="291" y1="140" x2="469" y2="140" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="380.0" y="155" font-size="9.6" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Adds Element 3 electronics</text>
+  <text x="380.0" y="168" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Repair/adjust radio TX/RX</text>
+  <line x1="483" y1="125.0" x2="516" y2="125.0" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.8" marker-end="url(#intro-arr-accent)"/>
+  <text x="499.5" y="118.0" font-size="8.6" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">add</text>
+  <rect x="516" y="76" width="206" height="98" rx="8" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <rect x="516" y="76" width="206" height="24" rx="8" fill="var(--svg-amber, #b45309)" fill-opacity="0.16"/>
+  <rect x="516" y="92" width="206" height="8" fill="var(--svg-amber, #b45309)" fill-opacity="0.16"/>
+  <text x="619.0" y="92" font-size="10" font-weight="800" fill="var(--svg-amber, #b45309)" text-anchor="middle">GROL (PG) + ELEMENT 8</text>
+  <text x="619.0" y="117" font-size="12" font-weight="800" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Ship Radar Endorsement</text>
+  <text x="619.0" y="132" font-size="9.6" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">50 Qs · 38 to pass (75%)</text>
+  <line x1="530" y1="140" x2="708" y2="140" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <text x="619.0" y="155" font-size="9.6" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Affixed to PG (or T) license</text>
+  <text x="619.0" y="168" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Repair/adjust shipboard radar</text>
+  <rect x="20" y="206" width="720" height="86" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="36" y="230" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">From Study to Lifetime License (47 CFR Part 13)</text>
+  <text x="36" y="247" font-size="11.5" fill="var(--svg-muted, #526277)">Official COLEM testing and FCC ULS filing workflow</text>
+  <rect x="38" y="250" width="118" height="32" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.3"/>
+  <text x="97.0" y="264" font-size="9.8" font-weight="800" fill="var(--svg-ink, #1b2430)" text-anchor="middle">1. Study Pools</text>
+  <text x="97.0" y="276" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">E1 / E3 / E8</text>
+  <line x1="156" y1="266" x2="178" y2="266" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4" marker-end="url(#intro-arr-accent)"/>
+  <rect x="178" y="250" width="126" height="32" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.3"/>
+  <text x="241.0" y="264" font-size="9.8" font-weight="800" fill="var(--svg-ink, #1b2430)" text-anchor="middle">2. COLEM Exam</text>
+  <text x="241.0" y="276" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">75% to pass</text>
+  <line x1="304" y1="266" x2="326" y2="266" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4" marker-end="url(#intro-arr-accent)"/>
+  <rect x="326" y="250" width="126" height="32" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.3"/>
+  <text x="389.0" y="264" font-size="9.8" font-weight="800" fill="var(--svg-ink, #1b2430)" text-anchor="middle">3. PPC Issued</text>
+  <text x="389.0" y="276" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Valid 365 days</text>
+  <line x1="452" y1="266" x2="474" y2="266" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4" marker-end="url(#intro-arr-accent)"/>
+  <rect x="474" y="250" width="120" height="32" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.3"/>
+  <text x="534.0" y="264" font-size="9.8" font-weight="800" fill="var(--svg-ink, #1b2430)" text-anchor="middle">4. Form 605</text>
+  <text x="534.0" y="276" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">File via ULS</text>
+  <line x1="594" y1="266" x2="616" y2="266" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4" marker-end="url(#intro-arr-accent)"/>
+  <rect x="616" y="250" width="106" height="32" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.3"/>
+  <text x="669.0" y="264" font-size="9.8" font-weight="800" fill="var(--svg-ink, #1b2430)" text-anchor="middle">5. Granted</text>
+  <text x="669.0" y="276" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Lifetime term</text>
+</svg>

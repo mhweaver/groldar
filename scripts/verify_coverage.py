@@ -32,6 +32,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 KT_REQUIRED_KEYS = ("title", "element", "subelement", "key_topic", "status", "questions", "sources")
 EL_REQUIRED_KEYS = ("title", "element", "status")
 SUB_REQUIRED_KEYS = ("title", "element", "subelement", "subelement_title", "weight", "status")
+GUIDE_REQUIRED_KEYS = ("title", "status")
 VALID_STATUSES = ("stub", "draft", "fact-checked", "ai-reviewed", "approved")
 DRAFTED_STATUSES = {"draft", "fact-checked", "ai-reviewed", "approved"}
 INLINE_Q_RE = re.compile(r'\{\{<\s*q\s+"([^"]+)"\s*>\}\}')
@@ -326,6 +327,31 @@ def validate(repo_root: Path, require_complete: bool = False) -> int:
             if len(paths) > 1:
                 errors.append(f"Element {el}: duplicate subelement `{sub}` pages: {', '.join(paths)}")
 
+    # Top-level guide pages (content/*.md, e.g. introduction.md)
+    guide_counts = {s: 0 for s in VALID_STATUSES}
+    for gp in sorted(content_dir.glob("*.md")):
+        if gp.name == "_index.md":
+            continue
+        rel = gp.relative_to(repo_root)
+        try:
+            fm, body = parse_frontmatter(gp.read_text(encoding="utf-8"))
+        except ValueError as exc:
+            errors.append(f"{rel}: {exc}")
+            continue
+        for key in GUIDE_REQUIRED_KEYS:
+            if key not in fm:
+                errors.append(f"{rel}: missing required frontmatter key `{key}`")
+        status = fm.get("status")
+        if status not in VALID_STATUSES:
+            errors.append(f"{rel}: invalid status={status!r} (expected one of {list(VALID_STATUSES)})")
+        else:
+            guide_counts[status] += 1
+            if status in DRAFTED_STATUSES and not fm.get("sources"):
+                warnings.append(f"{rel}: `{status}` page has empty or missing `sources` list")
+        if "sources" in fm and not isinstance(fm["sources"], list):
+            errors.append(f"{rel}: `sources` must be a list")
+        _check_retype(rel, body, stem_index, errors)
+
     # Duplicate coverage across pages & coverage summary
     print("GROLDAR Question Pool & Editorial Workflow Report")
     print("=" * 94)
@@ -351,6 +377,8 @@ def validate(repo_root: Path, require_complete: bool = False) -> int:
         )
 
     print("-" * 94)
+    if sum(guide_counts.values()):
+        print(f"Guide pages: {_format_counts(guide_counts)}")
     print(f"Stage order: {stage_hdr}")
 
     if warnings:

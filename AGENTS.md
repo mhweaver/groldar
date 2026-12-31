@@ -43,7 +43,7 @@ Every **Element** (`content/element-<EL>/_index.md`), **Subelement** (`content/e
 
 Every unapproved page also renders a 4-step editorial pipeline strip (`Drafted` → `AI Fact-Checked` → `AI Reviewed` → `Human Approved`). Only human approval sets `status: "approved"` and removes the draft badge and strip.
 
-Progress across all 204 pages (3 Elements + 27 Subelements + 174 Key Topics) is tracked in [`PROGRESS.md`](PROGRESS.md), generated deterministically by `scripts/progress.py`:
+Progress across all 205 pages (1 Introduction guide page + 3 Elements + 27 Subelements + 174 Key Topics) is tracked in [`PROGRESS.md`](PROGRESS.md), generated deterministically by `scripts/progress.py`:
 
 ```bash
 # Show the next Element 1 page(s) ready to draft

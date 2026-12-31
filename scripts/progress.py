@@ -47,8 +47,8 @@ STAGE_LABEL = {
 
 @dataclass(frozen=True)
 class PageEntry:
-    element: int
-    kind: str  # element | subelement | key_topic
+    element: int  # 0 for top-level guide pages, or 1/3/8
+    kind: str  # guide | element | subelement | key_topic
     label: str
     rel_path: str
     status: str
@@ -56,8 +56,34 @@ class PageEntry:
 
 def collect_pages(repo_root: Path, elements: tuple[int, ...] = (1, 3, 8)) -> list[PageEntry]:
     entries: list[PageEntry] = []
+
+    # Top-level general guide pages (content/*.md excluding _index.md)
+    content_dir = repo_root / "content"
+    guide_items: list[tuple[int, str, str, str]] = []
+    if content_dir.is_dir():
+        for guide_path in sorted(content_dir.glob("*.md")):
+            if guide_path.name == "_index.md":
+                continue
+            fm, _ = parse_frontmatter(guide_path.read_text(encoding="utf-8"))
+            weight = int(fm.get("weight", 999))
+            title = str(fm.get("title", guide_path.stem)).strip()
+            guide_items.append(
+                (weight, guide_path.name, title, str(fm.get("status", "stub")))
+            )
+    guide_items.sort(key=lambda t: (t[0], t[1]))
+    for _, fname, title, status in guide_items:
+        entries.append(
+            PageEntry(
+                element=0,
+                kind="guide",
+                label=title,
+                rel_path=(content_dir / fname).relative_to(repo_root).as_posix(),
+                status=status,
+            )
+        )
+
     for el in elements:
-        el_dir = repo_root / "content" / f"element-{el}"
+        el_dir = content_dir / f"element-{el}"
         if not el_dir.is_dir():
             continue
 
@@ -174,9 +200,17 @@ def render_progress_md(entries: list[PageEntry]) -> str:
         "",
         "## Summary",
         "",
-        "| Element | Total Pages | Stub | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |",
+        "| Scope | Total Pages | Stub | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |",
         "| :--- | ---: | ---: | ---: | ---: | ---: | ---: |",
     ]
+
+    guide_entries = [e for e in entries if e.element == 0]
+    if guide_entries:
+        gc = count_by_status(guide_entries)
+        lines.append(
+            f"| Guide Pages | {len(guide_entries)} | {gc['stub']} | {gc['draft']} | "
+            f"{gc['fact-checked']} | {gc['ai-reviewed']} | {gc['approved']} |"
+        )
 
     for el in (1, 3, 8):
         el_entries = [e for e in entries if e.element == el]
@@ -190,6 +224,25 @@ def render_progress_md(entries: list[PageEntry]) -> str:
         f"| **Total** | **{len(entries)}** | **{tc['stub']}** | **{tc['draft']}** | "
         f"**{tc['fact-checked']}** | **{tc['ai-reviewed']}** | **{tc['approved']}** |"
     )
+
+    if guide_entries:
+        gc = count_by_status(guide_entries)
+        done_guide = gc["draft"] + gc["fact-checked"] + gc["ai-reviewed"] + gc["approved"]
+        lines.extend(
+            [
+                "",
+                f"## General Guide Pages ({done_guide}/{len(guide_entries)} drafted or further)",
+                "",
+                "| Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |",
+                "| :--- | :--- | :--- | :---: | :---: | :---: | :---: |",
+            ]
+        )
+        for e in guide_entries:
+            lines.append(
+                f"| **{e.label}** | `{e.rel_path}` | `{e.status}` | "
+                f"{_mark(e.status, 'draft')} | {_mark(e.status, 'fact-checked')} | "
+                f"{_mark(e.status, 'ai-reviewed')} | {_mark(e.status, 'approved')} |"
+            )
 
     for el in (1, 3, 8):
         el_entries = [e for e in entries if e.element == el]
@@ -221,6 +274,13 @@ def print_summary(entries: list[PageEntry]) -> None:
     print("=" * 82)
     print(f"{'Scope':<14} {'Pages':>6}  {'stub':>6} {'draft':>7} {'fact-chk':>9} {'ai-rev':>8} {'approved':>9}")
     print("-" * 82)
+    guide_entries = [e for e in entries if e.element == 0]
+    if guide_entries:
+        gc = count_by_status(guide_entries)
+        print(
+            f"{'Guide Pages':<14} {len(guide_entries):>6}  "
+            f"{gc['stub']:>6} {gc['draft']:>7} {gc['fact-checked']:>9} {gc['ai-reviewed']:>8} {gc['approved']:>9}"
+        )
     for el in (1, 3, 8):
         el_entries = [e for e in entries if e.element == el]
         if not el_entries:

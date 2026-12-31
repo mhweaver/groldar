@@ -27,12 +27,19 @@ python3 scripts/progress.py --write
 
 ## Summary
 
-| Element | Total Pages | Stub | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
+| Scope | Total Pages | Stub | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
 | Element 3 | 118 | 117 | 1 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **204** | **174** | **30** | **0** | **0** | **0** |
+| **Total** | **205** | **174** | **31** | **0** | **0** | **0** |
+
+## General Guide Pages (1/1 drafted or further)
+
+| Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| **Introduction & Exam Guide** | `content/introduction.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
 ## Element 1 (29/29 drafted or further)
 
