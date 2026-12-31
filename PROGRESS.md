@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 8 | 110 | 0 | 0 | 0 |
+| Element 3 | 118 | 7 | 111 | 0 | 0 | 0 |
 | Element 8 | 57 | 7 | 50 | 0 | 0 | 0 |
-| **Total** | **205** | **15** | **190** | **0** | **0** | **0** |
+| **Total** | **205** | **14** | **191** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (110/118 drafted or further)
+## Element 3 (111/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -151,7 +151,7 @@ python3 scripts/progress.py --write
 | KT 60: Batteries-1 | `content/element-3/kt-60-batteries-1.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 61: Batteries-2 | `content/element-3/kt-61-batteries-2.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 62: Motors & Generators | `content/element-3/kt-62-motors-generators.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| **Subelement J: Antennas** | `content/element-3/subelement-j/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Subelement J: Antennas** | `content/element-3/subelement-j/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 63: Antenna Theory | `content/element-3/kt-63-antenna-theory.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 64: Voltage, Current and Power Relationships | `content/element-3/kt-64-voltage-current-and-power-relationships.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 65: Frequency and Bandwidth | `content/element-3/kt-65-frequency-and-bandwidth.md` | `draft` | [x] | [ ] | [ ] | [ ] |

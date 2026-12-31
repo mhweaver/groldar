@@ -4,10 +4,30 @@ element: 3
 subelement: "J"
 subelement_title: "Antennas"
 weight: 10
-status: "stub"
-summary: "Overview of Antennas covering 5 Key Topics (KT 63–67, 30 official FCC questions)."
+status: "draft"
+summary: "Tracing RF power from the transmitter jack through feedlines, stubs, isolators, and radiating elements—linking standing waves, impedance matching, loading, and commercial ERP budgets."
 sources:
-  - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement J: Antennas — Key Topics 63 through 67)"
+  - "2009 FCC Commercial Element 3 Question Pool (Subelement J: Key Topics 63–67)"
+  - "U.S. Navy NEETS Module 10 — Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182)"
 ---
 
-> **DRAFT · Stub.** Original overview prose for **Subelement J: Antennas** (Element 3, Key Topics 63–67) has not been drafted yet. Select any Key Topic below to study or practice its official FCC questions.
+A perfectly aligned transmitter connected to a damaged cable or a mismatched antenna still fails on the air. Subelement J (**Key Topics 63 through 67**) covers the entire RF path outside the chassis—explaining how guided electrical currents become free-space electromagnetic waves, why feedlines behave like distributed circuits rather than simple wires, and how every decibel of loss or gain adds up in a licensed station's Effective Radiated Power.
+
+## How the Pieces Connect
+
+Follow the RF signal outward from the transmitter output connector to see how these five Key Topics lock together:
+
+### 1. Turning Current Into Free-Space Waves (KT 63, KT 64, KT 65)
+An antenna launches energy by creating mutually perpendicular **electric ($E$) and magnetic ($H$) fields** that detach and propagate away at the speed of light (KT 65). Along a resonant **half-wave dipole**, standing waves establish maximum current at the center feedpoint and maximum voltage at the ends (KT 64). At that feedpoint, the energy leaving into space behaves electrically like a **radiation resistance** (KT 63). Matching the feedline impedance to that resistance minimizes reflected power—keeping **Standing Wave Ratio (SWR)** low so net radiated power stays high across the antenna's usable bandwidth (KT 63, KT 64).
+
+Because physical space on ships, vehicles, and towers rarely permits full-size dipoles for every band, technicians rely on practical adaptations: **quarter-wave verticals** for omnidirectional horizontal coverage, **series loading coils or capacitors** to restore electrical resonance on antennas that are physically too short or too long (KT 65), and resonant **traps** that electrically isolate sections of a single wire for multiband operation (KT 63).
+
+### 2. Moving RF Without Losing It — Transmission Lines (KT 66)
+Between the radio rack and the antenna sits the **transmission line**, where wave physics matters just as much as conductor gauge. Because RF waves travel more slowly through a coaxial cable's dielectric than through air (**velocity factor**), electrical quarter-waves and half-waves inside coax are physically shorter than in free space. That wave behavior lets a **quarter-wave shorted stub** selectively reject unwanted harmonics while leaving the fundamental untouched. Meanwhile, real-world field reliability depends on keeping moisture out—which is why commercial hardline runs are pressurized with **dry nitrogen**—and calculating coax **attenuation** so you know how much transmitter power disappears as heat inside the jacket.
+
+### 3. Adding Up the Whole RF Chain — ERP Link Budgets (KT 63, KT 64, KT 67)
+Commercial repeater and coast-station licenses regulate **Effective Radiated Power (ERP)**, not just transmitter bench wattage. Key Topic 67 ties every preceding piece into one decibel budget: starting from transmitter output, you subtract insertion losses across duplexers, **one-way RF isolators/circulators** (which prevent strong nearby transmitters from mixing inside your PA, KT 63), and feedlines (KT 66), account for SWR reflections and harmonic suppression (KT 64), and add antenna gain to determine the signal actually radiated off the tower.
+
+## What to Keep in Mind While Studying
+
+Think of the transmitter, coax, and antenna as a single impedance-matched pipeline. Every mismatch sends power back toward the PA; every wet connector or unbudgeted duplexer loss shrinks your coverage area; and decibel math turns multiplication and division along the RF chain into simple addition and subtraction. These transmission-line and antenna principles also carry straight into aircraft avionics (**Subelement K**) and microwave radar waveguides (**Subelement O** and **Element 8**).
