@@ -42,3 +42,10 @@ f = 1 &frasl; T
 {{< formula label="Wavelength in Free Space" note="Uses *c* &approx; 3 &times; 10<sup>8</sup> m/s; **note** supports inline *Markdown*." >}}
 &lambda; = c &frasl; f &nbsp;&nbsp;(meters)
 {{< /formula >}}
+
+## LaTeX Math
+
+Chapters also support inline LaTeX equations such as $X_L = 2\pi f L$ and display blocks rendered to semantic MathML at build time with zero client-side JavaScript:
+
+$$f_r = \frac{1}{2\pi\sqrt{LC}}$$
+
