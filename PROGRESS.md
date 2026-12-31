@@ -29,12 +29,12 @@ python3 scripts/progress.py --write
 
 | Element | Total Pages | Stub | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Element 1 | 29 | 10 | 19 | 0 | 0 | 0 |
+| Element 1 | 29 | 9 | 20 | 0 | 0 | 0 |
 | Element 3 | 118 | 117 | 1 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **204** | **184** | **20** | **0** | **0** | **0** |
+| **Total** | **204** | **183** | **21** | **0** | **0** | **0** |
 
-## Element 1 (19/29 drafted or further)
+## Element 1 (20/29 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -57,7 +57,7 @@ python3 scripts/progress.py --write
 | KT 13: VHF Equipment Controls | `content/element-1/kt-13-vhf-equipment-controls.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 14: VHF Channel Selection | `content/element-1/kt-14-vhf-channel-selection.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 15: MF-HF Equipment Controls | `content/element-1/kt-15-mf-hf-equipment-controls.md` | `draft` | [x] | [ ] | [ ] | [ ] |
-| KT 16: MF-HF Frequency & Emission Selection | `content/element-1/kt-16-mf-hf-frequency-emission-selection.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 16: MF-HF Frequency & Emission Selection | `content/element-1/kt-16-mf-hf-frequency-emission-selection.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 17: Equipment Tests | `content/element-1/kt-17-equipment-tests.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 18: Equipment Faults | `content/element-1/kt-18-equipment-faults.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | **Subelement D: Other Equipment** | `content/element-1/subelement-d/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |

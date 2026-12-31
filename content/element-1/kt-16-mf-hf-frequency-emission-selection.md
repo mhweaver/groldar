@@ -5,8 +5,8 @@ subelement: "C"
 subelement_title: "Equipment Operations"
 key_topic: 16
 weight: 16
-status: "stub"
-summary: "Practice all 6 official FCC questions (1-16C1–1-16C6) for MF-HF Frequency & Emission Selection while full textbook prose is in progress."
+status: "draft"
+summary: "Calling other ships on 2182 kHz or Ch 16, J3E SSB emission on 2182 kHz, simplex vs. paired (duplex) frequencies, and decoding ITU HF channel numbers."
 questions:
   - "1-16C1"
   - "1-16C2"
@@ -15,9 +15,42 @@ questions:
   - "1-16C5"
   - "1-16C6"
 sources:
-  - "2009 FCC Commercial Element 1 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 16 — 1-16C1 through 1-16C6)"
+  - "2009 FCC Commercial Element 1 Question Pool (Subelement C, Key Topic 16 — 1-16C1 through 1-16C6)"
+  - "47 CFR § 80.369, § 80.371 — MF/HF distress, calling, and working frequencies (eCFR)"
 ---
 
-> **DRAFT · Stub.** Full original textbook prose and diagrams for **MF-HF Frequency & Emission Selection** (Element 1, Subelement C: Equipment Operations, Key Topic 16) are coming soon. All 6 official FCC exam questions (1-16C1–1-16C6) are available right now in the interactive quiz below.
+## The MF Voice Distress and Calling Frequency: `2182 kHz`
+
+On the medium-frequency (MF) marine band, **`2182 kHz`** serves the same universal role that Channel 16 plays on VHF: it is the international **MF radiotelephony calling and distress frequency** {{< q "1-16C2" >}}. *(Watch out for `2670 kHz`, which is the U.S. Coast Guard working frequency for marine safety/weather broadcasts—not the international calling/distress frequency.)*
+
+When operating radiotelephony on `2182 kHz`, the mandatory emission is **`J3E` — single-sideband, suppressed-carrier telephony** (upper sideband) {{< q "1-16C4" >}}. Single sideband packs more intelligible talk power into narrow bandwidth with far less wasted carrier energy than old double-sideband AM (`A3E`).
+
+To hail another ship by voice, normally call on **`2182 kHz` or VHF Channel 16**, *unless* you know the other vessel maintains a simultaneous watch on a specific intership working frequency {{< q "1-16C1" >}}.
+
+## Simplex vs. Paired (Duplex) Frequencies
+
+MF and HF marine channels split cleanly by who you are calling:
+
+- **Paired (duplex) frequencies** assign one frequency for ship-to-shore transmit and a separate frequency for shore-to-ship receive. For general communications, paired frequencies are **normally used with public coast stations** (allowing telephone-patch connections without transmit/receive collisions) {{< q "1-16C3" >}}.
+- **Simplex frequencies** use the exact same frequency in both directions. For general communications, simplex frequencies are **normally used between ship stations, and between ship stations and private coast stations** {{< q "1-16C6" >}}.
+
+## Decoding ITU HF Channel Numbers
+
+High-frequency marine radiotelephone channels use a compact 3- or 4-digit ITU numbering system where the **leading digits identify the MHz band** and the **last two digits identify the channel number inside that band**. For example:
+
+- **`ITU Channel 1212`** = `12` (the **12 MHz** band) + `12` (the **12th channel** in that band) {{< q "1-16C5" >}}.
+
+Other bands follow the same rule (`401` = 4 MHz Ch 1, `824` = 8 MHz Ch 24, `1610` = 16 MHz Ch 10), so you never need to memorize raw kHz tables just to spot the band.
+
+## Quick Exam Checkpoints
+
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Normal frequency to call another ship (voice) | **`2182 kHz` or Ch 16** (unless known watch on another intership freq) | {{< q "1-16C1" >}} |
+| MF radiotelephony calling & distress frequency | **`2182 kHz`** (2670 kHz is USCG working/weather) | {{< q "1-16C2" >}} |
+| Paired (duplex) frequencies are normally used with | **Public coast stations** | {{< q "1-16C3" >}} |
+| Emission on MF distress/calling voice frequency | **`J3E`** (SSB suppressed-carrier telephony) | {{< q "1-16C4" >}} |
+| Meaning of HF `ITU Channel 1212` | **12th channel in the 12 MHz band** | {{< q "1-16C5" >}} |
+| Simplex frequencies are normally used between | **Ships**, and **ships ↔ private coast stations** | {{< q "1-16C6" >}} |
 
 {{< pool-quiz >}}
