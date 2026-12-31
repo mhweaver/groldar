@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="Optimal Receiver IF Filter Bandwidths by Mode" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Optimal Receiver IF Filter Bandwidths by Mode</title>
+  <desc>Nested IF filter passband comparison showing 2.4 kHz SSB, 10 kHz AM, and 15 kHz FM bandwidths centered on f_IF, plus a SAW filter summary.</desc>
+
+  <defs>
+    <marker id="e3k45-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k45-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k45-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k45-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="390" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">IF Filter Bandwidths by Modulation Mode &amp; SAW Filters</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Match the IF passband to be just slightly wider than the desired signal&#x27;s occupied bandwidth (3-45F5, 3-45F6).</text>
+  <rect x="24" y="72" width="872" height="232" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Nested IF Passband Comparison (Centered on f_IF)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Drawn to relative horizontal scale: SSB 2.4 kHz, AM 10 kHz, Wideband FM 15 kHz</text>
+<line x1="80" y1="262" x2="840" y2="262" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+<line x1="460" y1="128" x2="460" y2="268" stroke="var(--svg-muted, #526277)" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <text x="460" y="286" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">f_IF (Center Frequency)</text>
+<path d="M 140 262 L 195 142 L 725 142 L 780 262" fill="var(--svg-amber, #b45309)" fill-opacity="0.10" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <text x="460" y="134" font-size="12" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">15 kHz — Wideband FM Voice (3-45F1)</text>
+<path d="M 250 262 L 295 178 L 625 178 L 670 262" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.13" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.4"/>
+  <text x="460" y="170" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">10 kHz — Double-Sideband AM (3-45F4)</text>
+<path d="M 404 262 L 420 218 L 500 218 L 516 262" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.22" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
+  <text x="460" y="210" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">2.4 kHz — SSB Voice (3-45F3)</text>
+  <text x="102" y="162" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Too wide →</text>
+  <text x="102" y="176" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">extra noise &amp;</text>
+  <text x="102" y="190" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">adjacent QRM</text>
+  <text x="768" y="162" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">← Too narrow</text>
+  <text x="768" y="176" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">clips sidebands</text>
+  <text x="768" y="190" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">&amp; distorts audio</text>
+  <rect x="24" y="318" width="872" height="56" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="342" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Surface Acoustic Wave (SAW) Filter (3-45F2)</text>
+  <text x="40" y="359" font-size="11.5" fill="var(--svg-muted, #526277)">Converts RF electrical signals into mechanical surface waves on a piezoelectric substrate for compact, sharp VHF/UHF bandpass selectivity.</text>
+</svg>

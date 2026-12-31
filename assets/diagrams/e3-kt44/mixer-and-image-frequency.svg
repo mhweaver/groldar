@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" role="img" aria-label="Superheterodyne Mixer and Image Frequency Rejection" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Superheterodyne Mixer and Image Frequency Rejection</title>
+  <desc>Frequency axis showing desired signal, LO, image frequency separated by 2x IF, RF stage bandpass filtering, and nonlinear mixer output products.</desc>
+
+  <defs>
+    <marker id="e3k44-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k44-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k44-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k44-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Mixer Frequency Conversion &amp; Image Frequency Rejection</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">The image sits 2 × IF away from the desired signal on the opposite side of the Local Oscillator (LO).</text>
+  <rect x="24" y="72" width="872" height="206" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Symmetric Image Frequency Around the LO (High- vs Low-Side Injection)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Example (3-44F1): Desired = 151.000 MHz, IF = 11.000 MHz, LO = 140.000 MHz → Image = 129.000 MHz</text>
+<path d="M 552 238 Q 620 232 642 152 Q 668 118 694 152 Q 716 232 784 238 Z" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.14" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <text x="668" y="128" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">RF Stage Filter</text>
+<line x1="72" y1="238" x2="848" y2="238" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+<line x1="252" y1="238" x2="252" y2="148" stroke="var(--svg-red, #b91c1c)" stroke-width="3" stroke-dasharray="6,4"/>
+  <text x="252" y="138" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Image Frequency</text>
+  <text x="252" y="256" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">129.000 MHz</text>
+  <text x="252" y="270" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Rejected in RF Stage (3-44F3)</text>
+<line x1="460" y1="238" x2="460" y2="138" stroke="var(--svg-amber, #b45309)" stroke-width="3"/>
+  <text x="460" y="128" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Local Oscillator (LO)</text>
+  <text x="460" y="256" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">140.000 MHz</text>
+<line x1="668" y1="238" x2="668" y2="148" stroke="var(--svg-teal, #0d7a6f)" stroke-width="3"/>
+  <text x="668" y="256" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">151.000 MHz (Desired)</text>
+<line x1="258" y1="196" x2="454" y2="196" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-start="url(#e3k44-arr-accent)" marker-end="url(#e3k44-arr-accent)"/>
+  <text x="356" y="189" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">IF = 11 MHz</text>
+<line x1="466" y1="196" x2="662" y2="196" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-start="url(#e3k44-arr-accent)" marker-end="url(#e3k44-arr-accent)"/>
+  <text x="564" y="189" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">IF = 11 MHz</text>
+<line x1="256" y1="168" x2="664" y2="168" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6" marker-start="url(#e3k44-arr-red)" marker-end="url(#e3k44-arr-red)"/>
+<rect x="394" y="156" width="132" height="22" rx="4" fill="var(--svg-surface, #ffffff)"/>
+  <text x="460" y="171" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Separation = 2 × IF</text>
+  <rect x="24" y="294" width="872" height="98" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="318" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Nonlinear Mixer Outputs (3-44F2, 3-44F4, 3-44F6)</text>
+  <text x="40" y="335" font-size="11.5" fill="var(--svg-muted, #526277)">Mixing two frequencies produces originals plus sum and difference; overdrive creates spurious signals</text>
+<rect x="48" y="340" width="150" height="36" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="123" y="362" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">f_RF  +  f_LO</text>
+<line x1="198" y1="358" x2="246" y2="358" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k44-arr-accent)"/>
+<circle cx="268" cy="358" r="20" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2"/>
+  <text x="268" y="363" font-size="18" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">⊗</text>
+<line x1="288" y1="358" x2="334" y2="358" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k44-arr-accent)"/>
+<rect x="338" y="340" width="290" height="36" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="483" y="362" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">f_RF ,  f_LO ,  |f_RF − f_LO| ,  (f_RF + f_LO)</text>
+<rect x="646" y="340" width="228" height="36" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
+  <text x="760" y="362" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Overdrive → Spurious Signals</text>
+</svg>

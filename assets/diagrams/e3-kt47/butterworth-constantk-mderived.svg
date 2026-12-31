@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Butterworth, Constant-k, and m-Derived Filter Comparison" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Butterworth, Constant-k, and m-Derived Filter Comparison</title>
+  <desc>Three-column amplitude vs frequency response comparison of Butterworth, Constant-k, and m-Derived filters.</desc>
+
+  <defs>
+    <marker id="e3k47-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k47-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k47-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k47-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="320" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Filter Design Prototypes Compared</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Butterworth maximizes passband flatness; Constant-k attenuates far out; m-Derived notches sharply near cutoff.</text>
+  <rect x="24" y="72" width="278" height="228" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Butterworth (3-47F6)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Maximally flat over passband</text>
+<line x1="50" y1="234" x2="278" y2="234" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+<line x1="50" y1="138" x2="50" y2="234" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+<path d="M 50 156 L 156 156 Q 190 158 214 196 L 266 232" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.8"/>
+  <text x="112" y="149" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">0 dB Flat — No Ripple</text>
+  <text x="163" y="260" font-size="11.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Zero passband ripple</text>
+  <text x="163" y="278" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Smooth monotonic roll-off</text>
+  <rect x="321" y="72" width="278" height="228" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="337" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Constant-k (3-47F5)</text>
+  <text x="337" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">High attenuation far from cutoff</text>
+<line x1="347" y1="234" x2="575" y2="234" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+<line x1="347" y1="138" x2="347" y2="234" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+<path d="M 347 156 L 428 156 Q 464 162 496 202 L 568 232" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.8"/>
+  <text x="516" y="186" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Deep Far-Out</text>
+  <text x="516" y="199" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Attenuation</text>
+  <text x="460" y="260" font-size="11.5" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Gentle knee near cutoff</text>
+  <text x="460" y="278" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Strong stopband far away</text>
+  <rect x="618" y="72" width="278" height="228" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="634" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. m-Derived (3-46F6, 3-47F4)</text>
+  <text x="634" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Steep trap notch right past cutoff</text>
+<line x1="644" y1="234" x2="872" y2="234" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+<line x1="644" y1="138" x2="644" y2="234" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+<path d="M 644 156 L 732 156 L 758 232 L 792 198 Q 832 206 868 220" fill="none" stroke="var(--svg-red, #b91c1c)" stroke-width="2.8"/>
+  <text x="758" y="250" font-size="9.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Trap Notch</text>
+  <text x="757" y="266" font-size="11.5" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Razor-sharp notch near cutoff</text>
+  <text x="757" y="282" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Often paired with Constant-k</text>
+</svg>

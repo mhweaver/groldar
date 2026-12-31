@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="FM Pre-Emphasis, De-Emphasis, Squelch Types, and DSP" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>FM Pre-Emphasis, De-Emphasis, Squelch Types, and DSP</title>
+  <desc>Diagram showing TX pre-emphasis plus RX de-emphasis yielding flat audio with reduced hiss, three squelch types, and the ADC-DSP-DAC audio pipeline.</desc>
+
+  <defs>
+    <marker id="e3k49-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k49-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k49-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k49-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="390" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">FM Pre-Emphasis / De-Emphasis, Squelch Mechanisms &amp; DSP</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Complementary treble tilt improves FM SNR; squelch mutes idle audio; DSP suppresses noise digitally.</text>
+  <rect x="24" y="72" width="426" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. FM Pre-Emphasis + De-Emphasis (3-49F2)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Boost highs at TX, cut highs + hiss at RX = flat audio</text>
+<rect x="44" y="128" width="106" height="72" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="97" y="144" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">TX Pre-Emph</text>
+<path d="M 56 186 L 86 186 L 138 154" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.4"/>
+  <text x="162" y="168" font-size="18" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">+</text>
+<rect x="176" y="128" width="106" height="72" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
+  <text x="229" y="144" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">RX De-Emph</text>
+<path d="M 188 154 L 218 154 L 270 186" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <text x="294" y="168" font-size="18" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">=</text>
+<rect x="308" y="128" width="122" height="72" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
+  <text x="369" y="144" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Flat Audio</text>
+<path d="M 322 170 L 416 170" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <text x="369" y="189" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Lower Hiss / Noise</text>
+  <rect x="470" y="72" width="426" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="486" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Three Squelch Mechanisms (3-49F3–F5)</text>
+  <text x="486" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Audio gate remains muted until the required condition is met</text>
+<rect x="488" y="124" width="122" height="82" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="549" y="144" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Noise Squelch</text>
+  <text x="549" y="164" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Triggered by:</text>
+  <text x="549" y="180" font-size="10" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">High-Freq Noise</text>
+  <text x="549" y="195" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(3-49F4)</text>
+<rect x="622" y="124" width="122" height="82" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
+  <text x="683" y="144" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">CTCSS</text>
+  <text x="683" y="164" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Sub-audible:</text>
+  <text x="683" y="180" font-size="10" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Continuous Tone</text>
+  <text x="683" y="195" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(3-49F3)</text>
+<rect x="756" y="124" width="122" height="82" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
+  <text x="817" y="144" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">DCS</text>
+  <text x="817" y="164" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Sub-audible:</text>
+  <text x="817" y="180" font-size="10" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Digital Code</text>
+  <text x="817" y="195" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(3-49F5)</text>
+  <rect x="24" y="240" width="872" height="132" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Digital Signal Processing (DSP) Audio Pipeline (3-49F1, 3-49F6)</text>
+  <text x="40" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Adaptive filtering &amp; autocorrelation separate periodic voice/CW signals from random noise</text>
+<rect x="48" y="302" width="142" height="46" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.5"/>
+  <text x="119" y="329" font-size="12" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Analog Audio</text>
+<line x1="190" y1="325" x2="232" y2="325" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e3k49-arr-accent)"/>
+<rect x="236" y="302" width="108" height="46" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="290" y="329" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">ADC</text>
+<line x1="344" y1="325" x2="386" y2="325" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e3k49-arr-accent)"/>
+<rect x="390" y="294" width="212" height="62" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <text x="496" y="318" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">DSP Processor</text>
+  <text x="496" y="336" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Adaptive Filter • Autocorrelation</text>
+  <text x="496" y="349" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Reduces Random Noise</text>
+<line x1="602" y1="325" x2="644" y2="325" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e3k49-arr-accent)"/>
+<rect x="648" y="302" width="108" height="46" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="702" y="329" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">DAC</text>
+<line x1="756" y1="325" x2="788" y2="325" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e3k49-arr-accent)"/>
+<rect x="792" y="302" width="84" height="46" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
+  <text x="834" y="329" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Speaker</text>
+</svg>

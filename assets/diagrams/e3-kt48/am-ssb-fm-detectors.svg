@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" role="img" aria-label="AM, SSB/CW, and FM Detectors" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>AM, SSB/CW, and FM Detectors</title>
+  <desc>Three stacked demodulator block diagrams: AM diode envelope detector, SSB/CW product detector with BFO, and FM limiter plus discriminator and CTCSS high-pass filter.</desc>
+
+  <defs>
+    <marker id="e3k48-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k48-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k48-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k48-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Demodulators (Detectors): Recovering Intelligence From RF (3-48F6)</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Each modulation type requires a matching detector circuit to extract clean audio without distortion or sub-audible tones.</text>
+  <rect x="24" y="72" width="872" height="92" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. AM — Diode Envelope Detector (3-48F3)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Simple rectification + RC low-pass filtering extracts the AM modulation envelope</text>
+<rect x="52" y="122" width="150" height="32" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.3"/>
+  <text x="127" y="142" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">AM IF Signal</text>
+<line x1="202" y1="138" x2="256" y2="138" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e3k48-arr-accent)"/>
+<rect x="260" y="118" width="320" height="38" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.9"/>
+  <text x="420" y="141" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Diode + RC Low-Pass Filter</text>
+<line x1="580" y1="138" x2="634" y2="138" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e3k48-arr-accent)"/>
+<rect x="638" y="122" width="220" height="32" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.3"/>
+  <text x="748" y="142" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Recovered AM Audio</text>
+  <rect x="24" y="178" width="872" height="112" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="202" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. SSB / CW — Product Detector (3-48F1)</text>
+  <text x="40" y="219" font-size="11.5" fill="var(--svg-muted, #526277)">Re-inserts the suppressed carrier locally using a Beat Frequency Oscillator (BFO)</text>
+<rect x="52" y="218" width="150" height="32" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.3"/>
+  <text x="127" y="238" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">SSB / CW IF</text>
+<line x1="202" y1="234" x2="314" y2="234" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#e3k48-arr-teal)"/>
+<circle cx="338" cy="234" r="20" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <text x="338" y="239" font-size="18" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">⊗</text>
+<rect x="268" y="260" width="140" height="22" rx="4" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="338" y="275" font-size="10" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">BFO / Local Carrier</text>
+<line x1="358" y1="234" x2="634" y2="234" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#e3k48-arr-teal)"/>
+  <text x="496" y="226" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Product Detector (Mixer)</text>
+<rect x="638" y="218" width="220" height="32" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.3"/>
+  <text x="748" y="238" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Intelligible SSB / CW Audio</text>
+  <rect x="24" y="304" width="872" height="92" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="328" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. FM — Limiter + Frequency Discriminator + CTCSS HPF (3-48F2, 3-48F4, 3-48F5)</text>
+  <text x="40" y="345" font-size="11.5" fill="var(--svg-muted, #526277)">Converts frequency deviation to voltage; high-pass filter blocks sub-audible CTCSS tones from speaker</text>
+<rect x="52" y="352" width="110" height="32" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.3"/>
+  <text x="107" y="372" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">FM IF</text>
+<line x1="162" y1="368" x2="194" y2="368" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-end="url(#e3k48-arr-amber)"/>
+<rect x="198" y="350" width="96" height="36" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.7"/>
+  <text x="246" y="372" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Limiter</text>
+<line x1="294" y1="368" x2="326" y2="368" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-end="url(#e3k48-arr-amber)"/>
+<rect x="330" y="350" width="150" height="36" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
+  <text x="405" y="372" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Discriminator</text>
+<line x1="480" y1="368" x2="512" y2="368" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-end="url(#e3k48-arr-amber)"/>
+<rect x="516" y="350" width="136" height="36" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.7"/>
+  <text x="584" y="366" font-size="10.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">High-Pass Filter</text>
+  <text x="584" y="380" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(Removes CTCSS)</text>
+<line x1="652" y1="368" x2="684" y2="368" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-end="url(#e3k48-arr-amber)"/>
+<rect x="688" y="352" width="170" height="32" rx="5" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.3"/>
+  <text x="773" y="372" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Clean FM Voice Audio</text>
+</svg>

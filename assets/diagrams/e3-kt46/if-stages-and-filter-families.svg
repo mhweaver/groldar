@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="IF Stage Roles and Filter Families" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>IF Stage Roles and Filter Families</title>
+  <desc>Diagram comparing 1st IF selectivity vs final IF gain, plus Chebyshev passband ripple and m-derived near-cutoff notch responses.</desc>
+
+  <defs>
+    <marker id="e3k46-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k46-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k46-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k46-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="420" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">IF Stage Division of Labor &amp; Chebyshev vs. m-Derived Filter Shapes</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">First IF drives selectivity; final IF drives gain. Filter prototypes trade passband flatness for skirt steepness.</text>
+  <rect x="24" y="70" width="872" height="118" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="94" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Superheterodyne IF Strip Roles</text>
+  <text x="40" y="111" font-size="11.5" fill="var(--svg-muted, #526277)">Selecting IF frequency balances Image Rejection vs. Selectivity (3-46F2)</text>
+<rect x="52" y="124" width="136" height="48" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.6"/>
+  <text x="120" y="152" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">1st Mixer</text>
+<line x1="188" y1="148" x2="226" y2="148" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k46-arr-accent)"/>
+<rect x="230" y="118" width="218" height="60" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <text x="339" y="141" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">1st IF Stage</text>
+  <text x="339" y="158" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Primary: SELECTIVITY (3-46F3)</text>
+  <text x="339" y="171" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Narrow roofing / crystal filter</text>
+<line x1="448" y1="148" x2="486" y2="148" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k46-arr-accent)"/>
+<rect x="490" y="118" width="218" height="60" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <text x="599" y="141" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Final IF Stage</text>
+  <text x="599" y="158" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Primary: GAIN (3-46F1)</text>
+  <text x="599" y="171" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Brings signal up for detection</text>
+<line x1="708" y1="148" x2="746" y2="148" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k46-arr-accent)"/>
+<rect x="750" y="124" width="120" height="48" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.6"/>
+  <text x="810" y="152" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Detector</text>
+  <rect x="24" y="204" width="426" height="198" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="228" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Chebyshev vs. Butterworth</text>
+  <text x="40" y="245" font-size="11.5" fill="var(--svg-muted, #526277)">Chebyshev allows passband ripple for steeper roll-off (3-46F5)</text>
+<line x1="60" y1="372" x2="424" y2="372" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+<line x1="60" y1="262" x2="60" y2="372" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+<path d="M 60 284 L 220 284 Q 262 284 290 326 L 348 368" fill="none" stroke="var(--svg-muted, #526277)" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="165" y="274" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Butterworth (flat)</text>
+<path d="M 60 284 Q 82 272 104 284 Q 126 296 148 284 Q 170 272 192 284 Q 214 296 234 284 L 254 366 L 310 370" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.5"/>
+  <text x="146" y="314" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Passband Ripple</text>
+  <text x="336" y="326" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Steeper Skirt</text>
+  <rect x="470" y="204" width="426" height="198" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="486" y="228" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. m-Derived vs. Constant-k</text>
+  <text x="486" y="245" font-size="11.5" fill="var(--svg-muted, #526277)">m-Derived adds a deep trap notch right past cutoff (3-46F6)</text>
+<line x1="506" y1="372" x2="870" y2="372" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+<line x1="506" y1="262" x2="506" y2="372" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+<path d="M 506 284 L 642 284 Q 704 292 752 332 L 856 368" fill="none" stroke="var(--svg-muted, #526277)" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="790" y="328" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Constant-k</text>
+<path d="M 506 284 L 640 284 L 672 370 L 714 334 Q 778 344 856 364" fill="none" stroke="var(--svg-red, #b91c1c)" stroke-width="2.5"/>
+  <text x="672" y="390" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Sharp Trap Notch</text>
+  <text x="578" y="274" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Passband</text>
+  <text x="768" y="278" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Near-Cutoff Notch</text>
+</svg>

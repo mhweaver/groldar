@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" role="img" aria-label="VHF Receiver Front-End Architecture and RF Gain Balance" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>VHF Receiver Front-End Architecture and RF Gain Balance</title>
+  <desc>Signal chain from antenna through preselector, GaAsFET low-noise RF amplifier, first mixer, and IF strip, plus the RF gain sweet spot bar.</desc>
+
+  <defs>
+    <marker id="e3k42-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k42-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k42-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k42-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="380" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Receiver Front-End Architecture &amp; RF Gain Balance</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">The preselector rejects out-of-band energy; the LNA sets noise figure without overloading the first mixer.</text>
+  <rect x="24" y="72" width="872" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Front-End Signal Chain</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Antenna through preselector, GaAsFET LNA, first mixer, and IF strip</text>
+<line x1="68" y1="130" x2="68" y2="184" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+<line x1="54" y1="130" x2="68" y2="148" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+<line x1="82" y1="130" x2="68" y2="148" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <text x="68" y="202" font-size="11" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Antenna</text>
+<line x1="68" y1="158" x2="108" y2="158" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k42-arr-accent)"/>
+<rect x="112" y="128" width="152" height="62" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="188" y="150" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Preselector</text>
+  <text x="188" y="167" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Front-End Selectivity</text>
+  <text x="188" y="181" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(3-42F1)</text>
+<line x1="264" y1="158" x2="296" y2="158" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k42-arr-accent)"/>
+<rect x="300" y="122" width="208" height="74" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <text x="404" y="145" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">RF Amp / GaAsFET LNA</text>
+  <text x="404" y="163" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Improves Noise Figure</text>
+  <text x="404" y="178" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">High Gain • Low Noise Floor</text>
+  <text x="404" y="191" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(3-42F2, 3-42F5, 3-42F6)</text>
+<line x1="508" y1="158" x2="540" y2="158" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k42-arr-accent)"/>
+<rect x="544" y="128" width="144" height="62" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="616" y="150" font-size="12.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">First Mixer</text>
+  <text x="616" y="167" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Relatively Noisy Stage</text>
+  <text x="616" y="181" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Vulnerable to IMD</text>
+<line x1="688" y1="158" x2="720" y2="158" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2" marker-end="url(#e3k42-arr-accent)"/>
+<rect x="724" y="128" width="150" height="62" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.8"/>
+  <text x="799" y="150" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">IF Strip</text>
+  <text x="799" y="167" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Provides Bulk of</text>
+  <text x="799" y="181" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Receiver Gain</text>
+  <rect x="24" y="240" width="872" height="120" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. RF Front-End Gain Sweet Spot</text>
+  <text x="40" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Balance sensitivity against intermodulation distortion (IMD) in the mixer</text>
+<rect x="44" y="294" width="268" height="46" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-muted, #526277)" stroke-width="1.4"/>
+  <text x="178" y="314" font-size="12" font-weight="700" fill="var(--svg-muted, #526277)" text-anchor="middle">Too Little Gain</text>
+  <text x="178" y="330" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Weak signals buried in mixer noise</text>
+<rect x="322" y="290" width="276" height="54" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <text x="460" y="312" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">JUST RIGHT (Optimal RF Gain)</text>
+  <text x="460" y="330" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Enough to overcome mixer noise (3-42F3)</text>
+<rect x="608" y="294" width="268" height="46" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
+  <text x="742" y="314" font-size="12" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Too Much Gain</text>
+  <text x="742" y="330" font-size="10.5" font-weight="400" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Mixer overload &amp; IMD spurs (3-42F4)</text>
+</svg>

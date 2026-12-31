@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="Receiver Performance Diagnostics and Interference Remedies" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Receiver Performance Diagnostics and Interference Remedies</title>
+  <desc>Four-panel diagnostic summary covering low-pass filter placement, AVC Point 4 voltage monitoring, cross-modulation overload, and ignition EMI suppression.</desc>
+
+  <defs>
+    <marker id="e3k50-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e3k50-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e3k50-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e3k50-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="390" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="24" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Receiver Performance Diagnostics &amp; Interference Remedies</text>
+  <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Four key practical diagnostics: low-pass filter placement, AVC monitoring, cross-modulation, and ignition EMI.</text>
+  <rect x="24" y="72" width="426" height="148" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Where Low-Pass Filters Belong (3-50F1)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Used to smooth DC or reject high frequencies</text>
+  <text x="48" y="142" font-size="12" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">✓  AVC / AGC Circuit — smooths DC control voltage</text>
+  <text x="48" y="168" font-size="12" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">✓  Power Supply — removes AC ripple and hum</text>
+  <text x="48" y="194" font-size="12" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="start">✗  Oscillator Stage — needs tuned band-pass tank</text>
+  <rect x="470" y="72" width="426" height="148" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="486" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Signal Strength at Figure 3F15 Point 4 (3-50F5)</text>
+  <text x="486" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Measure DC AVC/AGC feedback line with a voltmeter</text>
+<rect x="498" y="138" width="110" height="44" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.5"/>
+  <text x="553" y="164" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">IF / RF Stages</text>
+<rect x="646" y="138" width="96" height="44" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="694" y="164" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Detector</text>
+<line x1="608" y1="160" x2="646" y2="160" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e3k50-arr-accent)"/>
+<path d="M 694 182 L 694 202 L 553 202 L 553 184" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#e3k50-arr-teal)"/>
+<circle cx="624" cy="202" r="9" fill="var(--svg-teal, #0d7a6f)"/>
+  <text x="624" y="206" font-size="11" font-weight="700" fill="var(--svg-surface, #ffffff)" text-anchor="middle">4</text>
+<rect x="760" y="134" width="114" height="58" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <text x="817" y="155" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">DC Voltmeter</text>
+  <text x="817" y="173" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">V_DC ∝ Signal</text>
+  <text x="817" y="186" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Strength</text>
+<path d="M 633 202 L 817 202 L 817 192" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <rect x="24" y="236" width="426" height="134" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="260" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Cross-Modulation &amp; Overload (3-50F2, 3-50F3)</text>
+  <text x="40" y="277" font-size="11.5" fill="var(--svg-muted, #526277)">Strong unwanted signal transfers its modulation onto desired carrier</text>
+<rect x="48" y="294" width="114" height="46" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.6"/>
+  <text x="105" y="314" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Strong Out-of-</text>
+  <text x="105" y="329" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Band Signal</text>
+<line x1="162" y1="317" x2="196" y2="317" stroke="var(--svg-red, #b91c1c)" stroke-width="2" marker-end="url(#e3k50-arr-red)"/>
+<rect x="200" y="294" width="116" height="46" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
+  <text x="258" y="314" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Nonlinear</text>
+  <text x="258" y="329" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">RF Front End</text>
+<line x1="316" y1="317" x2="346" y2="317" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-end="url(#e3k50-arr-amber)"/>
+  <text x="391" y="314" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Cross-Mod</text>
+  <text x="391" y="329" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Interference</text>
+  <rect x="470" y="236" width="426" height="134" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="486" y="260" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">4. Ignition Noise &amp; EMI Suppression (3-50F4, 3-50F6)</text>
+  <text x="486" y="277" font-size="11.5" fill="var(--svg-muted, #526277)">Stop broadband vehicle spark noise at the source</text>
+  <text x="494" y="304" font-size="11.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• Use resistor-type spark plugs &amp; resistive cables</text>
+  <text x="494" y="327" font-size="11.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• Bond hood/chassis straps &amp; bypass generator/alternator</text>
+  <text x="494" y="350" font-size="11.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">• Noise blanker clips sharp impulse spikes in IF</text>
+</svg>

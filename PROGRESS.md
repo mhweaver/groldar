@@ -31,9 +31,9 @@ python3 scripts/progress.py --write
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
-| Element 3 | 118 | 78 | 40 | 0 | 0 | 0 |
+| Element 3 | 118 | 68 | 50 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **205** | **135** | **70** | **0** | **0** | **0** |
+| **Total** | **205** | **125** | **80** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -75,7 +75,7 @@ python3 scripts/progress.py --write
 | KT 23: Survival Craft VHF | `content/element-1/kt-23-survival-craft-vhf.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 24: NAVTEX | `content/element-1/kt-24-navtex.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 3 (40/118 drafted or further)
+## Element 3 (50/118 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -126,16 +126,16 @@ python3 scripts/progress.py --write
 | KT 39: Microprocessors | `content/element-3/kt-39-microprocessors.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 40: Counters, Dividers, Converters | `content/element-3/kt-40-counters-dividers-converters.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement F: Receivers** | `content/element-3/subelement-f/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 41: Receiver Theory | `content/element-3/kt-41-receiver-theory.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 42: RF Amplifiers | `content/element-3/kt-42-rf-amplifiers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 43: Oscillators | `content/element-3/kt-43-oscillators.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 44: Mixers | `content/element-3/kt-44-mixers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 45: IF Amplifiers | `content/element-3/kt-45-if-amplifiers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 46: Filters and IF Amplifiers | `content/element-3/kt-46-filters-and-if-amplifiers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 47: Filters | `content/element-3/kt-47-filters.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 48: Detectors | `content/element-3/kt-48-detectors.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 49: Audio & Squelch Circuits | `content/element-3/kt-49-audio-squelch-circuits.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 50: Receiver Performance | `content/element-3/kt-50-receiver-performance.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 41: Receiver Theory | `content/element-3/kt-41-receiver-theory.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 42: RF Amplifiers | `content/element-3/kt-42-rf-amplifiers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 43: Oscillators | `content/element-3/kt-43-oscillators.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 44: Mixers | `content/element-3/kt-44-mixers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 45: IF Amplifiers | `content/element-3/kt-45-if-amplifiers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 46: Filters and IF Amplifiers | `content/element-3/kt-46-filters-and-if-amplifiers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 47: Filters | `content/element-3/kt-47-filters.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 48: Detectors | `content/element-3/kt-48-detectors.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 49: Audio & Squelch Circuits | `content/element-3/kt-49-audio-squelch-circuits.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 50: Receiver Performance | `content/element-3/kt-50-receiver-performance.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement G: Transmitters** | `content/element-3/subelement-g/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 51: Amplifiers-1 | `content/element-3/kt-51-amplifiers-1.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 52: Amplifiers-2 | `content/element-3/kt-52-amplifiers-2.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
