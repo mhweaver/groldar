@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" role="img" aria-label="RADAR Noise and Interference Diagnostics" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>RADAR Noise and Interference Diagnostics</title>
+  <desc>3x2 diagnostic grid summarizing thermal receiver noise, masking small targets, LCD erratic video, isolation mitigation, weather and sea return, and steady tone interference on shipboard communications receivers.</desc>
+
+  <defs>
+    <marker id="e8k27-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k27-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k27-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k27-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="390" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">RADAR Noise &amp; Interference Diagnostics</text>
+  <text x="28" y="54" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Primary noise source, target masking, LCD symptoms, isolation fix, weather/sea clutter, and comm-RX tone (8-27C1–C6)</text>
+  <rect x="24" y="72" width="832" height="294" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Key Topic 27 Diagnostic Grid</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Six core troubleshooting facts for radar receiver noise and external interference</text>
+  <rect x="44" y="132" width="254" height="102" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.7"/>
+  <rect x="44" y="132" width="254" height="28" rx="7" fill="var(--svg-amber, #b45309)" fill-opacity="0.11"/>
+  <text x="56" y="150" font-size="11.0" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Primary Noise Source</text>
+  <text x="286" y="150" font-size="9.4" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">8-27C2</text>
+  <text x="58" y="190" font-size="10.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Thermal Noise</text>
+  <text x="58" y="210" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">From warm mixer &amp; IF components</text>
+  <rect x="314" y="132" width="254" height="102" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.7"/>
+  <rect x="314" y="132" width="254" height="28" rx="7" fill="var(--svg-red, #b91c1c)" fill-opacity="0.11"/>
+  <text x="326" y="150" font-size="11.0" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Target Hazard</text>
+  <text x="556" y="150" font-size="9.4" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">8-27C6</text>
+  <text x="328" y="190" font-size="10.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Masks Small Targets</text>
+  <text x="328" y="210" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">High noise floor hides tiny echoes</text>
+  <rect x="584" y="132" width="252" height="102" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.7"/>
+  <rect x="584" y="132" width="252" height="28" rx="7" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.11"/>
+  <text x="596" y="150" font-size="11.0" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">LCD Symptom</text>
+  <text x="824" y="150" font-size="9.4" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">8-27C3</text>
+  <text x="598" y="190" font-size="10.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Erratic Video &amp; Intensity</text>
+  <text x="598" y="210" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Sharp speckled flashes on screen</text>
+  <rect x="44" y="248" width="254" height="102" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.7"/>
+  <rect x="44" y="248" width="254" height="28" rx="7" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.11"/>
+  <text x="56" y="266" font-size="11.0" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Best Mitigation</text>
+  <text x="286" y="266" font-size="9.4" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">8-27C1</text>
+  <text x="58" y="306" font-size="10.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Isolation</text>
+  <text x="58" y="326" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Shield noisy modulator &amp; motors</text>
+  <rect x="314" y="248" width="254" height="102" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.7"/>
+  <rect x="314" y="248" width="254" height="28" rx="7" fill="var(--svg-amber, #b45309)" fill-opacity="0.11"/>
+  <text x="326" y="266" font-size="11.0" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">Common Interference</text>
+  <text x="556" y="266" font-size="9.4" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">8-27C5</text>
+  <text x="328" y="306" font-size="10.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Weather &amp; Sea Return</text>
+  <text x="328" y="326" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Rain clouds &amp; nearby ocean waves</text>
+  <rect x="584" y="248" width="252" height="102" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.7"/>
+  <rect x="584" y="248" width="252" height="28" rx="7" fill="var(--svg-red, #b91c1c)" fill-opacity="0.11"/>
+  <text x="596" y="266" font-size="11.0" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">EMI on Ship Radio</text>
+  <text x="824" y="266" font-size="9.4" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">8-27C4</text>
+  <text x="598" y="306" font-size="10.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Steady Tone in Comm RX</text>
+  <text x="598" y="326" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Constant note at radar PRF</text>
+</svg>

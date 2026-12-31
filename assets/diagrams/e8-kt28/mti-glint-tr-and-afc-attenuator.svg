@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" role="img" aria-label="MTI Filter, Glint, Discriminator, Attenuator and TR Cell" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>MTI Filter, Glint, Discriminator, Attenuator and TR Cell</title>
+  <desc>Capstone diagram of Element 8 Subelement C showing MTI moving-target Doppler cancellation, glint fault from a bad MTI filter, discriminator LO control, RF attenuator placement, and TR cell mixer protection.</desc>
+
+  <defs>
+    <marker id="e8k28-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k28-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k28-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k28-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Receiving Systems Capstone: MTI, Glint &amp; Front-End Review</text>
+  <text x="28" y="54" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">MTI moving-target Doppler cancellation, glint fault (8-28C2, C4, C6), discriminator, attenuator &amp; TR cell (8-28C1, C3, C5)</text>
+  <rect x="24" y="72" width="832" height="166" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">MTI — Moving Target Indicator Filter (8-28C2, C4, C6)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Subtracts stationary echoes pulse-to-pulse so ONLY moving targets appear on the display</text>
+  <rect x="44" y="132" width="194" height="60" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-muted, #526277)" stroke-width="1.6"/>
+  <text x="141" y="155" font-size="10.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Raw Radar Echoes</text>
+  <text x="141" y="173" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Bridge/Land + Moving Ship</text>
+  <line x1="238" y1="162" x2="282" y2="162" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.9" marker-end="url(#e8k28-arr-accent)"/>
+  <rect x="286" y="128" width="276" height="68" rx="7" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.09" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.0"/>
+  <text x="424" y="152" font-size="11.4" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">MTI Doppler Cancellation Filter</text>
+  <text x="424" y="170" font-size="9.4" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Stationary Clutter → Cancelled (0)</text>
+  <text x="424" y="185" font-size="8.9" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">8-28C2, 8-28C6</text>
+  <line x1="562" y1="162" x2="606" y2="162" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.9" marker-end="url(#e8k28-arr-teal)"/>
+  <rect x="610" y="132" width="224" height="60" rx="7" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
+  <text x="722" y="155" font-size="10.8" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Display Output</text>
+  <text x="722" y="173" font-size="9.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">ONLY Moving Targets!</text>
+  <rect x="210" y="204" width="460" height="24" rx="5" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.3"/>
+  <text x="440" y="220" font-size="9.4" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Faulty MTI Filter → &quot;Glint&quot; (clutter shifting with each pulse — 8-28C4)</text>
+  <rect x="24" y="254" width="832" height="130" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="278" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Front-End Review Summary (8-28C1, C3, C5)</text>
+  <text x="40" y="295" font-size="11.5" fill="var(--svg-muted, #526277)">Three high-yield receiver front-end facts tying back to Fig. 8A1</text>
+  <rect x="44" y="308" width="252" height="62" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.7"/>
+  <text x="170" y="329" font-size="10.8" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Discriminator (8-28C1)</text>
+  <text x="170" y="347" font-size="9.2" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Generates corrective voltage to</text>
+  <text x="170" y="360" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">control klystron LO frequency</text>
+  <rect x="314" y="308" width="252" height="62" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.7"/>
+  <text x="440" y="329" font-size="10.8" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">RF Attenuator (8-28C3)</text>
+  <text x="440" y="347" font-size="9.2" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Located between Magnetron</text>
+  <text x="440" y="360" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">and AFC section (Fig. 8A1 Blk 47)</text>
+  <rect x="584" y="308" width="252" height="62" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.7"/>
+  <text x="710" y="329" font-size="10.8" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Ion-Discharge TR Cell (8-28C5)</text>
+  <text x="710" y="347" font-size="9.2" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Protects receiver mixer diode</text>
+  <text x="710" y="360" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">during high-power TX pulse</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" role="img" aria-label="Marine RADAR IF Amplifier Strip" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Marine RADAR IF Amplifier Strip</title>
+  <desc>Diagram of a 30/60 MHz marine radar IF strip showing 120 dB gain math, AGC/IAGC 20-40 dB range, overcoupling warning, adaptive short/long range bandwidth curves, and logarithmic vs linear dynamic range.</desc>
+
+  <defs>
+    <marker id="e8k22-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k22-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k22-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k22-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="440" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Marine RADAR 30 / 60 MHz IF Amplifier Strip</text>
+  <text x="28" y="54" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Adaptive bandwidth, 120 dB voltage gain math, logarithmic dynamic range, AGC/IAGC span, and overcoupling (8-22C1–C6)</text>
+  <rect x="24" y="72" width="832" height="166" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Multi-Stage IF Amplifier Strip (Usual IF: 30 or 60 MHz — 8-22C2)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Shielded high-gain stages boost microvolt mixer output to detector-ready volts</text>
+  <rect x="44" y="130" width="96" height="54" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="92" y="154" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2 µV In</text>
+  <text x="92" y="171" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">from Mixer</text>
+  <line x1="140" y1="157" x2="170" y2="157" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#e8k22-arr-accent)"/>
+  <rect x="174" y="124" width="388" height="66" rx="8" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.05" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <polygon points="194,136 194,178 264,157" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="219" y="161" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">IF 1</text>
+  <line x1="264" y1="157" x2="314" y2="157" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <polygon points="314,136 314,178 384,157" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="339" y="161" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">IF 2</text>
+  <line x1="384" y1="157" x2="434" y2="157" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <polygon points="434,136 434,178 504,157" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="459" y="161" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">IF 3</text>
+  <text x="528" y="152" font-size="16" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">···</text>
+  <line x1="562" y1="157" x2="594" y2="157" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e8k22-arr-amber)"/>
+  <rect x="598" y="130" width="96" height="54" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="646" y="154" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2 V Out</text>
+  <text x="646" y="171" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">to Detector</text>
+  <rect x="708" y="128" width="132" height="58" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="774" y="148" font-size="9.8" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Voltage Gain</text>
+  <text x="774" y="164" font-size="9.6" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">20 log₁₀(10⁶)</text>
+  <text x="774" y="180" font-size="10.6" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">= 120 dB (C6)</text>
+  <path d="M 646 184 L 646 212 L 230 212 L 230 192" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.6" marker-end="url(#e8k22-arr-amber)"/>
+  <text x="420" y="226" font-size="9.6" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">AGC / IAGC Control Range: 20 to 40 dB (8-22C5)</text>
+  <rect x="688" y="200" width="152" height="28" rx="5" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.3"/>
+  <text x="764" y="218" font-size="9.0" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Overcoupling → Osc. (C1)</text>
+  <rect x="24" y="254" width="408" height="162" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="278" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Adaptive IF Bandwidth (8-22C3)</text>
+  <text x="40" y="295" font-size="11.5" fill="var(--svg-muted, #526277)">Centered on 60 MHz — switched with pulse width &amp; range</text>
+  <line x1="56" y1="382" x2="404" y2="382" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <line x1="230" y1="306" x2="230" y2="386" stroke="var(--svg-grid, #dce4ef)" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="230" y="398" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">60 MHz</text>
+  <path d="M 88 382 Q 112 316 146 316 L 314 316 Q 348 316 372 382" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <path d="M 182 382 Q 198 312 230 312 Q 262 312 278 382" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.14" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
+  <text x="118" y="308" font-size="9.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">WIDE BW</text>
+  <text x="118" y="322" font-size="8.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Short range</text>
+  <text x="344" y="308" font-size="9.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">NARROW BW</text>
+  <text x="344" y="322" font-size="8.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Long range</text>
+  <rect x="448" y="254" width="408" height="162" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="464" y="278" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Logarithmic vs. Linear IF (8-22C4)</text>
+  <text x="464" y="295" font-size="11.5" fill="var(--svg-muted, #526277)">Log IF compresses strong clutter for greater dynamic range</text>
+  <line x1="490" y1="382" x2="824" y2="382" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <line x1="490" y1="306" x2="490" y2="382" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
+  <text x="656" y="398" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Input Signal Strength (dB)</text>
+  <path d="M 490 382 L 585 322 L 814 322" fill="none" stroke="var(--svg-red, #b91c1c)" stroke-width="2.0" stroke-dasharray="5,3"/>
+  <text x="764" y="315" font-size="9.0" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Linear IF (clips early)</text>
+  <path d="M 490 382 Q 550 344 650 330 T 814 304" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.5"/>
+  <text x="742" y="352" font-size="9.8" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Logarithmic IF</text>
+  <text x="742" y="366" font-size="9.0" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Greater Dynamic Range!</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" role="img" aria-label="Sensitivity Time Control Gain Curve and PPI Comparison" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Sensitivity Time Control Gain Curve and PPI Comparison</title>
+  <desc>Plot of STC receiver sensitivity rising smoothly from near zero at 0 NM to 100% at distance, paired with side-by-side PPI scopes showing sea clutter suppression.</desc>
+
+  <defs>
+    <marker id="e8k25-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k25-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k25-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k25-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="410" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Sensitivity Time Control (STC) &amp; Sea Return Clutter</text>
+  <text x="28" y="54" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Gain-vs-range curve reducing close-in receiver sensitivity to suppress nearby wave reflections (8-25C1–C6)</text>
+  <rect x="24" y="72" width="414" height="312" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">STC Receiver Gain vs. Range (8-25C6)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Low gain right after TX pulse → rises smoothly to 100%</text>
+  <line x1="74" y1="322" x2="404" y2="322" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+  <line x1="74" y1="150" x2="74" y2="322" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
+  <line x1="74" y1="170" x2="404" y2="170" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="66" y="174" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">100%</text>
+  <text x="66" y="248" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">50%</text>
+  <text x="66" y="322" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0%</text>
+  <text x="74" y="340" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">0 NM</text>
+  <text x="184" y="340" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5 NM</text>
+  <text x="390" y="340" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">20 NM</text>
+  <text x="240" y="358" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Range / Time After Transmitted Pulse</text>
+  <path d="M 74 316 Q 112 204 205 178 T 402 170" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="3"/>
+  <rect x="86" y="266" width="136" height="40" rx="5" fill="var(--svg-amber, #b45309)" fill-opacity="0.12" stroke="var(--svg-amber, #b45309)" stroke-width="1.2"/>
+  <text x="154" y="283" font-size="9.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Low Close-In Gain</text>
+  <text x="154" y="297" font-size="8.4" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Suppresses wave clutter</text>
+  <text x="312" y="160" font-size="9.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Full Sensitivity Restored</text>
+  <text x="240" y="375" font-size="8.8" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Can&#x27;t reduce sea clutter? Check STC circuit (8-25C5)</text>
+  <rect x="454" y="72" width="402" height="312" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="470" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Before vs. After STC on PPI (8-25C1–C5)</text>
+  <text x="470" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Sea return = reflections from nearby ocean waves (8-25C3)</text>
+  <circle cx="556" cy="236" r="82" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="2.0"/>
+  <circle cx="556" cy="236" r="56" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <circle cx="556" cy="236" r="28" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <circle cx="556" cy="236" r="36" fill="var(--svg-red, #b91c1c)" fill-opacity="0.22"/>
+  <circle cx="556" cy="236" r="22" fill="var(--svg-red, #b91c1c)" fill-opacity="0.30"/>
+  <circle cx="540" cy="222" r="2.2" fill="var(--svg-red, #b91c1c)"/><circle cx="570" cy="226" r="2.5" fill="var(--svg-red, #b91c1c)"/>
+  <circle cx="552" cy="252" r="2.4" fill="var(--svg-red, #b91c1c)"/><circle cx="566" cy="248" r="2.0" fill="var(--svg-red, #b91c1c)"/>
+  <circle cx="546" cy="240" r="2.3" fill="var(--svg-red, #b91c1c)"/><circle cx="560" cy="216" r="2.1" fill="var(--svg-red, #b91c1c)"/>
+  <circle cx="606" cy="196" r="4" fill="var(--svg-accent, #0f4c81)"/>
+  <text x="556" y="144" font-size="10.4" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">STC OFF / Faulty</text>
+  <text x="556" y="338" font-size="9.0" font-weight="400" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Dense clutter masks</text>
+  <text x="556" y="352" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">nearby boat/buoy</text>
+  <circle cx="754" cy="236" r="82" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.0"/>
+  <circle cx="754" cy="236" r="56" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <circle cx="754" cy="236" r="28" fill="none" stroke="var(--svg-grid, #dce4ef)" stroke-width="1"/>
+  <circle cx="754" cy="236" r="2.5" fill="var(--svg-ink, #1b2430)"/>
+  <circle cx="736" cy="222" r="4.2" fill="var(--svg-teal, #0d7a6f)"/>
+  <circle cx="804" cy="196" r="4" fill="var(--svg-accent, #0f4c81)"/>
+  <text x="754" y="144" font-size="10.4" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">STC ON (Properly Set)</text>
+  <text x="754" y="338" font-size="9.0" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Center cleared; near &amp; far</text>
+  <text x="754" y="352" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">targets remain sharp</text>
+</svg>

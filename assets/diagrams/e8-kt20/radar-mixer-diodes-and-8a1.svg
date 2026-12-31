@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" role="img" aria-label="RADAR First-Detector Mixer and Semiconductor Diodes" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>RADAR First-Detector Mixer and Semiconductor Diodes</title>
+  <desc>Block diagram of radar mixer frequency conversion (Fig. 8A1 Block 49) alongside silicon crystal and PIN diode semiconductor devices.</desc>
+
+  <defs>
+    <marker id="e8k20-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k20-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k20-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k20-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="390" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">RADAR First-Detector Mixer &amp; Semiconductor Diodes</text>
+  <text x="28" y="54" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Low-level frequency conversion (8-20C3), silicon crystal &amp; PIN diodes (8-20C2, C4, C6), and Fig. 8A1 Block 49 (8-20C5)</text>
+  <rect x="24" y="72" width="430" height="294" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">RADAR Mixer — Fig. 8A1 Block 49</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Converts low-level microwave echo to intermediate frequency (8-20C3, C5)</text>
+  <rect x="44" y="148" width="128" height="50" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="108" y="170" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Weak RF Echo</text>
+  <text x="108" y="186" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">e.g., 9.41 GHz</text>
+  <line x1="172" y1="173" x2="210" y2="173" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#e8k20-arr-teal)"/>
+  <circle cx="242" cy="173" r="30" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.4"/>
+  <line x1="221" y1="152" x2="263" y2="194" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.0"/>
+  <line x1="263" y1="152" x2="221" y2="194" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.0"/>
+  <text x="242" y="134" font-size="9.8" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">BLOCK 49</text>
+  <text x="242" y="220" font-size="9.4" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Crystal Detector</text>
+  <text x="242" y="234" font-size="8.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(Mixer / 1st Det.)</text>
+  <line x1="272" y1="173" x2="310" y2="173" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e8k20-arr-amber)"/>
+  <rect x="314" y="148" width="122" height="50" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="375" y="170" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">30 / 60 MHz IF</text>
+  <text x="375" y="186" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">|f_LO − f_RF|</text>
+  <rect x="172" y="264" width="140" height="46" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="242" y="284" font-size="10.4" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Local Oscillator (CW)</text>
+  <text x="242" y="300" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Klystron / Gunn Diode</text>
+  <line x1="242" y1="264" x2="242" y2="239" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6" marker-end="url(#e8k20-arr-accent)"/>
+  <rect x="44" y="324" width="390" height="28" rx="5" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.08" stroke="var(--svg-accent, #0f4c81)" stroke-width="1"/>
+  <text x="239" y="342" font-size="9.6" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Job: Converts a low-level signal to a different frequency (8-20C3)</text>
+  <rect x="472" y="72" width="384" height="294" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="488" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Mixer Semiconductor Devices</text>
+  <text x="488" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Frequency conversion diodes used in microwave radar (8-20C2, C4, C6)</text>
+  <rect x="492" y="132" width="344" height="92" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.7"/>
+  <line x1="510" y1="178" x2="546" y2="178" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <rect x="546" y="164" width="60" height="28" rx="4" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.14" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <polygon points="566,169 566,187 584,178" fill="var(--svg-teal, #0d7a6f)"/>
+  <line x1="585" y1="168" x2="585" y2="188" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+  <line x1="606" y1="178" x2="640" y2="178" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <text x="656" y="160" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Silicon Crystal Diode</text>
+  <text x="656" y="178" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Low capacitance • SHF capable</text>
+  <text x="656" y="195" font-size="9.2" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">8-20C2, 8-20C4, 8-20C6</text>
+  <rect x="492" y="242" width="344" height="92" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.7"/>
+  <line x1="510" y1="288" x2="546" y2="288" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <rect x="546" y="274" width="60" height="28" rx="4" fill="var(--svg-amber, #b45309)" fill-opacity="0.14" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="576" y="292" font-size="9.8" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P-I-N</text>
+  <line x1="606" y1="288" x2="640" y2="288" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
+  <text x="656" y="270" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">PIN Diode</text>
+  <text x="656" y="288" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Fast microwave switching / protection</text>
+  <text x="656" y="305" font-size="9.2" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="start">Paired with silicon crystals (8-20C6)</text>
+  <text x="664" y="353" font-size="9.4" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Note: No echo input → NO IF beat output (see Fig. 8C9)</text>
+</svg>

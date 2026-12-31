@@ -32,8 +32,8 @@ python3 scripts/progress.py --write
 | Guide Pages | 1 | 0 | 1 | 0 | 0 | 0 |
 | Element 1 | 29 | 0 | 29 | 0 | 0 | 0 |
 | Element 3 | 118 | 18 | 100 | 0 | 0 | 0 |
-| Element 8 | 57 | 39 | 18 | 0 | 0 | 0 |
-| **Total** | **205** | **57** | **148** | **0** | **0** | **0** |
+| Element 8 | 57 | 29 | 28 | 0 | 0 | 0 |
+| **Total** | **205** | **47** | **158** | **0** | **0** | **0** |
 
 ## General Guide Pages (1/1 drafted or further)
 
@@ -198,7 +198,7 @@ python3 scripts/progress.py --write
 | KT 99: Radiation Exposure | `content/element-3/kt-99-radiation-exposure.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 100: Safety Steps | `content/element-3/kt-100-safety-steps.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 
-## Element 8 (18/57 drafted or further)
+## Element 8 (28/57 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -224,16 +224,16 @@ python3 scripts/progress.py --write
 | KT 17: Timer - Trigger - Synchronizer Circuits | `content/element-8/kt-17-timer-trigger-synchronizer-circuits.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | KT 18: Power Supplies | `content/element-8/kt-18-power-supplies.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement C: Receiving Systems** | `content/element-8/subelement-c/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 19: Receiving Systems | `content/element-8/kt-19-receiving-systems.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 20: Mixers | `content/element-8/kt-20-mixers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 21: Local Oscillators | `content/element-8/kt-21-local-oscillators.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 22: Amplifiers | `content/element-8/kt-22-amplifiers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 23: Detectors - Video Amplifiers | `content/element-8/kt-23-detectors-video-amplifiers.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 24: Automatic Frequency Control - AFC | `content/element-8/kt-24-automatic-frequency-control-afc.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 25: Sea Clutter - STC | `content/element-8/kt-25-sea-clutter-stc.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 26: Power Supplies | `content/element-8/kt-26-power-supplies.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 27: Interference Issues | `content/element-8/kt-27-interference-issues.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
-| KT 28: Miscellaneous | `content/element-8/kt-28-miscellaneous.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| KT 19: Receiving Systems | `content/element-8/kt-19-receiving-systems.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 20: Mixers | `content/element-8/kt-20-mixers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 21: Local Oscillators | `content/element-8/kt-21-local-oscillators.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 22: Amplifiers | `content/element-8/kt-22-amplifiers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 23: Detectors - Video Amplifiers | `content/element-8/kt-23-detectors-video-amplifiers.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 24: Automatic Frequency Control - AFC | `content/element-8/kt-24-automatic-frequency-control-afc.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 25: Sea Clutter - STC | `content/element-8/kt-25-sea-clutter-stc.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 26: Power Supplies | `content/element-8/kt-26-power-supplies.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 27: Interference Issues | `content/element-8/kt-27-interference-issues.md` | `draft` | [x] | [ ] | [ ] | [ ] |
+| KT 28: Miscellaneous | `content/element-8/kt-28-miscellaneous.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement D: Display & Control Systems** | `content/element-8/subelement-d/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 29: Displays | `content/element-8/kt-29-displays.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 30: Video Amplifiers and Sweep Circuits | `content/element-8/kt-30-video-amplifiers-and-sweep-circuits.md` | `stub` | [ ] | [ ] | [ ] | [ ] |

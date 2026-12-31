@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" role="img" aria-label="Buck Switching Supply Math, Isolation Safety and MOSFET Gate" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Buck Switching Supply Math, Isolation Safety and MOSFET Gate</title>
+  <desc>Buck converter duty-cycle pulse train calculating 89.1 V DC output, line isolation transformer safety warning for grounded scope probes, and MOSFET gate drive &gt; 2 V swing.</desc>
+
+  <defs>
+    <marker id="e8k26-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e8k26-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e8k26-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e8k26-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="390" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Buck Switching Supply Math, Isolation Safety &amp; MOSFET Gate</text>
+  <text x="28" y="54" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Duty-cycle output voltage math (8-26C2), line isolation transformer safety (8-26C1), and MOSFET gate swing (8-26C5)</text>
+  <rect x="24" y="72" width="434" height="294" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Buck Converter Math (8-26C2)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">f_s = 20 kHz  →  T = 1 / 20 kHz = 50 µs</text>
+  <line x1="48" y1="216" x2="434" y2="216" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.3"/>
+  <path d="M 52 216 L 52 152 L 154 152 L 154 216 L 240 216 L 240 152 L 342 152 L 342 216 L 428 216" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
+  <text x="103" y="144" font-size="9.8" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">t_ON = 27 µs</text>
+  <text x="197" y="206" font-size="9.0" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">t_OFF = 23 µs</text>
+  <line x1="52" y1="232" x2="240" y2="232" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5" marker-start="url(#e8k26-arr-accent)" marker-end="url(#e8k26-arr-accent)"/>
+  <text x="146" y="248" font-size="9.6" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Period T = 50 µs  (Duty Cycle = 27/50 = 0.54)</text>
+  <rect x="44" y="268" width="394" height="80" rx="7" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.08" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="241" y="293" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">V_out = V_in × (t_ON / T)</text>
+  <text x="241" y="314" font-size="10.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">V_out = 165 V × (27 µs / 50 µs) = 165 V × 0.54</text>
+  <text x="241" y="336" font-size="13.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">= 89.1 V DC Output</text>
+  <rect x="476" y="72" width="380" height="294" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="492" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Bench Safety &amp; MOSFET Gate Drive</text>
+  <text x="492" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Critical SMPS troubleshooting checks (8-26C1, C5)</text>
+  <rect x="496" y="132" width="340" height="104" rx="7" fill="var(--svg-red, #b91c1c)" fill-opacity="0.09" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8"/>
+  <text x="666" y="158" font-size="12" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">⚠  NO Line Isolation Transformer?</text>
+  <text x="666" y="180" font-size="10.2" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">A grounded oscilloscope probe clip</text>
+  <text x="666" y="198" font-size="10.2" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">WILL short &amp; destroy the SMPS!</text>
+  <text x="666" y="220" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Always check for line isolation first (8-26C1)</text>
+  <rect x="496" y="252" width="340" height="96" rx="7" fill="var(--svg-amber, #b45309)" fill-opacity="0.09" stroke="var(--svg-amber, #b45309)" stroke-width="1.7"/>
+  <text x="666" y="274" font-size="11.4" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Power MOSFET Gate Drive (8-26C5)</text>
+  <path d="M 526 322 L 580 322 L 580 290 L 650 290 L 650 322 L 716 322 L 716 290 L 786 290 L 786 322" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.3"/>
+  <text x="615" y="285" font-size="8.6" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">High (&gt;2 V)</text>
+  <text x="683" y="336" font-size="9.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Low → High Swing: &gt; 2 Volts</text>
+</svg>
