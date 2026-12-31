@@ -29,16 +29,16 @@ python3 scripts/progress.py --write
 
 | Element | Total Pages | Stub | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Element 1 | 29 | 29 | 0 | 0 | 0 | 0 |
+| Element 1 | 29 | 28 | 1 | 0 | 0 | 0 |
 | Element 3 | 118 | 117 | 1 | 0 | 0 | 0 |
 | Element 8 | 57 | 57 | 0 | 0 | 0 | 0 |
-| **Total** | **204** | **203** | **1** | **0** | **0** | **0** |
+| **Total** | **204** | **202** | **2** | **0** | **0** | **0** |
 
-## Element 1 (0/29 drafted or further)
+## Element 1 (1/29 drafted or further)
 
 | Page | File | Status | Drafted | AI Fact-Checked | AI Reviewed | Human Approved |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Element 1 Overview** | `content/element-1/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
+| **Element 1 Overview** | `content/element-1/_index.md` | `draft` | [x] | [ ] | [ ] | [ ] |
 | **Subelement A: Rules & Regulations** | `content/element-1/subelement-a/_index.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 01: Equipment Requirements | `content/element-1/kt-01-equipment-requirements.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
 | KT 02: License Requirements | `content/element-1/kt-02-license-requirements.md` | `stub` | [ ] | [ ] | [ ] | [ ] |
