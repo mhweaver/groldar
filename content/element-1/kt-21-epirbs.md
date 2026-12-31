@@ -5,8 +5,8 @@ subelement: "D"
 subelement_title: "Other Equipment"
 key_topic: 21
 weight: 21
-status: "stub"
-summary: "Practice all 6 official FCC questions (1-21D1–1-21D6) for EPIRBs while full textbook prose is in progress."
+status: "draft"
+summary: "Float-free 406 MHz EPIRB operation, COSPAS-SARSAT satellite search-and-rescue network, battery replacement dates, and canceling false alerts immediately."
 questions:
   - "1-21D1"
   - "1-21D2"
@@ -15,9 +15,45 @@ questions:
   - "1-21D5"
   - "1-21D6"
 sources:
-  - "2009 FCC Commercial Element 1 Question Pool (approved 25 June 2009) (Subelement D, Key Topic 21 — 1-21D1 through 1-21D6)"
+  - "2009 FCC Commercial Element 1 Question Pool (Subelement D, Key Topic 21 — 1-21D1 through 1-21D6)"
+  - "47 CFR § 80.1061 & § 80.1077 — 406 MHz EPIRB standards and frequencies (eCFR)"
+  - "47 CFR § 80.335 — Procedures for canceling false distress alerts (eCFR)"
+  - "USCG NAVCEN — EPIRB Information & Canceling a False Alert"
 ---
 
-> **DRAFT · Stub.** Full original textbook prose and diagrams for **EPIRBs** (Element 1, Subelement D: Other Equipment, Key Topic 21) are coming soon. All 6 official FCC exam questions (1-21D1–1-21D6) are available right now in the interactive quiz below.
+## What an EPIRB Does
+
+If a vessel goes down too fast for anyone to place a voice `MAYDAY`, the **Emergency Position-Indicating Radio Beacon (EPIRB)** acts as the ship's last automatic witness. An EPIRB is a **battery-operated emergency radio beacon designed to float free of a sinking ship** (Category I hydrostatic release), turn on automatically in the water, and transmit a distress signal {{< q "1-21D1" >}} {{< q "1-21D3" >}}.
+
+## The COSPAS-SARSAT System and 406 MHz Advantages
+
+**COSPAS-SARSAT** is the **international satellite-based search and rescue system** that listens continuously around the globe for emergency beacon transmissions {{< q "1-21D5" >}}.
+
+A **406 MHz satellite EPIRB** offers every major capability that replaced older analog `121.5 MHz` satellite monitoring {{< q "1-21D6" >}}:
+
+1. Full compatibility with **COSPAS-SARSAT satellites and GMDSS regulations**.
+2. **Fast, accurate alerting and locating** so the Coast Guard and rescue authorities can dispatch help quickly.
+3. A **digitally encoded message containing the ship's unique identity (hex ID / MMSI) and nationality**, letting rescuers look up registration details and emergency contacts immediately.
+
+*(Modern 406 MHz EPIRBs also carry a low-power `121.5 MHz` homing transmitter for aircraft and rescue vessels during the final phase of recovery.)*
+
+{{< diagram src="diagrams/e1-kt21/cospas-sarsat-epirb.svg" caption="Figure 1. End-to-end 406 MHz EPIRB alerting chain via COSPAS-SARSAT satellites, ground stations (LUT/MCC), and Rescue Coordination Centers (RCC)." >}}
+
+## Battery Replacement and False Alerts
+
+Never gamble with a stale EPIRB battery pack. Batteries must be replaced **after emergency use *or* within the month and year replacement date printed on the EPIRB** {{< q "1-21D2" >}}. *(Also remember from KT 5: EPIRB self-tests are normally logged monthly.)*
+
+If you accidentally set off a beacon, **do not simply switch it off and hope nobody noticed**—satellites may already have logged the burst and launched a search. To cancel a false EPIRB distress alert, **notify the Coast Guard or Rescue Coordination Center (RCC) at once** by any available means (VHF, MF/HF, satellite, or telephone) {{< q "1-21D4" >}}.
+
+## Quick Exam Checkpoints
+
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| What an EPIRB is | **Battery-operated float-free beacon** from a sinking ship | {{< q "1-21D1" >}} |
+| When EPIRB batteries are changed | **After emergency use OR within printed month/year date** | {{< q "1-21D2" >}} |
+| Auto float-free sinking-ship distress device | **EPIRB** | {{< q "1-21D3" >}} |
+| How to cancel a false EPIRB alert | **Notify Coast Guard or RCC at once** | {{< q "1-21D4" >}} |
+| What COSPAS-SARSAT is | **International satellite-based search and rescue system** | {{< q "1-21D5" >}} |
+| Advantages of 406 MHz EPIRB | COSPAS-SARSAT/GMDSS + fast/accurate + digital ID/flag (**All of the above**) | {{< q "1-21D6" >}} |
 
 {{< pool-quiz >}}
