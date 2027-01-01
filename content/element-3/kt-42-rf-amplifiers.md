@@ -19,48 +19,39 @@ sources:
   - "Original engineering synthesis (public-domain VHF/UHF low-noise RF front-end design)"
 ---
 
-## Overview & Commercial Radio Context
-
-The **front-end RF amplifier** is the very first active electronic stage an incoming radio wave touches after leaving the antenna feedline. Beginners often assume an RF amplifier's job is to pile on as much raw amplification as possible so the speaker gets louder. In reality, modern superheterodyne receivers get almost all of their massive voltage gain later in the IF strip! A well-engineered VHF/UHF RF amplifier has a far subtler mission: **setting a razor-low noise figure** so faint signals clear the noisy first mixer, **pairing with a preselector** for front-end selectivity and image rejection, and **avoiding excessive gain** that would invite crippling intermodulation interference from nearby transmitters.
-
----
+After leaving the antenna feedline, an incoming radio wave first encounters the **front-end RF amplifier**. Although it might seem intuitive that this stage provides most of a receiver's amplification, modern superheterodyne receivers generate nearly all of their voltage gain downstream in the IF strip. Instead, a well-designed VHF or UHF RF stage establishes a low **noise figure** so faint signals clear the noisy first mixer, pairs with a **preselector** for front-end selectivity and image rejection, and limits gain carefully to prevent intermodulation distortion from strong nearby transmitters.
 
 ## Primary Purpose of the Front-End RF Amplifier and LNA Placement
 
-First mixers (such as diode-ring mixers or bipolar mixers) are inherently lossy and noisy—often introducing $6\text{ dB}$ to $10\text{ dB}$ of conversion loss and noise. If a weak microvolt VHF marine or aviation signal went straight from the antenna into a noisy first mixer, it could sink right below the mixer's noise floor.
+First mixers (such as diode-ring mixers or bipolar mixers) are inherently lossy and noisy—often introducing $6\text{ dB}$ to $10\text{ dB}$ of conversion loss and noise. If a weak microvolt VHF marine or aviation signal went straight from the antenna into a noisy first mixer, it could fall below the mixer's noise floor.
 
-Placing a quiet RF amplifier ahead of the first mixer boosts the weak signal cleanly before it ever hits that noisy mixer! Therefore:
-- **The primary purpose of an RF amplifier in a receiver is to improve the receiver's noise figure** {{< q "3-42F2" >}} (NOT to provide most of the receiver's total gain—that belongs to the IF amplifier stages!).
+Placing a quiet RF amplifier ahead of the first mixer boosts the weak signal cleanly before it reaches that lossy stage. Therefore:
+- **The primary purpose of an RF amplifier in a receiver is to improve the receiver's noise figure** {{< q "3-42F2" >}} (rather than providing most of the receiver's total gain, which belongs to the [IF amplifier stages]({{< relref "/element-3/kt-46-filters-and-if-amplifiers.md" >}})).
 - Likewise, **in a VHF receiver, a Low-Noise Amplifier (LNA) is most advantageous in the front-end RF stage** {{< q "3-42F6" >}}, right where the signal is weakest and where Friis's formula makes low internal noise count most.
 
 ### Modern VHF Preamplifier Technology: GaAsFETs
-At VHF, UHF, and microwave frequencies (such as 156 MHz marine VHF, 118–137 MHz aviation VHF, 406 MHz EPIRB/satellite links, and GPS at 1,575 MHz), electrons travel far faster through **Gallium Arsenide (GaAs)** crystal lattices than through ordinary silicon, generating dramatically less thermal/channel noise while amplifying strongly. Consequently, **the advantage of a GaAsFET preamplifier in a modern VHF radio receiver is high gain and a low noise floor** {{< q "3-42F5" >}}.
-
----
+Building on the transistor gain and high-frequency roll-off characteristics covered in [Transistors-1]({{< relref "/element-3/kt-25-transistors-1.md" >}}) and [Transistors-2]({{< relref "/element-3/kt-26-transistors-2.md" >}}), VHF, UHF, and microwave front ends (156 MHz marine VHF, 118–137 MHz aviation VHF, 406 MHz EPIRB/satellite links, and 1,575 MHz GPS) benefit from **Gallium Arsenide (GaAs)** field-effect transistors. Electrons travel much faster through GaAs crystal lattices than through ordinary silicon, generating substantially less thermal and channel noise while maintaining strong gain. Consequently, **the advantage of a GaAsFET preamplifier in a modern VHF radio receiver is high gain and a low noise floor** {{< q "3-42F5" >}}.
 
 ## Front-End Selectivity: The Preselector
 
-A single broadband RF amplifier passes a wide swath of spectrum—sometimes dozens of megahertz wide—allowing strong out-of-band broadcast towers, pagers, and image-frequency signals straight toward the first mixer. To narrow that front-end window *before* mixing occurs, engineers insert a narrow tuned bandpass filter network (LC tuned circuits, helical resonators, or cavity filters) ahead of or tuned with the RF stage, called a **preselector**.
+A single broadband RF amplifier passes a wide swath of spectrum—sometimes tens of megahertz wide—allowing strong out-of-band broadcast towers, pagers, and image-frequency signals straight toward the first [mixer]({{< relref "/element-3/kt-44-mixers.md" >}}). To narrow that front-end window *before* mixing occurs, engineers insert a narrow tuned bandpass filter network (LC tuned circuits, helical resonators, or cavity filters) ahead of or tuned with the RF stage, called a **preselector**.
 
-Formally, **selectivity can be achieved in the front-end circuitry of a communications receiver by using a preselector** {{< q "3-42F1" >}}. *(Note why the distractors miss: audio filters and extra IF stages sit far downstream of the front end, and adding another RF stage without narrow filtering only raises overload risk!)*
+Formally, **selectivity can be achieved in the front-end circuitry of a communications receiver by using a preselector** {{< q "3-42F1" >}}. Audio filters and extra IF stages sit too far downstream to protect the front end, and adding another RF stage without narrow filtering only increases overload risk.
 
----
+## Balancing RF Amplifier Gain
 
-## The "Goldilocks" Rule for RF Amplifier Gain
+If front-end gain improves noise figure, raising front-end gain to $30\text{ dB}$ or $40\text{ dB}$ might seem beneficial—yet excessive front-end gain quickly degrades a VHF receiver.
 
-If some RF front-end gain improves noise figure, why not crank the front-end RF amplifier up to $30\text{ dB}$ or $40\text{ dB}$? Because **too much front-end gain is one of the fastest ways to ruin a VHF receiver!**
-
-1. **How Much Gain Should Be Used?** Just enough—and no more! Specifically, **the RF amplifier stage of a receiver should use sufficient gain to allow weak signals to overcome noise generated in the first mixer stage** {{< q "3-42F3" >}} (typically $10\text{ dB}$ to $15\text{ dB}$ at VHF/UHF, and sometimes $0\text{ dB}$—switched OFF—on noisy HF bands where atmospheric static already dwarfs receiver noise!).
-2. **What Goes Wrong With Too Much Front-End Gain?** Every decibel of extra front-end gain amplifies *every* nearby off-channel signal right alongside your desired weak station. Those amplified strong signals slam into the first mixer (or later RF stage), driving it out of its linear region where two strong transmitters mix together internally ($2f_1 - f_2$, $2f_2 - f_1$) and manufacture phantom interfering signals right on top of your operating channel! Therefore, **too much gain in a VHF receiver front end could result in susceptibility to intermodulation interference from nearby transmitters** {{< q "3-42F4" >}}.
+1. **How Much Gain Is Appropriate?** Only enough to clear the first mixer's noise. Specifically, **the RF amplifier stage of a receiver should use sufficient gain to allow weak signals to overcome noise generated in the first mixer stage** {{< q "3-42F3" >}} (typically $10\text{ dB}$ to $15\text{ dB}$ at VHF/UHF, and sometimes $0\text{ dB}$—switched off—on noisy HF bands where atmospheric static already exceeds internal receiver noise).
+2. **What Happens With Excessive Front-End Gain?** Every decibel of extra front-end gain amplifies every nearby off-channel signal right alongside the desired weak station. Those amplified strong signals drive the first mixer (or later RF stage) out of its linear region, where two strong transmitters mix internally ($2f_1 - f_2$, $2f_2 - f_1$) and produce phantom interfering signals directly on the operating channel. Therefore, **too much gain in a VHF receiver front end could result in susceptibility to intermodulation interference from nearby transmitters** {{< q "3-42F4" >}}.
 
 {{< diagram src="diagrams/e3-kt42/receiver-frontend-rf-stage.svg" caption="VHF receiver front-end signal chain from preselector through GaAsFET LNA to first mixer, with the optimal RF gain balance bar (3-42F1–3-42F6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **RF Stage vs. IF Stage Roles (`3-42F2` vs. `3-46F1`):** Do *not* pick "To provide most of the receiver gain" for the RF amplifier! The **RF amplifier** primarily **improves the receiver's noise figure** (`3-42F2`), while the **IF amplifier** provides most of the overall gain and narrow channel selectivity!
-- **Never "As Much Gain As Possible" (`3-42F3`, `3-42F4`):** Maximum RF front-end gain causes **intermodulation interference** (`3-42F4`). Use only **sufficient gain to overcome noise generated in the first mixer stage** (`3-42F3`).
-- **GaAsFET Advantage (`3-42F5`):** **High gain and low noise floor** (watch out for the inverted distractor *"high noise floor"*!).
+- **RF Stage vs. IF Stage Roles:** The **RF amplifier** primarily **improves the receiver's noise figure**, whereas the **IF strip** provides most of the receiver's total gain and narrow channel selectivity.
+- **Controlled Front-End Gain:** Excessive RF front-end gain invites **intermodulation interference** from nearby transmitters; use only **sufficient gain to overcome noise generated in the first mixer stage**.
+- **Preselector Purpose:** Front-end selectivity (and image rejection ahead of the mixer) is achieved using a tuned **preselector**.
+- **GaAsFET Advantage:** Provides **high gain and a low noise floor** (rather than a high noise floor).
 
 {{< pool-quiz >}}

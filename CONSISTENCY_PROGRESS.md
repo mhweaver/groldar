@@ -162,7 +162,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-39-microprocessors.md`
 - `content/element-3/kt-40-counters-dividers-converters.md`
 
-### [ ] E3-F1: Element 3 Subelement F: Receivers (Part 1: KT 41–45)
+### [x] E3-F1: Element 3 Subelement F: Receivers (Part 1: KT 41–45)
 - `content/element-3/subelement-f/_index.md`
 - `content/element-3/kt-41-receiver-theory.md`
 - `content/element-3/kt-42-rf-amplifiers.md`

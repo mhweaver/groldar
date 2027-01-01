@@ -19,57 +19,46 @@ sources:
   - "Original engineering synthesis (public-domain superheterodyne receiver performance & RF noise theory)"
 ---
 
-## Overview & Commercial Radio Context
-
-A commercial marine VHF transceiver parked at a crowded harbor or an aviation receiver mounted on a busy airport ramp faces a brutally difficult engineering balancing act. On one hand, it must pluck a faint distress call—sometimes less than half a microvolt ($0.5\ \mu\text{V}$) at the antenna jack—out of the background hiss; on the other hand, it must refuse to choke when a tugboat or airliner keys a 25-to-50-watt transmitter on a nearby channel just yards away! Evaluating how well a receiver walks that tightrope relies on four cornerstone specifications: **sensitivity & noise floor**, **noise figure**, **dynamic range**, and resistance to **receiver desensitizing**.
-
----
+A commercial marine VHF transceiver in a crowded harbor or an aviation receiver on a busy airport ramp must perform across two extremes: recovering a faint distress call—sometimes less than $0.5\ \mu\text{V}$ at the antenna jack—from background hiss while refusing to overload when a nearby 25-to-50-watt transmitter keys on an adjacent channel. Four cornerstone specifications describe how well a receiver manages that balance: **sensitivity and noise floor**, **noise figure**, **dynamic range**, and resistance to **receiver desensitizing**.
 
 ## Sensitivity, Noise Floor, and Noise Figure
 
 ### Sensitivity and the Limiting Noise Floor
-**Sensitivity** measures a receiver's ability to hear very weak signals (typically expressed in microvolts for a specified signal-to-noise ratio, such as $0.25\ \mu\text{V}$ for $12\text{ dB}$ SINAD on VHF FM). Why can't engineers simply bolt on more amplifier stages until a receiver hears signals down to picovolts? Because every warm resistor, transistor, and diode inside the receiver generates microscopic random electron agitation (**thermal noise** and **shot noise**). Amplifying a signal that is buried beneath the receiver's own internal hiss amplifies the noise right alongside the signal—leaving it unreadable!
+**Sensitivity** measures a receiver's ability to detect very weak signals (typically expressed in microvolts for a specified signal-to-noise ratio, such as $0.25\ \mu\text{V}$ for $12\text{ dB}$ SINAD on VHF FM). Adding more amplifier stages cannot extend reception down to arbitrarily small levels, because every warm resistor, transistor, and diode inside the receiver generates microscopic random carrier motion (**thermal noise** and **shot noise**). Amplifying a signal buried beneath the receiver's own internal hiss amplifies the noise right alongside the signal, leaving it unreadable.
 
-Therefore, **the limiting condition for sensitivity in a communications receiver is the noise floor of the receiver** {{< q "3-41F1" >}}—the baseline level of internal noise (often measured in dBm, such as $-130\text{ dBm}$) below which a weak incoming signal disappears into the hiss.
+Consequently, the **limiting condition for sensitivity in a communications receiver is the noise floor of the receiver** {{< q "3-41F1" >}}—the baseline level of internal noise (often measured in dBm, such as $-130\text{ dBm}$) below which a weak incoming signal disappears into the hiss.
 
-### Noise Figure — And Why the RF Stage Dominates It
-Even an ideal noiseless resistor at room temperature ($290\text{ K}$) produces a fundamental theoretical thermal noise floor ($kTB \approx -174\text{ dBm/Hz}$). Real receiver circuitry inevitably adds *extra* internal noise on top of that theoretical minimum. **Noise figure** (measured in decibels, dB) quantifies how much additional noise the receiver injects—formally, **the term noise figure of a communications receiver means the level of noise generated in the front end and succeeding stages of a receiver** {{< q "3-41F4" >}} (mathematically, the degradation in Signal-to-Noise Ratio from input to output, $\text{NF} = \text{SNR}_{\text{in,dB}} - \text{SNR}_{\text{out,dB}}$; lower dB is better!).
+### Noise Figure and Front-End Dominance
+Even an ideal noiseless resistor at room temperature ($290\text{ K}$) produces a fundamental theoretical thermal noise floor ($kTB \approx -174\text{ dBm/Hz}$). Real receiver circuitry inevitably adds *extra* internal noise on top of that theoretical minimum. **Noise figure** (measured in decibels, dB) quantifies how much additional noise the receiver injects—formally, **the noise figure of a communications receiver means the level of noise generated in the front end and succeeding stages of a receiver** {{< q "3-41F4" >}} (mathematically, the degradation in Signal-to-Noise Ratio from input to output, $\text{NF} = \text{SNR}_{\text{in,dB}} - \text{SNR}_{\text{out,dB}}$, where lower dB is quieter).
 
 Which single stage inside a multi-stage receiver matters most for establishing overall noise figure? The **Friis noise formula** provides the answer:
 
 $$F_{\text{total}} = F_1 + \frac{F_2 - 1}{G_1} + \frac{F_3 - 1}{G_1 G_2} + \dots$$
 
-Because any noise generated by the *very first* active stage ($F_1$) gets amplified by every downstream stage—whereas noise from the mixer ($F_2$) and IF strip ($F_3$) gets divided down by the front-end RF amplifier's gain ($G_1$)—**the RF stage of a receiver primarily establishes its noise figure** {{< q "3-41F5" >}}. That is why engineers invest in ultra-low-noise transistors (like GaAsFETs or low-noise SiGe preamps) right at the antenna front end, while later IF and audio stages have minimal impact on weak-signal noise figure.
-
----
+Because any noise generated by the *very first* active stage ($F_1$) gets amplified by every downstream stage—whereas noise from the mixer ($F_2$) and IF strip ($F_3$) gets divided down by the front-end RF amplifier's gain ($G_1$)—**the RF stage of a receiver primarily establishes its noise figure** {{< q "3-41F5" >}}. That is why engineers place ultra-low-noise devices (such as GaAsFETs or low-noise SiGe preamplifiers) in the front-end [RF amplifier]({{< relref "/element-3/kt-42-rf-amplifiers.md" >}}) stage, while later IF and audio stages have minimal impact on weak-signal noise figure.
 
 ## Dynamic Range: From Faintest Whisper to Loudest Shout
 
-A receiver that hears faint microvolt signals is useless on a crowded commercial vessel if a strong nearby station immediately overloads its front end. **Dynamic range** (measured in dB) defines the complete operating span between the weakest signal the receiver can detect (the **Minimum Discernible Signal**, MDS, sitting right at the noise floor) and the strongest signal it can tolerate before nonlinear overload, compression, or third-order intermodulation distortion corrupts reception.
+A receiver that hears faint microvolt signals is ineffective on a crowded commercial vessel if a strong nearby station immediately overloads its front end. **Dynamic range** (measured in dB) defines the complete operating span between the weakest signal the receiver can detect (the **Minimum Discernible Signal**, MDS, sitting right at the noise floor) and the strongest signal it can tolerate before nonlinear overload, compression, or third-order intermodulation distortion corrupts reception.
 
-Formally, **dynamic range is the term for the ratio between the largest tolerable receiver input signal and the minimum discernible signal** {{< q "3-41F6" >}}. For example, if a receiver's MDS is $-135\text{ dBm}$ and its maximum distortion-free input is $-35\text{ dBm}$, its dynamic range is $100\text{ dB}$—a power ratio of ten billion to one!
-
----
+Formally, **dynamic range is the ratio between the largest tolerable receiver input signal and the minimum discernible signal** {{< q "3-41F6" >}}. For example, if a receiver's MDS is $-135\text{ dBm}$ and its maximum distortion-free input is $-35\text{ dBm}$, its dynamic range is $100\text{ dB}$—a power ratio of ten billion to one.
 
 ## Receiver Desensitizing ("Desense")
 
-Imagine listening to a weak Coast Guard weather broadcast on VHF Channel 22A while a nearby vessel keys up a 25-watt transmitter on an adjacent channel—or sharing a commercial repeater tower where a co-located transmitter blasts strong RF energy just a few hundred kilohertz away from your receive frequency. Even though the interfering signal is *not* on your exact tuned channel, its massive RF voltage enters your receiver's broad front end, trips the Automatic Gain Control (AGC) or compresses the RF amplifier/mixer into nonlinearity, and crushes the receiver's gain—causing your desired weak station to vanish into static!
+Imagine listening to a weak Coast Guard weather broadcast on VHF Channel 22A while a nearby vessel keys up a 25-watt transmitter on an adjacent channel—or sharing a commercial repeater tower where a co-located transmitter radiates strong RF energy just a few hundred kilohertz away from your receive frequency. Even though the interfering signal is *not* on your exact tuned channel, its large RF voltage enters the receiver's broad front end, trips the Automatic Gain Control (AGC) or compresses the RF amplifier or mixer into nonlinearity, and reduces receiver gain—causing the desired weak station to vanish into static.
 
-This classic real-world interference mode is **receiver desensitizing** (commonly shortened by field techs to *"desense"*):
-- **Receiver desensitizing is defined as a reduction in receiver sensitivity because of a strong signal on a nearby frequency** {{< q "3-41F2" >}}.
-- Stated in reverse, **desensitizing is the term used to refer to a reduction in receiver sensitivity caused by unwanted high-level adjacent channel signals** {{< q "3-41F3" >}}.
+This interference mechanism is **receiver desensitizing** (commonly shortened by field technicians to *desense*):
+- **Receiver desensitizing is a reduction in receiver sensitivity because of a strong signal on a nearby frequency** {{< q "3-41F2" >}}.
+- Stated equivalently, **desensitizing refers to a reduction in receiver sensitivity caused by unwanted high-level adjacent-channel signals** {{< q "3-41F3" >}}.
 
-**Field Mitigation:** On commercial marine, aviation, and land-mobile repeater sites, technicians defeat desensitizing using tight front-end cavity **bandpass/notch duplexers**, **preselectors**, and **ferrite isolators** so adjacent-channel transmitter energy never reaches the receiver's RF amplifier in the first place.
+On commercial marine, aviation, and land-mobile repeater sites, technicians mitigate desensitizing—alongside interference mechanisms such as cross-modulation covered in [Receiver Performance]({{< relref "/element-3/kt-50-receiver-performance.md" >}})—using tight front-end cavity **bandpass/notch duplexers**, **preselectors**, and **ferrite isolators** so adjacent-channel transmitter energy never reaches the receiver's RF amplifier in the first place.
 
 {{< diagram src="diagrams/e3-kt41/receiver-dynamic-range-and-noise.svg" caption="Receiver noise floor (MDS), dynamic range, adjacent-channel desensitizing, and front-end RF stage noise figure dominance (3-41F1–3-41F6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Noise Figure vs. Noise Floor (`3-41F1` vs. `3-41F4`):**
-  - **Noise floor** is the limiting condition for receiver **sensitivity** (`3-41F1`).
-  - **Noise figure** is the level of internal noise generated in the **front end and succeeding stages** (`3-41F4`)—primarily established by the **RF stage** (`3-41F5`), *not* external antenna noise!
-- **Desensitizing vs. Intermodulation (`3-41F2`, `3-41F3`):** A single strong adjacent-channel signal *reducing receiver sensitivity* is specifically **desensitizing** (NOT overloading or intermodulation distortion!).
+- **Noise Floor vs. Noise Figure:** **Noise floor** is the limiting condition for receiver **sensitivity**, whereas **noise figure** is the level of internal noise generated in the **front end and succeeding stages**—primarily established by the **RF stage**, rather than external antenna noise.
+- **Dynamic Range:** Defined as the ratio between the **largest tolerable receiver input signal** and the **minimum discernible signal**.
+- **Desensitizing vs. Intermodulation:** A strong adjacent-channel signal *reducing receiver sensitivity* is specifically **desensitizing** (rather than overloading or intermodulation distortion).
 
 {{< pool-quiz >}}
