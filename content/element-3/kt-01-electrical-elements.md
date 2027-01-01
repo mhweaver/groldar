@@ -20,11 +20,7 @@ sources:
   - "U.S. Navy NEETS Module 2: Alternating Current and Transformers (NAVEDTRA 14174), Reactance & AC Power"
 ---
 
-## Overview & Commercial Radio Context
-
-Every piece of radio-frequency and power equipment a General Radiotelephone Operator License (GROL) holder maintains—from a 150-watt shipboard MF/HF single-sideband transceiver and its automatic antenna tuner to a hangar-mounted aviation VHF base station—operates by moving, storing, and transforming electrical energy. At direct current (DC), power calculations are straightforward because voltage and current remain steady and aligned. The moment alternating current (AC) enters the picture, however, inductors and capacitors begin storing energy in magnetic and electrostatic fields during one portion of the waveform cycle and returning it to the source during another. Understanding the distinction between energy and power, how capacitors store electrostatic energy, how coils oppose changing currents through inductive reactance, and why AC circuits exhibit three distinct forms of power (true, reactive, and apparent) lays the foundation for all subsequent RF troubleshooting, transmitter tuning, and power-supply maintenance.
-
----
+Every piece of radio-frequency and power equipment a General Radiotelephone Operator License (GROL) holder maintains—from a shipboard MF/HF single-sideband transceiver and its antenna tuner to an aviation VHF base station—operates by moving, storing, and transforming electrical energy. At direct current (DC), power calculations are straightforward because voltage and current remain steady and aligned. In alternating current (AC) circuits, inductors and capacitors store energy in magnetic and electrostatic fields during part of the cycle and return it to the source during the remainder, giving rise to reactance and three distinct forms of AC power.
 
 ## Energy Storage in Electrostatic Fields
 
@@ -42,8 +38,6 @@ By contrast, an **inductor** stores energy in a *magnetic* (electromagnetic) fie
 
 {{< diagram src="diagrams/e3-kt01/electrostatic-capacitor.svg" caption="Figure 1. Parallel-plate capacitor connected to a DC source showing charge separation, dielectric insulation, and electrostatic field lines storing energy in Joules (3-1A3, 3-1A4)." >}}
 
----
-
 ## Electrical Power and the Watt
 
 While Joules measure accumulated energy, technicians usually measure the *rate* at which circuits consume, transmit, or dissipate energy. The **basic unit of electrical power** is the **Watt** {{< q "3-1A2" >}}, defined as one Joule of energy transferred per second ($1\text{ W} = 1\text{ J/s}$).
@@ -52,15 +46,13 @@ In a purely resistive circuit—or any DC circuit—electrical power is simply t
 
 $$P = E \times I = I^2 R = \frac{E^2}{R}$$
 
-For example, a 50-ohm dummy load carrying 2 amperes of RF current dissipates $P = (2\text{ A})^2 \times 50\ \Omega = 200\text{ watts}$ of heat. On the exam, be careful not to confuse the basic SI electrical units:
+For example, a 50-ohm dummy load carrying 2 amperes of RF current dissipates $P = (2\text{ A})^2 \times 50\ \Omega = 200\text{ watts}$ of heat. Keep these basic SI electrical units distinct:
 - **Watt (W):** Electrical power (rate of energy use).
 - **Volt (V):** Electromotive force or electrical potential difference.
 - **Ampere (A):** Electrical current (rate of charge flow, 1 Coulomb per second).
 - **Ohm ($\Omega$):** Electrical resistance or reactance (opposition to current flow).
 - **Joule (J):** Electrical energy or work.
 - **Coulomb (C):** Quantity of electrical charge ($6.24 \times 10^{18}$ electrons).
-
----
 
 ## Inductive Reactance ($X_L$)
 
@@ -76,13 +68,11 @@ Because $2\pi$ is approximately $6.2832$, the formula tells you two crucial prac
 
 **Worked Example:** Suppose an RF choke of $10\ \mu\text{H}$ ($10 \times 10^{-6}\text{ H}$) is used in a marine HF circuit operating at $10\text{ MHz}$ ($10 \times 10^6\text{ Hz}$). Its inductive reactance is:
 $$X_L = 2 \times 3.1416 \times (10 \times 10^6\text{ Hz}) \times (10 \times 10^{-6}\text{ H}) \approx 628.3\ \Omega$$
-Notice how the $10^6$ and $10^{-6}$ cancel neatly—a handy mental-math shortcut for MHz and $\mu\text{H}$!
+Notice how $10^6$ and $10^{-6}$ cancel directly, which makes mental arithmetic with MHz and $\mu\text{H}$ straightforward.
 
-Contrast $X_L$ with **capacitive reactance** ($X_C$), which opposes AC *inversely* with frequency:
+Contrast $X_L$ with **capacitive reactance** ($X_C$), which opposes AC *inversely* with frequency (further developed alongside component networks in [Resistance, Capacitance & Inductance]({{< relref "/element-3/kt-04-resistance-capacitance-inductance.md" >}})):
 $$X_C = \frac{1}{2\pi f C}$$
-A common exam distractor swaps $X_L = 2\pi f L$ with $X_C = \frac{1}{2\pi f C}$ or drops the factor of $2$ (writing $\pi f L$). Remember that one full cycle of a sine wave spans $2\pi$ radians ($360^\circ$), which is where the $2\pi$ comes from in angular frequency $\omega = 2\pi f$.
-
----
+Do not confuse $X_L = 2\pi f L$ with $X_C = \frac{1}{2\pi f C}$ or drop the factor of $2$ (writing $\pi f L$). Remember that one full cycle of a sine wave spans $2\pi$ radians ($360^\circ$), which is where the $2\pi$ comes from in angular frequency $\omega = 2\pi f$.
 
 ## True Power, Reactive Power, and Apparent Power in AC Circuits
 
@@ -99,13 +89,11 @@ These three AC power quantities form a right triangle called the **AC Power Tria
 - **Vertical leg (opposite):** Reactive Power ($Q$, in VAR) $= V_{\text{RMS}} \cdot I_{\text{RMS}} \cdot \sin\theta$
 - **Hypotenuse:** Apparent Power ($S$, in VA) $= V_{\text{RMS}} \cdot I_{\text{RMS}} = \sqrt{P^2 + Q^2}$
 
-The ratio of True Power to Apparent Power is the **power factor** ($\text{PF} = P / S = \cos\theta$). Only when the circuit is purely resistive ($\theta = 0^\circ$, $\text{PF} = 1.0$) does apparent power equal true power. Whenever reactance is present ($\theta \neq 0^\circ$), apparent power is strictly *larger* than true power—which is why commercial AC generators, UPS units, and shipboard transformers are rated in VA or kVA rather than watts alone.
+The ratio of True Power to Apparent Power is the **power factor** ($\text{PF} = P / S = \cos\theta$), examined quantitatively in [Power Relationships]({{< relref "/element-3/kt-13-power-relationships.md" >}}) and [Impedance Networks-1]({{< relref "/element-3/kt-16-impedance-networks-1.md" >}}). Only when the circuit is purely resistive ($\theta = 0^\circ$, $\text{PF} = 1.0$) does apparent power equal true power. Whenever reactance is present ($\theta \neq 0^\circ$), apparent power is strictly *larger* than true power—which is why commercial AC generators, UPS units, and shipboard transformers are rated in VA or kVA rather than watts alone.
 
 {{< diagram src="diagrams/e3-kt01/power-triangle.svg" caption="Figure 2. AC power triangle relating true power (P, watts), reactive power (Q, VAR), and apparent power (S, VA = V_ac × I_ac) through phase angle θ (3-1A1, 3-1A2, 3-1A6)." >}}
 
----
-
-## Common Exam Pitfalls & Concept Contrasts
+## Quick Exam Checkpoints
 
 - **Apparent Power vs. True Power vs. Power Factor:** Multiplying an AC voltmeter reading by an AC ammeter reading gives **apparent power** {{< q "3-1A1" >}}, *not* true power, because standard meters ignore phase angle. You only get true power when you multiply apparent power by the power factor ($\cos\theta$).
 - **Joules vs. Coulombs vs. Watts:** **Joules** measure stored *energy* {{< q "3-1A3" >}}; **Coulombs** measure electrical *charge*; **Watts** measure *power* (energy per second {{< q "3-1A2" >}}).

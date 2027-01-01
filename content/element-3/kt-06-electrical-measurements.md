@@ -20,15 +20,11 @@ sources:
   - "U.S. Navy NEETS Module 3: Introduction to Circuit Protection, Control, and Measurement (NAVEDTRA 14175), Meters"
 ---
 
-## Overview & Commercial Radio Context
-
-An alternating sine wave never stands still—its instantaneous voltage or current sweeps smoothly from zero up to a positive crest, back through zero down to a negative trough, and returns to zero dozens, thousands, or millions of times per second. Because that waveform has no single constant value, technicians rely on four standardized ways to express its size: **RMS (effective)**, **peak**, **peak-to-peak**, and **average**. Mixing these up on the bench leads to blown power-supply filter capacitors (if you rate a capacitor for RMS instead of peak voltage) or 4× errors in RF transmitter power calculations on an oscilloscope. This Key Topic builds complete fluency in converting among all four sine-wave values and recognizing what AC meters and oscilloscopes actually display.
-
----
+An alternating sine wave continually changes amplitude, sweeping from zero to a positive crest, back through zero to a negative trough, and returning to zero each cycle. Because it has no single constant voltage or current, technicians express its magnitude in four standard ways: **RMS (effective)**, **peak**, **peak-to-peak**, and **average**. Keeping these conversions distinct prevents under-rating power-supply components for peak stress or miscalculating RF power from oscilloscope measurements.
 
 ## RMS (Effective) Values and Standard AC Meters
 
-When you connect a standard AC voltmeter or AC ammeter to a sinusoidal circuit, what value is printed on the scale? **An AC ammeter indicates effective (RMS) values of current** {{< q "3-6A1" >}}—and likewise, a standard AC voltmeter indicates effective (RMS) voltage.
+When you connect a standard AC voltmeter or AC ammeter (discussed further in [Indicating Meters]({{< relref "/element-3/kt-74-indicating-meters.md" >}})) to a sinusoidal circuit, what value is printed on the scale? **An AC ammeter indicates effective (RMS) values of current** {{< q "3-6A1" >}}—and likewise, a standard AC voltmeter indicates effective (RMS) voltage.
 
 **RMS** stands for **Root Mean Square** (the square root of the mean of the squared instantaneous values over a full cycle). Engineers call RMS the **effective** value because an AC sine wave with an RMS value of $10\text{ V}$ produces the *exact same heating power* in a resistor as $10\text{ V}$ of steady DC. That lets technicians plug RMS readings straight into Ohm's law and DC power formulas ($P = E_{\text{RMS}} \times I_{\text{RMS}}$ for resistive loads) without extra conversion factors.
 
@@ -38,8 +34,6 @@ For a pure sine wave, the mathematical relationships among Peak ($V_p$), Peak-to
 - $V_p = \sqrt{2} \times V_{\text{RMS}} \approx \mathbf{1.414} \times V_{\text{RMS}}$
 - $V_{pp} = 2 \times V_p = 2\sqrt{2} \times V_{\text{RMS}} \approx 2.828 \times V_{\text{RMS}}$
 - $V_{\text{avg}} = \frac{2}{\pi} V_p \approx 0.637 \times V_p$
-
----
 
 ## Converting From an AC Voltmeter (RMS) Reading
 
@@ -67,8 +61,6 @@ Therefore, **the voltage measured on an AC voltmeter (RMS) must be multiplied by
 | **Peak-to-Peak (Scope)** | 0.500 | 1.000 | 0.3535 | 0.318 |
 | **Average** | 1.571 | 3.142 | 1.111 | 1.000 |
 
----
-
 ## Household AC Outlet Benchmark: 117 V RMS and 165.5 V Peak
 
 Historically in FCC commercial radio exams (reflecting classic North American nominal utility ratings of 115–120 V AC, centered on 117 V), **the RMS voltage at a common household electrical power outlet is 117-V AC** {{< q "3-6A3" >}}.
@@ -77,24 +69,20 @@ Applying the RMS-to-peak multiplier ($1.4142$) directly to that 117-V RMS benchm
 
 $$V_{\text{peak}} = 117\text{ V} \times 1.4142 = \mathbf{165.5\text{ volts}}$$
 
-Thus, **the peak voltage at a common household electrical outlet is 165.5 volts** {{< q "3-6A6" >}} (and for completeness, the peak-to-peak swing from $-165.5\text{ V}$ to $+165.5\text{ V}$ is $331\text{ V}$—which is why $331\text{ V}$ appears as a tempting distractor in both {{< q "3-6A3" >}} and {{< q "3-6A6" >}}!). Similarly, $82.7\text{ V}$ ($117 \times 0.707$) appears as a distractor for anyone who accidentally multiplies RMS by $0.707$ instead of $1.414$.
-
----
+Thus, **the peak voltage at a common household electrical outlet is 165.5 volts** {{< q "3-6A6" >}} (and for completeness, the peak-to-peak swing from $-165.5\text{ V}$ to $+165.5\text{ V}$ is $331\text{ V}$—which is why $331\text{ V}$ appears alongside $165.5\text{ V}$ in {{< q "3-6A3" >}} and {{< q "3-6A6" >}}). Similarly, $82.7\text{ V}$ ($117 \times 0.707$) comes from multiplying RMS by $0.707$ instead of $1.414$.
 
 ## Reading Waveforms on an Oscilloscope
 
-While an AC multimeter computes an RMS number for you, an oscilloscope draws a live picture of voltage versus time on a gridded screen (graticule). When viewing a pure sine wave on a scope, you do not even need to find the exact zero-volt centerline to read the full vertical span from the top positive crest down to the bottom negative trough: simply count vertical graticule divisions from crest to trough and multiply by the Volts/Div setting.
+While an AC multimeter computes an RMS number for you, an oscilloscope draws a live picture of voltage versus time on a gridded screen (graticule). When viewing a pure sine wave on a scope, you do not need to locate the exact zero-volt centerline to read the full vertical span from the top positive crest down to the bottom negative trough: simply count vertical graticule divisions from crest to trough and multiply by the Volts/Div setting.
 
-For that reason, **the easiest voltage amplitude to measure by viewing a pure sine wave signal on an oscilloscope is peak-to-peak** {{< q "3-6A4" >}}. Once you read $V_{pp}$ off the screen, dividing by 2 gives $V_p$, and multiplying $V_p$ by $0.707$ (or multiplying $V_{pp}$ by $0.3535$) yields $V_{\text{RMS}}$—a technique you will use later in Subelement B and Subelement G to compute RF transmitter PEP across a 50-ohm dummy load.
+For that reason, **the easiest voltage amplitude to measure by viewing a pure sine wave signal on an oscilloscope is peak-to-peak** {{< q "3-6A4" >}}. Once you read $V_{pp}$ off the screen, dividing by 2 gives $V_p$, and multiplying $V_p$ by $0.707$ (or multiplying $V_{pp}$ by $0.3535$) yields $V_{\text{RMS}}$—a technique applied in [Ohm's Law-2]({{< relref "/element-3/kt-10-ohms-law-2.md" >}}) and [Measurement Procedures]({{< relref "/element-3/kt-78-measurement-procedures.md" >}}) to compute RF transmitter PEP across a 50-ohm dummy load.
 
 {{< diagram src="diagrams/e3-kt06/sine-amplitude-conversions.svg" caption="Figure 1. Oscilloscope view of one 360° cycle of 117 V RMS household AC showing Peak (+165.5 V), RMS (117 V), Average (105.3 V), and Peak-to-Peak (331 V) relationships (3-6A1 through 3-6A6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **RMS vs. TRM:** Watch out for the spelling distractor "Effective (TRM)" in {{< q "3-6A1" >}}—the right acronym is always **Effective (RMS)**.
-- **Peak vs. Peak-to-Peak for 117 V AC:** Household RMS is **117 V** {{< q "3-6A3" >}}, Peak is **165.5 V** {{< q "3-6A6" >}}, and Peak-to-Peak is **331 V**. Do not pick 331 V when asked for *peak*!
-- **RMS-to-Average Multiplier:** Many students accidentally pick $0.707$ (which converts *Peak* to RMS). Converting **RMS to Average** uses **0.9** {{< q "3-6A5" >}}, while converting **RMS to Peak** uses **1.414** {{< q "3-6A2" >}}.
+- **RMS vs. TRM:** An AC ammeter indicates **effective (RMS)** current {{< q "3-6A1" >}} (root mean square, not "TRM").
+- **Peak vs. Peak-to-Peak for 117 V AC:** Household RMS is **117 V** {{< q "3-6A3" >}}, Peak is **165.5 V** {{< q "3-6A6" >}}, and Peak-to-Peak is **331 V** (331 V is the peak-to-peak swing, not the peak value).
+- **RMS-to-Average Multiplier:** Do not confuse $0.707$ (which converts *peak* to RMS) with the RMS multipliers: converting **RMS to Average** uses **0.9** {{< q "3-6A5" >}}, while converting **RMS to Peak** uses **1.414** {{< q "3-6A2" >}}.
 
 {{< pool-quiz >}}

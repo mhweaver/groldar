@@ -19,23 +19,17 @@ sources:
   - "U.S. Navy NEETS Module 7: Introduction to Solid-State Devices and Power Supplies (NAVEDTRA 14179), Diodes, BJTs & FETs"
 ---
 
-## Overview & Commercial Radio Context
-
-Modern commercial communications equipment—from VHF marine handsets and aviation NAV/COMM transceivers to switching power supplies and solid-state RF power amplifiers—depends on semiconductor junctions to rectify, switch, regulate, and amplify signals. When replacing a failed rectifier diode in a shipboard power supply or troubleshooting a sensitive receiver front-end transistor, a technician has to read component ratings accurately, understand how bipolar junction transistors (BJTs) differ from field-effect transistors (FETs), and handle electrostatic-sensitive MOSFETs safely. This Key Topic introduces core diode ratings, thermal current limits, MOSFET gate protection, JFET channel types, and fundamental transistor amplifier comparisons.
-
----
+Sitting between metallic conductors and [dielectric insulators]({{< relref "/element-3/kt-03-materials.md" >}}), doped semiconductor junctions enable commercial communications equipment—from marine VHF handsets and aviation transceivers to switching power supplies and RF amplifiers—to rectify, regulate, switch, and amplify signals. Troubleshooting those circuits requires reading diode ratings accurately, understanding why bipolar junction transistors (BJTs) load stages differently than field-effect transistors (FETs), and protecting sensitive MOSFET gates from static discharge.
 
 ## Junction Diodes: Ratings and Thermal Limits
 
-A standard P-N junction diode acts as a one-way electrical valve: when forward-biased (anode positive relative to cathode by roughly $0.7\text{ V}$ for silicon, or $0.3\text{ V}$ for germanium), it conducts readily; when reverse-biased, it blocks current flow.
+A standard P-N junction [diode]({{< relref "/element-3/kt-24-diodes.md" >}}) acts as a one-way electrical valve: when forward-biased (anode positive relative to cathode by roughly $0.7\text{ V}$ for silicon, or $0.3\text{ V}$ for germanium), it conducts readily; when reverse-biased, it blocks current flow.
 
 When selecting a replacement rectifier or general-purpose diode from a datasheet or parts bin, **the two most commonly-used specifications for a junction diode are maximum forward current and PIV (peak inverse voltage)** {{< q "3-5A1" >}}:
 - **Maximum Forward Current ($I_{F(\max)}$):** The highest continuous (or average rectified) forward current the diode can safely carry without overheating. For example, a 1N4007 rectifier is rated for 1 A average forward current.
 - **Peak Inverse Voltage (PIV, also called PRV — Peak Reverse Voltage):** The maximum reverse-bias voltage the diode can withstand before suffering reverse avalanche breakdown and shorting out. In a half-wave rectifier with a capacitor input filter, the diode can experience up to *twice* the peak AC transformer voltage ($2 \times V_{\text{peak}}$) during the reverse half-cycle, so technicians always choose a PIV rating with generous safety margin.
 
 What physically sets the upper ceiling on forward current? Even when conducting smoothly, a silicon diode drops roughly $0.7\text{ V}$ to $1.0\text{ V}$ across its junction, dissipating heat equal to $P = V_F \times I_F$. As current increases, internal heat builds up inside the microscopic silicon die. If the silicon gets too hot (typically above $150^\circ\text{C}$–$175^\circ\text{C}$), thermal runaway destroys the crystal structure of the P-N junction. Therefore, **the junction temperature limits the maximum forward current in a junction diode** {{< q "3-5A2" >}}. That is why high-current diodes are mounted in heavy metal stud packages bolted to finned aluminum heatsinks—removing heat lowers the junction temperature and allows higher forward current.
-
----
 
 ## Field-Effect Transistors: JFETs, MOSFETs, and Gate Protection
 
@@ -50,8 +44,6 @@ A **MOSFET** (Metal-Oxide-Semiconductor Field-Effect Transistor) takes input iso
 To defend against this vulnerability, many discrete RF and switching **MOSFETs are manufactured with a Zener diode built into their gate to protect the device from static charges and excessive voltages** {{< q "3-5A3" >}} (often implemented as back-to-back integrated Zener diodes between gate and source). Under normal operating signal voltages, the Zener diode stays non-conductive and invisible to the circuit; if an electrostatic discharge (ESD) spike or voltage transient hits the gate, the Zener breaks down cleanly and shunts the excess voltage safely to the source before the oxide ruptures. Even with internal gate-protection Zeners, technicians still use grounded ESD wrist straps and anti-static mats when handling MOSFET and CMOS parts.
 
 {{< diagram src="diagrams/e3-kt05/diode-ratings-mosfet-gate.svg" caption="Figure 1. Left: Junction diode I–V curve highlighting maximum forward current (limited by junction temperature) and reverse PIV breakdown. Right: Internal back-to-back Zener diodes protecting a MOSFET gate oxide from ESD (3-5A1, 3-5A2, 3-5A3)." >}}
-
----
 
 ## FET vs. BJT Input Impedance and BJT Amplifier Topologies
 
@@ -71,18 +63,16 @@ A bipolar transistor has three terminals (Base, Collector, Emitter), so it can b
 | **Common Collector (CC / Emitter Follower)** | Base → Emitter | **< 1 (Unity)** | **Highest** | Moderate | **High** / **Low** | No ($0^\circ$) |
 | **Common Base (CB)** | Emitter → Collector | **High** | **< 1** | Moderate | **Very Low** / **High** | No ($0^\circ$) |
 
-Notice how cleanly this table resolves exam comparisons: because a common-collector (emitter-follower) stage has a voltage gain slightly less than 1 (it trades voltage gain for impedance matching and high current gain), **a common-emitter stage provides higher voltage gain than a common-collector stage** {{< q "3-5A5" >}}. In fact, the common-emitter configuration is the workhorse general-purpose amplifier in radio circuits precisely because it delivers *both* substantial voltage gain and substantial current gain, giving the highest overall power gain of the three configurations.
+Notice how this table resolves amplifier comparisons (further examined across biasing and operating classes in [Transistors-1]({{< relref "/element-3/kt-25-transistors-1.md" >}})): because a common-collector (emitter-follower) stage has a voltage gain slightly less than 1 (it trades voltage gain for impedance matching and high current gain), **a common-emitter stage provides higher voltage gain than a common-collector stage** {{< q "3-5A5" >}}. In fact, the common-emitter configuration is the workhorse general-purpose amplifier in radio circuits precisely because it delivers *both* substantial voltage gain and substantial current gain, giving the highest overall power gain of the three configurations.
 
 {{< diagram src="diagrams/e3-kt05/bjt-vs-fet-comparison.svg" caption="Figure 2. Top: Common-emitter vs. common-collector BJT gain comparison. Bottom: FET high input impedance vs. BJT low input impedance alongside N-channel and P-channel JFET symbols (3-5A4, 3-5A5, 3-5A6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Diode Specs Trap:** Remember **maximum forward current** (NOT maximum reverse current) paired with **PIV** {{< q "3-5A1" >}}.
-- **What Limits Forward Current:** Don't confuse PIV (reverse breakdown limit) with forward current limit—forward current is limited by heat, specifically **junction temperature** {{< q "3-5A2" >}}.
-- **MOSFET Gate Protection:** Specifically a **Zener diode** {{< q "3-5A3" >}}, not a Schottky diode, tunnel diode, or MOV.
-- **JFET Types:** Basic types are **N-channel and P-channel** {{< q "3-5A4" >}}—do not pick MOSFET/GaAsFET (those are different FET families, not JFET types).
-- **Common Emitter Comparisons:** In {{< q "3-5A5" >}}, read every choice carefully: CE has *higher* input impedance than CB, *more* current gain than CB, and **more voltage gain than a common collector**.
+- **Diode Specifications:** Standard ratings are **maximum forward current** (*not* maximum reverse current) paired with **PIV** {{< q "3-5A1" >}}.
+- **Forward Current Ceiling:** PIV sets the reverse breakdown limit, whereas forward current is limited by heat—specifically **junction temperature** {{< q "3-5A2" >}}.
+- **MOSFET Gate Protection:** Static protection on a MOSFET gate uses an integrated **Zener diode** {{< q "3-5A3" >}}, rather than a Schottky diode, tunnel diode, or varistor.
+- **JFET Channel Types:** Basic JFET types are **N-channel and P-channel** {{< q "3-5A4" >}}; MOSFET and GaAsFET refer to separate FET families rather than JFET channel polarities.
+- **Common-Emitter Gain:** Comparing configurations {{< q "3-5A5" >}}, a common-emitter stage has *higher* input impedance than a common-base stage, *greater* current gain than a common-base stage, and **higher voltage gain than a common-collector stage**.
 
 {{< pool-quiz >}}

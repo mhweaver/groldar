@@ -20,6 +20,8 @@ sources:
   - "U.S. Navy NEETS Module 2: Alternating Current and Transformers (NAVEDTRA 14174), Inductance & Counter-EMF"
 ---
 
+Every inductor, relay, transformer, and generator in commercial radio equipment operates through the physical link between electric current and magnetic flux. Understanding how moving charges build a magnetic field—and how changing fields induce opposing voltages—explains both shipboard compass-wiring precautions and why coils resist sudden changes in current.
+
 ## Current Creates the Magnetic Field
 
 A voltage sitting quietly across open terminals—like a marine battery with the master switch off, or a charged capacitor isolated from a load—stores electric potential, not magnetism. To build a magnetic field around a wire, charges have to move. In practical terms, a magnetic field is generated only when electric current flows through a conductor {{< q "3-2A2" >}}.
@@ -47,7 +49,7 @@ Steady direct current maintains a steady magnetic field. The moment current begi
 
 Nature pushes back against abrupt magnetic change. Whenever an induced current creates a magnetic field that **opposes** the change in the original magnetic field, you are observing **Lenz's law** {{< q "3-2A3" >}}. You can feel this opposition directly if you drop a strong magnet through a thick copper pipe: copper is non-magnetic, yet the falling magnet descends slowly because its moving field induces eddy currents in the tube wall whose own magnetic fields push upward against the magnet's motion.
 
-Inside an inductor or choke, the coil interacts with its own changing field. When an external source tries to push more current through the windings, the expanding flux cuts across adjacent turns and induces an opposing voltage—**back EMF** (back electromotive force). Keep the unit straight on the exam: back EMF is strictly an opposing **voltage** that fights the applied EMF, not a current {{< q "3-2A5" >}}. That opposing voltage is why an inductor resists sudden changes in current, forming the basis for RF chokes, power-supply filter coils, and transformers throughout radiotelephone and radar hardware.
+Inside an inductor or choke, the coil interacts with its own changing field. When an external source tries to push more current through the windings, the expanding flux cuts across adjacent turns and induces an opposing voltage—**back EMF** (back electromotive force). Keep the unit clear: back EMF is strictly an opposing **voltage** that fights the applied EMF, not a current {{< q "3-2A5" >}}. That opposing voltage is why an inductor resists sudden changes in current, forming the basis for RF chokes, power-supply filter coils, [transformers]({{< relref "/element-3/kt-21-transformers.md" >}}), and rotating [motors and generators]({{< relref "/element-3/kt-62-motors-generators.md" >}}) throughout radiotelephone and radar hardware.
 
 {{< diagram src="diagrams/e3-kt02/magnetic-circuits-lenz.svg" caption="Figure 2. Left: Iron cores concentrate magnetic flux by raising permeability (μ) and lowering reluctance (R). Right: Rising current produces an expanding magnetic field that induces an opposing back EMF voltage across an inductor." >}}
 
@@ -60,6 +62,6 @@ Inside an inductor or choke, the coil interacts with its own changing field. Whe
 | Permeability (μ) | Ratio of flux density to magnetizing force (μ = B / H) | {{< q "3-2A6" >}} |
 | Reluctance (R) | Opposition to creating magnetic lines of force (R = L / (μA)) | {{< q "3-2A4" >}} |
 | Lenz's law | Induced current builds a field opposing the original change | {{< q "3-2A3" >}} |
-| Back EMF | Self-induced opposing **voltage** (never choose "current") | {{< q "3-2A5" >}} |
+| Back EMF | Self-induced opposing **voltage** (not current) | {{< q "3-2A5" >}} |
 
 {{< pool-quiz >}}

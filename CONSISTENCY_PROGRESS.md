@@ -103,7 +103,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-1/kt-23-survival-craft-vhf.md`
 - `content/element-1/kt-24-navtex.md`
 
-### [ ] E3-A: Element 3 Subelement A: Principles
+### [x] E3-A: Element 3 Subelement A: Principles
 - `content/element-3/subelement-a/_index.md`
 - `content/element-3/kt-01-electrical-elements.md`
 - `content/element-3/kt-02-magnetism.md`

@@ -20,11 +20,7 @@ sources:
   - "U.S. Navy NEETS Module 10: Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182), Skin Effect"
 ---
 
-## Overview & Commercial Radio Context
-
-Commercial radio installations rarely live in climate-controlled laboratories. Marine HF/VHF gear, deck-mounted whip antennas, RF grounding plates, and bonding systems operate in salt spray and seawater, while UHF and microwave circuits push conductors and insulating dielectrics to their physical limits. Choosing the wrong metal for a hull bonding strap causes rapid underwater corrosion; choosing the wrong insulator at UHF turns a low-loss feedthrough into a lossy heater; and misunderstanding how high-frequency current travels along wire surfaces leads to undersized RF ground straps. This Key Topic ties together marine electrochemistry (galvanic corrosion and sacrificial anodes), RF conductor physics (skin effect), and high-frequency dielectrics (air and mica).
-
----
+Commercial radio installations operate across demanding environments, from salt-spray marine hulls and grounding plates to high-frequency UHF and microwave cavities. Choosing the wrong metal for a hull bonding strap accelerates underwater corrosion, choosing a lossy insulator turns a UHF feedthrough into a heater, and ignoring high-frequency current distribution leads to undersized RF ground straps. Understanding marine galvanic corrosion, the RF skin effect, and high-frequency dielectrics keeps installations reliable across these regimes.
 
 ## Galvanic Corrosion and Sacrificial Anodes in Marine Environments
 
@@ -36,15 +32,13 @@ Metals are ranked in seawater along the **Galvanic Series**, from the *least nob
 2. **Intermediate:** Lead → Brass → Copper → **Bronze** (silicon/manganese bronze)
 3. **Most Noble (Most Cathodic — Best Corrosion Resistance):** Monel → **Passivated Stainless Steel (316)** → Titanium → Graphite / Platinum
 
-Notice how this ranking directly answers practical marine installation questions:
-- When comparing typical submerged vessel hardware—an aluminum outdrive, a bronze through-hull, an exposed lead keel, and a stainless steel propeller shaft—the **stainless steel propeller shaft** sits highest (most noble) on the passive galvanic scale and therefore **may be least affected by galvanic corrosion when submerged in seawater** {{< q "3-3A3" >}}. Conversely, aluminum outdrives sit near the very active end and suffer rapid pitting if unprotected.
+This ranking governs practical marine installation hardware:
+- When comparing typical submerged vessel hardware—an aluminum outdrive, a bronze through-hull, an exposed lead keel, and a stainless steel propeller shaft—the **stainless steel propeller shaft** sits highest (most noble) on the passive galvanic scale and therefore **may be least affected by galvanic corrosion when submerged in seawater** {{< q "3-3A3" >}}. Conversely, aluminum outdrives sit near the active end and suffer rapid pitting if unprotected.
 - To protect expensive underwater bronze through-hulls, shafts, propellers, and RF sintered-bronze ground plates from being eaten away, marine technicians deliberately bolt an even *less noble* (more active) metal into the electrical bonding circuit. Because it is more anodic than aluminum, iron, lead, bronze, and stainless steel, a **zinc bar** is **usually employed as a sacrificial anode for corrosion control purposes** {{< q "3-3A1" >}}. Over months in the water, the inexpensive, easily replaced zinc anode ("hull zinc" or "shaft zinc") gradually dissolves while supplying protective electrons that keep the vessel's critical metallic fittings intact.
 
 *(Note: While people casually call all boat corrosion "electrolysis," strict marine engineering distinguishes **galvanic corrosion**—self-generated voltage between dissimilar metals—from **stray-current corrosion**, which is accelerated destruction driven by an external DC power leak such as a faulty shore-power ground or bilge pump wire.)*
 
 {{< diagram src="diagrams/e3-kt03/galvanic-series-marine.svg" caption="Figure 1. Left: Seawater galvanic series ranking common marine metals from most noble (stainless steel) to most active (zinc). Right: Sacrificial zinc anode bonded to submerged bronze and stainless hardware (3-3A1, 3-3A3, 3-3A5)." >}}
-
----
 
 ## RF Current Distribution: The Skin Effect
 
@@ -71,11 +65,9 @@ To put real numbers on it for copper:
 
 {{< diagram src="diagrams/e3-kt03/skin-effect.svg" caption="Figure 2. Conductor cross-sections illustrating how increasing frequency crowds AC current toward the outer surface, shrinking skin depth δ ∝ 1/√f and raising effective RF resistance (3-3A4)." >}}
 
----
-
 ## Dielectrics and High-Frequency Insulators
 
-Every capacitor, coaxial cable, circuit board, and antenna insulator relies on a **dielectric**—an electrical insulating material capable of supporting an electrostatic field with minimal energy loss.
+Every [capacitor]({{< relref "/element-3/kt-20-capacitors.md" >}}), coaxial cable, circuit board, and antenna insulator relies on a **dielectric**—an electrical insulating material capable of supporting an electrostatic field with minimal energy loss. Unlike [conductors]({{< relref "/element-3/kt-08-conduction.md" >}}) with abundant free electrons or doped [semiconductors]({{< relref "/element-3/kt-05-semi-conductors.md" >}}) with controllable charge flow, ideal dielectrics keep their electrons bound in place while polarizing slightly under an applied electric field.
 
 Dielectrics are characterized by two critical numbers:
 1. **Relative Dielectric Constant ($\varepsilon_r$, or $k$):** The ratio of a material's permittivity to the permittivity of a vacuum. It tells you how many times more capacitance you get when you fill the gap between two capacitor plates with that material instead of a vacuum. By baseline definition, the **relative dielectric constant for air is 1** {{< q "3-3A2" >}} (technically ~1.00059 at sea level, treated as **1** in all RF and exam calculations). Compare that to other common materials:
@@ -85,17 +77,15 @@ Dielectrics are characterized by two critical numbers:
    - Paper / Waxed paper: ~2–4
    - **Mica:** ~5–7
    - Glass / Ceramic (RF): ~5–10 (high-K ceramics can exceed 1,000)
-2. **Dielectric Loss (Dissipation Factor / Loss Tangent) at High Frequencies:** An insulator that works fine at 60 Hz AC mains—such as rubber or wax-impregnated paper—can fail miserably at UHF (300 MHz–3 GHz). Under rapid UHF electric-field reversals, polar molecules in rubber or waxed paper flex back and forth hundreds of millions of times per second, converting precious RF energy into internal heat (dielectric heating) and ruining circuit Q.
+2. **Dielectric Loss (Dissipation Factor / Loss Tangent) at High Frequencies:** An insulator that works well at 60 Hz AC mains—such as rubber or wax-impregnated paper—performs poorly at UHF (300 MHz–3 GHz). Under rapid UHF electric-field reversals, polar molecules in rubber or waxed paper flex back and forth hundreds of millions of times per second, converting RF energy into internal heat (dielectric heating) and degrading circuit Q.
 
-Among classic insulating materials (rubber, mica, wax-impregnated paper, and lead—where lead is of course a metal conductor, not an insulator!), **mica** stands out for its exceptionally low dielectric loss, high breakdown voltage, and thermal stability. Consequently, **mica will be most useful for insulation at UHF frequencies** {{< q "3-3A6" >}}. In modern RF design, PTFE (Teflon), ceramic/porcelain, polystyrene, and silvered mica remain the gold standards for VHF, UHF, and microwave insulation.
+Unlike rubber or wax-impregnated paper—which incur heavy dielectric losses at UHF—and unlike lead (which is a metallic conductor rather than an insulator), **mica** stands out for its exceptionally low dielectric loss, high breakdown voltage, and thermal stability. Consequently, **mica will be most useful for insulation at UHF frequencies** {{< q "3-3A6" >}}. In modern RF design, PTFE (Teflon), ceramic/porcelain, polystyrene, and silvered mica remain standard choices for VHF, UHF, and microwave insulation.
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Skin Effect Direction:** RF current moves *closer to the surface* as frequency **increases** {{< q "3-3A4" >}}—do not pick "decreases" or "thermal effects."
-- **Dielectric Constant of Air:** Always **1** {{< q "3-3A2" >}}, never 0! (A dielectric constant of 0 would imply zero capacitance in air.)
+- **Skin Effect Direction:** RF current moves *closer to the surface* as frequency **increases** {{< q "3-3A4" >}}.
+- **Dielectric Constant of Air:** Always **1** {{< q "3-3A2" >}}, not 0 (a dielectric constant of 0 would imply zero capacitance in air).
 - **Galvanic Corrosion vs. Electrolysis:** While everyday boaters say "electrolysis," the FCC exam defines corrosion caused by current between dissimilar metals specifically as **galvanic corrosion** {{< q "3-3A5" >}}.
-- **UHF Insulator Choices:** Eliminate lead immediately (it's a conductor) and avoid rubber or wax-impregnated paper (high RF losses at UHF); choose **mica** {{< q "3-3A6" >}}.
+- **UHF Insulator Properties:** Lead is a conductor, and rubber or wax-impregnated paper suffer high dielectric losses at UHF; **mica** provides low-loss UHF insulation {{< q "3-3A6" >}}.
 
 {{< pool-quiz >}}
