@@ -286,7 +286,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-8/kt-17-timer-trigger-synchronizer-circuits.md`
 - `content/element-8/kt-18-power-supplies.md`
 
-### [ ] E8-C1: Element 8 Subelement C: Receiving Systems (Part 1: KT 19–23)
+### [x] E8-C1: Element 8 Subelement C: Receiving Systems (Part 1: KT 19–23)
 - `content/element-8/subelement-c/_index.md`
 - `content/element-8/kt-19-receiving-systems.md`
 - `content/element-8/kt-20-mixers.md`

@@ -20,57 +20,51 @@ sources:
   - "Original engineering synthesis (public-domain marine radar receiving systems)"
 ---
 
-## Overview & Shipboard Context
-
-Because a classic marine radar has zero RF amplification before the crystal mixer, practically **100% of the receiver's massive signal boost**—amplifying microvolt target echoes a million times up to volt-level pulses—happens inside the multi-stage **Intermediate Frequency (IF) amplifier strip**! Key Topic 22 covers standard shipboard radar IF frequencies (**30 or 60 MHz**), why IF bandwidth switches automatically with range scale, why **logarithmic IF strips** beat linear strips on dynamic range, how to calculate **120 dB of IF voltage gain**, typical **AGC/IAGC** control ranges, and the danger of **overcoupling** high-gain IF stages.
-
----
+Because a classic marine radar omits RF amplification ahead of the crystal mixer, nearly all of the receiver's signal gain—boosting microvolt target echoes roughly a million times to volt-level pulses—takes place inside the multi-stage **Intermediate Frequency (IF) amplifier strip**. Here we examine standard radar IF frequencies, automatic range-linked bandwidth switching, logarithmic dynamic range, the $120\text{ dB}$ voltage gain calculation, typical AGC/IAGC control spans, and the instability caused by overcoupling.
 
 ## Standard Marine RADAR IF Frequency, Bandwidth Switching & Overcoupling
 
-### 1. Standard Marine RADAR Intermediate Frequency (`8-22C2`)
-Forget the `455 kHz` and `10.7 MHz` IFs used in AM/FM voice radios! To pass razor-narrow $0.05\ \mu\text{s}$ harbor radar pulses without smearing their edges, a radar IF strip needs up to $10\text{–}20\text{ MHz}$ of passband width—impossible on a 455 kHz or 10.7 MHz center frequency! Therefore, **shipboard radar IF strips typically operate at 30 or 60 MHz** {{< q "8-22C2" >}} (with 60 MHz being the most common modern marine radar standard!).
+### Standard Marine RADAR Intermediate Frequency
+Voice AM and FM communications receivers commonly use IFs of $455\text{ kHz}$ or $10.7\text{ MHz}$ ([IF Amplifiers]({{< relref "/element-3/kt-45-if-amplifiers.md" >}})). Passing a $0.05\ \mu\text{s}$ harbor radar pulse without rounding its leading edge, however, requires a passband up to $10\text{–}20\text{ MHz}$ wide—far too broad to fit around $455\text{ kHz}$ or $10.7\text{ MHz}$. Therefore, **shipboard radar IF strips typically operate at 30 or 60 MHz** {{< q "8-22C2" >}}, with $60\text{ MHz}$ serving as the standard in most modern marine units.
 
-### 2. Automatic IF Bandwidth vs. Range Scale (`8-22C3`)
-Remember Fourier's rule from pulse engineering: **narrower pulses require WIDER bandwidth** ($\text{BW}_{\text{opt}} \approx 1.2 / \text{PW}$)!
-- On **short ranges** (e.g., 1.5 NM harbor scale), the transmitter fires ultra-**narrow** $0.05\ \mu\text{s}$ pulses—demanding a **WIDE** IF bandwidth (say 15–20 MHz) to preserve crisp steep pulse edges and sharp close-range resolution!
-- On **long ranges** (e.g., 24–48 NM ocean scale), the transmitter switches to **wide** $1.0\ \mu\text{s}$ pulses—letting the receiver switch to a **NARROW** IF bandwidth (say 1–3 MHz), which slashes thermal receiver noise floor dramatically and lets faint distant freighters pop out cleanly!
+### Automatic IF Bandwidth vs. Range Scale
+By Fourier's pulse-bandwidth relationship ($\text{BW}_{\text{opt}} \approx 1.2 / \text{PW}$), narrower pulses demand wider passbands:
+- On **short ranges** (such as a 1.5 NM harbor scale), the transmitter emits narrow $0.05\ \mu\text{s}$ pulses, requiring a *wide* IF bandwidth (15–20 MHz) to preserve steep pulse edges and fine close-range resolution.
+- On **long ranges** (such as 24–48 NM ocean scales), the transmitter switches to wider $1.0\ \mu\text{s}$ pulses, allowing the receiver to switch to a *narrow* IF bandwidth (1–3 MHz) that reduces thermal noise and improves detection of weak, distant targets.
 
-Therefore, **the IF amplifier bandwidth in a RADAR receiver is wide for short ranges and narrow for long ranges** {{< q "8-22C3" >}}.
+Accordingly, **the IF amplifier bandwidth in a RADAR receiver is wide for short ranges and narrow for long ranges** {{< q "8-22C3" >}}.
 
-### 3. The Danger of Overcoupling in a High-Gain IF Strip (`8-22C1`)
-With a million-fold ($120\text{ dB}$) voltage gain packed into a tiny metal IF box, even microscopic unintended feedback from output back to input can turn the entire IF strip into a screaming RF oscillator that blanks out the entire screen! Thus, **excessive inter-stage coupling triggers unwanted oscillations** {{< q "8-22C1" >}}. *(That is why radar IF strips sit inside compartmentalized, heavily shielded aluminum boxes with careful power-rail decoupling between every single stage!)*
-
----
+### Overcoupling and Instability in High-Gain IF Strips
+With roughly $120\text{ dB}$ of voltage gain packed into a compact chassis, even small amounts of unintended feedback from output back to input can push an IF strip into self-sustained oscillation that blanks target echoes across the display. Thus, **excessive inter-stage coupling triggers unwanted oscillations** {{< q "8-22C1" >}}, which is why radar IF strips use compartmentalized shielding and thorough power-rail decoupling between stages.
 
 ## Logarithmic IF Dynamic Range, 120 dB Gain Math, and AGC/IAGC
 
-### 1. Logarithmic vs. Linear IF Amplifiers (`8-22C4`)
-Reinforcing Key Topic 19 (`8-19C2`), because a logarithmic IF strip boosts microvolt whispers strongly while compressing massive close-in breakwater or sea-clutter echoes without saturating, **a log-IF strip delivers a much wider dynamic range than a linear design** {{< q "8-22C4" >}}.
+### Logarithmic vs. Linear IF Amplifiers
+As introduced in [Receiving Systems]({{< relref "/element-8/kt-19-receiving-systems.md" >}}), a logarithmic IF strip provides full gain to microvolt distant echoes while progressively compressing massive close-in breakwater or clutter returns without clipping. Consequently, **a logarithmic IF amplifier is preferable to a linear IF amplifier because it has a greater dynamic range** {{< q "8-22C4" >}}.
 
-### 2. Calculating Voltage Gain in Decibels (`8-22C5`)
-Notice the critical factor of **20** (not 10!) whenever converting a **voltage** ratio into decibels:
+### Calculating Voltage Gain in Decibels
+Converting a **voltage** ratio to decibels uses a factor of **20** (whereas power ratios use 10):
 
 $$\text{Voltage Gain (dB)} = 20 \log_{10}\!\left(\frac{V_{\text{out}}}{V_{\text{in}}}\right)$$
 
-**Worked Exam Problem (`8-22C5`):** The high-gain IF amplifiers in a RADAR receiver amplify a **$2\text{-microvolt}$** ($2 \times 10^{-6}\text{ V}$) input signal up to an output level of **$2\text{ volts}$**. What is the gain in dB?
+For a RADAR IF amplifier that boosts a **$2\text{-microvolt}$** ($2 \times 10^{-6}\text{ V}$) input signal to **$2\text{ volts}$**:
 1. Voltage ratio:
    $$\frac{V_{\text{out}}}{V_{\text{in}}} = \frac{2\text{ V}}{2 \times 10^{-6}\text{ V}} = 1{,}000{,}000 = 10^6$$
-2. Convert voltage ratio to dB ($\times 20$!):
+2. Voltage gain in decibels:
    $$\text{Gain} = 20 \log_{10}(10^6) = 20 \times 6 = \mathbf{120\text{ dB}}$$ {{< q "8-22C5" >}}
-*(Trap Alert: Using $10 \log_{10}$ by mistake gives `60 dB`—distractor A! Always use **$20 \log_{10}$** for **voltages** and **currents**, and $10 \log_{10}$ for **power**!)*
 
-### 3. AGC and IAGC Gain-Control Span (`8-22C6`)
-**AGC (Automatic Gain Control)** adjusts receiver gain smoothly across slow changes, while **IAGC (Instantaneous Automatic Gain Control)** reacts pulse-by-pulse within microseconds inside each IF stage to suppress wide patches of rain or land clutter without hiding real ship targets embedded inside the clutter! **In a RADAR receiver, AGC and IAGC typically vary gain between 20 and 40 dB** {{< q "8-22C6" >}}.
+Applying $10 \log_{10}$ by mistake yields $60\text{ dB}$, which applies only to power ratios, not voltage or current ratios.
+
+### AGC and IAGC Gain-Control Span
+**Automatic Gain Control (AGC)** regulates overall receiver gain across gradual signal changes, while **Instantaneous Automatic Gain Control (IAGC)** reacts within microseconds on a pulse-by-pulse basis inside the IF stages to suppress extended patches of rain or land clutter without erasing real ships inside them (working alongside the range-timed suppression of [Sensitivity Time Control (STC)]({{< relref "/element-8/kt-25-sea-clutter-stc.md" >}})). **In a RADAR receiver, AGC and IAGC typically vary gain between 20 and 40 dB** {{< q "8-22C6" >}}.
 
 {{< diagram src="diagrams/e8-kt22/radar-if-strip-bw-and-log-gain.svg" caption="Marine RADAR 30/60 MHz IF amplifier strip showing 120 dB gain math (8-22C6), AGC/IAGC 20–40 dB span (8-22C5), overcoupling warning (8-22C1), adaptive bandwidth (8-22C3), and log-IF dynamic range (8-22C4)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **IF Bandwidth Direction (`8-22C3`):** Remember **SHORT range = NARROW pulse = WIDE IF bandwidth**; **LONG range = WIDE pulse = NARROW IF bandwidth**! Never invert them!
-- **20 log vs. 10 log (`8-22C5`):** $2\ \mu\text{V}$ to $2\text{ V}$ is a $10^6$ **voltage** ratio $\implies 20 \times 6 = \mathbf{120\text{ dB}}$ (NOT 60 dB!).
-- **RADAR IF Frequency (`8-22C2`):** **30 or 60 MHz** (never 455 kHz or 10.7 MHz!).
+- **IF center frequency:** Shipboard radar IF strips normally operate at **30 or 60 MHz** {{< q "8-22C2" >}}, rather than 455 kHz or 10.7 MHz.
+- **Bandwidth vs. range scale:** **Short range** pairs a narrow pulse with a **wide** IF bandwidth; **long range** pairs a wide pulse with a **narrow** IF bandwidth {{< q "8-22C3" >}}.
+- **Overcoupling and log response:** Overcoupling causes **oscillations** {{< q "8-22C1" >}}, and logarithmic IF amplifiers provide **greater dynamic range** than linear designs {{< q "8-22C4" >}}.
+- **Gain math and AGC span:** Boosting $2\ \mu\text{V}$ to $2\text{ V}$ is a $10^6$ voltage ratio, giving $20 \log_{10}(10^6) = \mathbf{120\text{ dB}}$ {{< q "8-22C5" >}}; AGC and IAGC typically vary between **20 and 40 dB** {{< q "8-22C6" >}}.
 
 {{< pool-quiz >}}

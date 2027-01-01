@@ -20,43 +20,34 @@ sources:
   - "Original engineering synthesis (public-domain marine radar receiving systems)"
 ---
 
-## Overview & Shipboard Context
-
-Because no ordinary transistor or vacuum tube amplifier from classic radar eras could amplify a faint 9.4 GHz microwave echo directly without drowning it in noise, a marine radar receiver immediately heterodynes the incoming microwave echo down to a manageable **30 MHz or 60 MHz Intermediate Frequency (IF)** inside its **RF mixer** (historically called the **first detector**). Key Topic 20 explains how microwave diode mixers perform low-level frequency conversion, identifies the semiconductor diodes used (**silicon crystals and PIN diodes**), ties back to **Fig. 8A1 Block 49**, and analyzes official schematic **Fig. 8C9**!
-
----
+Amplifying a faint 9.4 GHz microwave echo directly at RF is impractical in classic radar receivers, so the front end immediately heterodynes the incoming return down to a **30 MHz or 60 MHz Intermediate Frequency (IF)** inside the **RF mixer** (historically called the **first detector**). Understanding how microwave diodes perform low-level frequency conversion connects the duplexer output directly to the [local oscillator]({{< relref "/element-8/kt-21-local-oscillators.md" >}}) and explains both **Fig. 8A1** and **Fig. 8C9**.
 
 ## Purpose & Semiconductor Devices of the RADAR RF Mixer
 
-1. **Core Job of the RF Mixer (`8-20C3`):** Mixing combines a weak incoming microwave target echo (e.g., $9{,}410\text{ MHz}$) with the steady local oscillator injection (e.g., $9{,}470\text{ MHz}$) to generate the difference IF ($60\text{ MHz}$). Formally, **an RF mixer in a RADAR system converts a low-level signal to a different frequency** {{< q "8-20C3" >}}.
-2. **Primary Frequency Conversion Device (`8-20C2`, `8-20C4`, `8-20C6`):** Instead of bulky low-frequency pentagrid converter vacuum tubes (which stop working well below 100 MHz!), microwave radar mixers use ultra-low-capacitance semiconductor diodes mounted right inside the waveguide mixer cavity:
-   - **During reception, down-conversion is handled by a crystal diode** {{< q "8-20C2" >}}.
-   - Specifically across classic and modern marine radar front ends (where silicon crystals / Schottky barrier diodes perform mixing and PIN diodes act as microwave limiters/mixers in integrated front-end modules), **radar mixers rely on silicon crystal and PIN diodes** {{< q "8-20C4" >}} {{< q "8-20C6" >}}!
-3. **Identifying Block 49 in Official Fig. 8A1 (`8-20C5`):** Recall our master 5-block map of **Fig. 8A1** from Key Topic 7 (`46` = TR box, `47` = RF Attenuator, `48` = Klystron LO, `49` = Crystal Detector/Mixer, `50` = Discriminator): **in Fig. 8A1, block 49 represents the crystal detector (the mixer)** {{< q "8-20C5" >}}.
+1. **Core role of the RF mixer:** Mixing combines a weak incoming microwave target echo (for example, $9{,}410\text{ MHz}$) with steady local oscillator injection ($9{,}470\text{ MHz}$) to generate the difference IF ($60\text{ MHz}$). In a RADAR system, **an RF mixer converts a low-level signal to a different frequency** {{< q "8-20C3" >}}.
+2. **Microwave mixer diodes:** Rather than low-frequency pentagrid converter vacuum tubes (which lose effectiveness above ~100 MHz), microwave radar mixers mount ultra-low-capacitance semiconductor diodes directly inside a tuned waveguide mixer cavity:
+   - **In the receive mode, frequency conversion is handled by a crystal diode** {{< q "8-20C2" >}}.
+   - Across classic and modern marine radar front ends—where silicon point-contact crystals perform mixing and PIN diodes act as microwave limiters or integrated front-end elements—**RADAR mixers use silicon crystal and PIN diodes** {{< q "8-20C4" >}} {{< q "8-20C6" >}}. Because mixer crystals are easily damaged by static discharge or excess current, handle them using the grounding precautions covered in [Components - 1]({{< relref "/element-8/kt-07-components-1.md" >}}), and check forward-to-reverse resistance or replace a failed crystal together with the TR tube as detailed in [Equipment Faults-3]({{< relref "/element-8/kt-46-equipment-faults-3.md" >}}).
+3. **Identifying Block 49 in Fig. 8A1:** Across the five-block front-end diagram in **Fig. 8A1** (`46` = TR box, `47` = RF Attenuator, `48` = Klystron LO, `49` = Crystal Detector/Mixer, `50` = Discriminator), **block 49 represents the crystal detector (the mixer)** {{< q "8-20C5" >}}.
 
----
+## Analyzing Official Exam Schematic: Fig. 8C9
 
-## Analyzing Official Exam Schematic: Fig. 8C9 (`8-20C1`)
+**Figure 8C9** illustrates a simplified crystal-diode RADAR mixer receiving continuous-wave local oscillator injection (such as $4{,}095\text{ MHz}$ or $4{,}155\text{ MHz}$) and coupling its output through a **tuned $60\text{ MHz}$ IF transformer** to the IF strip:
 
-**Figure 8C9** shows a simplified crystal-diode RADAR mixer circuit receiving a continuous-wave local oscillator signal (for example, $4{,}095\text{ MHz}$ or $4{,}155\text{ MHz}$) and feeding its output through a **tuned $60\text{ MHz}$ IF output transformer** into the IF amplifier!
+- When a target echo arrives (say at $4{,}155\text{ MHz}$), it beats against the $4{,}095\text{ MHz}$ local oscillator inside the nonlinear crystal diode to produce a $60\text{ MHz}$ difference pulse that passes cleanly through the tuned IF output transformer.
+- When *no* echoes are arriving, *only* the single continuous-wave local oscillator signal reaches the crystal diode. That produces steady rectified DC crystal current (roughly $1\text{–}3\text{ mA}$) and microwave LO energy, both of which the $60\text{ MHz}$ tuned transformer blocks. Without a second RF frequency to beat against the LO, no $60\text{ MHz}$ difference signal is generated.
 
-Now read the exact scenario in **`8-20C1`**: *"What is the output of the circuit when **no echoes are being received**?"*
-Think carefully!
-- When a target echo arrives (say at $4{,}155\text{ MHz}$), it beats against the $4{,}095\text{ MHz}$ local oscillator inside the crystal diode to create a $60\text{ MHz}$ IF difference pulse that sails cleanly through the $60\text{ MHz}$ tuned IF output transformer!
-- When **NO echoes are being received**, ONLY the single $4{,}095\text{ MHz}$ (or $4{,}155\text{ MHz}$) local oscillator signal is present at the crystal diode—generating steady DC rectified crystal current (typically ~1–3 mA) and microwave LO energy that the $60\text{ MHz}$ IF output transformer completely blocks! There is **no** second RF frequency to beat against the LO, so **no $60\text{ MHz}$ IF difference signal exists**!
-
-Therefore, **in Fig. 8C9, when no echoes are being received, NO output is developed** {{< q "8-20C1" >}}! *(Don't get fooled by Choices A, B, or C listing `60 MHz CW`, `4095 MHz CW`, or `4155 MHz CW`—without an incoming echo to mix with the LO, the IF output transformer delivers ZERO signal!)*
+Consequently, **in Fig. 8C9, when no echoes are present at the input, no output is developed** {{< q "8-20C1" >}}—neither $60\text{ MHz}$ CW nor leaked microwave LO frequency appears at the IF transformer secondary.
 
 {{< diagram src="figures/element8/fig-8c9.png" caption="Official FCC Figure 8C9: Simplified crystal diode RADAR mixer schematic. When no incoming echo is received, no beat difference frequency is produced and zero IF output is developed (8-20C1)." >}}
 
 {{< diagram src="diagrams/e8-kt20/radar-mixer-diodes-and-8a1.svg" caption="RADAR first-detector mixer (Fig. 8A1 Block 49) converting low-level echoes to IF (8-20C3, C5), paired with silicon crystal and PIN diode semiconductor devices (8-20C2, C4, C6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Zero Output Without an Echo in Fig. 8C9 (`8-20C1`):** Remember—a mixer needs *two* input frequencies to produce a difference IF! With no echoes arriving, **no output is developed**!
-- **Both Silicon Crystals AND PIN Diodes (`8-20C4`, `8-20C6`):** In `8-20C6`, pick Choice A (**PIN diodes and silicon crystals**) rather than picking just one alone!
-- **Fig. 8A1 Block 49 (`8-20C5`):** Block `49` = **Crystal detector (the mixer)**!
+- **No echo in Fig. 8C9:** A mixer requires *two* input frequencies to produce a difference IF; with no incoming echoes, **no output is developed** {{< q "8-20C1" >}}.
+- **Conversion role and device:** The RF mixer **converts a low-level signal to a different frequency** {{< q "8-20C3" >}} during reception via a **crystal diode** {{< q "8-20C2" >}}.
+- **Semiconductor pair:** Marine radar mixers use **both PIN diodes and silicon crystals** {{< q "8-20C4" >}} {{< q "8-20C6" >}}, rather than a single device type alone when the pair is listed.
+- **Fig. 8A1 Block 49:** Block `49` represents the **crystal detector (the mixer)** {{< q "8-20C5" >}}.
 
 {{< pool-quiz >}}
