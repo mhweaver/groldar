@@ -19,86 +19,76 @@ sources:
   - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
 ---
 
-## Overview & Commercial Radio Context
-
-Old marine VHF and aircraft transceivers needed a separate quartz crystal soldered into the board for every single channel—meaning 50 channels required 50 expensive crystals! Modern commercial radios tune seamlessly across thousands of marine, aviation, and HF channels using a single rock-steady crystal reference combined with a **frequency synthesizer**—either a **Phase-Locked Loop (PLL)** or a **Direct Digital Synthesizer (DDS)**—and shift received signals down to a fixed intermediate frequency using an **RF mixer**. This Key Topic dissects the exact building blocks of PLLs and DDS circuits, contrasts their distinctive unwanted spectral impurities, and calculates the complete set of frequencies emerging from an unfiltered RF mixer.
-
----
+Older marine VHF and aircraft transceivers required a separate quartz crystal soldered into the circuit for every operating channel. Modern commercial radios tune across thousands of marine, aviation, and HF channels using a single stable crystal reference paired with a **frequency synthesizer**—either a **Phase-Locked Loop (PLL)** or a **Direct Digital Synthesizer (DDS)**—and translate received signals to a fixed intermediate frequency using an **RF mixer**. This chapter breaks down the building blocks of PLL and DDS synthesizers, contrasts their characteristic spectral impurities, and determines all four frequency products emerging from an unfiltered mixer.
 
 ## Phase-Locked Loops (PLLs) and Voltage-Controlled Oscillators (VCOs)
 
 A **Phase-Locked Loop (PLL)** is an electronic closed-loop feedback control system (a servo loop) that locks a tunable RF oscillator precisely onto an exact multiple of a quartz crystal reference frequency.
 
 ### Core Three-Block Servo Loop
-At its most fundamental level, **a phase-locked loop (PLL) circuit is defined as a servo loop consisting of a phase detector, a low-pass filter, and a voltage-controlled oscillator (VCO)** {{< q "3-31D6" >}}. (To synthesize multiple channels, engineers drop a programmable digital frequency divider $\div N$ into the feedback path between the VCO output and the phase detector!)
+At its most fundamental level, a **phase-locked loop (PLL)** circuit is defined as a servo loop consisting of a **phase detector, a low-pass filter, and a voltage-controlled oscillator (VCO)** {{< q "3-31D6" >}}. (To synthesize multiple channels, a programmable digital [frequency divider]({{< relref "/element-3/kt-40-counters-dividers-converters.md" >}}) $\div N$ is inserted in the feedback path between the VCO output and the phase detector.)
 
-Trace one full trip around the loop to see how self-correction works:
+Tracing one cycle around the loop shows how self-correction works:
 1. **Phase Detector (Phase Comparator):** Compares the frequency and phase of the VCO output (or divided VCO output) against a crystal **frequency standard** and outputs a pulsating DC **error voltage** proportional to any phase mismatch.
-2. **Low-Pass Loop Filter:** Smooths that pulsating error signal into a clean DC tuning voltage (removing high-frequency comparison pulses and stabilizing the servo loop).
-3. **Voltage-Controlled Oscillator (VCO):** Applies that smoothed DC error voltage across a reverse-biased **varactor diode** inside the VCO's resonant tank circuit, varying the varactor's capacitance to steer the VCO right back onto the exact locked frequency!
+2. **Low-Pass Loop Filter:** Smooths that pulsating error signal into a clean DC tuning voltage, removing high-frequency comparison pulses and stabilizing the servo loop.
+3. **Voltage-Controlled Oscillator (VCO):** Applies that smoothed DC error voltage across a reverse-biased **varactor diode** inside the VCO's resonant tank circuit (discussed further with receiver [oscillators]({{< relref "/element-3/kt-43-oscillators.md" >}})), varying the varactor's capacitance to steer the VCO back onto the locked frequency.
 
-That full operating description matches the exam verbatim: **a circuit that compares the output of a voltage-controlled oscillator (VCO) to a frequency standard and produces an error voltage used to adjust the capacitance of a varactor diode controlling that VCO's frequency is called a phase-locked loop** {{< q "3-31D2" >}}.
+In full, a circuit that compares the output of a VCO to a frequency standard and produces an error voltage to adjust the capacitance of a varactor diode controlling that VCO's frequency is called a **phase-locked loop** {{< q "3-31D2" >}}.
 
 ### Spectral Impurity of a PLL Synthesizer
-No real-world VCO or loop filter is completely noiseless. Thermal noise in the VCO tank, power supply noise, and tiny phase-detector jitter modulate the VCO slightly across a continuous skirt of frequencies surrounding the desired carrier (phase noise). Therefore, **the spectral impurity components that might be generated by a phase-locked-loop synthesizer are broadband noise** {{< q "3-31D4" >}}.
-
----
+No practical VCO or loop filter is completely noiseless. Thermal noise in the VCO tank, power-supply ripple, and tiny phase-detector jitter modulate the VCO across a continuous skirt of frequencies surrounding the desired carrier (phase noise). Consequently, the spectral impurity components generated by a phase-locked-loop synthesizer appear as **broadband noise** {{< q "3-31D4" >}}.
 
 ## Direct Digital Synthesizers (DDS)
 
-Instead of steering an analog VCO with a varactor diode, a **Direct Digital Synthesizer (DDS)** constructs a sine wave numerically in real time—step by mathematical step!
+Instead of steering an analog VCO with a varactor diode, a **Direct Digital Synthesizer (DDS)** constructs a sine wave numerically in real time, sample by sample.
 
-Inside a DDS chip:
-1. A high-speed reference clock drives a digital **phase accumulator** (a digital counter/phase register that steps through $0^\circ$ to $360^\circ$ by a programmable frequency tuning word each clock cycle; note that the FCC question pool uses the term *"phase comparator"* alongside look-up table/DAC/antialias filter in its block list).
-2. A **sine look-up table (ROM)** translates each digital phase angle into its exact binary sine amplitude.
-3. A **Digital-to-Analog Converter (DAC)** converts those binary numbers into a stair-stepped analog voltage waveform.
-4. A **low-pass antialias filter** smooths away the high-frequency digital stair-steps and clock-sampling aliases, leaving a crisp analog sine wave that can hop frequencies in nanoseconds!
+Inside a DDS integrated circuit:
+1. A high-speed reference clock drives a digital **phase accumulator** (a counter/phase register that steps through $0^\circ$ to $360^\circ$ by a programmable frequency tuning word on each clock cycle; the FCC question pool refers to this front-end block as a *"phase comparator"* alongside the look-up table, DAC, and antialias filter).
+2. A **sine look-up table (ROM)** translates each digital phase angle into its corresponding binary sine amplitude.
+3. A **Digital-to-Analog Converter (DAC)** turns those binary words into a stair-stepped analog voltage waveform.
+4. A **low-pass antialias filter** smooths away the high-frequency digital steps and clock-sampling aliases, leaving a clean analog sine wave capable of rapid frequency hopping.
 
-Accordingly, **the frequency synthesizer circuit that uses a phase comparator, look-up table, digital-to-analog converter, and a low-pass antialias filter is a direct digital synthesizer** {{< q "3-31D1" >}}.
+Accordingly, the frequency synthesizer circuit built from a phase comparator, look-up table, digital-to-analog converter, and low-pass antialias filter is a **direct digital synthesizer** {{< q "3-31D1" >}}.
 
 ### Spectral Impurity of a DDS
-Because a DDS builds its waveform from finite-bit quantized digital samples (phase truncation and DAC quantization errors repeating periodically), its unwanted spectral artifacts do *not* look like smooth broadband hiss—instead, they pop up as sharp, distinct unwanted frequency spikes called **spurious signals (spurs)**. Thus, **in a direct digital synthesizer, the unwanted components on its output are spurs at discrete frequencies** {{< q "3-31D5" >}}.
+Because a DDS builds its waveform from finite-bit quantized digital samples (phase truncation and DAC quantization errors repeating periodically), its unwanted spectral artifacts do *not* appear as smooth broadband noise—instead, they appear as sharp, distinct unwanted frequency spikes called **spurious signals (spurs)**. In a direct digital synthesizer, the unwanted components on its output are **spurs at discrete frequencies** {{< q "3-31D5" >}}.
 
 ### PLL vs. DDS Quick Contrast
 
 | Feature | Phase-Locked Loop (PLL) | Direct Digital Synthesizer (DDS) |
 | :--- | :--- | :--- |
-| **Core Building Blocks** | Phase detector + Low-pass filter + VCO (with varactor) (`3-31D2`, `3-31D6`) | Phase comparator/accumulator + Look-up table + DAC + Low-pass antialias filter (`3-31D1`) |
+| **Core Building Blocks** | Phase detector + Low-pass filter + VCO (with varactor) | Phase comparator/accumulator + Look-up table + DAC + Low-pass antialias filter |
 | **Tuning Mechanism** | Analog DC error voltage shifts VCO varactor capacitance | Digital tuning word changes numerical phase step size |
-| **Signature Spectral Impurity** | **Broadband noise** (phase noise skirt) (`3-31D4`) | **Spurs at discrete frequencies** (truncation/DAC spurs) (`3-31D5`) |
-
----
+| **Signature Spectral Impurity** | **Broadband noise** (phase-noise skirt) | **Spurs at discrete frequencies** (truncation/DAC spurs) |
 
 ## RF Mixers: Complete Unfiltered Output Products
 
-In a superheterodyne receiver (or transmitter upconverter), a **mixer** combines two input frequencies—the incoming RF signal ($f_{\text{RF}}$) and the Local Oscillator ($f_{\text{LO}}$)—inside a nonlinear device (such as a Schottky diode ring or dual-gate MOSFET) to shift the signal to an Intermediate Frequency (IF).
+In a superheterodyne receiver (or transmitter upconverter), an RF [mixer]({{< relref "/element-3/kt-44-mixers.md" >}}) combines two input frequencies—the incoming RF signal ($f_{\text{RF}}$) and the Local Oscillator ($f_{\text{LO}}$)—inside a nonlinear device (such as a Schottky diode ring or dual-gate MOSFET) to shift the signal to an Intermediate Frequency (IF).
 
-Crucially, **prior to any bandpass IF filtering**, *four* principal frequency components emerge at the mixer's output port:
+**Prior to any bandpass IF filtering**, *four* principal frequency components emerge at the mixer's output port:
 1. **Difference frequency:** $|f_{\text{RF}} - f_{\text{LO}}|$
 2. **Original LO leak-through:** $f_{\text{LO}}$
 3. **Original RF leak-through:** $f_{\text{RF}}$
 4. **Sum frequency:** $f_{\text{RF}} + f_{\text{LO}}$
 
-*(Even in balanced mixers that suppress feedthrough, the FCC exam tests the complete unfiltered nonlinear mixer spectrum containing all four primary components!)*
+*(Even though balanced mixers suppress feedthrough, the complete unfiltered nonlinear mixer spectrum is analyzed with all four primary components present.)*
 
-**Worked Exam Problem (`3-31D3`):**
-Given $f_{\text{RF}} = 200\text{ MHz}$ and $f_{\text{LO}} = 150\text{ MHz}$, compute all four unfiltered outputs:
+**Worked Example:**
+Given $f_{\text{RF}} = 200\text{ MHz}$ and $f_{\text{LO}} = 150\text{ MHz}$, the four unfiltered outputs are:
 - Difference: $200 - 150 = \mathbf{50\text{ MHz}}$
 - Original LO: $\mathbf{150\text{ MHz}}$
 - Original RF: $\mathbf{200\text{ MHz}}$
 - Sum: $200 + 150 = \mathbf{350\text{ MHz}}$
 
-Therefore, **at the IF output prior to any filtering, you would expect to see 50, 150, 200, and 350 MHz** {{< q "3-31D3" >}}. An IF bandpass filter right after the mixer then selects just the desired intermediate frequency (typically $50\text{ MHz}$) and rejects the other three!
+At the IF output prior to any filtering, all four frequencies appear: **50, 150, 200, and 350 MHz** {{< q "3-31D3" >}}. An IF bandpass filter right after the mixer then selects just the desired intermediate frequency (typically $50\text{ MHz}$) and rejects the other three.
 
 {{< diagram src="diagrams/e3-kt31/pll-vs-dds-and-mixer.svg" caption="Block diagrams comparing a varactor-tuned PLL (broadband phase noise) and a DDS synthesizer (discrete spurs), alongside the four unfiltered RF mixer output products (3-31D1–3-31D6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **PLL vs. DDS Spectral Impurity Pair (`3-31D4` vs. `3-31D5`):** Do NOT swap these!
-  - **PLL** $\rightarrow$ **Broadband noise** (`3-31D4`).
-  - **DDS** $\rightarrow$ **Spurs at discrete frequencies** (`3-31D5`).
-- **Unfiltered Mixer Output (`3-31D3`):** Notice the phrase *"prior to any filtering"*! Don't pick just `50 MHz` or just `50 and 350 MHz`—include the two original frequencies too: **50, 150, 200, and 350 MHz**.
+- **PLL vs. DDS Spectral Impurities:** A **PLL** synthesizer generates **broadband noise** (phase noise around the carrier), whereas a **DDS** generates **spurs at discrete frequencies**.
+- **PLL Core Loop:** Three blocks define the basic PLL servo loop—phase detector, low-pass filter, and VCO (with varactor tuning).
+- **DDS Block Chain:** Phase comparator, look-up table, DAC, and low-pass antialias filter identify a direct digital synthesizer.
+- **Unfiltered Mixer Output:** *Prior to any filtering*, include both original inputs alongside the sum and difference—for $200\text{ MHz}$ and $150\text{ MHz}$, the output contains **50, 150, 200, and 350 MHz**.
 
 {{< pool-quiz >}}

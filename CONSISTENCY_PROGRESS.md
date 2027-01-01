@@ -144,7 +144,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-27-light-emitting-diodes.md`
 - `content/element-3/kt-28-devices.md`
 
-### [ ] E3-D: Element 3 Subelement D: Circuits
+### [x] E3-D: Element 3 Subelement D: Circuits
 - `content/element-3/subelement-d/_index.md`
 - `content/element-3/kt-29-r-l-c-circuits.md`
 - `content/element-3/kt-30-op-amps.md`
