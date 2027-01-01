@@ -24,7 +24,7 @@ sources:
 
 A distress call only saves lives if someone hears it. Before automated Digital Selective Calling (DSC) became universal, every compulsorily equipped ship relied on human ears monitoring shared international calling-and-distress channels. That is why compulsory radiotelephone stations keep a **continuous watch on VHF Channel 16 (156.8 MHz)** at sea {{< q "1-3A1" >}}.
 
-For **non-GMDSS compulsory cargo ships** navigating outside a harbor or port (and not inside a Vessel Traffic Service area), one short-range channel is not enough: while underway in open water, they must maintain a continuous voice watch on **both 2182 kHz (medium-frequency SSB) and VHF Channel 16** {{< q "1-3A2" >}}. In the open sea, **Channel 16** remains the universal voice distress and calling channel that compulsory non-GMDSS vessels monitor at all times {{< q "1-3A3" >}}. (Channel 6 is intership safety, Channel 8 is commercial intership, and Channel 70 is *exclusively* for automated DSC digital calls—never voice watchkeeping.)
+For **non-GMDSS compulsory cargo ships** navigating outside a harbor or port (and not inside a Vessel Traffic Service area), one short-range channel is not enough: while underway in open water, they must maintain a continuous voice watch on **both 2182 kHz (medium-frequency SSB) and VHF Channel 16** {{< q "1-3A2" >}}. In the open sea, **Channel 16** remains the universal voice [distress]({{< relref "/element-1/kt-10-distress-communications.md" >}}) and calling channel that compulsory non-GMDSS vessels monitor at all times {{< q "1-3A3" >}}. (Channel 6 is intership safety, Channel 8 is commercial intership, and Channel 70 is *exclusively* for automated DSC digital calls—never voice watchkeeping.)
 
 ## Twice-Hourly Silent Periods on 2182 kHz
 
@@ -37,10 +37,8 @@ A distant lifeboat or sinking vessel running on a weak battery transmits a faint
 In congested ports served by a **Vessel Traffic Service (VTS)**, pilots and bridge teams must focus intently on navigational advisories and collision-avoidance calls. Recognizing that practical workload, FCC rules state three key facts about VHF Channel 16 watches {{< q "1-3A5" >}}:
 
 1. A Channel 16 watch is compulsory at sea until further notice **unless** the vessel is operating inside a VTS system.
-2. When a vessel is in **Sea Area A1**, subject to the **Bridge-to-Bridge Act**, and operating inside a **VTS system**, it is relieved from keeping a separate Ch 16 watch *provided* it continuously monitors **both Channel 13** (bridge-to-bridge navigational safety) **and the designated VTS channel**.
+2. When a vessel is in **Sea Area A1**, subject to the **Bridge-to-Bridge Act**, and operating inside a **VTS system**, it is relieved from keeping a separate Ch 16 watch *provided* it continuously monitors **both Channel 13** ([bridge-to-bridge]({{< relref "/element-1/kt-07-bridge-to-bridge-operations.md" >}}) navigational safety) **and the designated VTS channel**.
 3. Outside Sea Area A1—in **Sea Areas A2, A3, and A4**—keeping a Ch 16 watch remains **always compulsory**.
-
-*(Because all three statements are true, **1-3A5** selects "All of the above.")*
 
 ## Mandatory GMDSS DSC Watchkeeping Bands
 
@@ -51,7 +49,7 @@ Under GMDSS, dedicated DSC receivers silently scan digital distress channels 24/
 - **8 MHz HF DSC** (`8414.5 kHz`) as the always-monitored HF backbone frequency.
 - **Plus at least one other HF DSC band** (selected from 4, 6, 12, or 16 MHz based on time of day, solar cycle, and vessel location) {{< q "1-3A6" >}}.
 
-Watch the distractor trap on the exam: **Channel 16** is a *voice* distress channel, not a DSC channel, and **8 MHz**—not 6 MHz—is the mandatory named HF DSC band alongside one additional HF band.
+Keep those channel roles distinct: **Channel 16** is a *voice* distress channel rather than a DSC channel, and **8 MHz**—not 6 MHz—is the mandatory named HF DSC band alongside one additional HF band.
 
 ## Quick Exam Checkpoints
 

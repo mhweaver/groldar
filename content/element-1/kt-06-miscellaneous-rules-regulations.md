@@ -40,13 +40,13 @@ On the 2009 FCC Element 1 pool, the question asking where to apply for inspectio
 
 ## Where the Principal Radiotelephone Lives
 
-In a sudden grounding, fire, or collision, the person conning the vessel needs immediate access to VHF and MF/HF radiotelephony without running down two ladders to a separate radio shack. For that reason, the **principal radiotelephone operating position** must be installed **in the room—or an adjoining room—from which the ship is normally steered while at sea** {{< q "1-6A5" >}}.
+In a sudden grounding, fire, or collision, the person conning the vessel needs immediate access to VHF and MF/HF radiotelephony without running down two ladders to a separate radio shack. For that reason, the **principal radiotelephone operating position** must be installed **in the room—or an adjoining room—from which the ship is normally steered while at sea** {{< q "1-6A5" >}}—the same operating position where station [logbooks]({{< relref "/element-1/kt-04-logkeeping.md" >}}) are kept during a voyage.
 
 ## International Safety-of-Life Carriage Thresholds
 
-International agreement—specifically the International Convention for the Safety of Life at Sea (**SOLAS**) —draws clear vessel-size lines for compulsory radio carriage rather than treating every rowboat like an ocean liner. Under SOLAS and **47 CFR § 80.1065** / Subpart W, radio equipment for the safety of life at sea is mandatory for **cargo ships of more than 300 gross tons and vessels carrying more than 12 passengers** on international voyages {{< q "1-6A6" >}}.
+International agreement—specifically the International Convention for the Safety of Life at Sea (**SOLAS**)—draws clear vessel-size lines for compulsory radio carriage rather than treating every rowboat like an ocean liner. Under SOLAS and **47 CFR § 80.1065** / Subpart W ([GMDSS]({{< relref "/element-1/kt-12-gmdss.md" >}}) carriage rules), radio equipment for the safety of life at sea is mandatory for **cargo ships of more than 300 gross tons and vessels carrying more than 12 passengers** on international voyages {{< q "1-6A6" >}}.
 
-Memorize that exact pair of numbers: **300 gross tons (cargo)** and **more than 12 passengers (passenger)**—do not confuse the passenger rule with the U.S. domestic Subpart S small-passenger-boat threshold (more than *6* passengers for hire).
+Keep that exact pair of international thresholds—**300 gross tons (cargo)** and **more than 12 passengers (passenger)**—distinct from the U.S. domestic Subpart S small-passenger-boat threshold (more than *6* passengers for hire).
 
 ## Quick Exam Checkpoints
 

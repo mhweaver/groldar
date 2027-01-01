@@ -21,11 +21,13 @@ sources:
   - "47 CFR § 80.905 & § 80.909 — Small passenger vessel radio equipment and transmitter power (eCFR)"
 ---
 
+Every commercial vessel radio installation begins with transmitting equipment authorized for maritime service and matched to the vessel's operating range.
+
 ## FCC Part 80 Equipment Certification
 
 A commercial maritime transmitter cannot be built in a garage, adapted from an amateur rig, or imported without formal federal approval. Under **47 CFR § 80.203**, maritime transmitting apparatus used aboard U.S. vessels must be **certified by the FCC specifically for Part 80 operations** {{< q "1-1A1" >}}. Certification proves the radio holds its assigned frequency, suppresses spurious harmonics, limits bandwidth, and meets modulation standards so adjacent safety channels stay clean.
 
-Unless an explicit rule exception applies, a station in the maritime services may transmit **only** with equipment carrying that FCC Part 80 certification {{< q "1-1A2" >}}. Watch out for common exam distractors: the **U.S. Coast Guard** inspects vessels and enforces maritime safety rules, and the **IMO** and **ITU** set international standards, but neither agency grants U.S. FCC transmitter certification—nor does a manufacturer's own marketing label.
+Unless an explicit rule exception applies, a station in the maritime services may transmit **only** with equipment carrying that FCC Part 80 certification {{< q "1-1A2" >}}. Distinguish each agency's role carefully: the **U.S. Coast Guard** inspects vessels and enforces maritime safety rules, and the **IMO** and **ITU** set international standards, but neither body grants U.S. FCC transmitter certification—nor does a manufacturer's own marketing label.
 
 ## Offshore Range and Small Passenger Vessels
 
@@ -35,11 +37,11 @@ Near shore, VHF radiotelephony handles line-of-sight communications reliably out
 
 ## Digital Selective Calling (DSC)
 
-Modern maritime radios pair voice channels with **Digital Selective Calling (DSC)**, an automated digital signaling protocol that transmits a vessel's Maritime Mobile Service Identity (MMSI), nature of distress, and position in a brief, error-protected burst. When you need to fire off a standardized distress alert or place a direct digital call to a specific ship or coast station, the **DSC controller** is the unit programmed to initiate those transmissions {{< q "1-1A4" >}}.
+Modern maritime radios pair voice channels with **Digital Selective Calling (DSC)**, an automated signaling protocol central to **[GMDSS]({{< relref "/element-1/kt-12-gmdss.md" >}})** that transmits a vessel's Maritime Mobile Service Identity (MMSI), nature of distress, and position in a brief, error-protected burst. When you need to fire off a standardized distress alert or place a direct digital call to a specific ship or coast station, the **DSC controller** is the unit programmed to initiate those transmissions {{< q "1-1A4" >}}.
 
 Keep the roles of companion bridge devices straight:
 
-- **NAVTEX** is a *receive-only* broadcast system for maritime safety information.
+- **[NAVTEX]({{< relref "/element-1/kt-24-navtex.md" >}})** is a *receive-only* broadcast system for maritime safety information.
 - **GPS** supplies position and time *into* the radio, rather than transmitting alerts on its own.
 - A **scanning watch receiver** listens across channels without originating selective calls.
 
@@ -48,7 +50,7 @@ Keep the roles of companion bridge devices straight:
 Maritime radio rules balance two opposite risks: transmitting too weakly to be heard in an emergency on medium frequencies, and transmitting so strongly on shared VHF channels that one vessel blanks out an entire harbor.
 
 - **Compulsorily fitted MF transmitters (minimum power):** Because MF ground waves and sky waves must bridge long stretches of open water through atmospheric static, the FCC sets a *floor*. A compulsorily fitted vessel's medium-frequency transmitter must deliver **at least 60 watts peak envelope power (PEP)** on single-sideband radiotelephony (such as J3E on 2182 kHz) {{< q "1-1A5" >}}.
-- **Shipboard VHF FM transmitters (maximum power):** On marine VHF **F3E (FM voice)** channels, propagation is line-of-sight and channels are tightly shared across busy ports. Here the FCC sets a *ceiling*: shipboard transmitters using F3E emission may **not exceed 25 watts carrier power** {{< q "1-1A6" >}}. Operators routinely drop power down to **1 watt** for close-quarters harbor and bridge-to-bridge traffic, stepping up to 25 watts only when distance or weak signals demand it.
+- **Shipboard VHF FM transmitters (maximum power):** On marine VHF **F3E (FM voice)** channels, propagation is line-of-sight and channels are tightly shared across busy ports. Here the FCC sets a *ceiling*: shipboard transmitters using F3E emission may **not exceed 25 watts carrier power** {{< q "1-1A6" >}}. Operators routinely drop power down to **1 watt** for close-quarters harbor and bridge-to-bridge traffic (see [VHF Equipment Controls]({{< relref "/element-1/kt-13-vhf-equipment-controls.md" >}})), stepping up to 25 watts only when distance or weak signals demand it.
 
 ## Quick Exam Checkpoints
 

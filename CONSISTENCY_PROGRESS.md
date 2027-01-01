@@ -67,7 +67,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/_index.md`
 - `content/element-8/_index.md`
 
-### [ ] E1-A: Element 1 Subelement A: Rules & Regulations
+### [x] E1-A: Element 1 Subelement A: Rules & Regulations
 - `content/element-1/subelement-a/_index.md`
 - `content/element-1/kt-01-equipment-requirements.md`
 - `content/element-1/kt-02-license-requirements.md`

@@ -21,9 +21,11 @@ sources:
   - "47 CFR § 87.89 — Minimum aircraft radio operator requirements (eCFR)"
 ---
 
+Once compliant radio equipment is installed on board, FCC Part 13 and Part 80 determine who may operate it and what credentials must be kept on hand.
+
 ## Operating vs. Servicing: Why Some Gear Needs No License
 
-Federal rules draw a sharp line between **adjusting** a transmitter internally (which requires a General Radiotelephone Operator License, Radiotelegraph license, or Ship Radar Endorsement under **47 CFR § 80.169**) and simply **operating** a stable, fixed-tuned unit through front-panel knobs. Under **47 CFR § 80.177(a)(3)**, if a shipboard radar uses a non-tunable, fixed-tuned magnetron (or similar fixed-tuned device) and is run exclusively with external controls, **no radio operator authorization is required** to operate it {{< q "1-2A1" >}}. A Ship Radar Endorsement is only required for technicians who install, maintain, or make internal adjustments affecting the radar's frequency or proper operation.
+Federal rules draw a sharp line between **adjusting** a transmitter internally (which requires a General Radiotelephone Operator License, Radiotelegraph license, or Ship Radar Endorsement under **47 CFR § 80.169**) and simply **operating** a stable, fixed-tuned unit through front-panel knobs. Under **47 CFR § 80.177(a)(3)**, if a shipboard radar uses a non-tunable, fixed-tuned magnetron (or similar fixed-tuned device) and is run exclusively with external controls, **no radio operator authorization is required** to operate it {{< q "1-2A1" >}}. An [Element 8 Ship Radar Endorsement]({{< relref "/element-8/_index.md" >}}) is only required for technicians who install, maintain, or make internal adjustments affecting the radar's frequency or proper operation.
 
 ## Where the Marine Radio Operator Permit (MROP) Applies
 
@@ -34,7 +36,7 @@ The **Marine Radio Operator Permit (MP)** sits above the entry-level Restricted 
 
 ## GMDSS Passenger Ship Staffing
 
-Global Maritime Distress and Safety System (**GMDSS**) vessels replace the single historic radio-officer model with deck officers trained to operate automated distress and satellite gear. Under **47 CFR § 80.159(d)**, a passenger ship equipped with a GMDSS installation must carry **at least two operators** holding either a **GMDSS Radio Operator License (DO)** or, if operating solely within 20 nautical miles of shore (Sea Area A1), a **Restricted GMDSS Radio Operator License (RG)** {{< q "1-2A4" >}}. Requiring *two* qualified operators ensures continuous watchkeeping redundancy if one operator is incapacitated or busy with ship handling during an emergency.
+Global Maritime Distress and Safety System (**[GMDSS]({{< relref "/element-1/kt-12-gmdss.md" >}})**) vessels replace the single historic radio-officer model with deck officers trained to operate automated distress and satellite gear. Under **47 CFR § 80.159(d)**, a passenger ship equipped with a GMDSS installation must carry **at least two operators** holding either a **GMDSS Radio Operator License (DO)** or, if operating solely within 20 nautical miles of shore (Sea Area A1), a **Restricted GMDSS Radio Operator License (RG)** {{< q "1-2A4" >}}. Requiring *two* qualified operators ensures continuous watchkeeping redundancy if one operator is incapacitated or busy with ship handling during an emergency.
 
 ## Eligibility and License Availability
 

@@ -19,6 +19,8 @@ sources:
   - "47 CFR § 80.409(a)–(b) — Station logs: general requirements, availability, and retention (eCFR)"
 ---
 
+While the specific fields and test intervals recorded inside a station log are governed by [log-entry rules]({{< relref "/element-1/kt-05-log-entries.md" >}}), this section covers who keeps the log, where it resides during a voyage, how errors are amended, and how long records are retained.
+
 ## Who Makes Entries and Who Is Responsible
 
 A station log is a legal compliance record, not a casual scratchpad. Under **47 CFR § 80.409**, entries in a required service or maintenance log must be made by the **operator responsible for the station's operation or maintenance** {{< q "1-4A1" >}}—not delegated arbitrarily to an uninvolved crewmember.
@@ -53,6 +55,6 @@ How long must a licensee keep completed station logs before disposing of them? U
 | Where ship station logs stay during a voyage | At the **principal radiotelephone operating position** | {{< q "1-4A3" >}} |
 | How to fix a log error | Original writer **strikes out**, **initials**, and **dates** (never erase) | {{< q "1-4A4" >}} |
 | Retention with distress/disaster entries | **3 years** from last entry (unless FCC notifies otherwise) | {{< q "1-4A5" >}} |
-| Retention with NO distress/disaster entries | **2 years** from last entry | {{< q "1-4A6" >}} |
+| Retention with *no* distress/disaster entries | **2 years** from last entry | {{< q "1-4A6" >}} |
 
 {{< pool-quiz >}}
