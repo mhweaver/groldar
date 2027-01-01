@@ -17,9 +17,9 @@ GROLDAR is a free study guide for three FCC commercial radio exams: **Element 1*
 
 Three credentials are reachable with these exams:
 
-- **Marine Radio Operator Permit (MROP, code `MP`)** — earned by passing Element 1. It authorizes operating the radiotelephone equipment of ships and certain aircraft stations and carries the privileges of the restricted radiotelephone permit.
-- **General Radiotelephone Operator License (GROL, code `PG`)** — earned by passing Elements 1 and 3. It includes everything the MROP allows and adds the authority to adjust, maintain, and repair many licensed radio transmitters in the aviation, maritime, and international fixed public services.
-- **Ship Radar Endorsement** — earned by passing Element 8 and added to a GROL (or a radiotelegraph license). It is the credential that authorizes servicing and maintaining ship radar equipment.
+- **Marine Radio Operator Permit (MROP, code `MP`)** — earned by passing [Element 1]({{< relref "/element-1/_index.md" >}}). It authorizes operating the radiotelephone equipment of ships and certain aircraft stations and carries the privileges of the restricted radiotelephone permit.
+- **General Radiotelephone Operator License (GROL, code `PG`)** — earned by passing Element 1 and [Element 3]({{< relref "/element-3/_index.md" >}}). It includes everything the MROP allows and adds the authority to adjust, maintain, and repair many licensed radio transmitters in the aviation, maritime, and international fixed public services.
+- **Ship Radar Endorsement** — earned by passing [Element 8]({{< relref "/element-8/_index.md" >}}) and added to a GROL (or a radiotelegraph license). It is the credential that authorizes servicing and maintaining ship radar equipment.
 
 Elements 1 and 3 also count as parts of the GMDSS operator and maintainer licenses, which add exams outside the scope of this guide.
 
