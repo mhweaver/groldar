@@ -151,7 +151,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md`
 - `content/element-3/kt-32-schematics.md`
 
-### [ ] E3-E: Element 3 Subelement E: Digital Logic
+### [x] E3-E: Element 3 Subelement E: Digital Logic
 - `content/element-3/subelement-e/_index.md`
 - `content/element-3/kt-33-types-of-logic.md`
 - `content/element-3/kt-34-logic-gates.md`
