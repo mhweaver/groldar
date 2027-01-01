@@ -206,7 +206,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-66-transmission-lines.md`
 - `content/element-3/kt-67-effective-radiated-power.md`
 
-### [ ] E3-K: Element 3 Subelement K: Aircraft
+### [x] E3-K: Element 3 Subelement K: Aircraft
 - `content/element-3/subelement-k/_index.md`
 - `content/element-3/kt-68-distance-measuring-equipment.md`
 - `content/element-3/kt-69-vhf-omnidirectional-range-vor.md`
