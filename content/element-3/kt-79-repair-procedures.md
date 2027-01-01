@@ -19,48 +19,40 @@ sources:
   - "Original engineering synthesis (public-domain IPC/NASA electronics rework, soldering, and bench safety standards)"
 ---
 
-## Overview & Commercial Radio Context
+High-reliability marine and aviation circuit boards use multi-layer fiberglass substrates, thin copper plated-through holes, fine-pitch surface-mount (SMT) ICs, and silver-plated Teflon hookup wires. Once [troubleshooting]({{< relref "/element-3/kt-81-troubleshooting.md" >}}) isolates a failed stage, improper rework—nicking wire strands with a knife, forcing a pick into a plated-through via, overheating pads, or leaving sharp plastic cable-tie stubs—turns a routine part replacement into board damage or personal injury.
 
-High-reliability marine and aviation circuit boards use multi-layer fiberglass substrates, microscopic copper plated-through holes, fine-pitch surface-mount (SMT) ICs, and silver-plated Teflon hookup wires. Ham-fisted rework tools—scratching a wire with a pocket knife, jamming a dental pick into a plated-through via, overheating pads at $900^\circ\text{F}$, or leaving razor-sharp tails on plastic zip ties—turn an easy component swap into a ruined board or a bleeding forearm inside a tight avionics bay! Key Topic 79 covers six professional electronics rework and bench-safety standards.
+## Bench Safety First and ESD Wrist Straps
 
----
+### 1. Wearing Safety Glasses During PCB Repair
+Clipping component leads sends sharp metal clippings across the bench at eye level, and molten rosin-core solder can spit flux droplets unexpectedly when touching damp or contaminated pads. For this reason, **your top safety priority during PCB rework is always wearing safety glasses** {{< q "3-79L6" >}}, alongside the broader shop precautions reviewed in [Safety Steps]({{< relref "/element-3/kt-100-safety-steps.md" >}}).
 
-## Bench Safety First & ESD Wrist Straps
+### 2. CMOS Soldering and ESD Wrist Strap Resistance
+As discussed in [Devices]({{< relref "/element-3/kt-28-devices.md" >}}), CMOS integrated circuits are acutely vulnerable to electrostatic discharge from a technician's body. Wearing a grounded anti-static **wrist strap** continuously drains static charges harmlessly to earth ground and works safely alongside anti-static mats on both CMOS and TTL assemblies.
+- **2009 FCC Pool Specification:** In the Element 3 pool, **for CMOS electronics assembly and soldering, the anti-static wrist strap is specified at less than 100,000 ohms of resistance to drain static electricity** {{< q "3-79L1" >}}.
+- *Practical Shop Safety Note:* Modern ANSI/ESD S20.20 wrist straps incorporate a built-in **$1\text{ M}\Omega$ ($1{,}000{,}000\ \Omega$) current-limiting resistor** to protect the wearer from electric shock if they accidentally contact live AC mains—far lower than the gigaohms of dry skin, yet high enough to limit fault current to microamps. Keep that modern shock-safety standard in mind on the bench while noting that *less than 100,000 ohms* is the 2009 FCC pool criterion.
 
-### 1. Always Wear Safety Glasses During PCB Repair (`3-79L6`)
-Clipping component leads sends sharp metal wire clippings shooting across the bench at eye level, and molten rosin-core solder pops microscopic flux droplets unexpectedly when touching damp or contaminated pads! Therefore, **your top safety priority during PCB rework is always wearing safety glasses** {{< q "3-79L6" >}}.
+## High-Reliability Soldering, Desoldering, Wire Stripping, and Cable Ties
 
-### 2. CMOS Soldering & ESD Wrist Strap Resistance (`3-79L1`)
-As you learned in Key Topic 28 (`3-28C2`), CMOS integrated circuits are acutely vulnerable to invisible static charges from a technician's body. Wearing a grounded anti-static **wrist strap** continuously drains static charges harmlessly to earth ground (and pairs seamlessly with anti-static floor mats and works safely on TTL devices too!).
-- **FCC Exam Pool Specific Answer (`3-79L1`):** Look closely at the four official choices in the 2009 FCC pool: the three distractors falsely claim a wrist strap cannot be used on TTL, must ground to a water pipe, or conflicts with anti-static mats—leaving Choice A as the official FCC key: **for CMOS electronics assembly and soldering, the anti-static wrist strap is specified at less than 100,000 ohms of resistance to drain static electricity** {{< q "3-79L1" >}}.
-- *(Practical Real-World Shop Safety Note: Modern ANSI/ESD S20.20 wrist straps actually incorporate a built-in **$1\text{ M}\Omega$ ($1{,}000{,}000\ \Omega$) safety current-limiting resistor** specifically so the wearer isn't electrocuted if they accidentally brush live AC mains—far lower than the gigaohms of dry skin, yet high enough to limit shock current to microamps! Keep that real-world shock-safety standard in mind on the bench, while remembering Choice A (`less than 100,000 ohms`) is the exact official answer graded on the 2009 FCC Element 3 exam!)*
+### 1. Clearing Plated-Through Holes: Use a Vacuum Device
+Multi-layer printed circuit boards rely on a thin electroplated copper barrel lining the inside wall of each component hole (**plated-through hole**) to interconnect top, inner, and bottom copper layers. Poking a metal pick into the hole can tear that copper barrel out, cranking an iron above $900^\circ\text{F}$ delaminates copper pads, and blowing compressed air sprays molten solder bridges across adjacent traces.
 
----
+Instead, **the preferred method of cleaning solder from plated-through circuit-board holes is to use a vacuum device** {{< q "3-79L2" >}}—such as a temperature-controlled vacuum desoldering station or spring-loaded solder sucker pulling molten solder cleanly out of the barrel.
 
-## High-Reliability Soldering, Desoldering, Wire Stripping & Cable Ties
+### 2. Surface-Mount Rework: Hot Gas Bonder
+Modern commercial transceivers pack multi-pin surface-mount ICs (QFPs, BGAs, LCCs) whose leads cannot all be melted simultaneously with a conventional soldering iron tip without lifting pads. A **"hot gas bonder"** (hot-air or hot-nitrogen rework station) directs a focused, temperature-regulated jet of hot gas evenly over the leads to reflow solder without mechanical contact. Accordingly, **a "hot gas bonder" is used for non-contact melting of solder** {{< q "3-79L5" >}}.
 
-### 1. Clearing Plated-Through Holes: Use a Vacuum Device (`3-79L2`)
-Multi-layer printed circuit boards rely on a paper-thin electroplated copper barrel lining the inside wall of each component hole (**plated-through hole**) to connect top, inner, and bottom copper layers. Poking a metal dental pick inside tears that copper barrel right out (destroying the board!), cranking an iron above $900^\circ\text{F}$ delaminates copper pads instantly, and blowing compressed air sprays molten solder bridges across neighboring chips!
+### 3. Ideal Wire Insulation Removal: The Thermal Stripper
+In aviation and aerospace harnesses, nicking even a single strand of fine multi-stranded wire with a knife or misadjusted mechanical blade creates a stress riser that can fracture under vibration. A **thermal wire stripper** melts cleanly through polymer, PVC, or Teflon insulation using heated jaws that do not score the underlying copper conductors. Therefore, **for nick-free aerospace-grade stripping, the thermal stripper is the ideal tool** {{< q "3-79L4" >}}—used with proper fume extraction when stripping fluoropolymer insulation.
 
-Therefore, **the preferred method of cleaning solder from plated-through circuit-board holes is to use a vacuum device** {{< q "3-79L2" >}} (a temperature-controlled vacuum desoldering station or spring-loaded solder sucker pulling molten solder straight out cleanly).
-
-### 2. Surface-Mount Rework: Hot Gas Bonder (`3-79L5`)
-Modern commercial transceivers pack dozens of tiny multi-pin surface-mount ICs (QFPs, BGAs, LCCs) whose leads cannot all be melted simultaneously by a single metal soldering iron tip without ripping pads off the board. A **"hot gas bonder"** (hot-air / hot-nitrogen rework station) directs a focused, temperature-regulated jet of hot inert gas or air evenly over the leads to reflow solder cleanly without mechanical pressure. Formally, **a "hot gas bonder" is used for non-contact melting of solder** {{< q "3-79L5" >}}.
-
-### 3. Ideal Wire Insulation Removal: The Thermal Stripper (`3-79L4`)
-In aviation and aerospace electronics harnesses (such as NASA/FAA high-reliability wiring standards), nicking even a single microscopic strand of fine multi-stranded silver-plated wire with a knife or misadjusted mechanical blade creates a stress riser that snaps cleanly under aircraft vibration! A **thermal wire stripper** melts cleanly through polymer/PVC/Teflon insulation using heated tweezer jaws that **never cut or nick the underlying copper strands**! Therefore, **for nick-free aerospace-grade stripping, the thermal stripper is the ideal tool** {{< q "3-79L4" >}}. *(Remember to use proper fume extraction when thermally stripping fluoropolymer/Teflon insulation!)*
-
-### 4. Cutting Plastic Wire Ties Properly (`3-79L3`)
-Anyone who has ever reached deep inside a marine console or aircraft radio rack and sliced their wrist open on a razor-sharp diagonal stub left on a nylon zip tie knows this rule by heart! Always trim nylon cable ties completely smooth against the locking head—never leave a jagged barb sticking out! Formally, **the proper way to cut plastic wire ties is with flush-cut diagonal pliers and cut flush** {{< q "3-79L3" >}} (or a dedicated flush-cutting tension tool).
+### 4. Cutting Plastic Wire Ties Properly
+Reaching inside a marine console or aircraft radio rack where a diagonal stub was left on a nylon zip tie risks severe cuts on exposed skin and wiring abrasion. Trimming nylon cable ties completely smooth against the locking head eliminates sharp barbs; thus, **the proper way to cut plastic wire ties is with flush-cut diagonal pliers and cut flush** {{< q "3-79L3" >}} (or a dedicated flush-cutting tension tool).
 
 {{< diagram src="diagrams/e3-kt79/pcb-rework-and-bench-safety.svg" caption="Electronics repair best practices: safety glasses, vacuum desoldering, hot gas bonder reflow, thermal wire stripper, flush-cut pliers, and ESD wrist strap (3-79L1–3-79L6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Thermal vs. Mechanical Stripper (`3-79L4`):** Although mechanical strippers are common in everyday shops, the exam asks for the **ideal** (zero-nick, aerospace/high-reliability) method: **The thermal stripper**.
-- **Flush-Cut (Not Semi-Flush!) (`3-79L3`):** Look closely at Choice C (*semi-flush*) vs. Choice D (**with flush-cut diagonal pliers and cut flush**).
-- **Hot Gas Bonder (`3-79L5`):** Strictly **for non-contact melting of solder** (not curing adhesives or soldering both board sides at once!).
+- **Thermal vs. Mechanical Stripper:** Although mechanical strippers are common in general shops, the ideal method for nick-free stripping is **the thermal stripper** {{< q "3-79L4" >}}.
+- **Flush-Cut Pliers:** Plastic wire ties must be trimmed **with flush-cut diagonal pliers and cut flush** rather than semi-flush {{< q "3-79L3" >}}.
+- **Hot Gas Bonder:** Used specifically **for non-contact melting of solder** rather than curing adhesives or soldering both sides of a board simultaneously {{< q "3-79L5" >}}.
 
 {{< pool-quiz >}}

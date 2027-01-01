@@ -19,54 +19,42 @@ sources:
   - "Original engineering synthesis (public-domain RF spectrum analysis, TDR/FDR cable testing, and radio service monitors)"
 ---
 
-## Overview & Commercial Radio Context
-
-Commercial radio service shops, tower-climbing crews, and marine electronics integrators depend on four specialized RF diagnostic instruments that go far beyond basic voltmeters and oscilloscopes: the **Spectrum Analyzer** (for seeing transmitter spurious signals and harmonics), the **Time-Domain Reflectometer (TDR)** (for pinpointing damaged or waterlogged coax down to the foot), the **Frequency-Domain Reflectometer (FDR)** (for sweeping antenna systems right across their exact operating frequency band), and the all-in-one **Communications Service Monitor** (the single portable workhorse of two-way radio maintenance).
-
----
+Commercial radio service shops, antenna-rigging crews, and marine electronics integrators rely on four specialized RF instruments beyond basic voltmeters and [oscilloscopes]({{< relref "/element-3/kt-76-oscilloscopes.md" >}}): the **spectrum analyzer** for exposing transmitter spurious emissions, the **time-domain reflectometer (TDR)** for locating cable faults, the **frequency-domain reflectometer (FDR)** for sweeping antenna systems at their operating frequency, and the integrated **communications service monitor** for complete two-way radio maintenance.
 
 ## 1. The Spectrum Analyzer: Axes and Spurious Emissions
 
-Think of a **spectrum analyzer** as a precision, automatically swept superheterodyne receiver hooked to a graphical display screen. As its internal local oscillator sweeps smoothly across a selected span of radio frequencies, every signal present pops up as a vertical spike proportional to its power level (typically calibrated in dBm vertically and MHz/kHz horizontally):
+A **spectrum analyzer** operates like a precision, automatically swept superheterodyne receiver coupled to a graphical display. As its internal local oscillator sweeps across a selected span of radio frequencies, each signal component appears as a vertical trace proportional to its power level (typically calibrated in dBm vertically and MHz or kHz horizontally):
 
 * **Horizontal Axis (X-axis):** **The horizontal axis of a spectrum analyzer displays frequency** {{< q "3-77L2" >}}.
-* **Vertical Axis (Y-axis):** **The vertical axis of a spectrum analyzer displays amplitude** {{< q "3-77L3" >}} (signal power/voltage strength, usually logarithmic in dB/div so you can simultaneously view a 50 W carrier and a tiny $-65\text{ dBc}$ harmonic right beside it!).
-* **Finding Illegal Transmitter Spurious Signals:** Because a wattmeter sums *all* frequencies into one lump number and an oscilloscope blurs tiny $-60\text{ dB}$ spurs invisibly into the main sine wave, **a spectrum analyzer is the test instrument used to display spurious signals in the output of a radio transmitter** {{< q "3-77L5" >}} (harmonics, parasitic oscillations, intermodulation products, and mixer leak-through).
+* **Vertical Axis (Y-axis):** **The vertical axis of a spectrum analyzer displays amplitude** {{< q "3-77L3" >}} (signal strength, usually logarithmic in dB/div so a 50 W carrier and a $-65\text{ dBc}$ harmonic can be viewed simultaneously on the same screen).
+* **Finding Transmitter Spurious Signals:** Because a wattmeter sums all frequencies into a single total reading and an oscilloscope cannot easily resolve $-60\text{ dB}$ spurs riding on a sine wave, **a spectrum analyzer is the test instrument used to display spurious signals in the output of a radio transmitter** {{< q "3-77L5" >}}—including harmonics, parasitic oscillations, intermodulation products, and mixer leak-through.
 
----
+## 2. Cable and Antenna Diagnostics: TDR vs. FDR
 
-## 2. Cable & Antenna Diagnostics: TDR vs. FDR
+When a 250-foot VHF repeater [transmission line]({{< relref "/element-3/kt-66-transmission-lines.md" >}}) running up a tower suddenly exhibits a 4:1 SWR, reflectometry lets a technician determine from the ground whether water entered a splice or a connector failed partway up the mast.
 
-Suppose a 250-foot VHF repeater coax running up a coastal tower suddenly jumps to a 4:1 SWR after a hurricane. How do you find out whether water seeped into a splice 140 feet up the mast *before* climbing?
+### Time-Domain Reflectometer (TDR) — Pulse Echoes in a Cable
+A **TDR** operates like miniature radar down a coaxial line: it launches a fast voltage step or narrow pulse into the cable and displays reflected echoes returning from any open circuit, short circuit, pinched jacket, or corroded connector. Using the cable's velocity factor ($VF$) and measuring the round-trip echo delay pinpoints the physical distance to the fault within inches.
 
-### Time-Domain Reflectometer (TDR) — Radar Inside a Cable!
-A **TDR** works exactly like miniature radar down a coaxial cable: it launches a crisp, ultra-fast voltage step or narrow pulse down the transmission line and watches the screen for reflected echoes bouncing back from any open circuit, dead short, pinched cable, or corroded connector! Knowing the cable's velocity factor ($VF$) and measuring the round-trip echo delay pinpoints the physical distance to the fault within inches.
+In hardware terms, **an oscilloscope and a pulse generator can be combined to measure the characteristics of transmission lines—an arrangement known as a time-domain reflectometer (TDR)** {{< q "3-77L1" >}}.
 
-Structurally, **an oscilloscope and a pulse generator can be combined to measure the characteristics of transmission lines—an arrangement known as a time-domain reflectometer (TDR)** {{< q "3-77L1" >}}.
+### Frequency-Domain Reflectometer (FDR) — Sweeping at Operating Frequency
+While a baseband TDR fires a broadband pulse that excels at spotting physical kinks and shorts, RF antennas, duplexers, and lightning arrestors are frequency-selective—a shorted-stub lightning protector looks like a DC short to a baseband pulse yet passes 156 MHz RF with minimal reflection.
 
-### Frequency-Domain Reflectometer (FDR) — Precision Testing at Operating Frequency!
-While a classic baseband TDR fires a broadband DC/low-frequency pulse that excels at spotting physical kinks and shorts, RF antennas, duplexers, and lightning arrestors are frequency-selective—a shorted-stub lightning protector looks like a DC dead short to a baseband pulse yet passes 156 MHz RF with near-zero reflection!
+To evaluate a complete antenna and feedline system across its live RF operating band, technicians use a **Frequency-Domain Reflectometer (FDR)** (such as an Anritsu Site Master or a Vector Network Analyzer in return-loss or distance-to-fault mode), which sweeps an RF sine wave across the exact assigned channel frequencies and measures reflected RF energy. Consequently, **a frequency domain reflectometer (FDR) is the most accurate instrument for checking antennas and transmission lines at the operating frequency of the antenna** {{< q "3-77L4" >}}.
 
-To test a complete antenna + feedline system accurately *right across its live RF operating band*, tower technicians use a **Frequency-Domain Reflectometer (FDR)** (such as an Anritsu Site Master or modern Vector Network Analyzer in return-loss / distance-to-fault mode), which sweeps a precision RF sine wave across the exact assigned channel frequencies and measures exact reflected RF energy! Therefore, **a frequency domain reflectometer (FDR) is the instrument most accurate when checking antennas and transmission lines at the operating frequency of the antenna** {{< q "3-77L4" >}}.
+## 3. The Communications Service Monitor
 
----
+Carrying a separate RF signal generator, audio tone oscillator, frequency counter, FM deviation meter, SINAD distortion analyzer, oscilloscope, and spectrum analyzer onto a ship bridge or mountaintop repeater site is impractical. Instead, two-way radio technicians use a single integrated benchtop or portable instrument called a **communications service monitor**.
 
-## 3. The Communications Service Monitor (All-in-One Radio Shop in a Box)
-
-Hauling a separate RF signal generator, audio tone oscillator, frequency counter, FM deviation meter, SINAD distortion analyzer, oscilloscope, and spectrum analyzer onto a commercial ship bridge or mountaintop repeater shack is impractical. Instead, commercial two-way radio technicians carry a single integrated benchtop/portable unit called a **communications service monitor** (such as classic IFR / Aeroflex / Motorola / Viavi service monitors).
-
-Formally, **a service monitor is the instrument commonly used by radio service technicians to monitor frequency and modulation, check receiver sensitivity and distortion, and generate audio tones** {{< q "3-77L6" >}} (including CTCSS/DCS tones, 1 kHz SINAD tones, and calibrated microvolt RF test signals!).
+Combining these functions in one chassis, **a service monitor is commonly used by radio service technicians to monitor frequency and modulation, check receiver sensitivity and distortion, and generate audio tones** {{< q "3-77L6" >}}—including CTCSS/DCS tones, 1 kHz SINAD tones, and calibrated microvolt RF test signals.
 
 {{< diagram src="diagrams/e3-kt77/spectrum-tdr-fdr-servicemonitor.svg" caption="Specialized RF bench suite: spectrum analyzer axes and spurs, TDR, FDR operating-frequency sweep, and communications service monitor (3-77L1–3-77L6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **TDR vs. FDR (`3-77L1` vs. `3-77L4`):**
-  - **TDR** = **Oscilloscope + Pulse generator** (`3-77L1`) — great for general cable discontinuities.
-  - **FDR** = **Most accurate** when checking antennas and transmission lines **at the operating frequency of the antenna** (`3-77L4`).
-- **Spectrum Analyzer Axes (`3-77L2`, `3-77L3`):** Horizontal = **Frequency**; Vertical = **Amplitude**! Displays **spurious signals** (`3-77L5`).
-- **All-in-One Technician Box (`3-77L6`):** Frequency + modulation + sensitivity + distortion + audio tones = **Service monitor**.
+- **TDR vs. FDR:** A **TDR** combines an **oscilloscope and a pulse generator** for general transmission-line testing {{< q "3-77L1" >}}, whereas an **FDR** is **most accurate** when checking antennas and transmission lines **at the operating frequency of the antenna** {{< q "3-77L4" >}}.
+- **Spectrum Analyzer Axes and Purpose:** The horizontal axis displays **frequency** {{< q "3-77L2" >}}, the vertical axis displays **amplitude** {{< q "3-77L3" >}}, and the instrument is used to display **spurious signals** in a transmitter's output {{< q "3-77L5" >}}.
+- **Integrated Bench Instrument:** Monitoring frequency and modulation, checking receiver sensitivity and distortion, and generating audio tones are the core tasks of a **service monitor** {{< q "3-77L6" >}}.
 
 {{< pool-quiz >}}

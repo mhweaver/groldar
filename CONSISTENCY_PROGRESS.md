@@ -215,7 +215,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-72-aircraft-antenna-systems-and-frequencies.md`
 - `content/element-3/kt-73-equipment-functions.md`
 
-### [ ] E3-L: Element 3 Subelement L: Installation, Maintenance & Repair
+### [x] E3-L: Element 3 Subelement L: Installation, Maintenance & Repair
 - `content/element-3/subelement-l/_index.md`
 - `content/element-3/kt-74-indicating-meters.md`
 - `content/element-3/kt-75-test-equipment.md`
