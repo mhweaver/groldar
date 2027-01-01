@@ -240,7 +240,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-88-fax-navtex.md`
 - `content/element-3/kt-89-nmea-data.md`
 
-### [ ] E3-O: Element 3 Subelement O: RADAR
+### [x] E3-O: Element 3 Subelement O: RADAR
 - `content/element-3/subelement-o/_index.md`
 - `content/element-3/kt-90-radar-theory.md`
 - `content/element-3/kt-91-components.md`
