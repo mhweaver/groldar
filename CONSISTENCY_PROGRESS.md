@@ -260,7 +260,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-99-radiation-exposure.md`
 - `content/element-3/kt-100-safety-steps.md`
 
-### [ ] E8-A1: Element 8 Subelement A: RADAR Principles (Part 1: KT 01–05)
+### [x] E8-A1: Element 8 Subelement A: RADAR Principles (Part 1: KT 01–05)
 - `content/element-8/subelement-a/_index.md`
 - `content/element-8/kt-01-marine-radar-systems.md`
 - `content/element-8/kt-02-distance-and-time.md`
