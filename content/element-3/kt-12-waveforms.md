@@ -19,11 +19,7 @@ sources:
   - "U.S. Navy NEETS Module 2: Alternating Current and Transformers (NAVEDTRA 14174), Sine Waves & Phase Relationships"
 ---
 
-## Overview & Commercial Radio Context
-
-In Key Topic 7 you learned how a rotating vector sweeps out a $360^\circ$ sine wave. Now we put real numbers on that wave: calculating the exact instantaneous voltage at any phase angle (in degrees or radians), converting a peak-to-peak oscilloscope reading directly into RMS heating equivalence, and reading lead/lag phase relationships off a dual-trace oscilloscope display (**Figure 3B3**)—a core skill used in VOR aviation navigation receivers, quadrature I/Q SDR demodulators, and AC power factor analysis.
-
----
+Building on the geometric model of a $360^\circ$ sine wave introduced in [Waveforms]({{< relref "/element-3/kt-07-waveforms.md" >}}), this chapter puts numerical values on the cycle: calculating instantaneous voltage at any phase angle (in degrees or radians), converting peak-to-peak oscilloscope readings into RMS heating equivalence, and determining lead or lag phase relationships on a dual-trace oscilloscope (**Figure 3B3**). These calculations underpin VOR aviation navigation receivers, quadrature I/Q SDR demodulators, and AC power factor analysis.
 
 ## Instantaneous Sine Wave Amplitude: Degrees and Radians
 
@@ -43,7 +39,7 @@ And memorize just three landmark sine values ($30^\circ, 45^\circ, 60^\circ$):
 - $\sin 45^\circ = \mathbf{0.707}$
 - $\sin 60^\circ = \mathbf{0.866}$
 
-Now watch how effortlessly all three Element 3 instantaneous-voltage calculations fall into place for a sine wave with **$V_{\text{peak}} = 5\text{ volts}$**:
+Using these three reference values, each instantaneous-voltage calculation evaluates directly for a sine wave with **$V_{\text{peak}} = 5\text{ volts}$**:
 
 1. **At $\pi/3\text{ radians}$ ($60^\circ$, Quadrant I — positive):**
    $$v = 5\text{ V} \times \sin(60^\circ) = 5\text{ V} \times (+0.866) = +4.33\text{ V} \approx \mathbf{+4.3\text{ volts}}$$ {{< q "3-12B1" >}}
@@ -58,13 +54,11 @@ Now watch how effortlessly all three Element 3 instantaneous-voltage calculation
 
 {{< diagram src="diagrams/e3-kt12/instantaneous-sine-angles.svg" caption="One cycle of a 5 V peak sine wave marking instantaneous amplitudes at 60° (π/3 rad, +4.3 V), 150° (+2.5 V), and 240° (−4.3 V) (3-12B1–3-12B3)." >}}
 
----
-
 ## RMS Meaning and Peak-to-Peak to RMS Conversion
 
-Root-Mean-Square (RMS) voltage connects AC waveforms directly to DC thermal power. Formally, **the RMS value of an AC voltage is equivalent to the DC voltage causing the same heating in a given resistor as the RMS AC voltage of the same value** {{< q "3-12B4" >}}. Read the wording carefully on the exam—one distractor cleverly substitutes *"at the peak AC voltage"* instead of *"as the RMS AC voltage of the same value."* A $120\text{ V}_{\text{RMS}}$ AC sine wave heats a resistor identically to $120\text{ V DC}$ (its peak is actually $170\text{ V}$, not $120\text{ V}$).
+Root-Mean-Square (RMS) voltage connects AC waveforms directly to DC thermal power. Formally, **the RMS value of an AC voltage is equivalent to the DC voltage causing the same heating in a given resistor as the RMS AC voltage of the same value** {{< q "3-12B4" >}}. Note the exact wording of that equivalence: the reference is to the *RMS* AC voltage of the same value, not the peak AC voltage. A $120\text{ V}_{\text{RMS}}$ AC sine wave heats a resistor identically to $120\text{ V DC}$, even though its peak voltage is approximately $170\text{ V}$.
 
-Speaking of $120\text{ V AC}$, let's convert a **$340\text{-volt}$ peak-to-peak** pure sine wave (a standard modern North American $120\text{ V}$ outlet viewed on an oscilloscope!) back to RMS:
+Converting a **$340\text{-volt}$ peak-to-peak** pure sine wave (such as a standard North American $120\text{ V}$ AC line viewed on an oscilloscope) back to RMS takes two steps:
 1. **Peak-to-Peak to Peak (divide by 2):**
    $$V_{\text{peak}} = \frac{340\text{ V}_{pp}}{2} = 170\text{ V}_{\text{peak}}$$
 2. **Peak to RMS (multiply by $0.7071$):**
@@ -72,28 +66,24 @@ Speaking of $120\text{ V AC}$, let's convert a **$340\text{-volt}$ peak-to-peak*
 
 *(Direct shortcut: $V_{\text{RMS}} = V_{pp} \times 0.3535 = 340 \times 0.3535 = 120.2\text{ V} \approx 120\text{ V AC}$.)*
 
----
-
 ## Reading Phase Lead and Lag on a Scope: Figure 3B3
 
-When two sine waves of the same frequency appear on a dual-trace oscilloscope (time increasing from **left to right** along the horizontal axis), determining which signal **leads** and which signal **lags** confuses more students than almost any other diagram—until you remember one crystal-clear rule:
+When two sine waves of the same frequency appear on a dual-trace [oscilloscope]({{< relref "/element-3/kt-76-oscilloscopes.md" >}}) (with time increasing from **left to right** along the horizontal axis), determining which signal leads and which signal lags follows directly from the time axis:
 
-> **Time runs left-to-right. The wave that reaches its positive peak (or positive-going zero crossing) EARLIER (further to the LEFT) is LEADING. The wave that reaches the same event LATER (further to the RIGHT) is LAGGING.**
+> **Time runs left-to-right.** The wave that reaches its positive peak (or positive-going zero crossing) *earlier* (further to the left) is **leading**. The wave that reaches the same event *later* (further to the right) is **lagging**.
 
 In official FCC **Figure 3B3**:
 - **Signal A** starts at zero going positive at $0^\circ$ and hits its positive peak at $90^\circ$.
 - **Signal B** crosses zero going positive $90^\circ$ *later* (at $90^\circ$, shifted to the right of Signal A) and does not hit its positive peak until $180^\circ$.
 
-Because Signal B occurs $90^\circ$ *later* in time (to the right of Signal A), **Signal B is lagging Signal A by 90 degrees** {{< q "3-12B6" >}} (which is mathematically identical to saying Signal A is *leading* Signal B by $90^\circ$—notice the exam choices omit "A is leading B by 90°" and offer **"B is lagging A by 90 degrees"**!).
+Because Signal B occurs $90^\circ$ *later* in time (to the right of Signal A), **Signal B is lagging Signal A by 90 degrees** {{< q "3-12B6" >}}, which is mathematically equivalent to saying Signal A leads Signal B by $90^\circ$.
 
 {{< diagram src="figures/element3/fig-3b3.png" caption="Official FCC Figure 3B3: Dual-trace phase comparison. Signal B reaches its positive peak 90° later in time than Signal A, so Signal B lags Signal A by 90° (3-12B6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Calculator Mode Trap:** In `3-12B1`, $\pi/3$ is in **radians** ($60^\circ$), whereas `3-12B2` ($150^\circ$) and `3-12B3` ($240^\circ$) are in **degrees**. Always verify your calculator's DEG/RAD mode—or convert $\pi/3$ mentally to $60^\circ$!
-- **Peak vs. Peak-to-Peak in `3-12B5`:** Multiplying $340\text{ V}_{pp}$ directly by $0.707$ gives $240\text{ V}$ (distractor B)—don't forget to divide peak-to-peak by **2** first to get peak ($170\text{ V}$), then multiply by $0.707$ to get **$120\text{ V}$**.
-- **Left vs. Right on Phase Diagrams (`3-12B6`):** Don't think "further right = ahead"! On a time graph, further right means *later in time* = **lagging**.
+- **Degree vs. radian calculator mode:** $\pi/3$ is in **radians** ($60^\circ$) {{< q "3-12B1" >}}, whereas $150^\circ$ {{< q "3-12B2" >}} and $240^\circ$ {{< q "3-12B3" >}} are in **degrees**. Verify your calculator's DEG/RAD mode before evaluating $\sin(\theta)$, or convert $\pi/3\text{ rad}$ to $60^\circ$ first.
+- **Peak vs. peak-to-peak conversion:** Multiplying $340\text{ V}_{pp}$ directly by $0.707$ yields $240\text{ V}$—double the true RMS value. Divide peak-to-peak by **2** first to find peak voltage ($170\text{ V}$), then multiply by $0.707$ to obtain **$120\text{ V}$** {{< q "3-12B5" >}}.
+- **Left vs. right on phase diagrams:** On a time-domain trace, further to the right means *later in time*, so the rightmost wave is **lagging** {{< q "3-12B6" >}}.
 
 {{< pool-quiz >}}

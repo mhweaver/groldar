@@ -19,11 +19,7 @@ sources:
   - "U.S. Navy NEETS Module 2: Alternating Current and Transformers (NAVEDTRA 14174), AC Power & Power Factor"
 ---
 
-## Overview & Commercial Radio Context
-
-When a shipboard diesel generator feeds radar drive motors, cooling blowers, and inductive power-supply transformers, voltage and current rarely stay perfectly in phase. Meanwhile, mechanical-to-electrical conversions (translating motor horsepower into electrical watts) and scaling laws (understanding how changing a load resistance alters heat dissipation under a fixed voltage bus) show up constantly in power-system design and troubleshooting. This Key Topic turns the AC Power Triangle from Key Topic 1 into rapid numerical calculations for **power factor**, **true power**, **constant-voltage power scaling**, and **horsepower-to-watt conversion**.
-
----
+When a shipboard diesel generator feeds radar drive motors, cooling blowers, and inductive power-supply transformers, voltage and current rarely remain in phase. Meanwhile, mechanical-to-electrical conversions and load-resistance scaling laws appear continually in power-system design and troubleshooting. Building on the AC power triangle introduced in [Electrical Elements]({{< relref "/element-3/kt-01-electrical-elements.md" >}}), this chapter covers numerical calculations for **power factor**, **true power**, **constant-voltage power scaling**, and **horsepower-to-watt conversion**.
 
 ## Power Factor ($\text{PF} = \cos\theta$) and True Power
 
@@ -53,18 +49,14 @@ $$P_{\text{true}} = P_{\text{apparent}} \times \text{PF} = V_{\text{RMS}} \cdot 
 
 {{< diagram src="diagrams/e3-kt13/power-factor-angles.svg" caption="Unit apparent-power quarter-circle comparing power factor (cos θ) horizontal projections at 30° (0.866), 45° (0.707), and 60° (0.500) (3-13B1, 3-13B4–3-13B6)." >}}
 
----
-
 ## Constant-Voltage Power Scaling ($P = E^2 / R$)
 
-Students frequently guess wrong when asked how power changes if resistance changes—because the answer depends entirely on whether **voltage** or **current** is held constant!
+How power dissipation changes when resistance varies depends entirely on whether **voltage** or **current** is held constant.
 
 * **Constant Voltage ($P = E^2 / R$):** Power is **inversely proportional** to resistance. If you keep voltage $E$ fixed and **halve the resistance**, current doubles ($I = E / (R/2) = 2I$), so power dissipation **doubles** {{< q "3-13B2" >}}:
   $$P_{\text{new}} = \frac{E^2}{R/2} = 2 \left(\frac{E^2}{R}\right) = 2 P_{\text{orig}}$$
-  *(Numerical check: $10\text{ V}$ across $10\ \Omega$ dissipates $100 / 10 = 10\text{ W}$. Halve the resistor to $5\ \Omega$ at the same $10\text{ V}$: $100 / 5 = 20\text{ W}$ — doubled!)*
-* *(Contrast — Constant Current, $P = I^2 R$: Only if current were held fixed would halving resistance halve power. And doubling voltage across a fixed resistor quadruples power because $E$ is squared.)*
-
----
+  *(Numerical check: $10\text{ V}$ across $10\ \Omega$ dissipates $100 / 10 = 10\text{ W}$; halving the resistor to $5\ \Omega$ at the same $10\text{ V}$ gives $100 / 5 = 20\text{ W}$, or twice the power.)*
+* *(Contrast — Constant Current, $P = I^2 R$: Only if current were held fixed would halving resistance halve power. Conversely, doubling voltage across a fixed resistor quadruples power because $E$ is squared.)*
 
 ## Electrical-to-Mechanical Power: Horsepower and Watts
 
@@ -74,13 +66,11 @@ Converted into SI electrical power units, **$746\text{ watts}$ (corresponding to
 
 $$1\text{ HP} = 746\text{ W}$$
 
-You will reuse this exact constant ($746\text{ W/HP}$) in Subelement I (Key Topic 62: Motors & Generators) when computing line currents for 3-HP and 7-HP motors!
+This same conversion constant ($746\text{ W/HP}$) is applied in [Motors & Generators]({{< relref "/element-3/kt-62-motors-generators.md" >}}) when computing line currents for 3-HP and 7-HP motors.
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Mixing Up $\cos 30^\circ$ and $\cos 60^\circ$:** Remember that **$\cos 0^\circ = 1$** and **$\cos 90^\circ = 0$**, so smaller angle = bigger cosine! Thus $\cos 30^\circ = \mathbf{0.866}$ (`3-13B6`), $\cos 45^\circ = \mathbf{0.707}$ (`3-13B5`), and $\cos 60^\circ = \mathbf{0.5}$ (`3-13B1`). (Watch out for tangent distractors like `0.577` and `1.73`!)
-- **Halved Resistance at Constant Voltage (`3-13B2`):** Less resistance on a constant-voltage supply lets *more* current flow, so power **doubles** (it does NOT halve or quadruple).
+- **Cosine values across $30^\circ$, $45^\circ$, and $60^\circ$:** Because $\cos 0^\circ = 1$ and $\cos 90^\circ = 0$, smaller phase angles yield larger power factors: $\cos 30^\circ = \mathbf{0.866}$ {{< q "3-13B6" >}}, $\cos 45^\circ = \mathbf{0.707}$ {{< q "3-13B5" >}}, and $\cos 60^\circ = \mathbf{0.500}$ {{< q "3-13B1" >}} (distinct from tangent values such as `0.577` and `1.73`).
+- **Halved resistance at constant voltage:** Lower resistance across a fixed voltage supply allows more current to flow, so power dissipation **doubles** rather than halving or quadrupling {{< q "3-13B2" >}}.
 
 {{< pool-quiz >}}

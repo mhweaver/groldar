@@ -19,11 +19,7 @@ sources:
   - "U.S. Navy NEETS Module 1: Matter, Energy, and Direct Current (NAVEDTRA 14173), Power, Parallel Circuits & Voltage Dividers"
 ---
 
-## Overview & Commercial Radio Context
-
-Combining Ohm's Law ($E = IR$) with Joule's Power Law ($P = EI$) gives technicians the full power-rating toolkit needed to keep components from smoking on the bench. In this Key Topic, you will calculate the maximum safe voltage and current ratings of power resistors (individually and in parallel), translate a 100-watt RF transmitter's output into the exact peak-to-peak sine wave you would observe on an oscilloscope across a 50-ohm dummy load, and solve two official FCC schematic exam figures (**Figure 3B1** and **Figure 3B2**) involving series voltage division and Zener diode voltage clamping.
-
----
+Combining the basic Ohm's Law relationships from [Ohm's Law-1]({{< relref "/element-3/kt-09-ohms-law-1.md" >}}) ($E = IR$) with Joule's Power Law ($P = EI$) provides the full power-rating toolkit needed to keep components within safe thermal limits. This chapter covers calculating the maximum safe voltage and current ratings of power resistors (individually and in parallel), translating a 100-watt RF transmitter's output into peak-to-peak oscilloscope voltage across a 50-ohm dummy load, and solving two official FCC schematic figures (**Figure 3B1** and **Figure 3B2**) involving series voltage division and Zener diode clamping.
 
 ## Combining Ohm's Law and Power Ratings ($P$, $E$, $I$, $R$)
 
@@ -52,13 +48,11 @@ Substituting $I = E/R$ and $E = IR$ into $P = E \times I$ produces two essential
      $$E_{\max,1} = \sqrt{2\text{ W} \times 500\ \Omega} = \sqrt{1{,}000} \approx \mathbf{31.6\text{ volts}}$$
    - For the $1{,}500\ \Omega$, $1\text{ W}$ resistor:
      $$E_{\max,2} = \sqrt{1\text{ W} \times 1{,}500\ \Omega} = \sqrt{1{,}500} \approx 38.7\text{ volts}$$
-   If you applied $38.7\text{ V}$, the $1{,}500\ \Omega$ resistor would sit right at $1\text{ W}$, while the $500\ \Omega$ resistor would dissipate $38.7^2 / 500 = 3.0\text{ W}$ (150% of its rating—smoke!). Therefore, the parallel network is strictly limited to **31.6 volts** {{< q "3-10B3" >}}. *(Notice how $38.7\text{ V}$ is included as a classic distractor on the exam!)*
-
----
+   If you applied $38.7\text{ V}$, the $1{,}500\ \Omega$ resistor would sit right at $1\text{ W}$, while the $500\ \Omega$ resistor would dissipate $38.7^2 / 500 = 3.0\text{ W}$ (150% of its rating, leading to overheating). Therefore, the parallel network is strictly limited to **31.6 volts** {{< q "3-10B3" >}} *(applying $38.7\text{ V}$ satisfies only the $1{,}500\ \Omega$ branch while overloading the $500\ \Omega$ branch)*.
 
 ## Peak-to-Peak RF Voltage on a 50-Ohm Transmitter Output
 
-When testing a $100\text{-watt}$ marine or aviation RF transmitter into a $50\text{-ohm}$ resistive dummy load with an oscilloscope, remember that transmitter power ratings (like $100\text{ W}$ average/CW or PEP) are computed from **RMS** voltage, whereas an oscilloscope displays **peak-to-peak** voltage ($V_{pp}$).
+When testing a $100\text{-watt}$ marine or aviation RF transmitter into a $50\text{-ohm}$ resistive dummy load with an oscilloscope, remember that transmitter power ratings (like $100\text{ W}$ average/CW or PEP) are computed from **RMS** voltage, whereas an oscilloscope displays **peak-to-peak** voltage ($V_{pp}$), a conversion developed further in [Waveforms]({{< relref "/element-3/kt-12-waveforms.md" >}}).
 
 Follow the three-step chain carefully:
 1. **Find RMS RF voltage:**
@@ -68,14 +62,12 @@ Follow the three-step chain carefully:
 3. **Convert Peak to Peak-to-Peak voltage:**
    $$V_{pp} = 2 \times V_{\text{peak}} = 2 \times 100.0\text{ V} = \mathbf{200\text{ volts}}$$ {{< q "3-10B1" >}}
 
-**Handy Direct Formula for Scopes:** Combining all three steps yields:
+**Direct Formula for Scopes:** Combining all three steps yields:
 $$V_{pp} = 2\sqrt{2 \cdot P \cdot R} = \sqrt{8 \cdot P \cdot R}$$
-Checking: $\sqrt{8 \times 100 \times 50} = \sqrt{40{,}000} = 200\text{ V}_{pp}$!
-Notice why the four exam choices are $70\text{ V}$ ($V_{\text{RMS}}$), $100\text{ V}$ ($V_{\text{peak}}$), $140\text{ V}$ ($2 \times V_{\text{RMS}}$—a common mistake!), and **$200\text{ V}$** ($V_{pp}$). Every single distractor corresponds to stopping one step early!
+Checking: $\sqrt{8 \times 100 \times 50} = \sqrt{40{,}000} = 200\text{ V}_{pp}$.
+Each intermediate value corresponds to a common stopping-early error: $70.7\text{ V}$ is $V_{\text{RMS}}$, $100\text{ V}$ is $V_{\text{peak}}$, and $141.4\text{ V}$ mistakenly doubles $V_{\text{RMS}}$ without first converting to peak, whereas **$200\text{ V}$** is the true peak-to-peak voltage.
 
 {{< diagram src="diagrams/e3-kt10/power-wheel-limits.svg" caption="Three-step RF power-to-oscilloscope Vpp conversion (100 W into 50 Ω = 200 Vpp) and parallel resistor weakest-link voltage ceiling (3-10B1–3-10B3, 3-10B6)." >}}
-
----
 
 ## Analyzing Official Exam Schematics: Figure 3B1 and Figure 3B2
 
@@ -92,24 +84,22 @@ Equivalently, using Ohm's Law step-by-step: $I = \frac{10\text{ V}}{600\ \Omega}
 {{< diagram src="figures/element3/fig-3b1.png" caption="Official FCC Figure 3B1: DC series voltage divider. With R1 = 300 Ω representing half of the total 600 Ω series resistance across 10 V DC, the voltage across R1 is 5 V (3-10B4)." >}}
 
 ### 2. Figure 3B2 — Series Resistor With a 3 V Zener Diode Clamp
-**Figure 3B2** introduces a famous technician sanity check! The circuit is powered by a **$12\text{ V DC}$** supply feeding resistor **$R_1$** in series with a reverse-biased **$3\text{ V}$ Zener diode** (clamping the output node to ground, often shown alongside a parallel load resistor).
+**Figure 3B2** illustrates a Zener-regulated series circuit (see also [Voltage Regulators / Zener Diodes]({{< relref "/element-3/kt-22-voltage-regulators-zener-diodes.md" >}})). The circuit is powered by a **$12\text{ V DC}$** supply feeding resistor **$R_1$** in series with a reverse-biased **$3\text{ V}$ Zener diode** (clamping the output node to ground, often shown alongside a parallel load resistor).
 
-A student who ignores the Zener diode symbol and blindly computes a plain resistive voltage divider will land on one of the decoy answers ($1.2\text{ V}$, $2.4\text{ V}$, or $3.7\text{ V}$). Instead, recognize what an active Zener diode does in reverse breakdown: as long as the supply voltage ($12\text{ V}$) exceeds the Zener breakdown rating ($3\text{ V}$), the Zener holds the voltage across itself (and anything wired in parallel with it) rock-steady at **$3\text{ volts}$**.
+Treating the circuit as a plain resistive voltage divider yields an incorrect voltage across $R_1$. Instead, recognize what an active Zener diode does in reverse breakdown: as long as the supply voltage ($12\text{ V}$) exceeds the Zener breakdown rating ($3\text{ V}$), the Zener holds the voltage across itself (and anything wired in parallel with it) steady at **$3\text{ volts}$**.
 
 By Kirchhoff's Voltage Law, whatever voltage the Zener does not take *must* be dropped across the series current-limiting resistor $R_1$:
 
 $$V_{R1} = E_{\text{supply}} - V_{\text{Zener}} = 12\text{ V} - 3\text{ V} = \mathbf{9\text{ volts}}$$ {{< q "3-10B5" >}}
 
-That single subtraction takes two seconds once you spot the bent-wing cathode symbol of the Zener diode!
+Recognizing the bent-wing cathode symbol of the Zener diode reduces this calculation to a single subtraction.
 
 {{< diagram src="figures/element3/fig-3b2.png" caption="Official FCC Figure 3B2: Series dropping resistor R1 with a reverse-biased 3 V Zener diode clamp across a 12 V DC supply. By KVL, R1 drops 12 V − 3 V = 9 V (3-10B5)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Stopping at RMS or Peak in `3-10B1`:** Always check whether an RF voltage question asks for **RMS** ($70.7\text{ V}$), **peak** ($100\text{ V}$), or **peak-to-peak** (**$200\text{ V}$**).
-- **Parallel Resistor Wattage Trap (`3-10B3`):** Never add the wattages together and use $R_{\text{eq}}$! Parallel resistors with unequal resistance/wattage ratings do *not* share power in proportion to their ratings—always calculate $E_{\max} = \sqrt{PR}$ for each resistor separately and pick the **smallest** voltage.
-- **Spotting the Zener in Figure 3B2 (`3-10B5`):** Look closely at the diode symbol's cathode wings. A 3 V Zener across the output immediately locks $V_{R1} = 12\text{ V} - 3\text{ V} = 9\text{ V}$.
+- **RMS vs. peak vs. peak-to-peak:** Confirm whether an RF voltage question asks for **RMS** ($70.7\text{ V}$), **peak** ($100\text{ V}$), or **peak-to-peak** (**$200\text{ V}$**) {{< q "3-10B1" >}}.
+- **Parallel resistor wattage ceiling:** Do not add resistor wattage ratings together and apply $R_{\text{eq}}$. Parallel resistors with unequal resistance and power ratings do not share power in proportion to their ratings—calculate $E_{\max} = \sqrt{PR}$ for each resistor separately and pick the **smallest** voltage {{< q "3-10B3" >}}.
+- **Spotting the Zener in Figure 3B2:** Look closely at the diode symbol's bent-wing cathode. A 3 V Zener across the output clamps the load at 3 V, so $V_{R1} = 12\text{ V} - 3\text{ V} = 9\text{ V}$ {{< q "3-10B5" >}}.
 
 {{< pool-quiz >}}
