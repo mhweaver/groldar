@@ -70,5 +70,7 @@
   {{ with .Content }}
   <section class="prose-card">{{ . }}</section>
   {{ end }}
+
+  {{ partial "page-nav.html" . }}
 </div>
 {{ end }}

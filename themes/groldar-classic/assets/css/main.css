@@ -1445,6 +1445,7 @@ details.answer-key summary {
   .sidebar-header-mobile { display: flex; }
   .topic-nav { flex-direction: column; }
   .nav-card-btn { max-width: 100%; }
+  .nav-next { margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .sidebar { transition: none; }

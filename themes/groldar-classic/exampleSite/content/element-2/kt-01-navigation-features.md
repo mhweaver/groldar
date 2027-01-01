@@ -22,7 +22,7 @@ This chapter documents and lets you manually test every interactive navigation a
 ## Breadcrumbs & Previous / Next Cards
 
 - At the top of every chapter, `.breadcrumb` links back to the home page and current section.
-- At the bottom of every chapter, `.topic-nav` renders Previous and Next cards computed from `.CurrentSection.RegularPages.ByWeight`. Because this is the first chapter in Element 2, only the **Next →** card appears.
+- At the bottom of every content page (home, guide pages, element overviews, subelement overviews, and key topic chapters), `.topic-nav` renders Previous and Next cards computed from a prefix (pre-order) traversal of the entire content tree (`partials/content-order.html` and `partials/page-nav.html`). On this chapter, **← Previous** links back to **Demo Element 2: Navigation & Progress** and **Next →** advances to **KT 2: Long-Form Chapter & Scroll Behavior**.
 
 ## Color Scheme Toggle & Persistence
 

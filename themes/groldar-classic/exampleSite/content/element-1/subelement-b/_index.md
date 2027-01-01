@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Visual & Minimal States"
 weight: 2
 status: "fact-checked"
-summary: "Demonstrates a fact-checked subelement section page with previous/next subelement navigation."
+summary: "Demonstrates a fact-checked subelement section page with prefix-order previous/next content navigation."
 sources:
   - "groldar-classic theme templates (themes/groldar-classic/layouts/_default/list.html)"
 ---

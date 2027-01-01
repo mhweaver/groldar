@@ -57,39 +57,7 @@
     </aside>
     {{ end }}
 
-    {{ $siblings := .CurrentSection.RegularPages.ByWeight }}
-    {{ $prev := false }}
-    {{ $next := false }}
-    {{ $found := false }}
-    {{ range $siblings }}
-      {{ if $found }}
-        {{ if not $next }}{{ $next = . }}{{ end }}
-      {{ else if eq .RelPermalink $.RelPermalink }}
-        {{ $found = true }}
-      {{ else }}
-        {{ $prev = . }}
-      {{ end }}
-    {{ end }}
-
-    <nav class="topic-nav" aria-label="Chapter navigation">
-      {{ if $prev }}
-        <a class="nav-card-btn nav-prev" href="{{ $prev.RelPermalink }}">
-          <span class="nav-dir">← Previous</span>
-          <span class="nav-name">KT {{ $prev.Params.key_topic }}: {{ $prev.Title }}</span>
-        </a>
-      {{ else }}
-        <span class="nav-spacer"></span>
-      {{ end }}
-
-      {{ if $next }}
-        <a class="nav-card-btn nav-next" href="{{ $next.RelPermalink }}">
-          <span class="nav-dir">Next →</span>
-          <span class="nav-name">KT {{ $next.Params.key_topic }}: {{ $next.Title }}</span>
-        </a>
-      {{ else }}
-        <span class="nav-spacer"></span>
-      {{ end }}
-    </nav>
+    {{ partial "page-nav.html" . }}
   </article>
 {{ else }}
   <article class="reader">
@@ -126,24 +94,7 @@
     </aside>
     {{ end }}
 
-    {{ $nextPage := false }}
-    {{ with .Params.next_page }}
-      {{ $nextPage = site.GetPage . }}
-    {{ end }}
-    <nav class="topic-nav" aria-label="Page navigation">
-      <a class="nav-card-btn nav-prev" href="{{ "" | relURL }}">
-        <span class="nav-dir">← Home</span>
-        <span class="nav-name">{{ site.Params.home_nav_label | default "Overview & Study Plan" }}</span>
-      </a>
-      {{ if $nextPage }}
-        <a class="nav-card-btn nav-next" href="{{ $nextPage.RelPermalink }}">
-          <span class="nav-dir">Next →</span>
-          <span class="nav-name">{{ .Params.next_label | default $nextPage.Title }}</span>
-        </a>
-      {{ else }}
-        <span class="nav-spacer"></span>
-      {{ end }}
-    </nav>
+    {{ partial "page-nav.html" . }}
   </article>
 {{ end }}
 {{ end }}

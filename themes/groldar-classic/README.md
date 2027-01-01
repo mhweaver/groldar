@@ -20,10 +20,10 @@ themes/groldar-classic/
 │   └── js/site.js              # Theme toggle, drawer, sidebar filter, studied state, quiz
 ├── layouts/
 │   ├── _default/baseof.html    # Shell, topbar, progress pill, conditional Mermaid loader
-│   ├── _default/list.html      # Section listing grouped by subelement
-│   ├── _default/single.html    # Chapter reader, studied button, sources, prev/next nav
-│   ├── index.html              # Hero, optional callout, element grid, optional prose card
-│   ├── partials/sidebar.html   # Collapsible nav drawer, search filter, E-tabs
+│   ├── _default/list.html      # Section & subelement listing with prefix-order prev/next nav
+│   ├── _default/single.html    # Chapter & guide reader, studied button, sources, prev/next nav
+│   ├── index.html              # Hero, optional callout, element grid, prose card, prev/next nav
+│   ├── partials/               # sidebar, page-nav, content-order, status-badge, review-pipeline
 │   └── shortcodes/             # q, pool-quiz, formula, diagram, mermaid
 ├── static/
 │   └── favicon.svg             # Default favicon
@@ -97,7 +97,7 @@ Unapproved pages display a `DRAFT · <Stage>` badge (`DRAFT · Stub`, `DRAFT · 
 
 Section index files (`content/element-<N>/_index.md`) accept `title`, `element`, `weight`, `status`, optional `exam_meta`, optional `summary`, and optional `sources`. Optional subelement index files (`content/element-<N>/subelement-<a>/_index.md`) accept `title`, `element`, `subelement`, `subelement_title`, `weight`, `status`, optional `summary`, and optional `sources` — when present, element pages, chapter breadcrumbs, and the sidebar automatically link to them.
 
-Standalone guide pages (`content/<slug>.md`, without `element` and `key_topic`) render cleanly as top-level articles with `Home › <Title>` breadcrumbs, optional `kicker`, `status` badge and review pipeline, optional `sources`, and `← Home` / optional `Next →` (`next_page`, `next_label`) bottom navigation.
+Standalone guide pages (`content/<slug>.md`, without `element` and `key_topic`) render cleanly as top-level articles with `Home › <Title>` breadcrumbs, optional `kicker`, `status` badge and review pipeline, and optional `sources`. Every content page (home, guide pages, element overviews, subelement overviews, and key topics) automatically includes bottom Previous / Next pagination (`partials/page-nav.html`) following a prefix traversal of the content tree.
 
 ---
 

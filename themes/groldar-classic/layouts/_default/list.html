@@ -79,44 +79,7 @@
     </aside>
     {{ end }}
 
-    {{ if $parent }}
-      {{ $siblings := where $parent.Sections.ByWeight "Params.subelement" "!=" nil }}
-      {{ $prev := false }}
-      {{ $next := false }}
-      {{ $found := false }}
-      {{ range $siblings }}
-        {{ if $found }}
-          {{ if not $next }}{{ $next = . }}{{ end }}
-        {{ else if eq .RelPermalink $.RelPermalink }}
-          {{ $found = true }}
-        {{ else }}
-          {{ $prev = . }}
-        {{ end }}
-      {{ end }}
-
-      <nav class="topic-nav" aria-label="Subelement navigation">
-        {{ if $prev }}
-          <a class="nav-card-btn nav-prev" href="{{ $prev.RelPermalink }}">
-            <span class="nav-dir">← Previous Subelement</span>
-            <span class="nav-name">{{ $prev.Title }}</span>
-          </a>
-        {{ else }}
-          <a class="nav-card-btn nav-prev" href="{{ $parent.RelPermalink }}">
-            <span class="nav-dir">← Element Overview</span>
-            <span class="nav-name">{{ $parent.Title }}</span>
-          </a>
-        {{ end }}
-
-        {{ if $next }}
-          <a class="nav-card-btn nav-next" href="{{ $next.RelPermalink }}">
-            <span class="nav-dir">Next Subelement →</span>
-            <span class="nav-name">{{ $next.Title }}</span>
-          </a>
-        {{ else }}
-          <span class="nav-spacer"></span>
-        {{ end }}
-      </nav>
-    {{ end }}
+    {{ partial "page-nav.html" . }}
   </article>
 {{ else }}
   <div class="reader">
@@ -217,6 +180,8 @@
       </ul>
     </aside>
     {{ end }}
+
+    {{ partial "page-nav.html" . }}
   </div>
 {{ end }}
 {{ end }}
