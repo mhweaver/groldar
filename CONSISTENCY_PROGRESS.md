@@ -301,7 +301,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-8/kt-27-interference-issues.md`
 - `content/element-8/kt-28-miscellaneous.md`
 
-### [ ] E8-D1: Element 8 Subelement D: Display & Control Systems (Part 1: KT 29–33)
+### [x] E8-D1: Element 8 Subelement D: Display & Control Systems (Part 1: KT 29–33)
 - `content/element-8/subelement-d/_index.md`
 - `content/element-8/kt-29-displays.md`
 - `content/element-8/kt-30-video-amplifiers-and-sweep-circuits.md`
