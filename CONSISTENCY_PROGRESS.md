@@ -177,7 +177,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-49-audio-squelch-circuits.md`
 - `content/element-3/kt-50-receiver-performance.md`
 
-### [ ] E3-G: Element 3 Subelement G: Transmitters
+### [x] E3-G: Element 3 Subelement G: Transmitters
 - `content/element-3/subelement-g/_index.md`
 - `content/element-3/kt-51-amplifiers-1.md`
 - `content/element-3/kt-52-amplifiers-2.md`
