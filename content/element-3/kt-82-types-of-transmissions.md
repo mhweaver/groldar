@@ -19,52 +19,42 @@ sources:
   - "Original engineering synthesis (public-domain ITU emission designators, spread-spectrum, TDMA, and PCS wireless standards)"
 ---
 
-## Overview & Commercial Radio Context
-
-Subelement M shifts from individual analog components up to complete modern **digital and RF communications systems**—bridging classic HF marine **J3E single-sideband voice** with modern **spread-spectrum** techniques (**Direct Sequence** and **Frequency Hopping**), **Time-Division Multiple Access (TDMA)** digital two-way radios, and commercial **Personal Communications Systems (PCS)** cellular standards (**CDMA** and **GSM**).
-
----
+Modern commercial radio systems share crowded allocations by shifting from fixed single-user channels to **spread-spectrum** techniques (**Direct Sequence** and **Frequency Hopping**), **Time-Division Multiple Access (TDMA)** digital two-way radios, and **Personal Communications Systems (PCS)** cellular standards (**CDMA** and **GSM**), operating alongside enduring analog emissions such as HF marine **J3E** single-sideband voice.
 
 ## Spread-Spectrum Systems: Direct Sequence and Frequency Hopping
 
-Recall from Key Topic 56 (`3-56G4`) that **spread spectrum communication is the wide-bandwidth communications system in which the RF carrier frequency varies according to some predetermined sequence** {{< q "3-82M1" >}}—spreading energy over a far wider bandwidth than the raw information requires in order to resist interference, multipath fading, and unauthorized interception.
+As introduced in [Technology]({{< relref "/element-3/kt-56-technology.md" >}}), **spread-spectrum communication** describes a wide-bandwidth transmission method in which the RF carrier shifts frequencies according to a predetermined sequence {{< q "3-82M1" >}}, distributing signal energy across far more spectrum than the raw information requires in order to resist narrowband interference, multipath fading, and unauthorized interception.
 
-Across commercial wireless links, GPS, Bluetooth, Wi-Fi, and secure tactical radios, **the two types of spread spectrum systems used in most RF communications applications are Direct Sequence and Frequency Hopping** {{< q "3-82M2" >}}:
+Across commercial wireless links, GPS, Bluetooth, and tactical radios, most RF applications use two spread-spectrum architectures—**Direct Sequence** and **Frequency Hopping** {{< q "3-82M2" >}}:
 
-1. **Frequency-Hopping Spread Spectrum (FHSS):** The transmitter rapidly jumps its narrowband carrier from one frequency channel to another dozens or hundreds of times every second following a secret shared list of channels, while the synchronized receiver hops in exact lockstep! Formally, **frequency hopping is the term used to describe a spread spectrum communications system where the center frequency of a conventional carrier is altered many times per second in accordance with a pseudo-random list of channels** {{< q "3-82M3" >}}.
-2. **Direct-Sequence Spread Spectrum (DSSS):** Instead of hopping a carrier across channels, the transmitter multiplies its slow digital data bits directly by a much faster pseudo-random binary "chipping" sequence (PN code), spreading the signal smoothly across a wide chunk of spectrum simultaneously (the core mechanism behind GPS and CDMA!).
-
----
+1. **Frequency-Hopping Spread Spectrum (FHSS):** The transmitter rapidly shifts its narrowband carrier center frequency many times per second according to a pseudo-random channel list, while the synchronized receiver hops in lockstep {{< q "3-82M3" >}}.
+2. **Direct-Sequence Spread Spectrum (DSSS):** Instead of hopping a carrier across channels, the transmitter multiplies its slower digital data bits directly by a much faster pseudo-random binary "chipping" sequence (PN code), spreading the signal continuously across a wide band (the core mechanism behind GPS and CDMA).
 
 ## Multiple Access & PCS Cellular Techniques: TDMA, CDMA, and GSM
 
-Radio spectrum is scarce and expensive, so commercial two-way radio networks and cellular Personal Communications Systems (PCS) pack multiple simultaneous callers onto shared RF channels using **multiple-access** schemes:
+Because radio spectrum is scarce, commercial two-way radio networks and cellular Personal Communications Systems (PCS) carry multiple simultaneous callers on shared RF channels using **multiple-access** schemes:
 
-* **TDMA (Time-Division Multiple Access):** Slices one single RF channel into repeating microsecond or millisecond slices so User 1 transmits during Slot 1, User 2 during Slot 2, User 3 during Slot 3, and so on—so fast that every user hears continuous real-time speech! Formally, **a TDMA radio uses separate time slots to carry multiple conversations sequentially** {{< q "3-82M4" >}} (used in GSM cellular, DMR/MotoTRBO, and Phase 2 P25 digital two-way radios!).
-* **PCS Cellular Call-Separation Standards (`3-82M6`):** In classic North American **Personal Communications Systems (PCS)** (1,850–1,990 MHz digital cellular), **the two most-used PCS coding/access techniques used to separate different calls are CDMA and GSM** {{< q "3-82M6" >}}:
-  - **CDMA (Code Division Multiple Access):** Uses Direct-Sequence spread spectrum with unique orthogonal mathematical codes so dozens of callers transmit simultaneously on the exact same wide frequency band!
-  - **GSM (Global System for Mobile Communications):** Uses **TDMA** (8 time slots per 200 kHz channel) paired with FDMA frequency channels!
-
----
+* **TDMA (Time-Division Multiple Access):** A **TDMA** radio uses separate repeating time slots to carry multiple conversations sequentially on a single RF channel {{< q "3-82M4" >}}—User 1 transmits during Slot 1, User 2 during Slot 2, and so on, fast enough that every listener hears continuous real-time speech (used in GSM cellular, DMR, and Phase 2 P25 digital two-way radios).
+* **PCS Cellular Call-Separation Standards:** In classic North American **Personal Communications Systems (PCS)** (1,850–1,990 MHz), the two most common coding and multiple-access techniques used to separate different calls are **CDMA** and **GSM** {{< q "3-82M6" >}}:
+  - **CDMA (Code Division Multiple Access):** Uses Direct-Sequence spread spectrum with unique orthogonal spreading codes so multiple callers transmit simultaneously across the same wide frequency band.
+  - **GSM (Global System for Mobile Communications):** Pairs **TDMA** (8 time slots per 200 kHz channel) with FDMA frequency channels.
 
 ## ITU Emission Designator for SSB Voice: `J3E`
 
-Under international ITU and FCC radio regulations, every radio transmission is tagged with a standardized 3-character **emission designator** (`Modulation Type` + `Nature of Modulating Signal` + `Type of Information`):
+Under international ITU and FCC radio regulations, every transmission carries a standardized 3-character **emission designator** (`Modulation Type` + `Nature of Modulating Signal` + `Type of Information`):
 - **`A3E`:** Double-sideband full-carrier AM (`A`), single analog channel (`3`), telephony/voice (`E`) — e.g., aviation VHF voice.
-- **`F3E`:** Frequency modulation (`F`), single analog channel (`3`), telephony/voice (`E`) — e.g., marine VHF FM.
+- **`F3E`:** Frequency modulation (`F`), single analog channel (`3`), telephony/voice (`E`) — e.g., marine VHF FM (see [Frequency Modulation]({{< relref "/element-3/kt-57-frequency-modulation.md" >}})).
 - **`A1A`:** Unmodulated on-off keyed AM (`A`), single digital channel without subcarrier (`1`), aural telegraphy/CW Morse (`A`).
-- **`J3E`:** Single-sideband **suppressed-carrier** (`J`), single analog channel (`3`), telephony/voice (`E`)!
+- **`J3E`:** Single-sideband **suppressed-carrier** (`J`), single analog channel (`3`), telephony/voice (`E`).
 
-Therefore, **the correct statement about SSB voice transmissions is that they normally use J3E emissions, which consist of one sideband and a suppressed carrier** {{< q "3-82M5" >}}.
+In commercial and maritime HF service—as operated on shipboard transceivers in [MF-HF Equipment Controls]({{< relref "/element-1/kt-15-mf-hf-equipment-controls.md" >}}) and analyzed in [SSB Modulation]({{< relref "/element-3/kt-58-ssb-modulation.md" >}})—SSB voice transmissions normally use **J3E** emissions, which consist of one sideband and a suppressed carrier {{< q "3-82M5" >}}.
 
 {{< diagram src="diagrams/e3-kt82/spread-spectrum-tdma-and-j3e.svg" caption="Modern transmission methods: FHSS vs. DSSS spread spectrum, TDMA time slots, PCS CDMA/GSM standards, and J3E SSB emission (3-82M1–3-82M6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Emission Designators (`3-82M5`):** Memorize the big four: **`J3E` = SSB suppressed-carrier voice**; `A3E` = AM voice; `F3E` = FM voice; `A1A` = CW Morse.
-- **Spread Spectrum Pair (`3-82M2`):** **Direct Sequence and Frequency Hopping** (don't pick QPSK/QAM—those are digital modulation constellations, not spread-spectrum types!).
-- **PCS Pair (`3-82M6`):** **CDMA and GSM** (again, not QPSK/QAM!).
+- **Emission Designators:** **`J3E`** = SSB suppressed-carrier voice; `A3E` = AM voice; `F3E` = FM voice; `A1A` = CW Morse.
+- **Spread-Spectrum Types:** **Direct Sequence** and **Frequency Hopping** (not QPSK or QAM, which are digital modulation constellations).
+- **PCS Call-Separation Techniques:** **CDMA** and **GSM**.
 
 {{< pool-quiz >}}

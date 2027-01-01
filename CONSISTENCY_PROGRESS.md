@@ -226,7 +226,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-80-installation-codes-procedures.md`
 - `content/element-3/kt-81-troubleshooting.md`
 
-### [ ] E3-M: Element 3 Subelement M: Communications Technology
+### [x] E3-M: Element 3 Subelement M: Communications Technology
 - `content/element-3/subelement-m/_index.md`
 - `content/element-3/kt-82-types-of-transmissions.md`
 - `content/element-3/kt-83-coding-and-multiplexing.md`
