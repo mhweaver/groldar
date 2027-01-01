@@ -122,7 +122,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-12-waveforms.md`
 - `content/element-3/kt-13-power-relationships.md`
 
-### [ ] E3-B2: Element 3 Subelement B: Electrical Math (Part 2: KT 14–18)
+### [x] E3-B2: Element 3 Subelement B: Electrical Math (Part 2: KT 14–18)
 - `content/element-3/kt-14-rc-time-constants-1.md`
 - `content/element-3/kt-15-rc-time-constants-2.md`
 - `content/element-3/kt-16-impedance-networks-1.md`

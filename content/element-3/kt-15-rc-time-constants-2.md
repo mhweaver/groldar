@@ -19,11 +19,7 @@ sources:
   - "U.S. Navy NEETS Module 2: Alternating Current and Transformers (NAVEDTRA 14174), Series & Parallel RC Networks"
 ---
 
-## Overview & Commercial Radio Context
-
-In high-voltage RF transmitter power supplies, single electrolytic capacitors often cannot withstand the full DC plate/rail voltage alone (say 800 V DC), so engineers wire two identical capacitors in **series** to double the working voltage—and wire equalizing/bleeder resistors across each capacitor to balance the DC voltage split and safely bleed off lethal charge after power-down. Conversely, low-voltage high-current rails wire multiple capacitors and bleeders in **parallel**. Key Topic 15 tests your ability to calculate the RC time constant $\tau = R_T \times C_T$ across single, all-series, and all-parallel RC networks—and reveals a remarkable mathematical symmetry that makes these calculations nearly instantaneous.
-
----
+In high-voltage RF transmitter power supplies, single electrolytic capacitors often cannot withstand the full DC rail voltage alone, so engineers wire two identical capacitors in **series** to double the working voltage—and place equalizing bleeder resistors across each capacitor to balance the voltage split and discharge stored energy safely after power-down. Low-voltage, high-current rails instead wire capacitors and bleeders in **parallel**. Building on the universal exponential behavior in [RC Time Constants-1]({{< relref "/element-3/kt-14-rc-time-constants-1.md" >}}), this chapter examines how $\tau = R_T \times C_T$ behaves across single, all-series, and all-parallel RC networks.
 
 ## Core Formula & Metric-Prefix Shortcuts
 
@@ -44,23 +40,21 @@ Two unit pairings eliminate almost every exponent mistake:
   $$\tau = 0.47\text{ M}\Omega \times 100\ \mu\text{F} = \mathbf{47\text{ seconds}}$$ {{< q "3-15B3" >}}
 
 * **Single $220\ \mu\text{F}$ capacitor and $1\text{ M}\Omega$ resistor in parallel:**
-  *(When discharging through its parallel bleeder resistor, a single $R$ and single $C$ simply form one closed RC loop, so $\tau = R \times C$ is identical whether drawn as a series charging loop or a parallel discharge loop!)*
+  *(When discharging through its parallel bleeder resistor, a single $R$ and single $C$ form one closed RC loop, so $\tau = R \times C$ is identical whether drawn as a series charging loop or a parallel discharge loop.)*
   $$\tau = 1\text{ M}\Omega \times 220\ \mu\text{F} = \mathbf{220\text{ seconds}}$$ {{< q "3-15B4" >}}
 
----
+## Cancellation Rule for Equal Series or Parallel RC Pairs
 
-## The Beautiful Cancellation Rule for Equal Series or Parallel RC Pairs
-
-Now suppose you take **two identical resistors ($R, R$)** and **two identical capacitors ($C, C$)** and connect all four components either **all in series** or **all in parallel**. Remember from Key Topic 4 that resistors and capacitors combine in *exact opposite ways*:
+Suppose you take **two identical resistors ($R, R$)** and **two identical capacitors ($C, C$)** and connect all four components either **all in series** or **all in parallel**. As covered in [Resistance, Capacitance & Inductance]({{< relref "/element-3/kt-04-resistance-capacitance-inductance.md" >}}), resistors and capacitors combine in opposite ways:
 
 ### Case 1: All Four Components in Parallel
 - Two equal capacitors in parallel **double** total capacitance: $C_T = C + C = 2C$.
 - Two equal resistors in parallel **halve** total resistance: $R_T = R / 2$.
 - Multiply them together:
   $$\tau = R_T \times C_T = \left(\frac{R}{2}\right) \times (2C) = R \times C$$
-The factors of $2$ and $\frac{1}{2}$ **cancel completely**!
+The factors of $2$ and $\frac{1}{2}$ **cancel completely**.
 
-Let's verify both all-parallel exam problems step by step:
+Applying this to both all-parallel configurations:
 - **Two $220\ \mu\text{F}$ capacitors and two $1\text{ M}\Omega$ resistors all in parallel:**
   $C_T = 220 + 220 = 440\ \mu\text{F}$; $R_T = 1\text{ M}\Omega / 2 = 0.5\text{ M}\Omega$.
   $$\tau = 0.5\text{ M}\Omega \times 440\ \mu\text{F} = \mathbf{220\text{ seconds}}$$ {{< q "3-15B1" >}}
@@ -74,9 +68,9 @@ Let's verify both all-parallel exam problems step by step:
 - Two equal resistors in series **double** total resistance: $R_T = R + R = 2R$.
 - Multiply them together:
   $$\tau = R_T \times C_T = (2R) \times \left(\frac{C}{2}\right) = R \times C$$
-Once again, the factors of $2$ and $\frac{1}{2}$ **cancel completely**!
+Once again, the factors of $2$ and $\frac{1}{2}$ **cancel completely**.
 
-Let's verify both all-series exam problems step by step:
+Applying this to both all-series configurations:
 - **Two $100\ \mu\text{F}$ capacitors and two $470\text{ k}\Omega$ resistors all in series:**
   $C_T = 100 / 2 = 50\ \mu\text{F}$; $R_T = 470 + 470 = 940\text{ k}\Omega = 0.94\text{ M}\Omega$.
   $$\tau = 0.94\text{ M}\Omega \times 50\ \mu\text{F} = \mathbf{47\text{ seconds}}$$ {{< q "3-15B2" >}}
@@ -85,15 +79,13 @@ Let's verify both all-series exam problems step by step:
   $C_T = 220 / 2 = 110\ \mu\text{F}$; $R_T = 1 + 1 = 2\text{ M}\Omega$.
   $$\tau = 2\text{ M}\Omega \times 110\ \mu\text{F} = \mathbf{220\text{ seconds}}$$ {{< q "3-15B6" >}}
 
-*(Important Caveat for Real Bench Work: This neat cancellation works whenever the count of identical resistors equals the count of identical capacitors AND all components share the same topology—all series or all parallel. If a circuit mixes series capacitors with parallel resistors—or uses unequal values—always compute $R_T$ and $C_T$ individually first before multiplying!)*
+*(Practical caveat: This cancellation holds only when the count of identical resistors equals the count of identical capacitors and every component shares the same topology—all series or all parallel. If a circuit mixes series capacitors with parallel resistors, or uses unequal component values, compute $R_T$ and $C_T$ individually before multiplying.)*
 
 {{< diagram src="diagrams/e3-kt15/rc-series-parallel-symmetry.svg" caption="RC time constant symmetry across single, two-in-series, and two-in-parallel identical R and C components: ×2 and ÷2 cancel so all three yield 220 s (3-15B1–3-15B6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Double-Adding or Double-Halving:** Students often forget that capacitors combine opposite to resistors—accidentally getting $4\times$ ($440\text{ s}$ or $880\text{ s}$) or $\frac{1}{4}\times$ ($55\text{ s}$). Always verify: series **doubles R, halves C**; parallel **halves R, doubles C**.
-- **Decimal Errors with $470\text{ k}\Omega$:** Convert $470\text{ k}\Omega$ straight to **$0.47\text{ M}\Omega$** so you can multiply by $\mu\text{F}$ directly to get seconds: $0.47 \times 100 = 47\text{ s}$ (never $4.7\text{ s}$ or $470\text{ s}$).
+- **Combining Series vs. Parallel Components:** Capacitors combine opposite to resistors; adding or halving both in the same direction gives $4\times$ ($440\text{ s}$ or $880\text{ s}$) or $\frac{1}{4}\times$ ($55\text{ s}$). Series **doubles $R$ and halves $C$** {{< q "3-15B2" >}} {{< q "3-15B6" >}}; parallel **halves $R$ and doubles $C$** {{< q "3-15B1" >}} {{< q "3-15B5" >}}.
+- **Decimal Errors with $470\text{ k}\Omega$:** Convert $470\text{ k}\Omega$ directly to **$0.47\text{ M}\Omega$** so multiplying by $\mu\text{F}$ yields seconds immediately: $0.47 \times 100 = 47\text{ s}$ {{< q "3-15B3" >}} (not $4.7\text{ s}$ or $470\text{ s}$).
 
 {{< pool-quiz >}}

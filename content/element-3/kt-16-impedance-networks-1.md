@@ -19,28 +19,28 @@ sources:
   - "U.S. Navy NEETS Module 2: Alternating Current and Transformers (NAVEDTRA 14174), Complex Impedance & j-Operator"
 ---
 
-## Overview & Commercial Radio Context
+When a Vector Network Analyzer (VNA) or antenna analyzer measures a marine whip, coaxial matching stub, or receiver front-end filter, it reports a complex **impedance** such as $20 + j19\ \Omega$ or $400 - j318\ \Omega$. Because resistance ($R$) dissipates energy in phase while reactance ($X_L$ or $X_C$) stores energy $90^\circ$ out of phase, ohms of resistance and reactance cannot be added arithmetically. Building on the reactance and phase concepts in [Electrical Elements]({{< relref "/element-3/kt-01-electrical-elements.md" >}}), this chapter expresses series and parallel RL and RC networks in rectangular coordinates ($R \pm jX$).
 
-When an RF technician hooks a Vector Network Analyzer (VNA) or antenna analyzer up to a marine whip antenna, coaxial matching stub, or receiver front-end filter, the screen does not just read "50 ohms"—it reads a complex **impedance** such as $20 + j19\ \Omega$ or $400 - j318\ \Omega$. Because resistance ($R$) dissipates energy in phase while reactance ($X_L$ or $X_C$) stores energy $90^\circ$ out of phase, you cannot simply add ohms arithmetically. Instead, engineers represent impedance in **rectangular coordinates** on the complex plane as:
+## Rectangular Complex Impedance ($R \pm jX$)
+
+Engineers represent complex impedance on the rectangular complex plane as:
 
 $$Z = R \pm jX$$
 
 where:
 - **$R$ (Real part, horizontal axis):** Pure resistance in ohms (always listed **first**, never attached to $j$).
-- **$+jX_L$ (Positive imaginary axis, $+90^\circ$):** Inductive reactance ($X_L = 2\pi f L$). **Inductors always carry a PLUS sign ($+j$).**
-- **$-jX_C$ (Negative imaginary axis, $-90^\circ$):** Capacitive reactance ($X_C = \frac{1}{2\pi f C}$). **Capacitors always carry a MINUS sign ($-j$).**
+- **$+jX_L$ (Positive imaginary axis, $+90^\circ$):** Inductive reactance ($X_L = 2\pi f L$). **Inductors always carry a plus sign ($+j$).**
+- **$-jX_C$ (Negative imaginary axis, $-90^\circ$):** Capacitive reactance ($X_C = \frac{1}{2\pi f C}$). **Capacitors always carry a minus sign ($-j$).**
 
-*(Why $j$ instead of $i$? Mathematicians use $i = \sqrt{-1}$, but electrical engineers already reserved $i$ for instantaneous current—so electronics uses $j$ to avoid confusion!)*
-
----
+*(Mathematicians write $i = \sqrt{-1}$, whereas electrical engineering reserves $i$ for instantaneous current and uses $j$ instead.)*
 
 ## Series R-L and R-C Impedance Networks in Rectangular Form
 
-For a **series** circuit, total impedance is simply the direct rectangular sum of the resistance and the reactance:
+For a **series** circuit, total impedance is the direct rectangular sum of the resistance and the reactance:
 - **Series R-L:** $Z = R + jX_L$
 - **Series R-C:** $Z = R - jX_C$
 
-Watch how cleanly the metric prefixes cancel out in each of the five series problems in Key Topic 16:
+Notice how metric prefixes simplify each of the five series calculations:
 
 ### 1. $0.1\ \mu\text{H}$ Inductor in Series With $20\ \Omega$ Resistor at $30\text{ MHz}$
 Notice $\text{MHz} \times \mu\text{H} = 10^6 \times 10^{-6} = 1$:
@@ -57,7 +57,7 @@ $$Z = \mathbf{30 + j3}$$ {{< q "3-16B2" >}}
 $$X_L = 2\pi f L = 6.2832 \times 500 \times 10 = 31{,}416\ \Omega \approx 31{,}400\ \Omega$$
 In series with $R = 40\ \Omega$ ($+j$ for inductor):
 $$Z = \mathbf{40 + j31400}$$ {{< q "3-16B3" >}}
-*(Practical RF note: At 500 MHz UHF, even a modest $10\ \mu\text{H}$ coil looks like a massive $31.4\text{ k}\Omega$ RF choke!)*
+*(Practical RF note: At 500 MHz UHF, even a modest $10\ \mu\text{H}$ coil presents a $31.4\text{ k}\Omega$ RF choke impedance.)*
 
 ### 4. $1.0\text{ mH}$ Inductor in Series With $200\ \Omega$ Resistor at $30\text{ kHz}$
 Notice $\text{kHz} \times \text{mH} = 10^3 \times 10^{-3} = 1$:
@@ -71,11 +71,9 @@ $$X_C = \frac{1}{2\pi f C} = \frac{1}{2\pi (500 \times 10^3\text{ Hz})(0.001 \ti
 Since it is a capacitor in series (**$-j$**):
 $$Z = \mathbf{400 - j318}$$ {{< q "3-16B6" >}}
 
----
-
 ## Parallel R-C Impedance Network in Rectangular Form
 
-A **parallel** R-C network requires one extra algebra step because you cannot simply write $R - jX_C$! Instead, you combine the two parallel branches using the complex product-over-sum rule:
+A **parallel** R-C network requires one extra algebraic step because you cannot simply write $R - jX_C$. Instead, you combine the two parallel branches using the complex product-over-sum rule:
 
 $$Z_{\text{parallel}} = \frac{R \cdot (-jX_C)}{R - jX_C}$$
 
@@ -95,16 +93,16 @@ $$Z_{\text{parallel}} = \underbrace{\frac{R \cdot X_C^2}{R^2 + X_C^2}}_{R_{\text
 5. **Write in rectangular form (capacitor = minus $j$):**
    $$Z = \mathbf{159 - j150}$$ {{< q "3-16B5" >}}
 
-**Brilliant Sanity Check for Parallel R-C (`3-16B5`):** Notice that $X_C \approx 318\ \Omega$ is slightly *larger* than $R = 300\ \Omega$. In a parallel circuit, the *smaller*-impedance branch carries more current, so the overall parallel circuit is slightly more **resistive** than capacitive—meaning the real part ($159$) must be slightly larger than the imaginary part ($150$), and the sign must be **negative** ($-j$) because it's a capacitor! That instantly eliminates `150 - j159`, `150 + j159`, and `159 + j150`!
+**Sanity Check for Parallel R-C:** Because $X_C \approx 318\ \Omega$ is slightly larger than $R = 300\ \Omega$, the smaller-impedance resistive branch carries more current, making the parallel combination slightly more resistive than capacitive. Thus the real part ($159$) must exceed the imaginary part ($150$), and the capacitive sign must be negative ($-j$), distinguishing $159 - j150$ from swapped or positive-$j$ options.
+
+Rectangular notation makes series addition straightforward, whereas multiplying or dividing AC quantities—such as applying AC Ohm's Law ($I = E / Z$)—is simpler in polar coordinates, covered in [Impedance Networks-2]({{< relref "/element-3/kt-17-impedance-networks-2.md" >}}). When both inductive and capacitive reactances are present and cancel at resonance ($+jX_L - jX_C = 0$), the network reduces to pure resistance, as examined in [R-L-C Circuits]({{< relref "/element-3/kt-29-r-l-c-circuits.md" >}}).
 
 {{< diagram src="diagrams/e3-kt16/complex-impedance-plane.svg" caption="Rectangular complex impedance plane (R ± jX) plotting series RL (20 + j19 Ω), series RC (400 − j318 Ω), and parallel RC (159 − j150 Ω) (3-16B1–3-16B6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Sign Rule (`+j` vs. `-j`):** **Inductors = $+j$** (`3-16B1`–`3-16B4`); **Capacitors = $-j$** (`3-16B5`, `3-16B6`). Never flip them!
-- **Order Rule (`R` always comes FIRST):** Every question includes swapped distractors like `19 + j20` or `31400 + j40` where $X$ is put first and $R$ is attached to $j$. Resistance is *always* the real (non-$j$) number!
-- **Spotting Parallel vs. Series:** Read carefully! `3-16B5` says **in parallel**, whereas the other five say **in series**. In parallel, both $R_{\text{eq}}$ and $X_{\text{eq}}$ are strictly *smaller* than the individual component values ($159 < 300$ and $150 < 318$).
+- **Sign Rule (`+j` vs. `-j`):** Inductors always take **$+j$** {{< q "3-16B1" >}} {{< q "3-16B2" >}} {{< q "3-16B3" >}} {{< q "3-16B4" >}}, and capacitors always take **$-j$** {{< q "3-16B5" >}} {{< q "3-16B6" >}}.
+- **Term Order ($R$ first):** Resistance ($R$) is always the real term listed first, never attached to $j$; avoid swapped forms such as $19 + j20$ or $31400 + j40$.
+- **Parallel vs. Series Values:** In a parallel network {{< q "3-16B5" >}}, both the equivalent series resistance and reactance are strictly smaller than the individual branch values ($159 < 300$ and $150 < 318$).
 
 {{< pool-quiz >}}

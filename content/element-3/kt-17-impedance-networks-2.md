@@ -19,15 +19,7 @@ sources:
   - "U.S. Navy NEETS Module 2: Alternating Current and Transformers (NAVEDTRA 14174), Polar Impedance & Phasors"
 ---
 
-## Overview & Commercial Radio Context
-
-Rectangular coordinates ($R \pm jX$) are ideal when *adding* impedances in series, because you add real parts and imaginary parts directly. When you need to *multiply or divide* AC quantities—such as applying AC Ohm's Law ($I = E / Z$) or visualizing a voltage or impedance phasor's total strength and phase shift at a glance—engineers switch to **polar coordinates**:
-
-$$Z = |Z|\ \angle\ \theta$$
-
-In fact, **using the polar coordinate system to visually represent a voltage in a sine-wave circuit produces a plot showing the magnitude and phase angle** {{< q "3-17B6" >}}—an arrow radiating from the origin whose length represents amplitude (magnitude) and whose angle relative to the horizontal reference axis represents phase ($\theta$).
-
----
+While [Impedance Networks-1]({{< relref "/element-3/kt-16-impedance-networks-1.md" >}}) uses rectangular coordinates ($R \pm jX$) for direct addition in series circuits, multiplying or dividing AC quantities—such as applying AC Ohm's Law ($I = E / Z$)—is much cleaner in **polar coordinates** ($|Z|\ \angle\ \theta$). **Using the polar coordinate system to visually represent a voltage in a sine-wave circuit produces a plot showing the magnitude and phase angle** {{< q "3-17B6" >}}, drawn as an arrow from the origin whose length gives amplitude and whose angle relative to the horizontal reference axis gives phase ($\theta$), the same phase angle that governs the AC power triangle in [Electrical Elements]({{< relref "/element-3/kt-01-electrical-elements.md" >}}).
 
 ## Series Impedance Networks in Polar Coordinates
 
@@ -36,9 +28,9 @@ For any **series** circuit containing resistance $R$, inductive reactance $X_L$,
 2. Find the **magnitude** via the Pythagorean theorem:
    $$|Z| = \sqrt{R^2 + X_{\text{net}}^2}$$
 3. Find the **phase angle**:
-   $$\theta = \arctan\!\left(\frac{X_{\text{net}}}{R}\right)$$
+   $$\theta = \arctan\left(\frac{X_{\text{net}}}{R}\right)$$
 
-Notice how clean the classic right triangles ($1\text{-}1\text{-}\sqrt{2}$ and $3\text{-}4\text{-}5$) make all three series problems in Key Topic 17:
+Standard right triangles ($1\text{-}1\text{-}\sqrt{2}$ and $3\text{-}4\text{-}5$) simplify the three series impedance calculations:
 
 ### 1. $100\ \Omega$ Inductive Reactance in Series With $100\ \Omega$ Resistor
 - Rectangular: $100 + j100$
@@ -47,40 +39,38 @@ Notice how clean the classic right triangles ($1\text{-}1\text{-}\sqrt{2}$ and $
 - Polar result: **141 ohms, /45 degrees** {{< q "3-17B2" >}}
 
 ### 2. $400\ \Omega$ Capacitive Reactance in Series With $300\ \Omega$ Resistor
-- Rectangular: $300 - j400$ (a classic $3\text{-}4\text{-}5$ triangle!)
+- Rectangular: $300 - j400$ (a $3\text{-}4\text{-}5$ triangle)
 - Magnitude: $|Z| = \sqrt{300^2 + (-400)^2} = \mathbf{500\ \Omega}$
 - Phase angle: $\theta = \arctan(-400 / 300) = \mathbf{-53.1^\circ}$ (negative because capacitive)
 - Polar result: **500 ohms, /-53.1 degrees** {{< q "3-17B3" >}}
 
 ### 3. $300\ \Omega$ Capacitor, $600\ \Omega$ Inductor, and $400\ \Omega$ Resistor All in Series
-Inductive and capacitive reactances oppose each other $180^\circ$ out of phase, so subtract them first!
-- Net reactance: $X_{\text{net}} = X_L - X_C = 600 - 300 = +300\ \Omega$ (net inductive!)
-- Rectangular: $400 + j300$ (another $3\text{-}4\text{-}5$ triangle!)
+Inductive and capacitive reactances oppose each other $180^\circ$ out of phase, so subtract them first (just as equal opposing reactances cancel completely at resonance in [R-L-C Circuits]({{< relref "/element-3/kt-29-r-l-c-circuits.md" >}})):
+- Net reactance: $X_{\text{net}} = X_L - X_C = 600 - 300 = +300\ \Omega$ (net inductive)
+- Rectangular: $400 + j300$ (another $3\text{-}4\text{-}5$ triangle)
 - Magnitude: $|Z| = \sqrt{400^2 + 300^2} = \mathbf{500\ \Omega}$
 - Phase angle: $\theta = \arctan(300 / 400) = +36.87^\circ \approx \mathbf{+37^\circ}$
 - Polar result: **500 ohms, /37 degrees** {{< q "3-17B4" >}}
 
----
-
 ## Parallel Impedance Networks in Polar Coordinates
 
-For a **parallel** circuit containing one resistor $R$ and one reactive branch $X$ ($X_L$ or $X_C$), there is a remarkably sleek direct polar formula—no messy complex conjugate algebra required!
+For a **parallel** circuit containing one resistor $R$ and one reactive branch $X$ ($X_L$ or $X_C$), a direct polar formula avoids complex-conjugate algebra:
 
 $$|Z_{\text{parallel}}| = \frac{R \cdot X}{\sqrt{R^2 + X^2}}$$
 
-And for the phase angle, watch the **inverted ratio** ($R$ on top, $X$ on bottom!) compared to a series circuit:
-- **Parallel R-L (Inductive $\implies$ POSITIVE impedance angle):** $\theta = +\arctan\!\left(\frac{R}{X_L}\right)$
-- **Parallel R-C (Capacitive $\implies$ NEGATIVE impedance angle):** $\theta = -\arctan\!\left(\frac{R}{X_C}\right)$
+And for the phase angle, note the **inverted ratio** ($R$ over $X$) compared to a series circuit:
+- **Parallel R-L (Inductive $\implies$ positive impedance angle):** $\theta = +\arctan\left(\frac{R}{X_L}\right)$
+- **Parallel R-C (Capacitive $\implies$ negative impedance angle):** $\theta = -\arctan\left(\frac{R}{X_C}\right)$
 
-*(Why is $R/X$ flipped in parallel? Because in parallel circuits, current splits inversely with impedance: $I_X / I_R = (V/X) / (V/R) = R / X$! And remember: impedance phase angle $\theta_Z$ is STILL **positive for inductive** and **negative for capacitive**, whether series or parallel!)*
+*(Because branch currents split inversely with impedance in parallel circuits, $I_X / I_R = (V/X) / (V/R) = R / X$, which inverts the tangent ratio relative to series circuits. Even so, the impedance phase angle $\theta_Z$ remains **positive for inductive** and **negative for capacitive** networks in both series and parallel configurations.)*
 
 ### 4. $400\ \Omega$ Inductive Reactance in Parallel With $300\ \Omega$ Resistor
 - Magnitude:
   $$|Z| = \frac{300 \times 400}{\sqrt{300^2 + 400^2}} = \frac{120{,}000}{500} = \mathbf{240\ \Omega}$$
 - Phase angle (inductive $\implies$ positive, and $R/X_L = 300/400$):
-  $$\theta = +\arctan\!\left(\frac{300}{400}\right) = \mathbf{+36.9^\circ}$$
+  $$\theta = +\arctan\left(\frac{300}{400}\right) = \mathbf{+36.9^\circ}$$
 - Polar result: **240 ohms, /36.9 degrees** {{< q "3-17B5" >}}
-*(Sanity check: Parallel impedance MUST be smaller than the smallest branch: $240\ \Omega < 300\ \Omega$! That instantly eliminates the $500\ \Omega$ distractors.)*
+*(Sanity check: A parallel impedance is always smaller than the smallest branch ($240\ \Omega < 300\ \Omega$), ruling out $500\ \Omega$.)*
 
 ### 5. $100\text{ pF}$ Capacitor in Parallel With $4{,}000\ \Omega$ Resistor at $500\text{ kHz}$
 1. **Compute $X_C$:**
@@ -88,19 +78,17 @@ And for the phase angle, watch the **inverted ratio** ($R$ on top, $X$ on bottom
 2. **Compute parallel magnitude $|Z|$:**
    $$|Z| = \frac{4{,}000 \times 3{,}183.1}{\sqrt{4{,}000^2 + 3{,}183.1^2}} = \frac{12{,}732{,}400}{\sqrt{26{,}132{,}126}} = \frac{12{,}732{,}400}{5{,}112} = \mathbf{2{,}490.7\ \Omega \approx 2{,}490\ \Omega}$$
 3. **Compute phase angle (capacitive $\implies$ negative, and $R/X_C = 4{,}000 / 3{,}183.1$):**
-   $$\theta = -\arctan\!\left(\frac{4{,}000}{3{,}183.1}\right) = -\arctan(1.2566) = \mathbf{-51.5^\circ}$$
+   $$\theta = -\arctan\left(\frac{4{,}000}{3{,}183.1}\right) = -\arctan(1.2566) = \mathbf{-51.5^\circ}$$
 - Polar result: **2490 ohms, /-51.5 degrees** {{< q "3-17B1" >}}
 
-*(Exam Speed Trick for `3-17B1`: Parallel impedance must be smaller than BOTH $4{,}000\ \Omega$ and $3{,}183\ \Omega$, leaving only the two `2490 ohms` choices—and because it's a capacitor, the impedance angle MUST be negative, immediately locking in **`2490 ohms, /-51.5 degrees`**!)*
+*(Sanity check: The parallel impedance must be smaller than both $4{,}000\ \Omega$ and $3{,}183\ \Omega$ ($2{,}490\ \Omega$), and because the reactive branch is capacitive, the phase angle must be negative ($-51.5^\circ$).*
 
 {{< diagram src="diagrams/e3-kt17/polar-coordinates-phasors.svg" caption="Polar phasor plot showing magnitude and phase angle for series RLC (500 Ω ∠ +37°), parallel RL (240 Ω ∠ +36.9°), and series RC (500 Ω ∠ −53.1°) alongside series/parallel formulas (3-17B1–3-17B6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Angle Sign Consistency:** Impedance phase angle is **positive ($+$)** whenever net reactance is **inductive** (`3-17B2`, `3-17B4`, `3-17B5`) and **negative ($-$)** whenever net reactance is **capacitive** (`3-17B1`, `3-17B3`).
-- **Parallel vs. Series Magnitude Check:** A **series** impedance is always *larger* than either $R$ or $X$ alone ($500 > 400$). A **parallel** impedance is always *smaller* than either $R$ or $X$ alone ($240 < 300$, $2490 < 3183$).
-- **Parallel Angle Ratio Flip:** Remember `Series = arctan(X / R)` vs. `Parallel = arctan(R / X)`. Forgetting to flip gives $53.1^\circ$ instead of $36.9^\circ$ (or $38.5^\circ$ instead of $51.5^\circ$).
+- **Angle Sign Consistency:** Impedance phase angle is **positive ($+$)** whenever net reactance is inductive {{< q "3-17B2" >}} {{< q "3-17B4" >}} {{< q "3-17B5" >}} and **negative ($-$)** whenever net reactance is capacitive {{< q "3-17B1" >}} {{< q "3-17B3" >}}.
+- **Parallel vs. Series Magnitude Check:** Series impedance is always *larger* than either $R$ or $X$ alone ($500 > 400$), whereas parallel impedance is always *smaller* than either branch alone ($240 < 300$, $2490 < 3183$).
+- **Parallel Angle Ratio Flip:** Use $\arctan(X / R)$ for series circuits and $\arctan(R / X)$ for parallel circuits; forgetting to invert the ratio gives $53.1^\circ$ instead of $36.9^\circ$ (or $38.5^\circ$ instead of $51.5^\circ$).
 
 {{< pool-quiz >}}
