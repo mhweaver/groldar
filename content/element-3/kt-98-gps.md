@@ -20,56 +20,41 @@ sources:
   - "Original engineering synthesis (public-domain GPS MEO constellation, L1/L2 frequencies, 4-satellite timing, and DGPS)"
 ---
 
-## Overview & Commercial Radio Context
+The **Global Positioning System (GPS)** operates in **Medium Earth Orbit (MEO)**—circling Earth roughly twice per sidereal day between low-flying LEO satellites and stationary equatorial GEO spacecraft—so receivers anywhere on the planet view multiple navigation signals simultaneously. On commercial vessels, GPS feeds continuous latitude, longitude, course, speed, and UTC time over [NMEA]({{< relref "/element-3/kt-89-nmea-data.md" >}}) data buses to chartplotters, ARPA radars, and [DSC]({{< relref "/element-1/kt-01-equipment-requirements.md" >}}) controllers, while also serving aviation flight decks and terrestrial timing networks.
 
-The **Global Positioning System (GPS)** feeds precise latitude, longitude, altitude, speed, and nanosecond UTC time to shipboard DSC distress radios, ARPA radars, chartplotters, aviation FMS flight decks, and even cellular base-station timing references! Unlike low-flying LEO satellites (485 miles) or stationary equatorial GEO satellites (22,177 miles), GPS operates in **Medium Earth Orbit (MEO)**—circling Earth twice every sidereal day so every point on the planet sees multiple satellites overhead simultaneously.
+## GPS Constellation Geometry and L-Band Frequencies
 
----
+Four baseline parameters define the operational GPS space segment:
 
-## GPS Constellation Geometry & L-Band Frequencies
+- **Orbital Altitude:** GPS spacecraft operate in Medium Earth Orbit at an altitude of **12,554 miles** {{< q "3-98P1" >}} (approximately 20,200 km above Earth's surface).
+- **Operational Constellation Size:** Although spare satellites are routinely maintained on orbit, the baseline operational GPS constellation consists of **24 satellites** {{< q "3-98P3" >}}.
+- **Orbital Plane Geometry:** Those 24 spacecraft are distributed across **six equally spaced orbital planes inclined about 55 degrees to the equator** {{< q "3-98P4" >}}, providing continuous multi-satellite coverage from the equator to the poles.
+- **L-Band Carrier Frequencies:** Each GPS satellite broadcasts spread-spectrum navigation signals derived from onboard atomic clocks on two L-band carriers—**L1 at 1575.4 MHz** (1575.42 MHz) and **L2 at 1227.6 MHz** (1227.60 MHz)—making the transmitted GPS frequencies **1227.6 MHz and 1575.4 MHz** {{< q "3-98P2" >}}.
 
-Memorize the four core baseline specifications of the operational GPS space segment:
+## Four-Satellite Trilateration and Clock Offset
 
-1. **Orbiting Altitude (`3-98P1`):** GPS satellites orbit at **12,554 miles** {{< q "3-98P1" >}} (~20,200 km above Earth's surface—right in Medium Earth Orbit, halfway between LEO and GEO!).
-2. **Baseline Operational Constellation Size (`3-98P3`):** While the U.S. Space Force flies extra on-orbit spares, the nominal baseline constellation specifies **24 GPS satellites normally in operation** {{< q "3-98P3" >}}.
-3. **Orbital Plane Geometry (`3-98P4`):** Those 24 satellites are distributed (4 baseline satellites per ring) across **six orbital planes equally spaced (60° apart) and inclined about 55 degrees to the equator** {{< q "3-98P4" >}}—guaranteeing that at least 4 to 8 satellites stay above the horizon simultaneously from every point on Earth, from the equator to the poles!
-4. **Dual L-Band Transmitted Frequencies (`3-98P2`):** Every GPS satellite broadcasts Direct-Sequence Spread Spectrum (DSSS) navigation signals on two precision atomic-clock-derived L-band carriers:
-   - **L1 (Primary Civil + Military):** **$1{,}575.42\text{ MHz}$** ($154 \times 10.23\text{ MHz}$)
-   - **L2 (Dual-Frequency Ionospheric Correction + Military):** **$1{,}227.60\text{ MHz}$** ($120 \times 10.23\text{ MHz}$)
-   - Those two broadcast carriers are **1227.6 MHz and 1575.4 MHz** {{< q "3-98P2" >}}.
+A GPS receiver determines position by measuring the transit time of radio signals traveling at the speed of light from each satellite ($d = c \times \Delta t$). Because electromagnetic waves travel roughly 1 foot per nanosecond ($30\text{ cm/ns}$), even a 1-microsecond offset in a receiver's local quartz oscillator introduces a range error of about 1,000 feet.
 
----
+Consequently, a receiver cannot simply intersect spheres from three satellites unless its own clock is already synchronized to atomic GPS time. Instead, it must solve simultaneously for four unknowns:
 
-## Why 4 Satellites Are Required for Complete Position & Time (`3-98P5`)
+1. **$x$** (latitude or ECEF coordinate)
+2. **$y$** (longitude or ECEF coordinate)
+3. **$z$** (altitude)
+4. **$\Delta t$** (receiver clock bias relative to GPS system time)
 
-GPS calculates your position by **trilateration**: measuring the tiny millisecond transit time of radio signals traveling at the speed of light from each satellite to your receiver ($d = c \times \Delta t$). Because light travels roughly **1 foot per nanosecond** ($30\text{ cm/ns}$), even a tiny 1-microsecond error in your handheld GPS receiver's cheap quartz clock would throw your computed position off by **1,000 feet**!
+Solving for four unknowns requires four independent range equations, meaning **4 satellites** must be received to compute complete three-dimensional position and exact time {{< q "3-98P5" >}}. With only three satellites, a receiver can estimate a 2-D surface fix only by assuming a known altitude such as sea level.
 
-Therefore, a GPS receiver must solve for **four** simultaneous mathematical unknowns:
-1. **X** (Latitude)
-2. **Y** (Longitude)
-3. **Z** (Altitude)
-4. **$\Delta t$** (Receiver clock offset error relative to GPS atomic time!)
+## Differential GPS (DGPS)
 
-From basic algebra, solving for **4 unknowns** requires **4 independent equations**—meaning **4 satellites must be received to provide complete 3-D position and exact time** {{< q "3-98P5" >}}! *(With only 3 satellites, a receiver can estimate a rough 2-D surface fix only by assuming a known fixed altitude like sea level!)*
-
----
-
-## Differential GPS (DGPS) (`3-98P6`)
-
-Even with atomic clocks aboard the satellites, GPS signals suffer tiny slowing delays as they pass through Earth's shifting ionosphere and troposphere, plus slight satellite orbital drift—leaving standard stand-alone GPS accurate to roughly 3–10 meters.
-
-**Differential GPS (DGPS)** installs a fixed ground **reference station** at an *exact, professionally surveyed* latitude and longitude. That reference station compares its raw GPS-computed position against its true surveyed position, calculates the exact real-time local error vector ("correction factors"), and broadcasts those corrections to nearby ships and aircraft (historically via coastal MF radiobeacons around 285–325 kHz, or via satellite WAAS/SBAS), sharpening accuracy down to **under 1 meter**!
-
-Formally, **DGPS is a system to provide additional correction factors to improve position accuracy** {{< q "3-98P6" >}}.
+Stand-alone GPS signals experience small timing errors as they traverse the ionosphere and troposphere, along with minor orbital ephemeris drift, leaving unaided civil fixes accurate to roughly 3–10 meters. **Differential GPS (DGPS)** narrows that error to under a meter by placing a fixed reference station at a precisely surveyed geographic coordinate. The reference receiver compares its raw GPS-derived fix against its known location, computes real-time local range corrections, and broadcasts them to nearby vessels or aircraft (historically on marine MF radiobeacon bands around 285–325 kHz, or via satellite augmentation). Thus, **DGPS is a system that provides additional correction factors to improve position accuracy** {{< q "3-98P6" >}}.
 
 {{< diagram src="diagrams/e3-kt98/gps-constellation-and-dgps.svg" caption="GPS MEO constellation (24 satellites, 6 planes @ 55°, 12,554 mi, L1/L2 frequencies), 4-satellite trilateration, and DGPS corrections (3-98P1–3-98P6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Four Satellites, Not Three (`3-98P5`):** Complete 3D position AND time requires **4** satellites (solving for $x, y, z, \text{and clock bias } t$).
-- **All Six GPS Numbers at a Glance:** Altitude = **12,554 mi** (`3-98P1`); Freqs = **1227.6 & 1575.4 MHz** (`3-98P2`); Active Count = **24** (`3-98P3`); Orbits = **6 planes @ 55°** (`3-98P4`); Required for fix + time = **4** (`3-98P5`).
-- **DGPS Meaning (`3-98P6`):** Stands for **Differential** GPS (NOT "Digital Ground Position System"!)—provides **additional correction factors to improve position accuracy**.
+- **Constellation Parameters:** **24** baseline satellites {{< q "3-98P3" >}} orbiting at **12,554 miles** {{< q "3-98P1" >}} in **six equally spaced planes inclined ~55° to the equator** {{< q "3-98P4" >}}.
+- **Frequencies:** **1227.6 MHz (L2) and 1575.4 MHz (L1)** {{< q "3-98P2" >}}.
+- **Four-Satellite Solution:** **4 satellites** are required for complete 3-D position *and* exact time {{< q "3-98P5" >}} because the receiver clock offset adds a fourth unknown alongside $x$, $y$, and $z$.
+- **DGPS Purpose:** Stands for **Differential GPS** and supplies **additional correction factors to improve position accuracy** {{< q "3-98P6" >}}.
 
 {{< pool-quiz >}}

@@ -248,7 +248,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-93-antennas-waveguides.md`
 - `content/element-3/kt-94-radar-equipment.md`
 
-### [ ] E3-P: Element 3 Subelement P: Satellite
+### [x] E3-P: Element 3 Subelement P: Satellite
 - `content/element-3/subelement-p/_index.md`
 - `content/element-3/kt-95-low-earth-orbit-systems.md`
 - `content/element-3/kt-96-inmarsat-communications-systems-1.md`

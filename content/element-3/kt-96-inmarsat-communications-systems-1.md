@@ -20,52 +20,44 @@ sources:
   - "Original engineering synthesis (public-domain geostationary maritime satellite orbital mechanics)"
 ---
 
-## Overview & Commercial Radio Context
+**INMARSAT** provides the primary geostationary satellite communications backbone for [GMDSS]({{< relref "/element-1/kt-12-gmdss.md" >}}) Sea Area A3, linking vessels across the Atlantic, Pacific, and Indian Oceans to shore telephone networks, data services, and Rescue Coordination Centers. Because geostationary spacecraft orbit in the equatorial plane at the same angular rate as Earth's rotation, each satellite appears fixed over a single longitude, allowing a vessel's Ship Earth Station (SES) to maintain a continuous link across an ocean transit.
 
-For decades, **INMARSAT** (*International Maritime Satellite Organization*) has served as the primary geostationary satellite communications backbone for GMDSS Sea Area A3—linking commercial vessels across the Atlantic, Pacific, and Indian Oceans directly to global telephone, telex, email, and Coast Guard Rescue Coordination Centers. Because geostationary satellites hover motionless above fixed longitudes along the Earth's equator, a ship's stabilized dish or omnidirectional dome stays locked onto one satellite for days across an entire ocean voyage!
+## Geostationary Orbit Altitude, Ocean Regions, and Coverage Limits
 
----
+### Geostationary Altitude
+To complete one circular orbit in one sidereal day (23 hours, 56 minutes, 4 seconds) and remain stationary above an equatorial point, a satellite must fly at roughly 35,786 km (about 22,236 statute miles). In the Element 3 pool, the orbital altitude of INMARSAT satellites is given as **22,177 miles** {{< q "3-96P1" >}}.
 
-## Geostationary Orbit Altitude, Ocean Regions, and Global Coverage
+### The Four Classic INMARSAT Ocean Regions
+INMARSAT historically organized global maritime coverage into four overlapping equatorial ocean regions, dividing the high-traffic Atlantic into East and West footprints alongside the Pacific and Indian Oceans:
 
-### 1. Geostationary Altitude (`3-96P1`)
-To circle the Earth once every 23 hours, 56 minutes, and 4 seconds—matching Earth's exact rotation speed so the satellite appears parked stationary above one equatorial longitude—a satellite must orbit at roughly 35,786 km (~22,236 statute miles). In the official Element 3 pool figures, **the orbital altitude of INMARSAT satellites is 22,177 miles** {{< q "3-96P1" >}}.
+- **AOR-E (Atlantic Ocean Region – East):** $15.5^\circ\text{ W}$
+- **AOR-W (Atlantic Ocean Region – West):** $54^\circ\text{ W}$
+- **POR (Pacific Ocean Region):** $178^\circ\text{ E}$
+- **IOR (Indian Ocean Region):** $64.5^\circ\text{ E}$
 
-### 2. The Four Classic INMARSAT Ocean Regions (`3-96P2`)
-Historically, INMARSAT divided the world's navigable oceans across **four** overlapping equatorial satellite footprints—splitting the busy Atlantic into East and West regions while covering the Pacific and Indian Oceans:
-- **AOR-E (Atlantic Ocean Region – East):** **$15.5^\circ\text{ W}$**
-- **AOR-W (Atlantic Ocean Region – West):** **$54^\circ\text{ W}$**
-- **POR (Pacific Ocean Region):** **$178^\circ\text{ E}$**
-- **IOR (Indian Ocean Region):** **$64.5^\circ\text{ E}$**
+Together, those four orbital slots define the classic INMARSAT constellation: **AOR-E at 15.5° W, AOR-W at 54° W, POR at 178° E, and IOR at 64.5° E** {{< q "3-96P2" >}}.
 
-Accordingly, **the correct description of the INMARSAT satellite system is AOR-E at 15.5° W, AOR-W at 54° W, POR at 178° E, and IOR at 64.5° E** {{< q "3-96P2" >}}. *(Easy memory filter: Only Choice B and Choice C list the correct 4 region names `AOR-E, AOR-W, POR, IOR`—and Choice C places POR right near the International Date Line at `178° E` and AOR-E at `15.5° W` off West Africa!)*
+### Coverage Limits in Navigable Waters
+Because geostationary satellites sit above the equator, elevation angles fall toward the horizon above roughly $70^\circ\text{–}76^\circ$ North and South latitude. As a result, equatorial GEO spacecraft do *not* cover the extreme polar regions (GMDSS Sea Area A4, where [Low Earth Orbit Systems]({{< relref "/element-3/kt-95-low-earth-orbit-systems.md" >}}) take over) and therefore do not provide true pole-to-pole global coverage. Instead, INMARSAT geostationary satellites **provide coverage to vessels in nearly all of the world's navigable waters** {{< q "3-96P5" >}}, defining GMDSS Sea Area A3.
 
-### 3. Navigable Waters Coverage — Not Polar! (`3-96P5`)
-Because geostationary satellites sit over the equator, their signal elevation angle drops toward the horizon above roughly **$70^\circ\text{–}76^\circ$ North and South latitude**—meaning they do *not* cover the extreme North and South Poles ("Sea Area A4"), so they do *not* provide "true global coverage" (eliminating Choices A and B!). Instead, **INMARSAT geostationary satellites provide coverage to vessels in nearly all of the world's navigable waters** {{< q "3-96P5" >}} (covering GMDSS Sea Area A3 between ~70°N and ~70°S!).
+## Ship Earth Station Hardware and Link Obstructions
 
----
+Different maritime services place different demands on Ship Earth Station antennas and signal processing, as compared in detail in [INMARSAT Communications Systems-2]({{< relref "/element-3/kt-97-inmarsat-communications-systems-2.md" >}}).
 
-## Ship Earth Station (SES) Hardware: INMARSAT-C Antenna, INMARSAT-B CODECs, and Link Blockage
-
-1. **INMARSAT-C Omnidirectional Antenna (`3-96P3`):**
-   Because **INMARSAT-C** carries low-speed store-and-forward text/data/distress messaging rather than wide-bandwidth live voice, it does *not* need a heavy, expensive gyro-stabilized parabolic dish! Instead, **the directional characteristic of the INMARSAT-C SES (Ship Earth Station) antenna is omnidirectional** {{< q "3-96P3" >}}—a tiny, lightweight, non-steered masthead dome that sees the satellite cleanly regardless of ship heading, roll, or pitch!
-2. **INMARSAT-B Digital Voice (`3-96P4`):**
-   Replacing the old analog FM INMARSAT-A system, **INMARSAT-B** went fully digital to conserve precious satellite transponder bandwidth and power. Therefore, **when engaging in voice communications via an INMARSAT-B terminal, CODECs are used to digitize the voice signal** {{< q "3-96P4" >}}.
-3. **Conditions That Break INMARSAT-B Satellite Links (`3-96P6`):**
-   At L-band microwave frequencies (~1.5–1.6 GHz), satellite signals travel strictly line-of-sight and cannot punch through solid steel or curve over the Earth's horizon! Therefore, **ALL THREE of these conditions can render INMARSAT-B communications impossible**:
-   - **An obstruction, such as a ship's mast, funnel, or crane**, blocking the line-of-sight path between the stabilized dish and the satellite on certain vessel headings ("woodpecker" or shadow sectors);
-   - **A satellite sitting at a very low elevation angle or below the horizon**;
-   - **Sailing beyond the effective coverage radius of the satellite** (e.g., far into polar latitudes above 76°N/S!).
-   - Choose **All of these** {{< q "3-96P6" >}}.
+- **INMARSAT-C Omnidirectional Antenna:** Because **INMARSAT-C** carries low-rate store-and-forward text, data, and distress alerts rather than real-time voice, it does not require a stabilized directional dish. Its SES antenna is **omnidirectional** {{< q "3-96P3" >}}, typically a compact fixed masthead dome that maintains contact regardless of ship heading, roll, or pitch.
+- **INMARSAT-B Digital Voice:** Replacing the older analog FM INMARSAT-A standard, **INMARSAT-B** uses digital transmission to conserve satellite power and transponder bandwidth. During voice communications on an INMARSAT-B terminal, **CODECs are used to digitize the voice signal** {{< q "3-96P4" >}}.
+- **Conditions That Interrupt INMARSAT-B Links:** At L-band microwave frequencies (roughly 1.5–1.6 GHz), satellite signals travel strictly line-of-sight. Communications on an INMARSAT-B terminal become impossible under any of three conditions {{< q "3-96P6" >}}:
+  - An **obstruction**, such as a mast, funnel, or crane, shadowing the line-of-sight path between the satellite and the SES antenna on certain vessel headings.
+  - A **low-elevation satellite** whose signal drops below the local horizon.
+  - **Sailing beyond the effective coverage radius** of the satellite footprint, such as into high polar latitudes.
 
 {{< diagram src="diagrams/e3-kt96/inmarsat-geo-ocean-regions.svg" caption="INMARSAT geostationary ring at 22,177 miles: AOR-W (54°W), AOR-E (15.5°W), IOR (64.5°E), POR (178°E), 70°N–70°S coverage, and link blockage (3-96P1–3-96P6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Never Pick "True Global Coverage" for Geostationary Satellites (`3-96P5`):** Geostationary equatorial satellites cannot reach the North and South Poles—choose **"nearly all of the world's navigable waters"**!
-- **Exact Four Longitudes (`3-96P2`):** `AOR-E 15.5° W`, `AOR-W 54° W`, `POR 178° E`, `IOR 64.5° E` (Choice C).
-- **INMARSAT-C Antenna (`3-96P3`):** Always **Omnidirectional** (parabolic stabilized dishes belong to INMARSAT-B!).
+- **Geostationary Altitude:** INMARSAT satellites orbit at **22,177 miles** {{< q "3-96P1" >}}.
+- **Four Ocean Regions:** **AOR-E 15.5° W**, **AOR-W 54° W**, **POR 178° E**, and **IOR 64.5° E** {{< q "3-96P2" >}}.
+- **Coverage Scope:** Equatorial GEO satellites do not cover the poles; they serve **nearly all of the world's navigable waters** rather than providing true global coverage {{< q "3-96P5" >}}.
+- **SES Hardware and Blockage:** INMARSAT-C uses an **omnidirectional** antenna {{< q "3-96P3" >}}, INMARSAT-B uses **CODECs** to digitize voice {{< q "3-96P4" >}}, and mast obstructions, low/below-horizon elevation angles, or sailing beyond the coverage radius can each render INMARSAT-B links impossible {{< q "3-96P6" >}}.
 
 {{< pool-quiz >}}
