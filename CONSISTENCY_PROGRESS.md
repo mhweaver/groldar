@@ -198,7 +198,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-61-batteries-2.md`
 - `content/element-3/kt-62-motors-generators.md`
 
-### [ ] E3-J: Element 3 Subelement J: Antennas
+### [x] E3-J: Element 3 Subelement J: Antennas
 - `content/element-3/subelement-j/_index.md`
 - `content/element-3/kt-63-antenna-theory.md`
 - `content/element-3/kt-64-voltage-current-and-power-relationships.md`
