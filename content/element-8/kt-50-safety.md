@@ -20,41 +20,32 @@ sources:
   - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
 ---
 
-## Overview & Shipboard Context
+Servicing shipboard radar equipment involves four serious hazards: lethal charge stored in high-voltage capacitors, explosive glass implosion from vacuum CRTs, RF-induced ignition near flammable cargo, and electrostatic discharge (ESD) capable of causing immediate or delayed failures in solid-state circuitry. These marine radar precautions build directly on the general RF exposure and electrical shop standards in [Radiation Exposure]({{< relref "/element-3/kt-99-radiation-exposure.md" >}}) and [Safety Steps]({{< relref "/element-3/kt-100-safety-steps.md" >}}).
 
-The 50th and final Key Topic of FCC Element 8 closes on the single most important priority in marine electronics maintenance: **bringing the technician—and the ship's crew—home safely!** Servicing a shipboard radar exposes you to four distinct, severe hazards: **stored lethal charge in high-voltage capacitors**, **explosive glass implosion of high-vacuum CRTs**, **RF-induced sparking around explosive or flammable cargo**, and invisible **electrostatic discharge (ESD)** that can silently wound solid-state radar boards so they die months later right when a ship enters dense fog!
+## 1. High-Voltage Capacitors and RF Cargo Ignition Hazards
 
----
-
-## 1. High-Voltage Capacitors & RF Cargo Ignition Hazards
-
-* **Discharging High-Voltage Capacitors (`8-50F3`):** Even after you flip the main breaker OFF and pull the fuse, big oil-filled filter capacitors, PFN capacitors, and the CRT glass envelope itself (which acts as a huge 17 kV capacitor!) can retain lethal kilovolt charges for hours—and even "bounce back" partial charge via dielectric absorption! Therefore, **when repairing or adjusting RADAR equipment, always discharge all high-voltage capacitors to ground** {{< q "8-50F3" >}} using an insulated high-voltage shorting probe / bleeder stick before touching any internal circuit!
-* **Explosives & Flammable Cargo Clearance (`8-50F2`):** A 25-kilowatt shipboard radar beam induces high-voltage RF currents on nearby metal deck cranes, steel cargo slings, and fuel hoses—capable of jumping a tiny RF spark across a pipe joint or blasting-cap lead! Therefore, **before testing a RADAR transmitter, make sure there are no explosives or flammable cargo (such as fuel oil, LNG, or munitions) being loaded** {{< q "8-50F2" >}}.
-
----
+* **Discharging high-voltage capacitors:** Even after main power is switched off and fuses are pulled, oil-filled filter capacitors, pulse-forming network capacitors, and the CRT glass envelope itself (which behaves as a high-voltage capacitor) can hold lethal kilovolt charges for hours—and rebuild partial voltage through dielectric absorption. When repairing or adjusting radar equipment, **always discharge all high-voltage capacitors to ground** {{< q "8-50F3" >}} using an insulated high-voltage grounding probe before touching internal circuits.
+* **Explosives and flammable cargo clearance:** A high-power shipboard radar beam induces RF currents on nearby deck cranes, steel rigging, and fuel transfer lines that can generate sparks across pipe joints or initiate blasting caps. Before testing a radar transmitter, **verify that no explosives or flammable cargo (such as fuel oil, LNG, or munitions) are being loaded** {{< q "8-50F2" >}}.
 
 ## 2. Cathode Ray Tube (CRT) Implosion Safety
 
-A large glass radar CRT holds a near-total internal **vacuum**—meaning thousands of pounds of atmospheric air pressure crush relentlessly inward on every square inch of the glass funnel!
-* **What Happens If a CRT Is Dropped (`8-50F5`):** If the fragile glass neck cracks or the face strikes a hard deck, atmospheric pressure collapses the evacuated bottle violently inward and blasts razor-sharp phosphor-coated glass shrapnel outward at lethal speed! Formally, **if a CRT is dropped, it might implode, causing damage to workers and equipment** {{< q "8-50F5" >}}.
-* **Mandatory Personal Protective Equipment (`8-50F4`):** Never grab a CRT by its thin glass neck, never set it down on a bare metal workbench, and never test its high-voltage second anode with your finger! Always discharge the **second** (ultor) anode safely to chassis ground first, and **while removing a CRT from its operating casing, wear heavy protective gloves and safety goggles** {{< q "8-50F4" >}}.
+A large glass radar CRT encloses a high vacuum, placing thousands of pounds of atmospheric pressure inward across the glass funnel.
+* **Hazard of dropping a CRT:** If the fragile neck cracks or the faceplate strikes a hard surface, atmospheric pressure collapses the evacuated envelope violently inward and throws sharp phosphor-coated glass fragments outward—so **a dropped CRT may implode, causing injury to personnel and damage to equipment** {{< q "8-50F5" >}}.
+* **Mandatory personal protective equipment:** Never lift a CRT by its thin neck or set it on an unpadded metal bench. After safely discharging the high-voltage **second** (ultor) anode to chassis ground, **wear heavy protective gloves and safety goggles** while removing a CRT from its operating casing {{< q "8-50F4" >}}.
 
----
+## 3. Electrostatic Discharge (ESD): Latent Reliability Threat at Sea
 
-## 3. Electrostatic Discharge (ESD): Latent Reliability Threat to Ship Safety
+Human skin generally does not feel an electrostatic discharge below roughly 3,000 volts, whereas CMOS processors, gallium-arsenide microwave FETs, and radar DSP boards can suffer oxide breakdown from 50 to 100 volts.
 
-Human fingertips don't even feel a static zap below ~3,000 volts—yet modern CMOS processors, gallium-arsenide microwave FETs, and radar DSP boards can be crippled by as little as **50 to 100 volts** of invisible static!
-
-1. **Why Latent ESD Damage Is So Dangerous at Sea (`8-50F1`):** A subtle static zap doesn't always kill a chip immediately on the bench (where you would catch it during testing!). Often, it partially melts a microscopic oxide barrier inside a transistor—passing every bench test today, only to fail catastrophically weeks or months later when the ship is navigating a crowded harbor in zero-visibility fog! Formally, **the most correct statement regarding ESD component damage is that ESD damage may cause immediate circuit failures, but may also cause failures much later at times when the RADAR set is critically needed** {{< q "8-50F1" >}}.
-2. **Mandatory Pre-Service ESD Preparation (`8-50F6`):** **Before pulling, servicing, or probing solid-state RADAR circuit boards, always verify that anti-static work surfaces and ESD grounding straps are properly connected to protect sensitive components from electrostatic discharge** {{< q "8-50F6" >}}.
+1. **Immediate and delayed ESD failures:** A minor static discharge does not always disable an integrated circuit immediately on the bench. Partial oxide damage can pass initial checks and fail unpredictably weeks or months later when the vessel is navigating in dense fog. Accordingly, **ESD damage may cause immediate circuit failures, as well as delayed failures later when the radar set is critically needed** {{< q "8-50F1" >}}.
+2. **Pre-service ESD grounding:** Before handling, pulling, or probing solid-state radar circuit boards, **verify that anti-static work surfaces and ESD grounding straps are properly connected** to protect sensitive components from electrostatic discharge {{< q "8-50F6" >}}.
 
 {{< diagram src="diagrams/e8-kt50/radar-technician-safety-pillars.svg" caption="Shipboard RADAR technician safety: discharging HV capacitors to ground (8-50F3), checking flammable/explosive cargo (8-50F2), CRT implosion PPE (8-50F4, F5), and ESD grounding against latent failures (8-50F1, F6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **CRT Implosion PPE (`8-50F4`, `8-50F5`):** Watch out for Choice A in `8-50F4` (*"Discharge the **first** anode"*—the high-voltage ultor button is the **second** anode!)—the right safety choice is **C. Wear gloves and goggles**, because a dropped CRT might **implode** (`8-50F5`)!
-- **Latent ESD Failures (`8-50F1`):** You will NOT necessarily feel a static shock—invisible ESD causes both **immediate failures AND delayed failures much later when the RADAR is critically needed**!
+- **High-voltage and cargo safety:** Always **discharge all high-voltage capacitors to ground** before servicing {{< q "8-50F3" >}}, and confirm **no explosives or flammable cargo are being loaded** before testing a radar transmitter {{< q "8-50F2" >}}.
+- **CRT implosion precautions:** A dropped CRT **may implode**, harming workers and equipment {{< q "8-50F5" >}}; discharge the **second** (ultor) anode rather than the first anode, and **wear heavy gloves and safety goggles** when removing a CRT from its casing {{< q "8-50F4" >}}.
+- **ESD protection:** Static shocks do not have to be felt to be destructive—ESD causes **both immediate failures and delayed failures later when the radar is critically needed** {{< q "8-50F1" >}}, so always **verify anti-static surfaces and ESD grounding straps are connected** before servicing solid-state boards {{< q "8-50F6" >}}.
 
 {{< pool-quiz >}}

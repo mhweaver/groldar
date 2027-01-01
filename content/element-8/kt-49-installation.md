@@ -20,43 +20,36 @@ sources:
   - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
 ---
 
-## Overview & Shipboard Context
+Physical installation choices determine a shipboard radar's coverage, feedline reliability, and electromagnetic compatibility throughout its service life. Careful antenna siting avoids blind shadow sectors, straight vertical waveguide runs prevent moisture accumulation, S-band coaxial lines balance attenuation against installation cost, and thorough bonding keeps pulsed transmitter noise out of communications receivers.
 
-Installing a brand-new commercial radar aboard a vessel determines how well that system performs for the next 15 years at sea. Putting the scanner in the wrong spot behind a smokestack or crane creates a deadly permanent **blind shadow sector**; running long flat horizontal waveguides traps puddles of sea condensation; neglecting proper hull bonding sprays pulsing radar noise across every bridge VHF and HF radio! Key Topic 49 nails down the six golden rules of shipboard radar installation.
+## Antenna Siting, Waveguide Routing, S-Band Coax, and EMI Control
 
----
+### 1. Priority in Locating the RADAR Antenna
+While short feedline runs, maintenance access, and mast height are important design factors, mounting a spinning scanner behind a steel exhaust funnel, mast, or cargo crane creates a permanent blind shadow sector and generates false reflections. Accordingly, the most important consideration when locating a radar antenna is placing it in a **location that is not shadowed by other structures** {{< q "8-49F6" >}}.
 
-## Antenna Siting, Waveguide Routing, S-Band Coax, and Shipboard EMI Control
+### 2. Waveguide Routing: Straight Runs and Moisture Prevention
+Building on the mechanical limits of [Waveguides-2]({{< relref "/element-8/kt-43-waveguides-2.md" >}}):
+- **Install straight:** Every unnecessary bend, twist, or kink in a rectangular waveguide introduces impedance reflections, phase distortion, and higher VSWR, so shipboard waveguides should be installed **as straight as possible to reduce distortion** {{< q "8-49F5" >}}.
+- **Avoid long horizontal sections:** Humid air inside a hollow waveguide condenses when cooled along exterior runs, and flat horizontal stretches let liquid water pool along the bottom wall—producing the center-ring display artifacts examined in [Maintenance]({{< relref "/element-8/kt-48-maintenance.md" >}}). Two complementary installation rules reinforce this practice:
+  - Long horizontal waveguide runs should be avoided **to prevent accumulation of condensation** {{< q "8-49F3" >}}.
+  - Long horizontal waveguide runs should be avoided **because moisture can accumulate in the waveguide** {{< q "8-49F4" >}}.
 
-### 1. #1 Priority in Locating the RADAR Antenna (`8-49F6`)
-While short feedline runs, easy maintenance access, and good mast height are all welcome bonuses, nothing is more dangerous than bolting a spinning radar scanner right behind a steel exhaust funnel, cargo mast, or kingpost—which casts a permanent blind radar shadow across approaching vessels (and bounces false ghost reflections right back into the receiver!).
+### 3. Why S-Band Installations Often Use Coaxial Cable Instead of Waveguide
+Waveguide cross-sectional dimensions scale directly with wavelength:
+- At **9.4 GHz X-band** ($\lambda \approx 3\text{ cm}$), standard rectangular waveguide (`WR-90`) is compact—roughly $1\text{ in} \times 0.5\text{ in}$—and has far lower attenuation than coaxial cable.
+- At **3.0 GHz S-band** ($\lambda \approx 10\text{ cm}$), however, rectangular waveguide (`WR-284`) expands to a bulky, expensive **$3\text{ in} \times 1.5\text{ in}$** metal duct, while low-loss air- or foam-dielectric coaxial cable exhibits much lower attenuation at 3 GHz than at 9.4 GHz.
 
-Therefore, **the most important factor to consider in locating the RADAR antenna is that the antenna is in a location that is not shadowed by other structures** {{< q "8-49F6" >}}.
+Therefore, coaxial cable is often used for S-band installations instead of waveguide because **losses can be kept reasonable at S-band frequencies and the installation cost is lower** {{< q "8-49F1" >}}.
 
-### 2. Waveguide Installation Rules: Straight & Avoid Long Horizontal Runs (`8-49F3`, `F4`, `F5`)
-- **Install Straight (`8-49F5`):** Every unnecessary bend, twist, or kink in a rectangular waveguide invites impedance reflections, phase distortion, and higher VSWR! Therefore, **install shipboard RADAR waveguides as straight as possible to reduce distortion** {{< q "8-49F5" >}}.
-- **Avoid Long Horizontal Sections (`8-49F3` & `8-49F4`):** Warm humid engine-room or bridge air rising inside a hollow metal waveguide condenses into liquid water whenever it hits cold sea-air sections—and flat horizontal stretches let condensed water pool right on the bottom wall! Both exam questions reinforce this exact marine rule:
-  - **Long horizontal runs of waveguide should be avoided to prevent accumulation of condensation** {{< q "8-49F3" >}}.
-  - **avoid long horizontal waveguide runs because moisture can accumulate in the waveguide** {{< q "8-49F4" >}}.
-
-### 3. Why S-Band Installations Often Use Coaxial Cable Instead of Waveguide (`8-49F1`)
-Compare the physical dimensions of rectangular waveguide across the two marine radar bands!
-- At **9.4 GHz X-band** ($\lambda \approx 3\text{ cm}$), rectangular waveguide (`WR-90`) is sleek and compact—roughly $1\text{ in} \times 0.5\text{ in}$—easy to run up a mast, while coax loss at 9.4 GHz is brutally high.
-- At **3.0 GHz S-band** ($\lambda \approx 10\text{ cm}$), however, rectangular waveguide (`WR-284`) balloons to a huge, heavy, expensive **$3\text{ in} \times 1.5\text{ in}$** rectangular metal duct—while modern low-loss air/foam-dielectric coaxial hardline suffers far *lower* attenuation at 3 GHz than at 9.4 GHz!
-
-Therefore, **coaxial cable is often used for S-band installations instead of a waveguide because losses can be kept reasonable at S-band frequencies and the installation cost is lower** {{< q "8-49F1" >}}.
-
-### 4. Eliminating RADAR Interference to Shipboard Communications Receivers (`8-49F2`)
-A 25-kilowatt marine radar pulsing at 1,000 Hz right next to sensitive MF/HF/VHF bridge radios will inject an annoying steady PRF buzz into every radio speaker unless every chassis, cable braid, and modulator housing is tightly tied to a low-impedance shipboard RF ground! Therefore, **eliminating RADAR interference in a communications receiver requires properly grounding, bonding, and shielding all units** {{< q "8-49F2" >}}.
+### 4. Eliminating RADAR Interference in Communications Receivers
+High-power radar pulses can couple into adjacent MF, HF, and VHF bridge radios, producing the steady PRF tone described in [Interference Issues]({{< relref "/element-8/kt-27-interference-issues.md" >}}). Eliminating radar interference in a communications receiver requires **properly grounding, bonding, and shielding all units** {{< q "8-49F2" >}}.
 
 {{< diagram src="diagrams/e8-kt49/shipboard-radar-installation-rules.svg" caption="Shipboard RADAR installation standards: unshadowed mast location (8-49F6), straight non-horizontal waveguide runs (8-49F3–F5), S-band coax cost/loss balance (8-49F1), and grounding/bonding/shielding for EMI (8-49F2)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Top Antenna Siting Priority (`8-49F6`):** Even ahead of height or short cable runs, **the most important factor** is **a location that is not shadowed by other structures**!
-- **S-Band Coax Rationale (`8-49F1`):** **Losses are reasonable at S-band** (3 GHz vs. 9.4 GHz) AND **installation cost is lower** than massive 3-inch S-band waveguide!
-- **Three Magic EMI Words (`8-49F2`):** **Grounding, bonding, and shielding** all units!
+- **Top antenna siting priority:** Even ahead of elevation or short feedlines, the primary siting requirement is a **location that is not shadowed by other structures** {{< q "8-49F6" >}}.
+- **Waveguide routing:** Install waveguides **as straight as possible to reduce distortion** {{< q "8-49F5" >}}, and avoid **long horizontal runs** so **condensation / moisture does not accumulate** {{< q "8-49F3" >}} {{< q "8-49F4" >}}.
+- **S-band coax and EMI control:** S-band installations often use coaxial cable because **losses are reasonable at S-band frequencies and installation cost is lower** {{< q "8-49F1" >}}; eliminating radar interference in communications receivers requires **grounding, bonding, and shielding all units** {{< q "8-49F2" >}}.
 
 {{< pool-quiz >}}

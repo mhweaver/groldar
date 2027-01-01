@@ -324,7 +324,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-8/kt-42-waveguides-1.md`
 - `content/element-8/kt-43-waveguides-2.md`
 
-### [ ] E8-F: Element 8 Subelement F: Installation, Maintenance & Repair
+### [x] E8-F: Element 8 Subelement F: Installation, Maintenance & Repair
 - `content/element-8/subelement-f/_index.md`
 - `content/element-8/kt-44-equipment-faults-1.md`
 - `content/element-8/kt-45-equipment-faults-2.md`

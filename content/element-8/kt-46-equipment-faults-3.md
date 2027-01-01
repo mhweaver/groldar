@@ -20,51 +20,38 @@ sources:
   - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
 ---
 
-## Overview & Shipboard Context
+When small buoys and coastal craft disappear from the display or the front-panel magnetron current meter rises while echoes weaken, component-level checks isolate the fault between the front-end mixer and the transmitter. This chapter covers silicon mixer crystal ohmmeter testing, paired crystal-and-TR replacement, low or zero crystal current diagnosis, weak-magnet magnetron overcurrent, and overall small-target sensitivity loss.
 
-When a captain reports that small wooden buoys and fishing boats have vanished off the screen—or the transmitter's front-panel magnetron current meter suddenly pegs high while targets grow dim—your multimeter and front-panel test meters point straight to the culprit! Key Topic 46 focuses on **testing and replacing silicon mixer crystals**, diagnosing **low or zero mixer crystal current**, spotting a **weakening magnetron external magnet**, and isolating **loss of small-target sensitivity**.
+## Testing and Replacing Silicon Mixer Crystals
 
----
+1. **Bench ohmmeter test of a silicon crystal:** A silicon microwave mixer crystal (covered in [Mixers]({{< relref "/element-8/kt-20-mixers.md" >}})) is a point-contact semiconductor **diode**. Tested with an ohmmeter on a high-resistance range so test current stays small enough not to damage the delicate junction, **a functional silicon crystal shows low resistance in one direction (forward bias) and high resistance in the opposite direction (reverse bias)** {{< q "8-46F1" >}} (typically a front-to-back ratio of 10:1 or better; nearly equal readings in both directions indicate a shorted or open junction).
+2. **Replacing the TR tube alongside a failed crystal:** A mixer crystal often fails because a sluggish or leaky [TR tube]({{< relref "/element-8/kt-16-tr-atr-circulators-directional-couplers-2.md" >}}) failed to fire rapidly during transmission and allowed a high-power magnetron spike into the receiver branch. Installing a new crystal without replacing the suspect duplexer risks destroying the replacement diode on the next transmit pulse, so whenever a radar mixer crystal fails, **replace both the crystal and the TR tube** {{< q "8-46F2" >}}.
+3. **Diagnosing low or zero mixer crystal current:** Driven by the local oscillator, a healthy radar mixer crystal typically draws $0.5\text{–}3\text{ mA}$ of rectified DC current on the front-panel test meter. When mixer crystal current falls to zero or near zero, any of three front-end faults can be responsible—**local oscillator misadjustment**, **TR cell failure**, or **mixer diode degradation**—making **all of the above** the proper diagnostic scope {{< q "8-46F6" >}}.
 
-## Testing & Replacing Silicon Mixer Crystals (and Crystal Current Checks)
+## Magnetron Weak-Magnet Overcurrent and Missing Small Targets
 
-1. **Bench Ohmmeter Test of a Silicon Crystal (`8-46F1`):**
-   A silicon microwave mixer crystal is fundamentally a point-contact semiconductor **diode** (rectifier). On a low-current analog/digital ohmmeter (using the highest resistance range so meter test current stays tiny and doesn't fry the delicate junction!), **a functional silicon crystal's resistance should be low in one direction (forward bias) and high in the opposite direction (reverse bias)** {{< q "8-46F1" >}} (typically a front-to-back resistance ratio of at least 10:1 or 20:1; equal resistance in both directions means a blown short or open diode!).
+### High Magnetron Current From a Weak External Magnetic Field
+As explained in [Magnetrons]({{< relref "/element-8/kt-12-magnetrons.md" >}}), the **external permanent magnet** bends emitted electrons sideways into cycloidal orbits so they linger in the interaction space and transfer energy into microwave oscillations rather than flying directly from cathode to anode.
 
-2. **Never Replace a Burned Crystal Alone — Swap the TR Tube Too! (`8-46F2`):**
-   Why do tough microwave mixer crystals suddenly burn out at sea? Far more often than random aging, a sluggish or leaky **TR tube** failed to fire fast enough during transmit and let a lethal magnetron spike blow straight into the crystal! If you pop a brand-new crystal into the mixer holder without replacing the suspect TR cell, the next transmit burst will immediately fry your brand-new crystal too! Therefore, **whenever a RADAR mixer crystal fails, always replace the crystal and the TR tube** {{< q "8-46F2" >}}.
+If physical shock, overheating, or contact with steel tools **weakens the external magnetic field**:
+- Fewer electrons curve sideways, and instead travel directly from cathode to anode like an ordinary vacuum diode.
+- **Magnetron current rises sharply**, while **useful microwave RF output power drops**.
 
-3. **Diagnosing Low or Zero Mixer Crystal Current (`8-46F6`):**
-   Remember from Key Topic 7 (`8-7A5`) that a healthy radar mixer crystal driven by the local oscillator draws roughly **$0.5\text{–}3\text{ mA}$** of rectified DC current—one of the very first front-panel test-meter checks on any dead radar! If mixer crystal current drops near zero, **ALL THREE** of these front-end faults can cause it—so choose **All of the above** {{< q "8-46F6" >}}:
-   - **Local oscillator frequency/power misadjustment** (no LO injection reaching the crystal);
-   - **TR cell failure** (TR tube shorted or blocking LO coupling / damaging crystal);
-   - **Mixer diode degradation** (open or burnt-out crystal junction).
+Both diagnostic symptoms follow directly from this mechanism:
+* An increase in magnetron current coinciding with a decrease in output power indicates a **weakening external magnet** {{< q "8-46F3" >}}.
+* Abnormally **high magnetron current** indicates a **defective external magnetic field** {{< q "8-46F5" >}}.
 
----
-
-## Magnetron Weak-Magnet Overcurrent & Missing Small Targets
-
-### 1. High Magnetron Current + Low RF Output = Weak External Magnet! (`8-46F3` & `8-46F5`)
-Recall how a cavity magnetron works (Key Topic 12): the strong **external permanent magnet** bends electrons sideways into swirling cycloidal orbits so they *don't* crash directly from cathode straight into the copper anode! Instead, they linger inside the interaction space, transferring energy efficiently into microwave oscillations!
-
-Now imagine what happens if a technician accidentally rests a steel wrench across the magnet poles or drops/overheats the magnetron, **weakening the external magnetic field**:
-- Fewer electrons curve sideways—instead they rocket straight across from cathode to anode like an ordinary shorted vacuum diode!
-- **Magnetron plate/cathode current surges UP dramatically**, while **useful microwave RF power output plunges DOWN**!
-
-Both Element 8 questions drill this exact life-saving diagnostic signature:
-* **An increase in magnetron current that coincides with a decrease in power output is an indication of the external magnet weakening** {{< q "8-46F3" >}}.
-* **A high magnetron current indicates a defective external magnetic field** {{< q "8-46F5" >}}.
-
-### 2. RADAR Failing to Detect Small Targets (`8-46F4`)
-When a ship still sees huge cliffs and container ships yet misses faint buoys and small fishing boats, overall radar loop sensitivity (transmitter punch + receiver gain/tuning) has dropped off! Look at the three core RF sensitivity links grouped cleanly in Choice A: **when a RADAR is not receiving small targets, the most likely causes are the magnetron (weak TX power), IF amplifier (low RX gain), or receiver tuning (off-frequency AFC/LO)** {{< q "8-46F4" >}}.
+### Failure to Detect Small Targets
+When large landmasses and major vessels remain visible while buoys and small boats disappear, overall radar loop sensitivity—transmitted punch, IF gain, and front-end tuning—has degraded. Failure to receive small targets most likely points to the **magnetron** (low transmitter output), the **IF amplifier** (low receiver gain), or **receiver tuning** (off-frequency AFC or LO) {{< q "8-46F4" >}}.
 
 {{< diagram src="diagrams/e8-kt46/mixer-crystal-and-weak-magnet-faults.svg" caption="Microwave bench faults: silicon crystal ohmmeter check and TR pair swap (8-46F1, F2), zero mixer current causes (8-46F6), weak magnetron magnet overcurrent (8-46F3, F5), and missing small targets (8-46F4)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Replace Crystal AND TR Tube Together (`8-46F2`):** Never pick "crystal only" or "crystal and ATR tube"—always replace **the crystal and the TR tube**!
-- **High Magnetron Current = Weak Magnetic Field (`8-46F3`, `8-46F5`):** Remember the magnet holds current *back* by bending electrons into orbits; weaken the magnet and current rockets UP while RF power drops!
+- **Silicon crystal ohmmeter check:** A good crystal reads **low resistance in one direction and high resistance in the opposite direction** {{< q "8-46F1" >}}.
+- **Crystal and TR tube replacement:** Always replace **both the crystal and the TR tube** together—never the crystal alone or the crystal and ATR tube {{< q "8-46F2" >}}.
+- **Zero mixer crystal current:** Can stem from **LO misadjustment**, **TR cell failure**, or **mixer diode degradation** (**all of the above**) {{< q "8-46F6" >}}.
+- **Weakening external magnet:** Weakening the **external magnetic field** reduces electron deflection, driving **magnetron current high** while **RF output power decreases** {{< q "8-46F3" >}} {{< q "8-46F5" >}}.
+- **Missing small targets:** Implicates the **magnetron**, **IF amplifier**, or **receiver tuning** {{< q "8-46F4" >}}.
 
 {{< pool-quiz >}}
