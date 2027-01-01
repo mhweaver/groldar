@@ -20,40 +20,28 @@ sources:
   - "Original engineering synthesis (public-domain line-type radar pulse modulators)"
 ---
 
-## Overview & Shipboard Context
-
-In a voice radio, a modulator impresses speech onto a continuous RF carrier. In a marine pulse radar, **the purpose of the modulator in the transmitter section is to provide the correct high-voltage waveform to the transmitter (magnetron)** {{< q "8-13B6" >}}—turning the magnetron sharply ON for a fraction of a microsecond and snapping it cleanly OFF for the listening period. Almost all commercial shipboard marine radars use a **line-type pulse modulator** pairing a **Pulse Forming Network (PFN)**, a fast **thyratron or SCR switch**, and a **step-up pulse transformer**.
-
----
+In a voice radio, a modulator impresses speech onto a continuous RF carrier. In a marine pulse radar, the **modulator** in the transmitter section provides the correct high-voltage waveform to the magnetron {{< q "8-13B6" >}}, switching it sharply on for a fraction of a microsecond and cleanly off during the listening interval. Commercial shipboard radars typically employ a **line-type pulse modulator** pairing a [Pulse Forming Network (PFN)]({{< relref "/element-8/kt-14-pulse-forming-networks-modulation.md" >}}), a fast **thyratron or SCR switch**, and a **step-up pulse transformer**.
 
 ## Inside the Line-Type RADAR Pulse Modulator
 
-Trace the hardware path of a classic line-type marine radar modulator:
+Trace the hardware path of a line-type marine radar modulator:
 
-1. **Modulation Type (`8-13B3`):** When a **shipboard RADAR uses a PFN driving a magnetron cathode through a step-up pulse transformer, this results in pulse modulation** {{< q "8-13B3" >}} (turning the microwave RF carrier completely ON during each brief high-voltage pulse and completely OFF between pulses!).
-2. **What Sets Pulse Shape and Width (`8-13B1` & `8-13B4`):** Whether the modulator switch is an older gas-filled thyratron tube or a modern solid-state SCR, the switch simply starts the discharge—it does *not* decide how long the pulse lasts! Instead:
-   - **Inside a solid-state RADAR modulator, the pulse forming network (PFN) sets the exact transmitted pulse duration** {{< q "8-13B1" >}}.
-   - **In a pulse-modulated magnetron, the Pulse Forming Network (PFN) determines the shape and width of the pulse** {{< q "8-13B4" >}}.
-3. **The Modulator Switching Device (`8-13B5`):** Switching tens or hundreds of peak amperes at thousands of volts in nanoseconds requires a rugged high-current latching switch that snaps shut on a tiny trigger pulse and turns itself off automatically the instant the PFN finishes discharging to zero! Therefore, **a thyratron or a silicon-controlled rectifier (SCR) may act as the modulator switch of a RADAR system** {{< q "8-13B5" >}}.
-   - *(Historical evolution: Classic high-power shipboard radars used hydrogen **thyratrons**—gas-filled triode switching tubes—while modern solid-state modulators replaced fragile tubes with rugged high-voltage **SCRs** [and in newer designs, IGBTs/MOSFETs]!)*
+1. **Pulse modulation:** When a shipboard RADAR uses a PFN driving a magnetron cathode through a step-up pulse transformer, the result is **pulse modulation** {{< q "8-13B3" >}}, switching the microwave RF carrier completely on during each brief high-voltage pulse and completely off between pulses.
+2. **Pulse shape and width:** Whether the modulator switch is an older gas-filled thyratron tube or a modern solid-state SCR, the switch simply starts the discharge—it does *not* determine how long the pulse lasts. Inside a solid-state RADAR modulator, the **pulse forming network (PFN)** sets the transmitted pulse duration {{< q "8-13B1" >}}, and in a pulse-modulated magnetron, the PFN determines both the shape and width of the pulse {{< q "8-13B4" >}}.
+3. **Modulator switching device:** Switching tens or hundreds of peak amperes at thousands of volts in nanoseconds requires a rugged high-current latching switch that closes on a small trigger pulse and turns itself off once the PFN finishes discharging to zero. Either a **thyratron** or a **silicon-controlled rectifier (SCR)** may act as the modulator switch in a RADAR system {{< q "8-13B5" >}}. Earlier high-power shipboard radars used hydrogen thyratrons (gas-filled triode switching tubes), whereas modern solid-state modulators use high-voltage SCRs, IGBTs, or MOSFETs.
 
----
+## Typical RADAR Modulation Frequency
 
-## Exam Pool Frequency Note: Radar Modulation Frequency (`8-13B2`)
+In the 2009 FCC Element 8 Question Pool, the typical modulation frequency range for most RADAR systems is given as **60 to 500 Hz** {{< q "8-13B2" >}}.
 
-Pay special attention to Question **`8-13B2`** in the official 2009 FCC Element 8 Question Pool!
-- **Exam Pool Topic:** *Typical modulation frequency range for most RADAR systems*
-- **Official FCC Answer Key:** **A. 60 and 500 Hz** {{< q "8-13B2" >}}!
-
-*(Context & Study Tip: Remember that earlier in Element 3 Key Topic 90, normal marine shipboard PRRs were listed as 500–2,000 pps, and short-range radars run up to 2,000–3,000 Hz. However, classic long-range search radars and AC-line-synchronized/low-PRF radar modulators operate in the lower **60 to 500 Hz** band—and the official 2009 FCC Element 8 answer key explicitly grades **A. 60 and 500 Hz** for `8-13B2`! Notice how the other three choices start at 1,000 Hz, 1,500 Hz, and 3,000 Hz—all far too high for long-range search radar PRRs! Flag `8-13B2 → 60 and 500 Hz` cleanly in your mental checklist so you never hesitate on exam day!)*
+While short-range marine navigation radars often use higher pulse repetition rates of 500 to 3,000 pps (discussed in [RADAR Theory]({{< relref "/element-3/kt-90-radar-theory.md" >}}) and [Power, Pulse Width & PRR]({{< relref "/element-8/kt-04-power-pulse-width-prr.md" >}})), classic long-range search radars and AC-line-synchronized low-PRF modulators operate in the **60 to 500 Hz** range. Note that the alternative ranges in that pool question start at 1,000 Hz and above, which exceed typical low-PRF search radar modulation rates.
 
 {{< diagram src="diagrams/e8-kt13/line-type-pulse-modulator.svg" caption="Line-type RADAR pulse modulator schematic showing PFN duration/shape control (8-13B1, 8-13B4), thyratron or SCR switch (8-13B5), step-up pulse transformer cathode pulse modulation (8-13B3, 8-13B6), and the 60–500 Hz pool frequency specification (8-13B2)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **PFN vs. Switch (`8-13B1`, `B4`, `B5`):** The **Thyratron or SCR** acts as the **modulator switch** (`8-13B5`), while the **Pulse Forming Network (PFN)** determines the **pulse shape and duration/width** (`8-13B1`, `8-13B4`).
-- **Memorize `8-13B2` Specifically:** Official Element 8 key for typical RADAR modulation frequency is **60 and 500 Hz** (Choice A)!
+- **PFN vs. modulator switch:** The **thyratron or SCR** acts as the **modulator switch**, while the **Pulse Forming Network (PFN)** determines the **pulse shape, width, and duration**.
+- **Modulation type and purpose:** A PFN driving a magnetron through a step-up pulse transformer produces **pulse modulation**, supplying the proper high-voltage waveform to the transmitter.
+- **Typical modulation frequency:** In the Element 8 pool, typical RADAR modulation frequency is **60 to 500 Hz**.
 
 {{< pool-quiz >}}

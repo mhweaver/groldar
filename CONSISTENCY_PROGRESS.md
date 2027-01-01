@@ -275,7 +275,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-8/kt-09-circuits-1.md`
 - `content/element-8/kt-10-circuits-2.md`
 
-### [ ] E8-B: Element 8 Subelement B: Transmitting Systems
+### [x] E8-B: Element 8 Subelement B: Transmitting Systems
 - `content/element-8/subelement-b/_index.md`
 - `content/element-8/kt-11-transmitting-systems.md`
 - `content/element-8/kt-12-magnetrons.md`
