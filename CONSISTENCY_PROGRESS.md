@@ -129,7 +129,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-17-impedance-networks-2.md`
 - `content/element-3/kt-18-calculations.md`
 
-### [ ] E3-C1: Element 3 Subelement C: Components (Part 1: KT 19–23)
+### [x] E3-C1: Element 3 Subelement C: Components (Part 1: KT 19–23)
 - `content/element-3/subelement-c/_index.md`
 - `content/element-3/kt-19-photoconductive-devices.md`
 - `content/element-3/kt-20-capacitors.md`
