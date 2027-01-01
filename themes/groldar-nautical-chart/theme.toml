@@ -1,0 +1,12 @@
+name = "groldar-nautical-chart"
+license = "MIT"
+description = "Coastal Admiralty hydrographic atlas: warm chart vellum, bathymetric aqua tints, serif chart headings, beacon-magenta radio aids, alternating latitude/longitude neatlines, and dusk chartroom dark mode."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-nautical-chart"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-nautical-chart/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "maritime", "nautical", "serif", "chart", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

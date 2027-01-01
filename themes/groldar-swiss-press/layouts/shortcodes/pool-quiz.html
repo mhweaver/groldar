@@ -1,0 +1,75 @@
+{{- $elNum := .Page.Params.element -}}
+{{- $qids := .Page.Params.questions -}}
+{{- if not $elNum -}}
+  {{- errorf "pool-quiz shortcode requires `element` in frontmatter of %s" .Page.File.Path -}}
+{{- end -}}
+{{- $poolKey := printf "element%v" $elNum -}}
+{{- $pool := index hugo.Data.pools $poolKey -}}
+{{- if not $pool -}}
+  {{- errorf "pool-quiz could not load data/pools/%s.json for %s" $poolKey .Page.File.Path -}}
+{{- end -}}
+{{- if not $qids -}}
+  {{- errorf "pool-quiz requires a non-empty `questions` list in frontmatter of %s" .Page.File.Path -}}
+{{- end -}}
+
+{{- $resolved := slice -}}
+{{- range $qid := $qids -}}
+  {{- $matches := where $pool.questions "id" $qid -}}
+  {{- if eq (len $matches) 0 -}}
+    {{- errorf "pool-quiz: question ID %q not found in data/pools/%s.json (in %s)" $qid $poolKey $.Page.File.Path -}}
+  {{- end -}}
+  {{- $resolved = $resolved | append (index $matches 0) -}}
+{{- end -}}
+
+<section class="quiz-panel" id="self-check-quiz" aria-labelledby="quiz-heading">
+  <div class="quiz-header">
+    <div>
+      <h2 id="quiz-heading">Self-Check Quiz ({{ len $resolved }} {{ site.Params.quiz_question_label | default "Questions" }})</h2>
+      <p class="quiz-subtitle">Pulled directly from canonical <code>data/pools/{{ $poolKey }}.json</code> — click a choice to check your answer.</p>
+    </div>
+    <div class="quiz-controls">
+      <span class="score-badge" aria-live="polite">0 / {{ len $resolved }} correct</span>
+      <button type="button" class="btn" data-quiz-reveal>Reveal All</button>
+      <button type="button" class="btn" data-quiz-reset>Reset</button>
+    </div>
+  </div>
+
+  {{ range $q := $resolved }}
+  <article class="q-card" id="q-{{ $q.id }}" data-answer="{{ $q.answer }}">
+    <div class="q-card-top">
+      <span class="q-card-id">{{ $q.id }}</span>
+      {{ with $q.cfr_citation }}<span class="q-pop-cfr">{{ . }}</span>{{ end }}
+      {{ with $q.figure }}<span class="q-pop-cfr">Ref: {{ . }}</span>{{ end }}
+    </div>
+    {{ with $q.figure_image }}
+      {{- $figRes := resources.Get . -}}
+      {{- if not $figRes -}}
+        {{- errorf "pool-quiz: figure asset %q for question %s not found under assets/ (in %s)" . $q.id $.Page.File.Path -}}
+      {{- end -}}
+      {{- $figAlt := trim (printf "%s %s" (site.Params.figure_alt_prefix | default "") $q.figure) " " -}}
+      <figure class="q-figure">
+        <img src="{{ $figRes.RelPermalink }}" alt="{{ $figAlt }} for question {{ $q.id }}" width="{{ $figRes.Width }}" height="{{ $figRes.Height }}" loading="lazy">
+      </figure>
+    {{ end }}
+    <p class="q-card-stem">{{ $q.question }}</p>
+    <div class="choices" role="group" aria-label="Answer choices for {{ $q.id }}">
+      {{ range $letter := (slice "A" "B" "C" "D") }}
+      <button type="button" class="choice-btn" data-choice="{{ $letter }}">
+        <span class="choice-letter">{{ $letter }}.</span>
+        <span class="choice-text">{{ index $q.choices $letter }}</span>
+      </button>
+      {{ end }}
+    </div>
+    <div class="q-feedback" aria-live="polite"></div>
+  </article>
+  {{ end }}
+
+  <details class="answer-key">
+    <summary>Official Answer Key</summary>
+    <ol class="ak-list">
+      {{ range $q := $resolved }}
+      <li><strong>{{ $q.id }}:</strong> {{ $q.answer }} — {{ index $q.choices $q.answer }}</li>
+      {{ end }}
+    </ol>
+  </details>
+</section>

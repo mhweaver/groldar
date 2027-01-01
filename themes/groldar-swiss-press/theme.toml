@@ -1,0 +1,12 @@
+name = "groldar-swiss-press"
+license = "MIT"
+description = "International Typographic Style reference edition: crisp gallery white and carbon dark modes, zero shadows, flat hairline grid rules, tight neo-grotesque display type, and a single iconic vermilion signal accent."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-swiss-press"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-swiss-press/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "minimal", "swiss", "editorial", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

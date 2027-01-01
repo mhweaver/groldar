@@ -1,0 +1,12 @@
+name = "groldar-cockpit-amber"
+license = "MIT"
+description = "Night-watch avionics and vintage amber-phosphor CRT console: low-fatigue warm amber on matte espresso-black in dark mode, sunlit parchment instrument charts in light mode, rivet-corner bezels, and pitch-ladder hero."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-cockpit-amber"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-cockpit-amber/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "aviation", "amber", "retro-crt", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

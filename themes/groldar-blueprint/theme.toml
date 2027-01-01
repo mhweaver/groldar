@@ -1,0 +1,12 @@
+name = "groldar-blueprint"
+license = "MIT"
+description = "Engineering drafting and naval architecture cyanotype: Prussian-blue title plates, millimeter grid paper, double-ruled corner crosshairs, red-pencil callouts, and sharp monospace specs."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-blueprint"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-blueprint/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "blueprint", "technical", "cyanotype", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"
