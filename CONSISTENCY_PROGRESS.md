@@ -94,7 +94,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-1/kt-17-equipment-tests.md`
 - `content/element-1/kt-18-equipment-faults.md`
 
-### [ ] E1-D: Element 1 Subelement D: Other Equipment
+### [x] E1-D: Element 1 Subelement D: Other Equipment
 - `content/element-1/subelement-d/_index.md`
 - `content/element-1/kt-19-antennas.md`
 - `content/element-1/kt-20-power-sources.md`

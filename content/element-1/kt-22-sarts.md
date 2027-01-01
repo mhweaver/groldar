@@ -23,7 +23,7 @@ sources:
 
 While an EPIRB calls satellites to summon rescue from hundreds of miles away, a **Search and Rescue Radar Transponder (SART)** helps nearby rescue vessels and aircraft *spot* a tiny lifeboat in fog, darkness, or heavy seas.
 
-A SART operates in the **`9 GHz` frequency band** (`9200–9500 MHz`), specifically designed to be received by a searching vessel's **`X-band` navigational radar** {{< q "1-22D1" >}} {{< q "1-22D4" >}}. *(S-band marine radar runs near `3 GHz` and does **not** trigger a classic radar SART.)*
+A SART operates in the **`9 GHz` frequency band** (`9200–9500 MHz`), specifically designed to be received by a searching vessel's **`X-band` navigational radar** {{< q "1-22D1" >}} {{< q "1-22D4" >}}. *(S-band marine radar runs near `3 GHz` and does **not** trigger a classic radar SART; for the radar band and wavelength relationships behind X-band and S-band systems, see [Element 8: Frequency and Wavelength]({{< relref "/element-8/kt-03-frequency-and-wavelength.md" >}}).)*
 
 To conserve battery life for days inside a liferaft, a SART does not transmit continuously. Even after you switch it **"on"**, it sits quietly in standby and **begins transmitting only when interrogated by a `9 GHz` radar signal** {{< q "1-22D5" >}}. Whenever a radar sweep hits it, the SART fires back a swept-frequency reply—and sounds an **audible tone alarm** to **inform survivors that assistance may be nearby** {{< q "1-22D3" >}}.
 
@@ -35,7 +35,7 @@ On the searching vessel's X-band PPI radar screen, the SART reply appears as **a
 
 ## Maximizing SART Range
 
-At `9 GHz`, microwave signals travel strictly **line-of-sight**. Dropping a SART into seawater kills the signal completely, and laying it horizontally mismatches polarization. To maximize effective range, **hold or mount the SART vertically and as high as possible** above the water (for example, strapped to a liferaft canopy pole or held up on an oar) {{< q "1-22D6" >}}.
+At `9 GHz`, microwave signals travel strictly **line-of-sight**. Dropping a SART into seawater kills the signal completely, and laying it horizontally mismatches polarization. To maximize effective range, **hold or mount the SART vertically and as high as possible** above the water (for example, strapped to a liferaft canopy pole or held up on an oar) {{< q "1-22D6" >}}. Additional technical and carriage details alongside EPIRBs and survival-craft VHF appear in [Element 3: Survival Craft Equipment]({{< relref "/element-3/kt-87-survival-craft-equipment-vhf-sarts-epirbs.md" >}}).
 
 ## Quick Exam Checkpoints
 
@@ -45,7 +45,7 @@ At `9 GHz`, microwave signals travel strictly **line-of-sight**. Dropping a SART
 | Appearance on a searching radar PPI | **12 equally spaced dots** | {{< q "1-22D2" >}} |
 | Purpose of the audible tone alarm | Tells survivors **assistance may be nearby** | {{< q "1-22D3" >}} |
 | Radar type compatible with a SART | **`9 GHz` transponder → `X-band` radar** (not S-band) | {{< q "1-22D4" >}} |
-| When a SART starts transmitting | Switched ON → transmits when **interrogated by 9 GHz radar** | {{< q "1-22D5" >}} |
+| When a SART starts transmitting | Switched `"on"` → transmits when **interrogated by 9 GHz radar** | {{< q "1-22D5" >}} |
 | How to maximize SART effective range | Hold or mount **as high as possible** | {{< q "1-22D6" >}} |
 
 {{< pool-quiz >}}

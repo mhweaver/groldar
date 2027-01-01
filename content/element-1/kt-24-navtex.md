@@ -20,6 +20,8 @@ sources:
   - "IMO International SafetyNET Manual (via USCG NAVCEN) — NAVTEX, SafetyNET, and MSI broadcasts"
 ---
 
+Unlike two-way distress alerting via [DSC]({{< relref "/element-1/kt-01-equipment-requirements.md" >}}), Maritime Safety Information under [GMDSS]({{< relref "/element-1/kt-12-gmdss.md" >}}) relies on automated receive-only broadcasts delivered directly to the bridge.
+
 ## What NAVTEX and MSI Are
 
 Under GMDSS, ships do not wait for a radio officer to copy Morse code weather bulletins. Automated **Maritime Safety Information (MSI)** delivers navigational warnings, storm forecasts, ice reports, and search-and-rescue notices directly to the bridge. Mariners can obtain MSI through **all three** major GMDSS channels {{< q "1-24D2" >}}:
@@ -45,14 +47,14 @@ Because a single ship does not need routine pilotage bulletins from stations 300
 
 NAVTEX runs on medium frequency (`518 kHz`) using low-angle ground-wave propagation over seawater, giving most coastal stations a **typical transmitting range of `200–400 nautical miles` (360–720 km)** {{< q "1-24D6" >}}.
 
-During daylight, the ionosphere's **D-layer** absorbs MF sky waves, confining `518 kHz` neatly to its daytime ground-wave footprint. Once the sun sets, the D-layer dissipates, allowing MF sky waves to bounce off higher ionospheric layers far past the normal horizon. That is why NAVTEX broadcasts typically achieve **maximum transmitting range in the middle of the night** {{< q "1-24D5" >}}. *(Nighttime sky-wave boost is also why coastal stations schedule broadcasts in tight time-division slots—so distant stations do not jam one another after dark.)*
+During daylight, the ionosphere's **D-layer** absorbs MF sky waves, confining `518 kHz` neatly to its daytime ground-wave footprint. Once the sun sets, the D-layer dissipates, allowing MF sky waves to bounce off higher ionospheric layers far past the normal horizon. That is why NAVTEX broadcasts typically achieve **maximum transmitting range in the middle of the night** {{< q "1-24D5" >}}. *(Nighttime sky-wave boost is also why coastal stations schedule broadcasts in tight time-division slots—so distant stations do not jam one another after dark. For emission modes, decoding, and receiver specifics alongside marine weather facsimile, see [Element 3: Weather Fax & NAVTEX]({{< relref "/element-3/kt-88-fax-navtex.md" >}}).)*
 
 ## Quick Exam Checkpoints
 
 | Concept | Mental Anchor | Pool Ref |
 | --- | --- | --- |
 | How NAVTEX broadcasts are structured | Categories marked by a **single letter / identifier** | {{< q "1-24D1" >}} |
-| Ways to obtain MSI | **NAVTEX, SafetyNET, and HF NBDP** (**All of the above**) | {{< q "1-24D2" >}} |
+| Ways to obtain MSI | **NAVTEX, SafetyNET, and HF NBDP** | {{< q "1-24D2" >}} |
 | Primary international NAVTEX frequency | **`518 kHz`** (`4209.5 kHz` = HF tropical; `2187.5 kHz` = MF DSC) | {{< q "1-24D3" >}} |
 | How unwanted NAVTEX broadcasts are skipped | **Program receiver to reject** unwanted stations/categories | {{< q "1-24D4" >}} |
 | Time of maximum NAVTEX range | **Middle of the night** (D-layer absorption vanishes) | {{< q "1-24D5" >}} |

@@ -20,6 +20,8 @@ sources:
   - "47 CFR § 80.917–§ 80.921 — Small passenger vessel reserve power supply requirements (eCFR)"
 ---
 
+Shipboard safety rules assume that a vessel's primary electrical plant can fail during the very emergency that requires a distress call. GMDSS regulations therefore require layered power sources backed by routine testing and logkeeping.
+
 ## Three Layers of Shipboard Radio Power
 
 A fire or flooded engine room can kill a ship's main switchboard in seconds—right when the bridge needs to call for help. That is why GMDSS rules (**47 CFR § 80.1099**) build **three independent layers** of power underneath distress communications:
@@ -41,7 +43,7 @@ Several Element 1 pool items test the exact concept of the **Reserve Source of E
 
 ## Testing Reserve Batteries on Small Passenger Vessels
 
-Batteries quietly lose capacity with age, heat, and sulfation. To stay compliant for a **small passenger vessel**, those reserve batteries must undergo testing **at least every 12 months—or during the scheduled vessel inspection** {{< q "1-20D1" >}}.
+Batteries quietly lose capacity with age, heat, and sulfation. Alongside daily GMDSS battery and equipment checks recorded under [Log Entries]({{< relref "/element-1/kt-05-log-entries.md" >}}) and [Equipment Tests]({{< relref "/element-1/kt-17-equipment-tests.md" >}}), reserve batteries on a **small passenger vessel** must undergo testing **at least every 12 months—or during the scheduled vessel inspection** {{< q "1-20D1" >}}. For lead-acid cell chemistry, specific-gravity measurement, and charger maintenance, see [Element 3: Batteries (Part 1)]({{< relref "/element-3/kt-60-batteries-1.md" >}}).
 
 ## Quick Exam Checkpoints
 
@@ -51,7 +53,7 @@ Batteries quietly lose capacity with age, heat, and sulfation. To stay compliant
 | Key characteristic of GMDSS RSE | **Independent of ship's electrical system** when supplying GMDSS | {{< q "1-20D2" >}} |
 | Backup when main & emergency generators fail | **Reserve Source of Energy (RSE)** | {{< q "1-20D3" >}} |
 | Term for last-line GMDSS console power source | **Reserve Source of Energy (RSE)** | {{< q "1-20D4" >}} |
-| Requirement for newly built GMDSS ships | **BOTH emergency AND reserve** power sources | {{< q "1-20D5" >}} |
+| Requirement for newly built GMDSS ships | **Both emergency and reserve** power sources | {{< q "1-20D5" >}} |
 | Formal meaning of RSE | Energy to run **Distress & Safety radio** if main + emergency fail | {{< q "1-20D6" >}} |
 
 {{< pool-quiz >}}
