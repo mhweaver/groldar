@@ -19,13 +19,15 @@ sources:
   - "47 CFR § 80.369, § 80.371 — MF/HF distress, calling, and working frequencies (eCFR)"
 ---
 
+Selecting the right MF or HF channel depends on whether you are placing a distress call, contacting a public coast station, or working another ship. Pair these channel rules with the emission and tuning controls in [MF-HF Equipment Controls]({{< relref "/element-1/kt-15-mf-hf-equipment-controls.md" >}}).
+
 ## The MF Voice Distress and Calling Frequency: `2182 kHz`
 
-On the medium-frequency (MF) marine band, **`2182 kHz`** serves the same universal role that Channel 16 plays on VHF: it is the international **MF radiotelephony calling and distress frequency** {{< q "1-16C2" >}}. *(Watch out for `2670 kHz`, which is the U.S. Coast Guard working frequency for marine safety/weather broadcasts—not the international calling/distress frequency.)*
+On the medium-frequency (MF) marine band, **`2182 kHz`** serves the same universal role that Channel 16 plays on VHF: it is the international **MF radiotelephony calling and distress frequency** {{< q "1-16C2" >}}. *(Do not confuse `2182 kHz` with `2670 kHz`, which is the U.S. Coast Guard working frequency for marine safety and weather broadcasts rather than the international calling and distress frequency.)*
 
 When operating radiotelephony on `2182 kHz`, the mandatory emission is **`J3E` — single-sideband, suppressed-carrier telephony** (upper sideband) {{< q "1-16C4" >}}. Single sideband packs more intelligible talk power into narrow bandwidth with far less wasted carrier energy than old double-sideband AM (`A3E`).
 
-To hail another ship by voice, normally call on **`2182 kHz` or VHF Channel 16**, *unless* you know the other vessel maintains a simultaneous watch on a specific intership working frequency {{< q "1-16C1" >}}.
+To hail another ship by voice, normally call on **`2182 kHz` or [VHF Channel 16]({{< relref "/element-1/kt-14-vhf-channel-selection.md" >}})**, *unless* you know the other vessel maintains a simultaneous watch on a specific intership working frequency {{< q "1-16C1" >}}.
 
 ## Simplex vs. Paired (Duplex) Frequencies
 
@@ -40,7 +42,7 @@ High-frequency marine radiotelephone channels use a compact 3- or 4-digit ITU nu
 
 - **`ITU Channel 1212`** = `12` (the **12 MHz** band) + `12` (the **12th channel** in that band) {{< q "1-16C5" >}}.
 
-Other bands follow the same rule (`401` = 4 MHz Ch 1, `824` = 8 MHz Ch 24, `1610` = 16 MHz Ch 10), so you never need to memorize raw kHz tables just to spot the band.
+Other bands follow the same rule (`401` = 4 MHz Ch 1, `824` = 8 MHz Ch 24, `1610` = 16 MHz Ch 10), allowing an operator to identify the band directly from the channel number.
 
 ## Quick Exam Checkpoints
 

@@ -20,13 +20,15 @@ sources:
   - "USCG NAVCEN — U.S. VHF Channel Frequencies"
 ---
 
+Marine VHF transceivers share a standardized front-panel control layout designed to keep harbor, calling, and distress traffic orderly. Pairing these switch settings with the [VHF channel assignments]({{< relref "/element-1/kt-14-vhf-channel-selection.md" >}}) prevents accidental interference on shared maritime frequencies.
+
 ## The INT–USA Channel-Plan Switch
 
-Not every maritime VHF channel number works the same way inside U.S. waters as it does overseas. Internationally, many numbered VHF channels are **duplex** (transmitting on one frequency and receiving on a different paired frequency for public coast telephone stations). Because the United States needs extra single-frequency channels for Vessel Traffic Services, harbor operations, and ship-to-ship coordination, the **INT–USA control** switches **certain International duplex channel assignments to simplex in the U.S.** for VTS and other purposes {{< q "1-13C1" >}}. Leaving the switch on `INT` while entering a U.S. harbor can cause you to transmit on the wrong frequency and miss replies on a "duplex" channel that the VTS center actually works in simplex (`A` suffix, e.g., Ch 05A or Ch 22A).
+Not every maritime VHF channel number works the same way inside U.S. waters as it does overseas. Internationally, many numbered VHF channels are **duplex** (transmitting on one frequency and receiving on a different paired frequency for public coast telephone stations). Because the United States needs extra single-frequency channels for Vessel Traffic Services, harbor operations, and ship-to-ship coordination, the **INT–USA control** switches **certain International duplex channel assignments to simplex in the U.S.** for VTS and other purposes {{< q "1-13C1" >}}. Leaving the switch on `INT` while entering a U.S. harbor can cause you to transmit on the wrong frequency and miss replies on a "duplex" channel that the VTS center actually works in simplex (`A` suffix, e.g., Ch 05A or Ch 22A). *(For the underlying 25 kHz channel spacing and FM deviation standards, see [Element 3 VHF]({{< relref "/element-3/kt-85-vhf.md" >}}).)*
 
 ## Low-Power Reduction (1 Watt)
 
-Marine VHF transmitters top out at 25 watts carrier power, yet close-range harbor calls need far less signal. Under FCC Part 80 rules, VHF ship station transmitters **must be capable of reducing carrier power to 1 watt** {{< q "1-13C2" >}}. Using 1 watt for nearby vessels, marinas, and bridge-to-bridge calls reduces interference across the entire port and preserves battery power on emergency runs.
+As noted in [Equipment Requirements]({{< relref "/element-1/kt-01-equipment-requirements.md" >}}), marine VHF transmitters top out at 25 watts carrier power, yet close-range harbor calls need far less signal. Under FCC Part 80 rules, VHF ship station transmitters **must be capable of reducing carrier power to 1 watt** {{< q "1-13C2" >}}. Using 1 watt for nearby vessels, marinas, and bridge-to-bridge calls reduces interference across the entire port and preserves battery power on emergency runs.
 
 ## Setting the Squelch Control
 

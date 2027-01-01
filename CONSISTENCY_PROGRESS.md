@@ -85,7 +85,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-1/kt-11-urgency-and-safety-communications.md`
 - `content/element-1/kt-12-gmdss.md`
 
-### [ ] E1-C: Element 1 Subelement C: Equipment Operations
+### [x] E1-C: Element 1 Subelement C: Equipment Operations
 - `content/element-1/subelement-c/_index.md`
 - `content/element-1/kt-13-vhf-equipment-controls.md`
 - `content/element-1/kt-14-vhf-channel-selection.md`
