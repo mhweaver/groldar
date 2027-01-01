@@ -1,7 +1,7 @@
 baseURL = "https://mhweaver.github.io/groldar/"
 locale = "en-us"
 title = "GROLDAR — FCC Commercial Radio Study Guide"
-theme = "groldar-classic"
+theme = "groldar-tufte"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 

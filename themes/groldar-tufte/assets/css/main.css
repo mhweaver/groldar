@@ -1012,6 +1012,13 @@
     border-block-end: 1px solid var(--rule-strong);
   }
   .chapter-body tbody tr:last-child td { border-block-end: 0; }
+  @media (max-width: 640px) {
+    .chapter-body table {
+      display: block;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+  }
 
   /* Printed Equations */
   .formula-box {

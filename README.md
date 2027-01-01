@@ -67,14 +67,16 @@ An optional Gemini API File Search backend adapter is available at `scripts/rag/
 
 ## Themes
 
-The site layout lives in standalone Hugo themes under `themes/`, each with zero external build dependencies and a self-contained `exampleSite/` demo showcasing every component, shortcode, diagram token, and empty state. The main site currently uses [`groldar-classic`](themes/groldar-classic/README.md); three alternative looks are proposed:
+The site layout lives in standalone Hugo themes under `themes/`, each with zero external build dependencies and a self-contained `exampleSite/` demo showcasing every component, shortcode, diagram token, and empty state. The main site currently uses [`groldar-tufte`](themes/groldar-tufte/README.md), one of five bespoke layout-paradigm themes (alongside 17 classic-layout variations in the [gallery](https://mhweaver.github.io/groldar/themes/)):
 
-| Theme | Look | Demo |
+| Theme | Paradigm / Look | Demo |
 | :--- | :--- | :--- |
-| [`groldar-classic`](themes/groldar-classic/README.md) | Neutral blue/teal documentation style *(live site)* | [demo](https://mhweaver.github.io/groldar/themes/groldar-classic/) |
-| [`groldar-field-manual`](themes/groldar-field-manual/README.md) | Printed technical manual: paper, serif, stamps, numbered sections | [demo](https://mhweaver.github.io/groldar/themes/groldar-field-manual/) |
-| [`groldar-radar-scope`](themes/groldar-radar-scope/README.md) | Phosphor-green bridge console with an animated radar hero | [demo](https://mhweaver.github.io/groldar/themes/groldar-radar-scope/) |
-| [`groldar-signal-flag`](themes/groldar-signal-flag/README.md) | Bold neo-brutalist maritime signal-flag palette | [demo](https://mhweaver.github.io/groldar/themes/groldar-signal-flag/) |
+| [`groldar-tufte`](themes/groldar-tufte/README.md) | Open-page academic monograph with margin TOC & `⌘K` modal index *(live site)* | [demo](https://mhweaver.github.io/groldar/themes/groldar-tufte/) |
+| [`groldar-splitdeck`](themes/groldar-splitdeck/README.md) | Dual-pane active-recall desk with vertical rail & docked quiz companion | [demo](https://mhweaver.github.io/groldar/themes/groldar-splitdeck/) |
+| [`groldar-catalogue`](themes/groldar-catalogue/README.md) | Full-bleed Swiss spec sheet with live master index matrix & 2-col quiz | [demo](https://mhweaver.github.io/groldar/themes/groldar-catalogue/) |
+| [`groldar-binder`](themes/groldar-binder/README.md) | Loose-leaf ring-binder with folder divider tabs & Flashcard Drill quiz | [demo](https://mhweaver.github.io/groldar/themes/groldar-binder/) |
+| [`groldar-atlas`](themes/groldar-atlas/README.md) | Zero-topbar exhibition reader with floating bottom dock & breakout grid | [demo](https://mhweaver.github.io/groldar/themes/groldar-atlas/) |
+| [`groldar-classic`](themes/groldar-classic/README.md) | Original neutral blue/teal sidebar baseline theme | [demo](https://mhweaver.github.io/groldar/themes/groldar-classic/) |
 
 - **Theme Gallery (all demos side by side):** <https://mhweaver.github.io/groldar/themes/> (source: [`themes/index.html`](themes/index.html))
 - **Run a Demo Locally:** `hugo server --source themes/<theme-name>/exampleSite`
