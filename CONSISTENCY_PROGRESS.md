@@ -268,7 +268,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-8/kt-04-power-pulse-width-prr.md`
 - `content/element-8/kt-05-range-pulse-width-prf.md`
 
-### [ ] E8-A2: Element 8 Subelement A: RADAR Principles (Part 2: KT 06–10)
+### [x] E8-A2: Element 8 Subelement A: RADAR Principles (Part 2: KT 06–10)
 - `content/element-8/kt-06-pulse-width-pulse-repetition-rates.md`
 - `content/element-8/kt-07-components-1.md`
 - `content/element-8/kt-08-components-2.md`
