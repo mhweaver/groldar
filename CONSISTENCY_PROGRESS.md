@@ -170,7 +170,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-44-mixers.md`
 - `content/element-3/kt-45-if-amplifiers.md`
 
-### [ ] E3-F2: Element 3 Subelement F: Receivers (Part 2: KT 46–50)
+### [x] E3-F2: Element 3 Subelement F: Receivers (Part 2: KT 46–50)
 - `content/element-3/kt-46-filters-and-if-amplifiers.md`
 - `content/element-3/kt-47-filters.md`
 - `content/element-3/kt-48-detectors.md`

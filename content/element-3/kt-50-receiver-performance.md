@@ -19,68 +19,47 @@ sources:
   - "Original engineering synthesis (public-domain mobile/marine EMI suppression, AVC/AGC, and cross-modulation interference)"
 ---
 
-## Overview & Commercial Radio Context
+A receiver that measures cleanly on a shielded laboratory bench must still operate reliably in vehicles, aircraft, and vessels—mounted near high-voltage spark-plug ignition wiring, powered from noisy DC charging buses, and exposed to overpowering nearby transmitters. Evaluating and troubleshooting real-world receiver performance centers on four practical areas: **low-pass filter** placement inside the chassis, monitoring signal strength on the AVC/AGC line of **Figure 3F15**, diagnosing **cross-modulation interference**, and suppressing engine **ignition pulse noise**.
 
-A receiver that measures spotless on a quiet shielded laboratory bench still has to survive the real world: mounted in a vehicle or powerboat inches from high-voltage spark-plug ignition coils, wired to noisy DC charging systems, and sitting near overpowering local transmitters that threaten to bleed their voices right across every channel on the dial! The final Key Topic of Subelement F focuses on real-world **receiver performance and interference troubleshooting**: where **low-pass filters** belong inside a receiver, how to recognize **cross-modulation interference**, how to track signal strength on the AVC/AGC line of **Figure 3F15**, and how to silence engine-speed-related **ignition pulse noise** with resistor spark-plug wiring and ferrite beads.
+## Low-Pass Filters Inside a Receiver: AVC and Power Supply
 
----
+As classified in [Filters]({{< relref "/element-3/kt-47-filters.md" >}}), a **low-pass filter** passes DC and low frequencies while blocking higher-frequency AC, ripple, or RF energy. Inside a superheterodyne receiver, low-pass filtering serves two primary circuits:
+1. **In the AVC / AGC Circuit:** Automatic Volume Control (AVC), also called Automatic Gain Control (AGC), rectifies the IF carrier to generate a DC control voltage that lowers receiver gain on strong stations and raises it on weak ones. A **low-pass RC filter** in the AVC line removes fast voice-modulation fluctuations and IF carrier ripple so the AVC bias tracks only the steady average carrier level.
+2. **In the Power Supply:** A **low-pass LC or RC filter** passes $0\text{ Hz}$ DC supply voltage cleanly while attenuating 120 Hz rectifier ripple, alternator whine, and stray RF on the power rails.
+3. **Why Not in the Oscillator Stage:** A local oscillator depends on a frequency-selective **band-pass** resonant LC tank or quartz crystal to sustain a single RF frequency, rather than a low-pass filter.
 
-## Low-Pass Filters Inside a Receiver: AVC & Power Supply
+Accordingly, you normally find a low-pass filter in **the AVC circuit and the power supply**, rather than in the oscillator stage {{< q "3-50F1" >}}.
 
-Where do engineers place **low-pass filters** inside a superheterodyne receiver?
-1. **In the AVC / AGC Circuit:** Automatic Volume Control (AVC) — also called Automatic Gain Control (AGC) — rectifies the IF carrier to generate a steady DC bias voltage that automatically turns receiver gain down on strong stations and up on weak stations. A **low-pass RC filter** inside the AVC line is vital to smooth away fast voice audio fluctuations and IF ripples; without it, the AVC would try to cancel out the voice modulation itself!
-2. **In the Power Supply:** A **low-pass LC/RC filter** passes $0\text{ Hz}$ DC power cleanly while stripping out 120 Hz AC hum, alternator whine, and RF hash from the supply rails.
-3. *(Why NOT in the Oscillator stage?)* A local oscillator relies on a **band-pass** resonant LC tank or crystal to select a single crisp RF frequency, not a low-pass filter!
+## Monitoring Signal Strength on Figure 3F15
 
-Therefore, **you would normally find a low-pass filter in the AVC circuit AND in the power supply, but NOT in the oscillator stage** {{< q "3-50F1" >}}.
+Because the filtered DC voltage on a receiver's **AVC / AGC line** rises smoothly in proportion to incoming carrier strength—and typically drives the front-panel S-meter—bench technicians connect a high-impedance **DC voltmeter** to the AVC line while peaking RF front-end coils and IF transformers for maximum indication.
 
----
-
-## Monitoring Signal Strength on Figure 3F15 (AVC / AGC Test Point 4)
-
-Because the smoothed DC voltage on a receiver's **AVC / AGC line** rises smoothly in proportion to the received carrier's strength (in fact, that exact DC voltage drives a radio's front-panel S-meter!), bench technicians routinely clip a high-impedance **DC voltmeter** straight onto the AVC/AGC line while peaking RF front-end coils and IF alignment transformers for maximum reading!
-
-Returning to official FCC **Figure 3F15** (introduced in Key Topic 43):
-- Point `2` is the Local Oscillator (`3-43F6`).
-- **Point `4`** sits directly on the filtered **AVC / AGC DC feedback line** returning from the detector to the RF/IF amplifier stages.
-
-Accordingly, **in Figure 3F15, a DC voltmeter could be used to monitor signal strength at point `4`** {{< q "3-50F5" >}}.
-
----
+Returning to official FCC **Figure 3F15** (introduced alongside the local oscillator at point `2` in [Oscillators]({{< relref "/element-3/kt-43-oscillators.md" >}})), **point `4`** sits directly on the filtered **AVC / AGC DC feedback line** returning from the detector to the RF and IF amplifier stages. Thus, in Figure 3F15, a DC voltmeter can be used to monitor signal strength at **point `4`** {{< q "3-50F5" >}}.
 
 ## Cross-Modulation Interference
 
-Suppose you are tuned to a legitimate marine or aviation station on 122.8 MHz, and suddenly you start hearing the distorted audio voice of a massive nearby AM broadcast tower or commercial transmitter riding right *on top* of your desired station—even though that interfering station is nowhere near 122.8 MHz!
+Suppose a receiver tuned to an aviation or marine channel suddenly reproduces the distorted audio of a powerful nearby AM broadcast or commercial transmitter on top of the desired station, even though the interfering station operates far off frequency.
 
-How does an off-channel transmitter's audio hijack your desired signal? When a super-strong unwanted signal hits a nonlinear receiver front-end RF amplifier or mixer, its amplitude envelope modulates the transistor's gain—effectively transferring its own audio modulation directly onto the carrier of your desired signal!
+This occurs when an intense off-channel signal drives the receiver's front-end RF amplifier or mixer into nonlinearity. The unwanted signal's amplitude envelope varies the active device's gain, effectively transferring its audio modulation onto the carrier of the desired signal:
+- **Cross-modulation interference** is the condition in which the signals from a very strong station are **superimposed on other signals being received** {{< q "3-50F3" >}}.
+- Stated equivalently, cross-modulation interference is **modulation from an unwanted signal heard in addition to the desired signal** {{< q "3-50F4" >}}.
 
-Both exam questions test this exact phenomenon from opposite directions:
-- **Cross-modulation interference is the term used to refer to the condition where the signals from a very strong station are superimposed on other signals being received** {{< q "3-50F3" >}}.
-- Explicitly, **cross-modulation interference is modulation from an unwanted signal heard in addition to the desired signal** {{< q "3-50F4" >}}.
-
-*(Contrast with the three other receiver interference terms in Subelement F: **Desensitizing** reduces sensitivity without superimposing voices; **Intermodulation** mixes two strong signals to create phantom carriers at $2f_1 - f_2$; **Capture effect** is an FM trait where the stronger co-channel FM signal completely replaces the weaker one; **Cross-modulation** superimposes an unwanted station's modulation right onto the desired signal!)*
-
----
+Contrast cross-modulation with the adjacent-channel **desensitizing** covered in [Receiver Theory]({{< relref "/element-3/kt-41-receiver-theory.md" >}}): desensitizing reduces receiver sensitivity without superimposing an unwanted voice, intermodulation mixes two strong signals to produce phantom carriers (such as $2f_1 - f_2$), and FM capture effect lets a stronger co-channel FM signal replace a weaker one—whereas **cross-modulation** superimposes the unwanted station's modulation directly onto the desired signal.
 
 ## Suppressing Engine Ignition Pulse Interference
 
-Gasoline engines in patrol vehicles, airport tugs, and powerboats fire tens of thousands of volts across spark-plug gaps thousands of times per minute. Each high-voltage spark discharge acts like an old-fashioned spark-gap broadband RF transmitter, radiating sharp ticking/popping pulses whose repetition rate speeds up and slows down directly with engine RPM!
+Gasoline engines in vehicles and powerboats fire tens of thousands of volts across spark-plug gaps thousands of times per minute. Each spark discharge radiates broadband RF impulse noise whose ticking repetition rate tracks engine RPM. Two hardware measures suppress this ignition interference at the source before it reaches the receiver antenna:
 
-Two proven hardware fixes suppress this ignition EMI right at the source before it ever radiates into the radio antenna:
-
-1. **Resistive Spark-Plug Wiring (Damping Current Spikes):** Adding resistance in series with high-tension ignition leads (carbon-core resistive spark-plug wires or resistor spark plugs, typically $5\text{–}10\text{ k}\Omega$) damps the rapid ringing oscillation of the spark discharge without weakening combustion ignition. Installing **series resistances in the spark-plug leads** is therefore an effective way to quiet engine-RPM-linked ticking noise in mobile receivers {{< q "3-50F6" >}}.
-2. **Ferrite Beads on Primary and Secondary Ignition Leads:** Slipping high-permeability **ferrite beads** (or snap-on RF chokes) over ignition wiring adds high-frequency inductive RF impedance ($X_L = 2\pi f L$) and RF core losses that choke off VHF/HF ringing spikes while letting low-frequency ignition pulses pass freely! Thus, **ferrite beads can be used to suppress ignition noise by installing them in the primary and secondary ignition leads** {{< q "3-50F2" >}}. *(Never put ferrite beads in the antenna lead—that would choke your desired RF signal too!)*
+1. **Resistive Spark-Plug Wiring:** Adding resistance in series with high-tension ignition leads—using carbon-core resistive spark-plug wires or resistor spark plugs, typically $5\text{–}10\text{ k}\Omega$—damps the rapid RF oscillation of the spark discharge without weakening combustion ignition. Installing **series resistances in the spark-plug leads** is therefore an effective way to reduce ignition noise in mobile receivers {{< q "3-50F6" >}}.
+2. **Ferrite Beads on Primary and Secondary Ignition Leads:** Slipping high-permeability **ferrite beads** over ignition wiring adds high-frequency inductive impedance ($X_L = 2\pi f L$) and RF core loss that choke off HF and VHF ringing spikes while passing low-frequency ignition pulses. Ferrite beads suppress ignition noise when installed **in the primary and secondary ignition leads** {{< q "3-50F2" >}} (never in the antenna lead, where they would attenuate desired RF signals).
 
 {{< diagram src="diagrams/e3-kt50/interference-and-avc-monitoring.svg" caption="Receiver performance diagnostics: low-pass filter placement, Figure 3F15 point 4 AVC voltage monitoring, cross-modulation, and ignition EMI suppression (3-50F1–3-50F6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Read Choice D on `3-50F1`!** Both AVC circuit (A) and Power Supply (C) use low-pass filters, so don't rush and click A—choose **D ("A and C, but not B")**!
-- **Cross-Modulation vs. Intermodulation (`3-50F3`, `3-50F4`):** Superimposing a strong station's modulation so it is *heard in addition to the desired signal* is **cross-modulation interference** (not intermodulation distortion or audio rectification!).
-- **Ignition Suppression Locations (`3-50F2`, `3-50F6`):**
-  - **Ferrite beads:** Install in the **primary and secondary ignition leads** (`3-50F2`)—never the antenna lead!
-  - **Resistors:** Install **in series with spark plug wires** (`3-50F6`)—never in series with the battery!
+- **Low-Pass Filter Placement:** Found in both the **AVC circuit** (smoothing carrier bias) and the **power supply** (filtering DC ripple), *not* in the oscillator stage.
+- **Figure 3F15 Signal Strength Monitoring:** Connect a **DC voltmeter** at **point `4`** (the AVC/AGC feedback line); point `2` is the local oscillator.
+- **Cross-Modulation vs. Desensitizing:** Hearing modulation from a strong unwanted station **superimposed on / in addition to** the desired signal is **cross-modulation interference**; a reduction in sensitivity alone is **desensitizing**.
+- **Ignition Noise Suppression:** Install **ferrite beads** in the **primary and secondary ignition leads**, and **series resistances** in the **spark-plug leads** (never in the antenna feedline or battery lead).
 
 {{< pool-quiz >}}
