@@ -192,7 +192,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-58-ssb-modulation.md`
 - `content/element-3/kt-59-pulse-modulation.md`
 
-### [ ] E3-I: Element 3 Subelement I: Power Sources
+### [x] E3-I: Element 3 Subelement I: Power Sources
 - `content/element-3/subelement-i/_index.md`
 - `content/element-3/kt-60-batteries-1.md`
 - `content/element-3/kt-61-batteries-2.md`
