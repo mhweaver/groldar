@@ -1,0 +1,157 @@
+{{ $elements := site.Params.elements | default (slice) }}
+{{ $defaultOpen := site.Params.default_open_element }}
+{{ $draftedStatuses := slice "draft" "fact-checked" "ai-reviewed" "approved" "verified" }}
+
+<aside id="sidebar-drawer" class="sidebar" aria-label="Study Guide Navigation">
+  <div class="sidebar-header-mobile">
+    <span class="brand-badge">{{ site.Params.shortTitle | default site.Title }}</span>
+    <button type="button" class="icon-btn drawer-close" id="drawer-close" aria-label="Close navigation menu">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+
+  <div class="sidebar-controls">
+    <div class="search-wrap">
+      <label class="sr-only" for="nav-filter">Filter topics</label>
+      <input
+        id="nav-filter"
+        class="search-input"
+        type="search"
+        placeholder="{{ site.Params.filter_placeholder | default "Filter topic or Q-ID…" }}"
+        autocomplete="off"
+      >
+    </div>
+    {{ if gt (len $elements) 0 }}
+    <div class="el-tabs" role="group" aria-label="Filter by exam element">
+      <button type="button" class="el-tab active" data-el-filter="all" aria-pressed="true">All</button>
+      {{ range $el := $elements }}
+      <button type="button" class="el-tab" data-el-filter="{{ $el.num }}" aria-pressed="false">E{{ $el.num }}</button>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+
+  <nav class="nav-scroll" aria-label="Elements and Key Topics">
+    {{ $currentRel := .RelPermalink }}
+    {{ $currentSection := .Section }}
+    {{ $currentSub := default "" .Params.subelement }}
+    {{ $isHome := .IsHome }}
+    {{ $guidePages := site.Params.guide_pages | default (slice) }}
+
+    <div class="nav-top-links">
+      <a class="nav-home{{ if $isHome }} active{{ end }}" href="{{ "" | relURL }}"{{ if $isHome }} aria-current="page"{{ end }}>
+        <span>{{ site.Params.home_nav_label | default "Overview & Study Plan" }}</span>
+      </a>
+      {{ range $gp := $guidePages }}
+        {{ with site.GetPage $gp.page }}
+          {{ $rawGp := lower (default "stub" .Params.status) }}
+          {{ $gpStatus := cond (eq $rawGp "verified") "approved" $rawGp }}
+          <a class="nav-home{{ if eq $currentRel .RelPermalink }} active{{ end }}" href="{{ .RelPermalink }}"{{ if eq $currentRel .RelPermalink }} aria-current="page"{{ end }}>
+            <span class="status-dot status-{{ $gpStatus }}" title="Status: {{ $gpStatus }}" aria-hidden="true"></span>
+            <span>{{ $gp.label | default .Title }}</span>
+          </a>
+        {{ end }}
+      {{ end }}
+    </div>
+
+    {{ range $el := $elements }}
+      {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
+      {{ $pages := slice }}
+      {{ if $sectionPage }}
+        {{ $pages = $sectionPage.RegularPages.ByWeight }}
+      {{ end }}
+      {{ $drafted := where $pages "Params.status" "in" $draftedStatuses }}
+      {{ $examTopics := default (len $pages) $el.exam_topics }}
+      {{ $elOpen := or (eq $currentSection $el.section) (and $isHome (ne $defaultOpen nil) (eq (printf "%v" $el.num) (printf "%v" $defaultOpen))) }}
+      {{ $elStatus := "stub" }}
+      {{ if $sectionPage }}
+        {{ $rawEl := lower (default "stub" $sectionPage.Params.status) }}
+        {{ $elStatus = cond (eq $rawEl "verified") "approved" $rawEl }}
+      {{ end }}
+      <details class="nav-el" data-el-group="{{ $el.num }}"{{ if $elOpen }} open{{ end }}>
+        <summary class="nav-el-header">
+          {{ if $sectionPage }}
+            <span class="status-dot status-{{ $elStatus }}" title="Status: {{ $elStatus }}" aria-hidden="true"></span>
+          {{ end }}
+          <a href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}" class="nav-el-link{{ if and $sectionPage (eq $currentRel $sectionPage.RelPermalink) }} active{{ end }}"{{ if and $sectionPage (eq $currentRel $sectionPage.RelPermalink) }} aria-current="page"{{ end }}>
+            {{ $el.short }}
+          </a>
+          <span class="nav-count" title="{{ len $drafted }} drafted or further along of {{ $examTopics }} exam key topics">{{ len $drafted }}/{{ $examTopics }}</span>
+        </summary>
+
+        {{ if gt (len $pages) 0 }}
+          {{ $subKeys := slice }}
+          {{ range $p := $pages }}
+            {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+            {{ if not (in $subKeys $sk) }}
+              {{ $subKeys = $subKeys | append $sk }}
+            {{ end }}
+          {{ end }}
+
+          {{ range $sk := $subKeys }}
+            {{ $parts := split $sk "|" }}
+            {{ $subCode := index $parts 0 }}
+            {{ $subTitle := index $parts 1 }}
+            {{ $subPage := site.GetPage (printf "/%s/subelement-%s" $el.section (lower $subCode)) }}
+            {{ $subOpen := and (eq $currentSection $el.section) (eq $currentSub $subCode) }}
+            {{ $subStatus := "stub" }}
+            {{ if $subPage }}
+              {{ $rawSub := lower (default "stub" $subPage.Params.status) }}
+              {{ $subStatus = cond (eq $rawSub "verified") "approved" $rawSub }}
+            {{ end }}
+            <details class="nav-sub"{{ if $subOpen }} open{{ end }}>
+              <summary class="nav-sub-title">
+                {{ if $subPage }}
+                  <span class="status-dot status-{{ $subStatus }}" title="Status: {{ $subStatus }}" aria-hidden="true"></span>
+                  <a href="{{ $subPage.RelPermalink }}" class="nav-sub-link{{ if eq $currentRel $subPage.RelPermalink }} active{{ end }}"{{ if eq $currentRel $subPage.RelPermalink }} aria-current="page"{{ end }}>Subelement {{ $subCode }}: {{ $subTitle }}</a>
+                {{ else }}
+                  <span>Subelement {{ $subCode }}: {{ $subTitle }}</span>
+                {{ end }}
+              </summary>
+              <ul class="nav-topic-list">
+                {{ range $p := $pages }}
+                  {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+                  {{ if eq $psk $sk }}
+                    {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+                    {{ $qJoined := "" }}
+                    {{ with $p.Params.questions }}
+                      {{ $qJoined = delimit . " " }}
+                    {{ end }}
+                    {{ $rawStatus := lower (default "stub" $p.Params.status) }}
+                    {{ $status := cond (eq $rawStatus "verified") "approved" $rawStatus }}
+                    <li class="nav-topic-item" data-search="{{ lower (printf "%s %s key topic %v %s" $p.Title $subTitle $p.Params.key_topic $qJoined) }}">
+                      <a
+                        class="nav-topic{{ if eq $currentRel $p.RelPermalink }} active{{ end }}"
+                        href="{{ $p.RelPermalink }}"
+                        data-topic-id="{{ $tid }}"
+                        {{ if eq $currentRel $p.RelPermalink }}aria-current="page"{{ end }}
+                      >
+                        <span class="status-dot status-{{ $status }}" title="Status: {{ $status }}" aria-hidden="true"></span>
+                        <span class="nav-topic-label">KT {{ $p.Params.key_topic }}: {{ $p.Title }}</span>
+                        <span class="nav-topic-check" data-check-for="{{ $tid }}" aria-label="Studied" hidden>✓</span>
+                      </a>
+                    </li>
+                  {{ end }}
+                {{ end }}
+              </ul>
+            </details>
+          {{ end }}
+        {{ else }}
+          <div class="nav-empty-el">No key topics scaffolded yet.</div>
+        {{ end }}
+      </details>
+    {{ end }}
+    <div class="nav-no-results" id="nav-no-results" hidden>No matching topics found.</div>
+  </nav>
+
+  <div class="sidebar-footer">
+    <span class="legend-item"><span class="status-dot status-approved" aria-hidden="true"></span> approved</span>
+    <span class="legend-item"><span class="status-dot status-ai-reviewed" aria-hidden="true"></span> ai-reviewed</span>
+    <span class="legend-item"><span class="status-dot status-fact-checked" aria-hidden="true"></span> fact-checked</span>
+    <span class="legend-item"><span class="status-dot status-draft" aria-hidden="true"></span> draft</span>
+    <span class="legend-item"><span class="status-dot status-stub" aria-hidden="true"></span> stub</span>
+  </div>
+</aside>

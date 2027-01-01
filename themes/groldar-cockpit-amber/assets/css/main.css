@@ -1503,8 +1503,11 @@ body { font-size: 16.5px; line-height: 1.68; }
   letter-spacing: 0.12em;
   padding: 2px 9px;
 }
-:root:has(> head > meta[name="color-scheme"][content="dark"]) .brand-badge,
-:root:not(:has(> head > meta[name="color-scheme"][content="light"])) .brand-badge { color: #110b06; }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .brand-badge { color: #110b06; }
+:root:has(> head > meta[name="color-scheme"][content="light"]) .brand-badge { color: #110b06; }
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .brand-badge { color: #110b06; }
+}
 .brand-title { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--crt-cream); font-weight: 600; }
 .stat-pill { background: #1c130a; border: 1px solid var(--crt-border); border-radius: 3px; color: var(--crt-amber); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }
 .icon-btn, .menu-btn { background: #1c130a; border: 1px solid var(--crt-border); border-radius: 3px; color: var(--crt-cream); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }

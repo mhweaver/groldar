@@ -1,0 +1,12 @@
+name = "groldar-polar-watch"
+license = "MIT"
+description = "High-latitude icebreaker and Arctic weather-fax theme: crisp glacial white-ice, deep fjord slate, vivid rescue-orange beacon stripes, clean geometric sans, and polar-night dark mode."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-polar-watch"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-polar-watch/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "arctic", "maritime", "high-contrast", "orange", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

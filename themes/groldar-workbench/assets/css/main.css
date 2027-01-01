@@ -1508,8 +1508,11 @@ body {
   letter-spacing: 0.1em;
   padding: 2px 9px;
 }
-:root:has(> head > meta[name="color-scheme"][content="dark"]) .brand-badge,
-:root:not(:has(> head > meta[name="color-scheme"][content="light"])) .brand-badge { color: #102419; }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .brand-badge { color: #102419; }
+:root:has(> head > meta[name="color-scheme"][content="light"]) .brand-badge { color: #102419; }
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .brand-badge { color: #102419; }
+}
 .brand-title { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--pcb-silk); font-weight: 600; }
 .stat-pill { border-radius: 2px; background: var(--pcb-dark); border: 1px solid var(--pcb-trace); color: var(--pcb-gold); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
 .icon-btn, .menu-btn { border-radius: 2px; background: var(--pcb-dark); border: 1px solid var(--pcb-trace); color: var(--pcb-silk); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }

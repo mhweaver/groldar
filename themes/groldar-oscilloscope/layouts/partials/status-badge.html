@@ -1,0 +1,20 @@
+{{- $raw := lower (default "stub" .Params.status) -}}
+{{- $status := cond (eq $raw "verified") "approved" $raw -}}
+{{- if ne $status "approved" -}}
+  {{- $label := "DRAFT · Stub" -}}
+  {{- $title := "Draft stage: needs prose drafted, AI fact-checked, AI reviewed, and human approved." -}}
+  {{- if eq $status "draft" -}}
+    {{- $label = "DRAFT · Drafted" -}}
+    {{- $title = "Draft stage: prose drafted. Next: AI fact-check, AI review, and human approval." -}}
+  {{- else if eq $status "fact-checked" -}}
+    {{- $label = "DRAFT · AI Fact-Checked" -}}
+    {{- $title = "Draft stage: AI fact-checked. Next: AI review and human approval." -}}
+  {{- else if eq $status "ai-reviewed" -}}
+    {{- $label = "DRAFT · AI Reviewed" -}}
+    {{- $title = "Draft stage: AI reviewed. Next: human review and approval." -}}
+  {{- else if ne $status "stub" -}}
+    {{- $label = printf "DRAFT · %s" (title $status) -}}
+    {{- $title = printf "Draft stage: %s." $status -}}
+  {{- end -}}
+  <span class="status-badge status-{{ $status }}" title="{{ $title }}">{{ $label }}</span>
+{{- end -}}

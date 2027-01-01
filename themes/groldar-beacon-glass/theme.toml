@@ -1,0 +1,12 @@
+name = "groldar-beacon-glass"
+license = "MIT"
+description = "Modern coastal documentation style: airy pearlescent cloud and midnight twilight dark modes, rounded 12px cards, translucent blurred top bar, soft indigo gradients, and mint highlights."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-beacon-glass"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-beacon-glass/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "modern", "rounded", "indigo", "glass", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

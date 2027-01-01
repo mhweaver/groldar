@@ -1,0 +1,12 @@
+name = "groldar-oscilloscope"
+license = "MIT"
+description = "Dual-trace bench oscilloscope console: deep slate cathode tube with glowing cyan CH1 and yellow CH2 waveforms over a crisp subdivided graticule, paired with a brushed-aluminum light mode."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-oscilloscope"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-oscilloscope/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "oscilloscope", "electronics", "waveform", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

@@ -1,0 +1,68 @@
+{{- /*
+  Renders Previous / Next navigation cards following the prefix traversal of
+  the site's content tree.
+*/ -}}
+{{- $order := partialCached "content-order.html" site -}}
+{{- $currentRel := .RelPermalink -}}
+{{- $currentEl := .Params.element -}}
+{{- $prev := false -}}
+{{- $next := false -}}
+{{- $found := false -}}
+
+{{- range $p := $order -}}
+  {{- if $found -}}
+    {{- if not $next -}}
+      {{- $next = $p -}}
+    {{- end -}}
+  {{- else if eq $p.RelPermalink $currentRel -}}
+    {{- $found = true -}}
+  {{- else -}}
+    {{- $prev = $p -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if and $found (or $prev $next) -}}
+<nav class="topic-nav" aria-label="Pagination">
+  {{- with $prev -}}
+    {{- $label := .Title -}}
+    {{- if .IsHome -}}
+      {{- $label = site.Params.home_nav_label | default .Title | default "Home" -}}
+    {{- else if and (ne .Params.element nil) (ne .Params.key_topic nil) -}}
+      {{- if and (ne $currentEl nil) (eq (printf "%v" .Params.element) (printf "%v" $currentEl)) -}}
+        {{- $label = printf "KT %v: %s" .Params.key_topic .Title -}}
+      {{- else -}}
+        {{- $label = printf "Element %v · KT %v: %s" .Params.element .Params.key_topic .Title -}}
+      {{- end -}}
+    {{- else if and .Params.subelement (ne .Params.element nil) -}}
+      {{- if or (eq $currentEl nil) (ne (printf "%v" .Params.element) (printf "%v" $currentEl)) -}}
+        {{- $label = printf "Element %v · %s" .Params.element .Title -}}
+      {{- end -}}
+    {{- end -}}
+    <a class="nav-card-btn nav-prev" href="{{ .RelPermalink }}" rel="prev">
+      <span class="nav-dir"><span aria-hidden="true">←</span> Previous</span>
+      <span class="nav-name">{{ $label }}</span>
+    </a>
+  {{- end -}}
+
+  {{- with $next -}}
+    {{- $label := .Title -}}
+    {{- if .IsHome -}}
+      {{- $label = site.Params.home_nav_label | default .Title | default "Home" -}}
+    {{- else if and (ne .Params.element nil) (ne .Params.key_topic nil) -}}
+      {{- if and (ne $currentEl nil) (eq (printf "%v" .Params.element) (printf "%v" $currentEl)) -}}
+        {{- $label = printf "KT %v: %s" .Params.key_topic .Title -}}
+      {{- else -}}
+        {{- $label = printf "Element %v · KT %v: %s" .Params.element .Params.key_topic .Title -}}
+      {{- end -}}
+    {{- else if and .Params.subelement (ne .Params.element nil) -}}
+      {{- if or (eq $currentEl nil) (ne (printf "%v" .Params.element) (printf "%v" $currentEl)) -}}
+        {{- $label = printf "Element %v · %s" .Params.element .Title -}}
+      {{- end -}}
+    {{- end -}}
+    <a class="nav-card-btn nav-next" href="{{ .RelPermalink }}" rel="next">
+      <span class="nav-dir">Next <span aria-hidden="true">→</span></span>
+      <span class="nav-name">{{ $label }}</span>
+    </a>
+  {{- end -}}
+</nav>
+{{- end -}}

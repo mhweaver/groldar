@@ -1,0 +1,12 @@
+name = "groldar-lookout"
+license = "MIT"
+description = "USGS topographic quad map and alpine radio-relay station: soft birch canvas, forest-pine accents, terracotta elevation contours, sturdy utility styling, and fire-tower night mode."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-lookout"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-lookout/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "topographic", "forest", "green", "outdoor", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

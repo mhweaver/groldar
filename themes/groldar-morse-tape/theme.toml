@@ -1,0 +1,12 @@
+name = "groldar-morse-tape"
+license = "MIT"
+description = "Historic wireless telegraph station: warm cream ticker-tape paper, espresso walnut ink, burnished brass rules, perforated dot-row borders, and typewriter headings with Morse dot-dash accents."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-morse-tape"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-morse-tape/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "telegraph", "morse", "vintage", "brass", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

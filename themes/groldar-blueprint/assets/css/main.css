@@ -1513,8 +1513,11 @@ body {
   font-size: 12px;
   letter-spacing: 0.14em;
 }
-:root:has(> head > meta[name="color-scheme"][content="dark"]) .brand-badge,
-:root:not(:has(> head > meta[name="color-scheme"][content="light"])) .brand-badge { color: var(--bp-cyan); }
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .brand-badge { color: #7ed4ff; }
+:root:has(> head > meta[name="color-scheme"][content="light"]) .brand-badge { color: #f0f7ff; }
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .brand-badge { color: #7ed4ff; }
+}
 .brand-title { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; color: var(--bp-white); }
 .stat-pill { border-radius: 0; background: rgb(8 32 63 / 0.5); border: 1px solid #4c82bd; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--bp-white); }
 .icon-btn, .menu-btn { border-radius: 0; border: 1px solid #5b8fc9; background: transparent; color: var(--bp-white); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }
