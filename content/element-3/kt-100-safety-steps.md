@@ -20,57 +20,47 @@ sources:
   - "Original engineering synthesis (public-domain lightning protection, GFI circuits, and electrical shop safety)"
 ---
 
-## Overview & Commercial Radio Context
+Station reliability and personal survival depend on physical safeguards applied both outside at the tower base and inside at the service bench. Effective field practice combines **lightning grounding** and **shorted-stub coaxial protectors** with **Ground Fault Interrupter (GFI/GFCI)** AC receptacles, **power-tool eye protection**, and **Class C electrical fire** readiness—complementing the site standards in [Installation Codes & Procedures]({{< relref "/element-3/kt-80-installation-codes-procedures.md" >}}) and the bench rework habits in [Repair Procedures]({{< relref "/element-3/kt-79-repair-procedures.md" >}}).
 
-The 100th and final Key Topic of FCC Element 3 closes with the everyday physical safety disciplines that keep radio technicians alive and transmitter sites standing: **lightning grounding physics** (understanding both what surge arrestors *can* do and what *no* device can stop), **shorted-stub coaxial lightning protectors**, **Ground Fault Interrupter (GFI/GFCI) AC outlets**, **power-tool eye protection**, and **Class C electrical fire safety** (including an important heads-up on a famous printed quirk in Question `3-100Q4` of the 2009 FCC Element 3 pool!).
+## Lightning Protection Physics and Station Grounding
 
----
+### 1. Direct Lightning Strikes vs. Surge Suppression
+A direct lightning strike delivers $30{,}000$ to $200{,}000+$ amperes at tens of millions of volts within microseconds. Although coaxial surge arrestors, bonded equipment cabinets, and perimeter ground rings greatly reduce damage from *induced* nearby surges and static buildup, **there is no device to protect a transmitting station from a direct hit from lightning** {{< q "3-100Q1" >}}. Sound station design routes surge energy outside to earth—and disconnects unessential antennas ahead of severe storms—without assuming an inline protector can withstand a direct strike.
 
-## Lightning Protection Physics & Station Grounding
+### 2. Avoiding Sharp Bends in Station Ground Leads
+Because a lightning pulse has a microsecond rise time, its current behaves like high-frequency RF energy rather than 60 Hz AC. Bending a heavy copper ground strap into a sharp $90^\circ$ corner introduces localized **inductance** ($X_L = 2\pi f L$), creating a high-impedance barrier right at the turn. Station ground leads must therefore follow gradual, sweeping curves: avoiding sharp corners within a building is essential because **lightning will jump off of the ground lead because it is not able to make sharp bends** {{< q "3-100Q2" >}}, arcing across to nearby racks, plumbing, or personnel.
 
-### 1. Direct Lightning Strike Reality (`3-100Q1`)
-A single direct lightning bolt delivers $30{,}000$ to $200{,}000+$ amperes at tens of millions of volts in microseconds! While coaxial surge arrestors, grounded equipment cabinets, and perimeter ground rings dramatically reduce damage from *induced* nearby surges and static buildup, **there is no device to protect a transmitting station from a direct hit from lightning** {{< q "3-100Q1" >}}. Good engineering directs most of that energy outside to earth—and disconnects unessential antennas before storms—without ever assuming a small inline protector makes a radio room invincible to a direct strike!
+### 3. Shorted-Stub Coaxial Lightning Protectors
+Applying the impedance-inversion behavior of [Transmission Lines]({{< relref "/element-3/kt-66-transmission-lines.md" >}}), VHF/UHF commercial sites commonly install **quarter-wave shorted-stub lightning protectors** inline with antenna feedlines:
 
-### 2. Why Ground Leads Must Never Have Sharp 90° Bends (`3-100Q2`)
-A lightning strike is *not* slow 60 Hz AC—its razor-fast microsecond rise time acts like an ultra-high-frequency RF pulse! Making a sharp $90^\circ$ right-angle bend in a heavy copper ground strap adds sharp localized **inductance** ($X_L = 2\pi f L$), creating a massive inductive impedance wall right at the corner that drives millions of volts of side-flash!
+- At DC and low-frequency lightning surges, the internal stub acts as a heavy copper short to ground, shunting surge current off the center conductor into the ground bus.
+- At the **tuned operating RF band** (where the stub measures $\lambda/4$), that short transforms into a high-impedance open circuit, allowing the desired radio signal to pass with minimal loss.
+- Outside its design band, the stub is no longer $\lambda/4$ long and either attenuates or shorts out radio signals.
 
-Therefore, station ground leads must always follow gentle, sweeping gradual curves (typically minimum 8-inch bend radius): **the purpose of not putting sharp corners on ground leads within a building is that lightning will jump off of the ground lead because it is not able to make sharp bends** {{< q "3-100Q2" >}} (arcing explosively into nearby racks, pipes, or personnel!).
+Because quarter-wave resonance is inherently narrowband, **shorted-stub protectors operate only at their tuned frequency band** rather than across all frequencies {{< q "3-100Q5" >}}.
 
-### 3. Shorted-Stub Coaxial Lightning Protectors (`3-100Q5`)
-Remember the quarter-wave shorted coaxial stub from Key Topic 66 (`3-66J5`)? Commercial VHF/UHF tower sites widely install **quarter-wave shorted-stub lightning protectors** (like PolyPhaser quarter-wave arrestors):
-- At DC and low lightning surge frequencies, the internal quarter-wave stub is a heavy solid copper **dead short to ground**, shunting massive surge current cleanly off the center conductor into the ground bus!
-- At the **tuned operating RF band** (where the stub is exactly $\lambda/4$ long), that short transforms into a high-impedance **open circuit**, letting the radio signal pass to the antenna with almost zero loss!
-- Outside its designed operating frequency band, however, the stub no longer measures $\lambda/4$ and heavily reflects or shorts out radio signals!
+## Electrical Shop Safety: GFI Receptacles, Eye Protection, and Electrical Fires
 
-Because quarter-wave resonance is inherently narrow, **shorted-stub protectors operate only within their tuned frequency band** {{< q "3-100Q5" >}}.
+### 1. Ground Fault Interrupter (GFI / GFCI) Receptacles
+On damp boat docks, concrete transmitter-room floors, and grounded metal benches, a faulty AC cord or wet chassis can leak lethal 60 Hz current through a technician's body to earth while drawing far less than the 15 or 20 amperes required to trip a standard breaker. A **GFI (Ground Fault Interrupter / GFCI)** receptacle continuously compares outgoing current on the hot conductor with returning current on the neutral conductor using a differential current transformer. If as little as **5 milliamperes** leaks through an unintended ground path, the device opens the circuit in milliseconds before ventricular fibrillation occurs. Specifically, **a GFI electrical socket is used to prevent electrical shock by sensing ground path current and shutting the circuit down** {{< q "3-100Q6" >}}.
 
----
+*(When servicing high-voltage DC transmitters or radar modulators, AC mains protection alone is not enough: allow at least five [RC time constants]({{< relref "/element-3/kt-14-rc-time-constants-1.md" >}}) for bleeder resistors to drain filter capacitors and manually ground high-voltage nodes with an insulated probe as described in [Element 8 Safety]({{< relref "/element-8/kt-50-safety.md" >}}).)*
 
-## Electrical Shop & Workbench Safety: GFI Sockets, Eye Protection, and Electrical Fires
+### 2. Power Tool and Shop Eye Protection
+Drilling steel rack rails, fiberglass bulkheads, or aluminum antenna brackets throws sharp metal shavings and shattered bit fragments unpredictably in every direction. **Never use a power drill without eye protection** {{< q "3-100Q3" >}}—wear ANSI-rated safety glasses or goggles during every drilling, cutting, or soldering operation.
 
-### 1. Ground Fault Interrupter (GFI / GFCI) Electrical Sockets (`3-100Q6`)
-On damp boat docks, concrete transmitter-shack floors, and grounded metal repair benches, a frayed AC power cord can leak lethal 60 Hz current through a technician's body to earth ground—while drawing far less than the 15 or 20 amperes needed to trip a standard circuit breaker!
+### 3. Electrical Short-Circuit Fires and Class C Agents
+In commercial electrical and marine firefighting practice, a fire fueled by an energized electrical short circuit is a **Class C fire** (compared with Class A for ordinary combustibles and Class B for flammable liquids). Never apply water or conductive foam to energized equipment; use a **non-conductive extinguishing agent** such as **carbon dioxide ($\text{CO}_2$)** or a clean halocarbon agent (e.g., Halotron or FM-200) that smothers combustion without conducting current or leaving corrosive residue across circuit boards.
 
-A **GFI (Ground Fault Interrupter / GFCI)** receptacle continuously compares outgoing current on the Hot wire against returning current on the Neutral wire using a tiny differential current transformer. If even **5 milliamperes** leaks away through a person or wet chassis to ground (an imbalance between hot and neutral!), the GFI snaps the AC circuit open in milliseconds—before heart fibrillation can occur! Formally, **a GFI electrical socket is used to prevent electrical shock by sensing ground path current and shutting the circuit down** {{< q "3-100Q6" >}}.
-
-### 2. Power Drill & Shop Eye Protection (`3-100Q3`)
-Drilling steel rack rails, fiberglass boat bulkheads, or aluminum antenna brackets flings razor-hot metal curls and shattered drill-bit shards unpredictably in every direction. **Should you ever use a power drill without eye protection? No!** {{< q "3-100Q3" >}}—always wear ANSI-rated safety glasses or goggles, with zero exceptions.
-
-### 3. Electrical Short-Circuit Fires — Class C Safety & the `3-100Q4` Pool Quirk (`3-100Q4`)
-In real-world commercial electrical and marine safety:
-- A fire caused by an energized electrical short circuit is a **Class C fire** (Class A = ordinary combustibles like wood/paper; Class B = flammable liquids; **Class C** = energized electrical equipment).
-- Never spray water or conductive foam onto an energized electrical fire—you risk fatal electrocution! Preferred extinguishing agents for energized electronics and radio racks are **non-conductive clean agents** such as **carbon dioxide ($\text{CO}_2$)** or clean-agent halocarbon extinguishers (e.g., Halon / FM-200 / Halotron), which smother the fire without conducting electricity or leaving corrosive dry-chemical residue inside expensive transceivers!
-
-**Important FCC 2009 Exam Pool Note (`3-100Q4`):** Due to a famous unresolved clerical/table-reference quirk in the official 2009 FCC Element 3 PDF (`Element 3_0.pdf`), the four printed answer choices for Question `3-100Q4` (asking about electrical short-circuit fire class and preferred extinguishing agent) literally read `A. FE28`, `B. FE29`, `C. FE30`, `D. FE31`—and the official FCC Answer Key strictly grades **`C. FE30`** {{< q "3-100Q4" >}}! Know both the real-world lifesaving rule (**Class C fire / non-conductive $\text{CO}_2$ or clean agent**) for your career AND **`FE30`** (`C`) in case `3-100Q4` appears verbatim on your commercial exam!
+*FCC 2009 Pool Note:* Due to an unresolved clerical table-reference error in the official 2009 FCC Element 3 pool, the four printed answer choices for Question `3-100Q4` appear as `FE28`, `FE29`, `FE30`, and `FE31`, with **`FE30`** keyed as the official exam answer {{< q "3-100Q4" >}}. Keep the real-world **Class C / $\text{CO}_2$ or clean-agent** standard foremost on the job while recognizing **`FE30`** in the 2009 pool.
 
 {{< diagram src="diagrams/e3-kt100/lightning-gfi-and-shop-safety.svg" caption="Lightning ground routing, quarter-wave shorted-stub protector, GFCI outlet protection, drill eye PPE, and Class C electrical fire safety (3-100Q1–3-100Q6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Direct Lightning Hit (`3-100Q1`):** Do *not* pick "Lightning protector"—the official truth is **there is no device to protect a station from a direct hit from lightning**!
-- **Shorted-Stub Protector Bandwidth (`3-100Q5`):** Works **only at the tuned frequency band** (quarter-wave resonance is inherently band-specific!).
-- **Famous `3-100Q4` Clerical Pool Code:** Remember **`C. FE30`** for the literal 2009 FCC pool question while keeping real-world **Class C / $\text{CO}_2$** fire safety ingrained on the job!
+- **Direct Lightning Strikes:** No inline arrestor or cabinet ground can stop a direct bolt—**there is no device to protect a station from a direct hit from lightning** {{< q "3-100Q1" >}}, and ground leads avoid sharp corners because **lightning will jump off of the ground lead because it is not able to make sharp bends** {{< q "3-100Q2" >}}.
+- **Shorted-Stub Protectors:** Quarter-wave coaxial arrestors do not work across all frequencies; they operate **only at the tuned frequency band** {{< q "3-100Q5" >}}.
+- **GFI and Shop Safety:** A GFI socket prevents **electrical shock by sensing ground path current and shutting the circuit down** {{< q "3-100Q6" >}}, and a power drill must **never** be used without eye protection {{< q "3-100Q3" >}}.
+- **Electrical Fire Pool Code:** Real-world energized short-circuit fires are **Class C** (extinguished with non-conductive $\text{CO}_2$ or clean agents), while the literal 2009 FCC pool table code keyed for `3-100Q4` is **`FE30`** {{< q "3-100Q4" >}}.
 
 {{< pool-quiz >}}

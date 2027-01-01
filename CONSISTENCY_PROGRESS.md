@@ -255,7 +255,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-97-inmarsat-communications-systems-2.md`
 - `content/element-3/kt-98-gps.md`
 
-### [ ] E3-Q: Element 3 Subelement Q: SAFETY
+### [x] E3-Q: Element 3 Subelement Q: SAFETY
 - `content/element-3/subelement-q/_index.md`
 - `content/element-3/kt-99-radiation-exposure.md`
 - `content/element-3/kt-100-safety-steps.md`
