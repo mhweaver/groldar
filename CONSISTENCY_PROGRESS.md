@@ -137,7 +137,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-22-voltage-regulators-zener-diodes.md`
 - `content/element-3/kt-23-scrs-triacs.md`
 
-### [ ] E3-C2: Element 3 Subelement C: Components (Part 2: KT 24–28)
+### [x] E3-C2: Element 3 Subelement C: Components (Part 2: KT 24–28)
 - `content/element-3/kt-24-diodes.md`
 - `content/element-3/kt-25-transistors-1.md`
 - `content/element-3/kt-26-transistors-2.md`
