@@ -20,6 +20,8 @@ sources:
   - "USCG NAVCEN — GMDSS Overview & Sea Areas A1–A4"
 ---
 
+The Global Maritime Distress and Safety System (GMDSS) unifies satellite alerting, terrestrial digital selective calling, and survival-craft locating beacons into an automated worldwide safety network.
+
 ## Why GMDSS Replaced Manual Morse Code
 
 Under the old radiotelegraph system, a sinking ship sent manual SOS dots and dashes hoping another vessel within a few hundred miles happened to have a radio officer listening on 500 kHz. The **Global Maritime Distress and Safety System (GMDSS)** replaced that ship-to-ship gamble with an automated, satellite-and-digital safety net.
@@ -30,7 +32,7 @@ At its core, both the **fundamental concept** and **primary purpose** of GMDSS a
 
 GMDSS shifts the center of distress coordination ashore. It is primarily based on **linking search and rescue (SAR) authorities ashore with shipping in the immediate vicinity** of a ship in distress or needing assistance {{< q "1-12B4" >}}. In practice, that single architecture achieves three simultaneous goals {{< q "1-12B3" >}}:
 
-1. **Shoreside SAR authorities** are alerted rapidly to a distress situation (via 406 MHz EPIRB, satellite, or HF/MF/VHF DSC).
+1. **Shoreside SAR authorities** are alerted rapidly to a distress situation (via 406 MHz EPIRB, satellite, or HF/MF/VHF [DSC]({{< relref "/element-1/kt-01-equipment-requirements.md" >}})).
 2. **Nearby ships** in the immediate vicinity receive rapid alerts so they can divert immediately.
 3. **Both shore and vessels** cooperate in a **coordinated SAR operation with minimum delay**.
 
@@ -38,9 +40,9 @@ GMDSS shifts the center of distress coordination ashore. It is primarily based o
 
 ## Vessel Responsibilities and Who Must Carry GMDSS
 
-GMDSS succeeds only when every equipped vessel pulls its weight in the network. Under GMDSS, **every ship** carries the responsibility to be able to **perform the communications functions essential for the safety of the ship itself and of other ships** {{< q "1-12B5" >}}—including distress alerting, SAR coordination, on-scene communications, locating signals (SARTs), and receiving Maritime Safety Information (NAVTEX/SafetyNET).
+GMDSS succeeds only when every equipped vessel pulls its weight in the network. Under GMDSS, **every ship** carries the responsibility to be able to **perform the communications functions essential for the safety of the ship itself and of other ships** {{< q "1-12B5" >}}—including distress alerting, SAR coordination, on-scene communications, locating signals (SARTs), and receiving Maritime Safety Information (NAVTEX/SafetyNET), as detailed in [Subelement D]({{< relref "/element-1/subelement-d/_index.md" >}}). *(For the technician-level wiring, NMEA interfaces, and maintenance of these shipboard systems, see [Element 3 Subelement N]({{< relref "/element-3/subelement-n/_index.md" >}}).)*
 
-Internationally, GMDSS carriage is **required for SOLAS Convention ships of 300 gross tonnage or more** (along with passenger vessels carrying more than 12 passengers on international voyages) {{< q "1-12B6" >}}. Smaller domestic or voluntary vessels may still adopt individual GMDSS pieces—like VHF-DSC and a 406 MHz EPIRB—for their own safety, even though they fall outside the mandatory SOLAS threshold.
+Internationally, GMDSS carriage is **required for SOLAS Convention ships of 300 gross tonnage or more** (along with passenger vessels carrying more than 12 passengers on international voyages) {{< q "1-12B6" >}}, with dedicated operator staffing covered in [License Requirements]({{< relref "/element-1/kt-02-license-requirements.md" >}}). Smaller domestic or voluntary vessels may still adopt individual GMDSS pieces—like VHF-DSC and a 406 MHz EPIRB—for their own safety, even though they fall outside the mandatory SOLAS threshold.
 
 ## Quick Exam Checkpoints
 

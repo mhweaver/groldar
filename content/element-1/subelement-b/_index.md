@@ -16,14 +16,14 @@ If Subelement A establishes the *rules* of a maritime radio station, Subelement 
 
 ## Learning Objectives
 
-Across the six Key Topics in Subelement B, you will master:
+Across the six Key Topics in Subelement B, you will cover:
 
-- **Bridge-to-Bridge Operations (KT 7):** The purpose of Coast Guard Vessel Traffic Service (VTS), the 1-watt norm and high-power exceptions on VHF Channel 13, and vessel-name identification.
-- **Operating Procedures — Part 1 (KT 8):** Listening before transmitting, coast-station traffic lists and authority over routine ship traffic, moving off 2182 kHz / Channel 16 after initial contact, and the core priority hierarchy.
-- **Operating Procedures — Part 2 (KT 9):** When interference to a public coast station is permitted (distress only), 15-minute station identification rules, the 30-second / 2-minute calling rule on calling channels, working-frequency calling, and the International Phonetic Alphabet.
-- **Distress Communications (KT 10):** What defines a `MAYDAY` distress condition, the exact priority order of maritime traffic, and the required contents of a radiotelephone distress call and message.
-- **Urgency and Safety Communications (KT 11):** Distinguishing `PAN-PAN` (urgency) from `SECURITE` (safety), who may authorize an urgency signal, and typical examples of each.
-- **GMDSS (KT 12):** How the Global Maritime Distress and Safety System automates emergency alerting by linking shore search-and-rescue authorities with nearby shipping across SOLAS vessels of 300 gross tons or more.
+- **[Bridge-to-Bridge Operations (KT 7)]({{< relref "/element-1/kt-07-bridge-to-bridge-operations.md" >}}):** The purpose of Coast Guard Vessel Traffic Service (VTS), the 1-watt norm and high-power exceptions on VHF Channel 13, and vessel-name identification.
+- **[Operating Procedures — Part 1 (KT 8)]({{< relref "/element-1/kt-08-operating-procedures-1.md" >}}):** Listening before transmitting, coast-station traffic lists and authority over routine ship traffic, moving off 2182 kHz / Channel 16 after initial contact, and the core priority hierarchy.
+- **[Operating Procedures — Part 2 (KT 9)]({{< relref "/element-1/kt-09-operating-procedures-2.md" >}}):** When interference to a public coast station is permitted (distress only), 15-minute station identification rules, the 30-second / 2-minute calling rule on calling channels, working-frequency calling, and the International Phonetic Alphabet.
+- **[Distress Communications (KT 10)]({{< relref "/element-1/kt-10-distress-communications.md" >}}):** What defines a `MAYDAY` distress condition, the exact priority order of maritime traffic, and the required contents of a radiotelephone distress call and message.
+- **[Urgency and Safety Communications (KT 11)]({{< relref "/element-1/kt-11-urgency-and-safety-communications.md" >}}):** Distinguishing `PAN-PAN` (urgency) from `SECURITE` (safety), who may authorize an urgency signal, and typical examples of each.
+- **[GMDSS (KT 12)]({{< relref "/element-1/kt-12-gmdss.md" >}}):** How the Global Maritime Distress and Safety System automates emergency alerting by linking shore search-and-rescue authorities with nearby shipping across SOLAS vessels of 300 gross tons or more.
 
 ## The Guiding Principle
 

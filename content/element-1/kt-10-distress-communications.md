@@ -19,6 +19,8 @@ sources:
   - "47 CFR § 80.91, § 80.311–§ 80.325 — Distress communications and priority (eCFR)"
 ---
 
+Distress traffic sits at the top of the maritime priority hierarchy, overriding every routine, safety, and urgency exchange on the air.
+
 ## What Counts as Distress (`MAYDAY`)
 
 In maritime radio, **Distress** is reserved for the gravest emergencies—specifically an internationally recognized communication signaling that a station is threatened by **grave and imminent danger and requests immediate assistance** (**47 CFR § 80.314**) {{< q "1-10B3" >}}. The spoken distress word is **`MAYDAY`** (from the French *m'aider*, "help me").
@@ -27,7 +29,7 @@ In maritime radio, **Distress** is reserved for the gravest emergencies—specif
 
 ## Highest Priority in Maritime Service
 
-Under **47 CFR § 80.91**, the maritime priority ladder leaves zero room for debate: **Distress calls stand highest**, followed by communications preceded by **Urgency (`PAN-PAN`)**, then **Safety (`SECURITE`)** {{< q "1-10B2" >}}. Every other communication—routine ship business, port calls, and even non-distress government traffic—sits *below* those three safety tiers {{< q "1-10B4" >}}.
+Under **47 CFR § 80.91**, the maritime priority ladder is unambiguous: **Distress calls stand highest**, followed by communications preceded by [Urgency (`PAN-PAN`) and Safety (`SECURITE`)]({{< relref "/element-1/kt-11-urgency-and-safety-communications.md" >}}) {{< q "1-10B2" >}}. Every other communication—routine ship business, port calls, and even non-distress government traffic—sits *below* those three safety tiers {{< q "1-10B4" >}}.
 
 {{< diagram src="diagrams/e1-kt10/distress-priority-sequence.svg" caption="Figure 1. Left: Maritime communication priority hierarchy placing MAYDAY (Distress) above PAN-PAN (Urgency), SECURITE (Safety), and routine traffic. Right: The four-step radiotelephone MAYDAY call and message structure." >}}
 
@@ -41,7 +43,7 @@ In full radiotelephone form, speak slowly and distinctly and include all three p
 2. **Position and vessel description:** Latitude and longitude (or bearing/distance from a charted landmark), plus rescue-aiding details such as **length, color, type of vessel, and number of persons on board (POB)**.
 3. **Nature of distress and assistance required:** Fire, flooding, sinking, dismasted, man overboard, and what immediate help is needed.
 
-Repeat the call and message at intervals until acknowledged. If nobody answers on the primary distress frequency (VHF Ch 16 or 2182 kHz), **47 CFR § 80.311** authorizes a vessel in distress to use **any means and any available frequency** to attract attention and obtain help.
+Repeat the call and message at intervals until acknowledged. If nobody answers on the primary distress frequencies monitored under [Watchkeeping]({{< relref "/element-1/kt-03-watchkeeping.md" >}}) (VHF Ch 16 or 2182 kHz), **47 CFR § 80.311** authorizes a vessel in distress to use **any means and any available frequency** to attract attention and obtain help. Stations hearing or handling distress traffic must also enter a summary in the station logbook ([Log Entries]({{< relref "/element-1/kt-05-log-entries.md" >}})).
 
 ## Quick Exam Checkpoints
 

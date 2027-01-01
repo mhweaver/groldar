@@ -19,6 +19,8 @@ sources:
   - "47 CFR § 80.91, § 80.92, § 80.94, § 80.109, § 80.116 — General maritime operating procedures (eCFR)"
 ---
 
+Shared maritime frequencies rely on disciplined operating habits so emergency calls and routine ship traffic do not interfere with one another. The procedures below establish listen-first etiquette, coast-station traffic control, prompt clearing of calling channels, and the emergency priority hierarchy.
+
 ## Listen Before You Key the Mic
 
 Marine radio channels are shared resources—nobody owns an exclusive frequency (**47 CFR § 80.87**). The single best way to prevent or minimize interference to other stations is simple discipline: **monitor the frequency first to make sure it is not already in use** before you transmit (**47 CFR § 80.92(a)**) {{< q "1-8B1" >}}. Reducing power helps limit footprint once you transmit, and changing frequency fixes interference after the fact, but listening first avoids stepping on an active call altogether.
@@ -34,11 +36,11 @@ Two related coast-station practices appear on the exam:
 
 ## Clear Calling Frequencies Promptly
 
-International calling-and-distress channels—**2182 kHz** (MF) and **VHF Channel 16 (156.8 MHz)**—exist solely to *establish initial contact* and carry emergency traffic. Once two stations make contact on 2182 kHz or Channel 16, they **must switch to an authorized working frequency** to exchange their actual messages {{< q "1-8B4" >}}. Leaving two ships chatting about cargo schedules or harbor logistics on Channel 16 blocks distress calls for everyone within range.
+International calling-and-distress channels—**2182 kHz** (MF) and **VHF Channel 16 (156.8 MHz)**, both continuously monitored under [Watchkeeping]({{< relref "/element-1/kt-03-watchkeeping.md" >}})—exist solely to *establish initial contact* and carry emergency traffic. Once two stations make contact on 2182 kHz or Channel 16, they **must switch to an authorized working frequency** to exchange their actual messages {{< q "1-8B4" >}}, following the timing limits detailed in [Operating Procedures-2]({{< relref "/element-1/kt-09-operating-procedures-2.md" >}}). Leaving two ships chatting about cargo schedules or harbor logistics on Channel 16 blocks distress calls for everyone within range.
 
 ## Order of Priority
 
-Every maritime operator must know the core priority ladder cold (**47 CFR § 80.91**):
+Every maritime operator must know the core priority hierarchy (**47 CFR § 80.91**):
 
 1. **Distress** (`MAYDAY`) — grave and imminent danger; absolute highest priority.
 2. **Urgency** (`PAN-PAN`) — very urgent message concerning the safety of a vessel, aircraft, or person.

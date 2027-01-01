@@ -22,7 +22,7 @@ sources:
 
 ## Why Maritime Radio Needs Two Tiers Below `MAYDAY`
 
-Not every serious situation at sea involves a sinking hull or imminent loss of life. Calling `MAYDAY` for a broken propeller shaft or a gale warning would drown out vessels truly fighting to stay afloat. Maritime rules therefore define two distinct priority tiers beneath Distress: **Urgency (`PAN-PAN`)** and **Safety (`SECURITE`)**.
+Not every serious situation at sea involves a sinking hull or imminent loss of life. Calling `MAYDAY` for a broken propeller shaft or a gale warning would drown out vessels truly fighting to stay afloat. Maritime rules therefore define two distinct priority tiers beneath [Distress (`MAYDAY`)]({{< relref "/element-1/kt-10-distress-communications.md" >}}): **Urgency (`PAN-PAN`)** and **Safety (`SECURITE`)**.
 
 ## Urgency Communications (`PAN-PAN`)
 
@@ -41,7 +41,9 @@ Because `PAN-PAN` clears the frequency and requires listening stations to monito
 
 One step below Urgency sits the **Safety** tier. A Safety transmission alerts nearby mariners that your station is **about to transmit an important navigational or meteorological warning**—such as a storm warning, dangerous ice, a submerged wreck, a drifting shipping container, or an extinguished lighthouse (**47 CFR § 80.329**) {{< q "1-11B3" >}}.
 
-The internationally recognized radiotelephony Safety signal is **`"SECURITE"`** (pronounced *say-cure-ih-tay*, as in French), **spoken three times** and followed by the station call sign or vessel identification spoken three times {{< q "1-11B6" >}}. *(Historic Morse radiotelegraphy uses `TTT` sent three times.)* Do not fall for the distractor `"SAFETY"`—the official FCC/ITU voice call word is **`SECURITE`**. Stations hearing `SECURITE` must refrain from interfering with the warning message.
+The internationally recognized radiotelephony Safety signal is **`"SECURITE"`** (pronounced *say-cure-ih-tay*, as in French), **spoken three times** and followed by the station call sign or vessel identification spoken three times {{< q "1-11B6" >}}. *(Historic Morse radiotelegraphy uses `TTT` sent three times.)* The official FCC and ITU voice call word is **`SECURITE`**, not `"SAFETY"`. Stations hearing `SECURITE` must refrain from interfering with the warning message.
+
+Under the station recordkeeping rules in [Log Entries]({{< relref "/element-1/kt-05-log-entries.md" >}}), urgency communications and non-VHF safety communications affecting the vessel must be logged, whereas routine VHF safety broadcasts are exempt from mandatory logging.
 
 ## Quick Comparison: Distress vs. Urgency vs. Safety
 
@@ -58,8 +60,8 @@ The internationally recognized radiotelephony Safety signal is **`"SECURITE"`** 
 | Typical Urgency transmission | **Medical request below Distress** / critical weather above Safety | {{< q "1-11B1" >}} |
 | International radiotelephony Urgency signal | **`PAN-PAN`** spoken **three times** | {{< q "1-11B2" >}} |
 | What a Safety transmission is | Notice of an important **navigation or weather warning** | {{< q "1-11B3" >}} |
-| Who may authorize an Urgency signal | **Master of ship OR person responsible for mobile station** | {{< q "1-11B4" >}} |
+| Who may authorize an Urgency signal | **Master of ship or person responsible for mobile station** | {{< q "1-11B4" >}} |
 | Urgency has lower priority than | **Distress** only | {{< q "1-11B5" >}} |
-| Safety signal call word (spoken ×3) | **`SECURITE`** (never `"SAFETY"`) | {{< q "1-11B6" >}} |
+| Safety signal call word (spoken ×3) | **`SECURITE`** (not `"SAFETY"`) | {{< q "1-11B6" >}} |
 
 {{< pool-quiz >}}

@@ -20,6 +20,8 @@ sources:
   - "47 CFR § 80.102(f) — Bridge-to-bridge station identification (eCFR)"
 ---
 
+Bridge-to-bridge radiotelephony gives vessels in close quarters a dedicated, short-range voice channel for passing and maneuvering agreements. It operates alongside the general safety watches covered in [Watchkeeping]({{< relref "/element-1/kt-03-watchkeeping.md" >}}) and the channel-plan details in [VHF Channel Selection]({{< relref "/element-1/kt-14-vhf-channel-selection.md" >}}).
+
 ## Vessel Traffic Service (VTS)
 
 Busy harbors, narrow channels, and crowded approaches carry high collision and grounding risk. In designated U.S. water areas, the U.S. Coast Guard operates a **Vessel Traffic Service (VTS)** to coordinate vessel movements and prevent collisions, groundings, and environmental harm {{< q "1-7B1" >}}. Think of VTS as maritime traffic advisory and coordination for ships entering or transiting high-density waterways.
@@ -32,7 +34,7 @@ In most U.S. waters, the designated bridge-to-bridge frequency is **VHF Channel 
 
 ## Why Channel 13 Defaults to 1 Watt—and When High Power Is Legal
 
-Because bridge-to-bridge traffic only concerns vessels close enough to meet or pass each other, transmitters on Channel 13 are normally limited to **1 watt** low power. Keeping range short prevents a tug ten miles upriver from talking over two ships negotiating a meeting arrangement right outside your harbor mouth.
+Because bridge-to-bridge traffic only concerns vessels close enough to meet or pass each other, transmitters on Channel 13 are normally limited to **1 watt** low power. Keeping range short prevents a tug ten miles upriver from talking over two ships negotiating a meeting arrangement outside a harbor mouth.
 
 There are, however, specific safety situations where exceeding 1 watt is lawful:
 

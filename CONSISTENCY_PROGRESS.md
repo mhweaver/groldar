@@ -76,7 +76,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-1/kt-05-log-entries.md`
 - `content/element-1/kt-06-miscellaneous-rules-regulations.md`
 
-### [ ] E1-B: Element 1 Subelement B: Communications Procedures
+### [x] E1-B: Element 1 Subelement B: Communications Procedures
 - `content/element-1/subelement-b/_index.md`
 - `content/element-1/kt-07-bridge-to-bridge-operations.md`
 - `content/element-1/kt-08-operating-procedures-1.md`
