@@ -1,0 +1,12 @@
+name = "groldar-graphite"
+license = "MIT"
+description = "Utilitarian stationery and industrial-design notebook: soft stone-ash paper, medium-weight typography with generous whitespace, whisper-thin rules, monochrome tonal chips, and zero bright brand colors."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-graphite"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-graphite/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "minimal", "monochrome", "stationery", "calm", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

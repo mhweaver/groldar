@@ -1,0 +1,61 @@
+{{- /*
+  Returns a flat slice of all content pages in prefix (pre-order) traversal
+  order of the site's content tree:
+    1. Home page (`site.Home`)
+    2. Configured `[[params.guide_pages]]`, followed by any other top-level
+       regular pages (`site.Home.RegularPages.ByWeight`)
+    3. Configured `[[params.elements]]` sections (skipping any without content),
+       each walked in prefix order, followed by any remaining top-level sections
+       (`site.Sections.ByWeight`).
+
+  Call via `partialCached "content-order.html" site` so the slice is computed
+  once per build.
+*/ -}}
+{{- $state := newScratch -}}
+{{- $state.Set "pages" (slice) -}}
+{{- $state.Set "seen" (dict) -}}
+
+{{- /* 1. Root / Home page */ -}}
+{{- with site.Home -}}
+  {{- $state.Set "pages" (($state.Get "pages") | append .) -}}
+  {{- $state.Set "seen" (dict .RelPermalink true) -}}
+{{- end -}}
+
+{{- /* 2a. Configured top-level guide pages in site config order */ -}}
+{{- range $gp := (site.Params.guide_pages | default (slice)) -}}
+  {{- with site.GetPage $gp.page -}}
+    {{- $seen := $state.Get "seen" -}}
+    {{- if not (index $seen .RelPermalink) -}}
+      {{- $state.Set "pages" (($state.Get "pages") | append .) -}}
+      {{- $state.Set "seen" (merge $seen (dict .RelPermalink true)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* 2b. Any additional top-level regular pages not listed in guide_pages */ -}}
+{{- with site.Home -}}
+  {{- range .RegularPages.ByWeight -}}
+    {{- $seen := $state.Get "seen" -}}
+    {{- if not (index $seen .RelPermalink) -}}
+      {{- $state.Set "pages" (($state.Get "pages") | append .) -}}
+      {{- $state.Set "seen" (merge $seen (dict .RelPermalink true)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* 3a. Configured elements in site config order */ -}}
+{{- range $el := (site.Params.elements | default (slice)) -}}
+  {{- with site.GetPage (printf "/%s" $el.section) -}}
+    {{- partial "content-order-walk.html" (dict "page" . "state" $state) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* 3b. Any additional top-level sections not listed in params.elements */ -}}
+{{- range $sec := site.Sections.ByWeight -}}
+  {{- $seen := $state.Get "seen" -}}
+  {{- if not (index $seen $sec.RelPermalink) -}}
+    {{- partial "content-order-walk.html" (dict "page" $sec "state" $state) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- return ($state.Get "pages") -}}

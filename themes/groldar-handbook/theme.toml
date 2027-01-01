@@ -1,0 +1,12 @@
+name = "groldar-handbook"
+license = "MIT"
+description = "Unadorned engineering monograph modeled on cloth-bound university reference books: pure white page, oxblood burgundy accents, open typographic title page without a boxed hero, serif prose, and borderless rule-divided index columns."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-handbook"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-handbook/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "textbook", "editorial", "serif", "minimal", "academic", "dark-mode"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

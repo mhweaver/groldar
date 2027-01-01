@@ -1,0 +1,12 @@
+name = "groldar-broadsheet"
+license = "MIT"
+description = "Printed daily newspaper edition inspired by salmon-newsprint journals: warm blush stock, double-rule masthead, vertical column dividers instead of cards, dramatic tight serif headlines, and claret editorial accents."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-broadsheet"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-broadsheet/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "newspaper", "broadsheet", "editorial", "serif", "warm", "dark-mode"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

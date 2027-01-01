@@ -1,0 +1,12 @@
+{{- $opts := dict
+  "output" "mathml"
+  "displayMode" (eq .Type "block")
+  "throwOnError" true
+-}}
+{{- with transform.ToMath .Inner $opts -}}
+  {{- if eq $.Type "block" -}}
+    <div class="math-block">{{ . }}</div>
+  {{- else -}}
+    {{ . }}
+  {{- end -}}
+{{- end -}}
