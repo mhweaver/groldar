@@ -19,60 +19,49 @@ sources:
   - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
 ---
 
-## Overview & Commercial Radio Context
+Two closely related dimensionless ratios govern how widely a commercial VHF FM transmitter swings relative to its modulating audio: **modulation index** (introduced alongside Carson's bandwidth rule in [Oscillators & Modulators]({{< relref "/element-3/kt-53-oscillators-modulators.md" >}})) and **deviation ratio** (the transmitter's worst-case design specification). Distinguishing these two ratios—and understanding how direct FM is generated at the oscillator—connects transmitter alignment directly to receiver stages such as the [frequency discriminator]({{< relref "/element-3/kt-48-detectors.md" >}}) and [de-emphasis network]({{< relref "/element-3/kt-49-audio-squelch-circuits.md" >}}).
 
-When an FCC inspector or marine service technician aligns a commercial VHF FM transmitter on a service monitor, two closely related dimensionless ratios quantify how widely the carrier swings relative to the audio voice signal: **modulation index** (calculated for *any* instantaneous test tone and deviation) and **deviation ratio** (the worst-case design specification calculated strictly from *maximum* carrier deviation and *maximum* audio modulating frequency). Alongside those two definitions and calculations, this Key Topic highlights the cleanest physical method for generating a direct FM-phone signal inside a transmitter.
+## Modulation Index vs. Deviation Ratio
 
----
-
-## Modulation Index vs. Deviation Ratio: Spot the Exact Difference!
-
-Students frequently mix up these two twin formulas because their algebraic structure looks identical—the sole difference is the word **"maximum"**:
+These two ratios share the same algebraic form, differing only in whether the values represent an instantaneous tone or maximum transmitter limits:
 
 1. **Modulation Index ($m_f$):**
    Applies to *any* specific modulating audio frequency ($f_m$) and whatever carrier frequency deviation ($\Delta f$) it produces at that instant:
    $$m_f = \frac{\Delta f}{f_m}$$
-   Formally, **modulation index means the ratio between the deviation of a frequency modulated signal and the modulating frequency** {{< q "3-57H5" >}}. *(Notice Choice D in `3-57H5` sneaks in the word "maximum"—that's the definition of **deviation ratio**, NOT general modulation index!)*
+   Formally, **modulation index** is the ratio between the deviation of a frequency-modulated signal and the modulating frequency {{< q "3-57H5" >}}. Unlike deviation ratio, modulation index does not specify maximum system limits—it evaluates any operating tone and deviation.
 
 2. **Deviation Ratio ($D$):**
    A single fixed transmitter specification computed using the **maximum** rated carrier frequency deviation ($\Delta f_{\max}$) divided by the **highest (maximum)** audio modulating frequency ($f_{m(\max)}$) the transmitter's audio passband accepts:
    $$D = \frac{\Delta f_{\max}}{f_{m(\max)}}$$
-   Check both official phrasing variants:
-   - **The deviation ratio is the ratio of the maximum carrier frequency deviation to the highest audio modulating frequency** {{< q "3-57H1" >}}.
-   - **In an FM-phone signal, the term for the maximum deviation from the carrier frequency divided by the maximum audio modulating frequency is the deviation ratio** {{< q "3-57H6" >}}.
+   In transmitter design ratings, the **deviation ratio** is defined as the ratio of maximum carrier frequency deviation to the highest audio modulating frequency {{< q "3-57H1" >}}. Stated equivalently for an FM-phone signal, dividing the peak rated deviation from the carrier frequency by the upper audio modulating frequency limit yields the **deviation ratio** {{< q "3-57H6" >}}.
 
-### Worked Exam Deviation-Ratio Calculations
+### Worked Deviation-Ratio Calculations
 
-1. **Standard Wideband VHF Marine / Land-Mobile FM (`3-57H2`):**
-   Maximum frequency deviation $\Delta f_{\max} = \pm 5\text{ kHz}$; maximum modulation rate $f_{m(\max)} = 3\text{ kHz}$:
+1. **Standard Wideband VHF Marine / Land-Mobile FM:**
+   With a maximum frequency deviation $\Delta f_{\max} = \pm 5\text{ kHz}$ and a maximum modulation rate $f_{m(\max)} = 3\text{ kHz}$:
    $$D = \frac{5\text{ kHz}}{3\text{ kHz}} = 1.6667 \approx \mathbf{1.66}$$ {{< q "3-57H2" >}}
 
-2. **Wider-Deviation Commercial FM System (`3-57H3`):**
-   Maximum frequency swing $\Delta f_{\max} = \pm 7.5\text{ kHz}$; maximum modulation rate $f_{m(\max)} = 3.5\text{ kHz}$:
+2. **Wider-Deviation Commercial FM System:**
+   With a maximum frequency swing $\Delta f_{\max} = \pm 7.5\text{ kHz}$ and a maximum modulation rate $f_{m(\max)} = 3.5\text{ kHz}$:
    $$D = \frac{7.5\text{ kHz}}{3.5\text{ kHz}} = 2.1429 \approx \mathbf{2.14}$$ {{< q "3-57H3" >}}
 
-*(Quick sanity check on both calculations: Deviation is ALWAYS larger than audio rate in wideband FM voice, so the ratio MUST be greater than $1.0$! That immediately eliminates inverted distractors like `0.6` and `0.47`!)*
-
----
+In wideband FM voice systems, peak carrier deviation exceeds the maximum audio modulation rate, so the deviation ratio is greater than $1.0$ rather than an inverted fraction such as $0.6$ or $0.47$.
 
 ## Generating an FM-Phone Signal Directly
 
-Contrast how AM, SSB, and FM signals are born inside a transmitter:
-- Modulating the DC supply voltage to a Class C final amplifier varies its *amplitude* (creating high-level **AM / DSB**, NOT FM!).
-- Feeding audio and RF into a balanced modulator cancels the carrier to create **DSB-SC / SSB** (NOT FM!).
-- To vary the *frequency* of an RF carrier smoothly in step with your microphone audio, you modulate the frequency-determining oscillator itself—for example, applying the audio voltage across a varactor diode or reactance modulator right inside the VCO/oscillator tank!
+Different transmitter architectures impress voice onto a carrier in fundamentally different ways:
+- Varying the DC supply voltage to a Class C final amplifier changes its *amplitude*, producing high-level double-sideband AM rather than FM.
+- Combining audio and RF in a balanced modulator cancels the carrier to generate double-sideband suppressed-carrier (DSB-SC) or SSB rather than FM.
+- Varying the *frequency* of an RF carrier smoothly in step with microphone audio requires modulating the frequency-determining oscillator itself—for example, applying audio voltage across a varactor diode or reactance modulator inside a VCO tank circuit.
 
-Therefore, **an FM-phone signal can be produced in a transmitter by feeding the audio directly to the oscillator** {{< q "3-57H4" >}}. *(Then the constant-amplitude FM carrier passes safely through efficient nonlinear Class C frequency multipliers and power amplifiers without distortion!)*
+An FM-phone signal is produced directly in a transmitter by feeding the audio signal to the oscillator {{< q "3-57H4" >}}. Because the resulting FM carrier maintains constant amplitude, it can pass through efficient nonlinear Class C frequency multipliers and power amplifiers without distortion.
 
 {{< diagram src="diagrams/e3-kt57/fm-deviation-ratio-and-direct-fm.svg" caption="Direct FM generation block diagram and modulation index versus deviation ratio with worked examples (3-57H1–3-57H6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Spotting "Maximum" in `3-57H5` vs. `3-57H1`/`3-57H6`:**
-  - *No* "maximum" $\rightarrow$ **Modulation index** (`3-57H5`).
-  - **Maximum** deviation $\div$ **maximum/highest** audio frequency $\rightarrow$ **Deviation ratio** (`3-57H1`, `3-57H6`).
-- **Don't Invert the Fraction (`3-57H2`, `3-57H3`):** Always put **Carrier Deviation on TOP** and **Audio Modulation Rate on BOTTOM**: $5/3 = \mathbf{1.66}$ (not $3/5 = 0.6$); $7.5/3.5 = \mathbf{2.14}$ (not $3.5/7.5 = 0.47$).
+- **Modulation Index vs. Deviation Ratio:** **Modulation index** compares any FM deviation to its modulating frequency; **deviation ratio** divides **maximum** carrier deviation by the **maximum** (highest) audio modulating frequency.
+- **Fraction Order:** Keep carrier deviation in the numerator and audio modulating frequency in the denominator: $5/3 \approx \mathbf{1.66}$ and $7.5/3.5 \approx \mathbf{2.14}$.
+- **Direct FM Generation:** Feed modulating audio directly to the **oscillator** (whereas modulating the Class C supply voltage produces AM, and a balanced modulator produces DSB/SSB).
 
 {{< pool-quiz >}}

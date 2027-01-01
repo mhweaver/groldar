@@ -186,7 +186,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-55-ssb-transmitters.md`
 - `content/element-3/kt-56-technology.md`
 
-### [ ] E3-H: Element 3 Subelement H: Modulation
+### [x] E3-H: Element 3 Subelement H: Modulation
 - `content/element-3/subelement-h/_index.md`
 - `content/element-3/kt-57-frequency-modulation.md`
 - `content/element-3/kt-58-ssb-modulation.md`
