@@ -19,40 +19,32 @@ sources:
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
   - "Original engineering synthesis (public-domain marine radar display and control systems)"
 ---
+Display and signal-processing design brings together several foundational concepts across analog scopes and digital radar receivers: the **dead-ahead heading flash**, **bearing resolution**, **digital weak-target enhancement**, the **Nyquist sampling criterion** for practical analog-to-digital converters, **RC integration** of square waves, and using a **discriminator as a second detector** to suppress stationary land clutter.
 
-## Overview & Shipboard Context
+## PPI Presentation: Heading Flash, Bearing Resolution, and Stationary Clutter
 
-Subelement D wraps up with six high-yield radar display and signal-processing concepts spanning classic analog scopes to modern DSP radar receivers: the **dead-ahead heading flash**, **bearing resolution**, **digital weak-target enhancement**, the **Nyquist sampling theorem** for ADCs, **RC integration of a square wave into a triangle wave**, and using a **phase/frequency discriminator as a second detector** to cancel stationary land clutter!
+1. **The Heading Flash:** Each time the rotating scanner sweeps past the ship's bow (`000°` relative), a magnetic reed switch or optical sensor in the antenna pedestal injects a brief intensifying pulse into the video amplifier, painting a bright radial line dead ahead on the [North-Up or Head-Up PPI display]({{< relref "/element-8/kt-34-ebl-azimuth-and-true-bearing.md" >}}). Formally, the **heading flash** is a momentary intensification of the sweep line on the PPI presentation whose function is to **inform the operator of the dead-ahead position on the PPI scope** {{< q "8-38D1" >}}.
+2. **Bearing Resolution:** Radar resolution separates cleanly into two orthogonal axes:
+   - *Range resolution* (governed by pulse width) distinguishes targets along the same bearing at *different distances*.
+   - **Bearing resolution** (governed by horizontal antenna beamwidth, as examined in [Antenna Systems]({{< relref "/element-8/kt-39-antenna-systems.md" >}})) is the **ability to distinguish two adjacent targets of equal distance** {{< q "8-38D4" >}}, such as two channel buoys lying side by side at the same range.
+3. **Eliminating Stationary Land Objects via Discriminator Detection:** An ordinary amplitude-modulating diode second detector responds purely to echo envelope strength, painting stationary bridges, trees, and buildings identically to moving vessels. Substituting a **discriminator as a second detector** responds to **Doppler frequency or phase shifts** instead—suppressing zero-Doppler stationary echoes while passing moving targets cleanly—and thereby eliminates stationary objects such as trees, buildings, and bridges from the PPI presentation {{< q "8-38D6" >}}.
 
----
+## Digital Signal Processing, Sampling Rate, and RC Integrator Waveforms
 
-## PPI Presentation Fundamentals: Heading Flash, Bearing Resolution & Stationary Clutter
-
-1. **The Heading Flash (`8-38D1`):** Every revolution as the rotating radar scanner up on the mast sweeps straight past the ship's bow (`000° relative`), a small magnetic reed switch or optical sensor inside the antenna pedestal fires a brief intensifying pulse into the video amplifier, painting a crisp bright line straight out ahead of the ship! Formally, **the heading flash is a momentary intensification of the sweep line on the PPI presentation whose function is to inform the operator of the dead-ahead position on the PPI scope** {{< q "8-38D1" >}}.
-2. **Bearing Resolution (`8-38D4`):** Keep the two types of radar resolution crystal clear:
-   - *Range resolution* (controlled by pulse width) distinguishes two targets along the same line of bearing at *different distances*.
-   - **Bearing resolution** (controlled by horizontal antenna beamwidth!) is **the ability to distinguish two adjacent targets of equal distance** {{< q "8-38D4" >}} (for example, separating two harbor entrance jetties sitting side-by-side 2 miles ahead of your bow!).
-3. **Eliminating Stationary Land Objects via Discriminator Detection (`8-38D6`):** Recall how MTI separates moving ships from stationary bridges, trees, and buildings by sensing tiny **Doppler frequency/phase shifts**! An ordinary AM diode second detector only looks at echo *amplitude* (so bridges and moving boats look identical). Replacing it with a **phase/frequency discriminator as a second detector** converts stationary zero-Doppler echoes into steady DC/zero output while passing Doppler-shifted moving vessels cleanly! Therefore, **to eliminate stationary objects such as trees, buildings, bridges, etc., from the PPI presentation, use a discriminator as a second detector** {{< q "8-38D6" >}}.
-
----
-
-## Digital Signal Processing, Nyquist Sampling & RC Integrator Waveforms
-
-1. **Digital RADAR Processing Advantage (`8-38D2`):** Reinforcing Element 3 (`3-91O5`), digital pulse-to-pulse integration and clutter correlation pull faint wooden boats and buoys out of sea spray and receiver hiss: **the primary benefit of digital radar processing is enhancing weak target returns** {{< q "8-38D2" >}}.
-2. **Nyquist Sampling Rate for Practical Anti-Aliasing Filters (`8-38D3`):** Theoretically, the Nyquist theorem says you must sample an analog signal at *at least* $2 \times f_{\max}$ to avoid aliasing—yet sampling at *exactly* $2 \times f_{\max}$ would require an impossible brick-wall filter with zero transition band! To give a real-world practical reconstruction/anti-aliasing filter breathing room to strip out unwanted aliasing components cleanly, **the sampling frequency must be GREATER than two times the highest component of the sampled frequency** {{< q "8-38D3" >}} *(notice Choice B says exactly "two times" while Choice C correctly specifies **"greater than two times"**!)*.
-3. **RC Integrator Output Driven by a Fast Square Wave (`8-38D5`):** Remember from calculus and basic RC wave-shaping:
-   - An **RC differentiator** (small $RC$ time constant) turns a square wave into **narrow spikes**.
-   - An **RC integrator** (series $R$, shunt $C$, with a **long time constant** where the square wave's period $T \ll RC$) only lets the capacitor charge along the very first straight-line linear ramp of its exponential curve during each positive half-cycle, then discharge straight down linearly during each negative half-cycle!
-   - Rising straight ramp + falling straight ramp = a clean **triangle wave**! Therefore, **the output of an RC integrator, when driven by a square wave with a period much less than one time constant, is a triangle wave** {{< q "8-38D5" >}}.
+1. **Digital RADAR Processing Advantage:** Using [display memory systems]({{< relref "/element-8/kt-35-memory-systems.md" >}}) for pulse-to-pulse integration and clutter correlation lifts faint returns out of receiver noise and sea spray. Consequently, digital radar signal processing primarily provides **enhancement of weak target returns** {{< q "8-38D2" >}}.
+2. **Practical Nyquist Sampling Rate:** While theoretical sampling theory establishes $2 \times f_{\max}$ as the minimum mathematical boundary, sampling at *exactly* twice the highest frequency component leaves zero transition band and would demand an unrealizable brick-wall filter. To give a practical reconstruction or anti-aliasing filter enough margin to strip out unwanted aliasing products from an analog-to-digital converter, the sampling frequency must be **greater than two times the highest component of the sampled frequency** {{< q "8-38D3" >}}.
+3. **RC Integrator Driven by a Fast Square Wave:** Wave-shaping in an [RC circuit]({{< relref "/element-3/kt-14-rc-time-constants-1.md" >}}) depends on the ratio between signal period $T$ and the circuit time constant $RC$:
+   - An **RC differentiator** (short $RC$ time constant) turns a square wave into **narrow spikes**.
+   - An **RC integrator** (series $R$, shunt $C$, with a *long* time constant where $T \ll RC$) allows the capacitor to charge only along the nearly linear initial ramp during each positive half-cycle and discharge linearly during each negative half-cycle.
+   
+   Alternating linear rising and falling ramps form a **triangle wave** {{< q "8-38D5" >}}.
 
 {{< diagram src="diagrams/e8-kt38/heading-flash-nyquist-and-rc-integrator.svg" caption="Key Topic 38 display and processing summary: dead-ahead heading flash, bearing resolution, DSP weak-target enhancement, Nyquist >2× sampling, RC integrator triangle wave, and Doppler discriminator removing stationary objects (8-38D1–D6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **"GREATER Than Two Times" (`8-38D3`):** Read Choice B (*"Two times"*) vs. Choice C (**"Greater than two times"**)—for a *practical* filter to remove undesired ADC components, sampling frequency must be **greater than two times** the highest sampled frequency!
-- **RC Integrator = Triangle Wave (`8-38D5`):** Square wave into a long-TC RC integrator ($T \ll RC$) outputs a **triangle wave** (a *sawtooth* has an abrupt vertical reset; *narrow spikes* come from a *differentiator*!).
-- **Bearing Resolution vs. Range Resolution (`8-38D4`):** **Bearing resolution** = two adjacent targets at **equal distance**!
+- **Heading Flash and Bearing Resolution:** The **heading flash** momentarily intensifies the sweep line to show the **dead-ahead** position on the PPI scope; **bearing resolution** is the ability to distinguish two adjacent targets of **equal distance**.
+- **Digital Processing and Practical Sampling:** Digitally processing a radar signal primarily provides **enhancement of weak target returns**. For practical ADC filtering, the sampling frequency must be **greater than two times** (not merely equal to two times) the highest sampled frequency component.
+- **RC Integrator and Discriminator:** A square wave with $T \ll RC$ driving an **RC integrator** produces a **triangle wave** (whereas a sawtooth resets abruptly and a differentiator outputs spikes). Using a **discriminator as a second detector** eliminates stationary objects such as trees, buildings, and bridges from the PPI presentation.
 
 {{< pool-quiz >}}

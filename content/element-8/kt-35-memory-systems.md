@@ -19,41 +19,34 @@ sources:
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
   - "Original engineering synthesis (public-domain marine radar display and control systems)"
 ---
+Replacing dim analog phosphor displays with bright digital **raster-scan and LCD indicators** requires high-speed frame-buffer memory to hold incoming radar returns by range and bearing. Once echoes are stored digitally, the display processor can compare successive antenna sweeps to suppress transient sea clutter while keeping steady vessels and navigation aids clearly visible.
 
-## Overview & Shipboard Context
+## Azimuth Digitization and Dynamic RAM (DRAM)
 
-Moving radar displays from dim analog phosphor tubes to crisp, bright digital **raster/LCD displays** required massive high-speed digital frame-buffer memory (**DRAM**). Once echoes are stored digitally inside memory cells indexed by range and azimuth, the radar gains a remarkable signal-processing superpower: **sweep-to-sweep correlation (dual memory)**—comparing consecutive sweeps to erase random, fleeting ocean wave splashes while painting rock-steady ships and buoys crystal clear!
+1. **Digitized 360° Azimuth Resolution:** A 12-bit digital azimuth encoder or counter divides one complete $360^\circ$ rotation of the radar scanner into $2^{12} = \mathbf{4{,}096}$ discrete angular steps (about $0.088^\circ$ per step, substantially finer than a typical $1^\circ\text{–}2^\circ$ horizontal antenna beamwidth). In a digitized radar, the 360-degree sweep is divided into **4,096 digitized segments** {{< q "8-35D1" >}}.
+2. **DRAM Definition and Refresh Cycle Troubleshooting:** Storing hundreds of thousands of range/azimuth pixels in static RAM (SRAM) is costly and space-intensive, so raster-scan radar displays use high-density **DRAM**—as introduced in [Memory]({{< relref "/element-3/kt-38-memory.md" >}}):
+   - **Acronym:** **DRAM** stands for **Dynamic Random Access Memory** {{< q "8-35D3" >}}.
+   - **Refresh Diagnostics:** Each DRAM cell stores a bit as an electric charge on a microscopic capacitor that leaks away within milliseconds unless periodically rewritten (**refreshed**). When troubleshooting a raster-scan radar memory fault where the `"REFRESH"` cycle is not operating correctly, the circuit under test is **DRAM** {{< q "8-35D2" >}} (SRAM, ROM, and PROM do not require refresh cycles).
 
----
+## Dual-Memory Sweep Correlation and Sea Clutter Reduction
 
-## Azimuth Digitization & Dynamic RAM (DRAM)
+Real maritime targets differ physically from **sea return** and asynchronous radar interference:
 
-1. **Digitized 360° Azimuth Resolution (`8-35D1`):** A standard 12-bit digital azimuth encoder/counter slices one full $360^\circ$ rotation of the radar scanner into $2^{12} = \mathbf{4{,}096}$ fine angular bearings (~$0.088^\circ$ per step—far finer than the antenna's $1^\circ\text{–}2^\circ$ horizontal beamwidth!). Accordingly, **in a digitized RADAR, the 360-degree sweep is divided into 4,096 digitized segments** {{< q "8-35D1" >}}.
-2. **DRAM Definition & Refresh Cycle Troubleshooting (`8-35D2` & `8-35D3`):** Because storing hundreds of thousands of radar range/azimuth pixels in bulky static RAM (SRAM) would be prohibitively expensive and power-hungry, raster-scan displays use dense **DRAM**:
-   - **Acronym (`8-35D3`):** **The term DRAM stands for Dynamic Random Access Memory** {{< q "8-35D3" >}}.
-   - **Refresh Diagnostics (`8-35D2`):** Each DRAM cell stores its bit as a tiny electrical charge on a microscopic capacitor that leaks away within milliseconds unless periodically rewritten (**refreshed**)! Therefore, **when troubleshooting a memory problem in a raster-scan RADAR where the "REFRESH" cycle is not operating correctly, you are working on a DRAM circuit** {{< q "8-35D2" >}} *(SRAM, ROM, and PROM never require refresh cycles!)*.
+- A **wave crest or stray interference spike** appears at a range-azimuth cell on one sweep and disappears or shifts on the next.
+- A **ship, buoy, or coastline** remains in the same range and bearing cell across consecutive antenna rotations.
 
----
+By storing consecutive sweeps in **dual display memory** and correlating them before painting the screen, the digital display complements receiver-stage [Sea Clutter (STC)]({{< relref "/element-8/kt-25-sea-clutter-stc.md" >}}) gain shaping:
 
-## Dual-Memory Sweep Correlation: Erasing Fluctuating Sea Clutter
-
-Think about the physical difference between a **real target** (a freighter, buoy, or lighthouse) and **sea return / random radar interference** (breaking wave splashes or another ship's asynchronous radar pulse):
-- A **wave crest or stray interference spike** flashes in one spot on Sweep #1, then collapses or shifts elsewhere on Sweep #2!
-- A **real ship or buoy** sits right in the exact same range/bearing memory cell on Sweep #1 **AND** again on Sweep #2!
-
-By storing two successive sweeps inside **dual display memory** and performing a digital **AND** correlation between them before painting a pixel onto the screen:
-1. **Primary Purpose of Display System Memory (`8-35D6`):** Beyond scan-converting to a bright steady picture, **the primary purpose of display system memory is to eliminate fluctuating targets such as sea return** {{< q "8-35D6" >}}.
-2. **How Dual Memory Eliminates Sea Clutter (`8-35D4`):** **The dual memory function reduces sea clutter because successive sweeps are digitized and compared, and only signals appearing in both sweeps are displayed** {{< q "8-35D4" >}}.
-3. **Sequential Memory Cells Required (`8-35D5`):** Because a target return must verify across **two** consecutive sweeps (stored in **2** sequential memory cells/planes!) before lighting up on screen, **2 sequential memory cells with target returns are required to display the target** {{< q "8-35D5" >}}.
+1. **Primary Purpose of Display System Memory:** Beyond scan-converting returns into a steady raster picture, the primary purpose of display system memory is to **eliminate fluctuating targets such as sea return** {{< q "8-35D6" >}}.
+2. **How Dual Memory Reduces Sea Clutter:** Dual memory reduces sea clutter because **successive sweeps are digitized and compared, and only signals appearing in both sweeps are displayed** {{< q "8-35D4" >}}.
+3. **Sequential Memory Cells Required:** Because a target return must be confirmed across two consecutive sweeps before appearing on screen, **2 sequential memory cells** with target returns are required to display the target {{< q "8-35D5" >}}.
 
 {{< diagram src="diagrams/e8-kt35/digital-radar-dual-memory-correlation.svg" caption="Digitized RADAR memory architecture: 4,096 azimuth segments (2¹²), DRAM refresh cycle, and 2-sweep dual-memory AND comparison eliminating random sea-clutter returns (8-35D1–D6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **4,096 Segments (`8-35D1`):** $2^{12} = \mathbf{4{,}096}$ segments around $360^\circ$ (not 255 or 64!).
-- **DRAM = Refresh (`8-35D2`, `D3`):** Only **DRAM** (*Dynamic Random Access Memory*) uses a **REFRESH** cycle!
-- **Dual Memory = 2 Sequential Cells (`8-35D4`, `D5`, `D6`):** Compares **2** successive sweeps and displays only signals present in **both**, primarily to **eliminate fluctuating targets such as sea return**.
+- **4,096 Azimuth Segments:** A 12-bit azimuth counter divides the $360^\circ$ sweep into $2^{12} = \mathbf{4{,}096}$ digitized segments.
+- **DRAM and Refresh Cycles:** **DRAM** (*Dynamic Random Access Memory*) stores bits in leaky capacitors and is the only memory type among SRAM, DRAM, ROM, and PROM that depends on a **REFRESH** cycle.
+- **Dual-Memory Correlation:** Requires **2 sequential memory cells** with target returns—comparing successive sweeps so only echoes present in *both* sweeps are displayed—primarily to **eliminate fluctuating targets such as sea return**.
 
 {{< pool-quiz >}}

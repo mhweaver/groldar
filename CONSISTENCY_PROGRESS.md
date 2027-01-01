@@ -309,7 +309,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-8/kt-32-fixed-range-markers.md`
 - `content/element-8/kt-33-variable-range-markers.md`
 
-### [ ] E8-D2: Element 8 Subelement D: Display & Control Systems (Part 2: KT 34–38)
+### [x] E8-D2: Element 8 Subelement D: Display & Control Systems (Part 2: KT 34–38)
 - `content/element-8/kt-34-ebl-azimuth-and-true-bearing.md`
 - `content/element-8/kt-35-memory-systems.md`
 - `content/element-8/kt-36-arpa-cas.md`
