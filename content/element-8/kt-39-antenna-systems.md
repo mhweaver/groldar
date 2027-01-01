@@ -20,55 +20,39 @@ sources:
   - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
 ---
 
-## Overview & Shipboard Context
-
-Subelement E climbs straight up the ship's radar mast to inspect the microwave **Antenna Systems**, **Transmission Lines**, **Waveguides**, and **Antenna-to-Display Interfaces** that launch 25-kilowatt pulses cleanly out across the sea and report the scanner's exact compass heading back down to the bridge. Key Topic 39 spotlights the workhorse of every commercial maritime vessel—the **slotted waveguide array**—explaining why longer scanner bars produce razor-sharp **bearing resolution**, why end-fed slotted arrays tilt their beam slightly off-center (**squint angle**), and why they exhibit **frequency scan**.
-
----
+Shipboard marine radar antennas shape high-power microwave pulses into a narrow horizontal fan beam and collect returning echoes for the transceiver. Modern commercial vessels rely almost universally on the **slotted waveguide array**, whose physical length governs horizontal beamwidth and **bearing resolution**, and whose end-fed slot geometry introduces a deliberate **squint angle** and **frequency scan** (see also [Antennas & Waveguides]({{< relref "/element-3/kt-93-antennas-waveguides.md" >}})).
 
 ## The Commercial Marine Standard: Slotted Waveguide Array
 
-Decades ago, ships spun bulky, wind-catching parabolic dish reflectors on their masts. Today, almost every commercial freighter, tug, ferry, and yacht spins a sleek horizontal fiberglass bar enclosing a precision-milled **slotted waveguide array** (a length of rectangular waveguide with slanted slots cut along its front radiating face).
+Earlier marine radars rotated bulky, wind-catching parabolic dish reflectors on the mast. Modern commercial freighters, tugs, ferries, and workboats instead use a horizontal fiberglass housing enclosing a precision-milled **slotted waveguide array**—a length of rectangular waveguide with slanted slots cut along its radiating face.
 
-Check both direct identification questions:
-* **Typical Shipboard Antenna (`8-39E2`):** **the typical commercial shipboard RADAR uses a slotted waveguide array** {{< q "8-39E2" >}}.
-* **Most Common Commercial Maritime Antenna (`8-39E6`):** **The most common type of RADAR antenna used aboard commercial maritime vessels is a slotted waveguide array** {{< q "8-39E6" >}}.
-
----
+Across both standard shipboard installations {{< q "8-39E2" >}} and commercial maritime vessels broadly {{< q "8-39E6" >}}, the typical marine radar antenna is a **slotted waveguide array**.
 
 ## Horizontal Beamwidth, Antenna Length, and Bearing Resolution
 
-Why do big harbor tugs and ocean liners bolt massive 6-foot, 8-foot, or 12-foot open-array radar bars onto their masts rather than tiny 18-inch sailboat radomes?
+Commercial vessels mount 6-foot, 8-foot, or 12-foot open-array scanners rather than compact radomes whenever mast space permits because horizontal beamwidth ($\theta_H$) is **inversely proportional** to the antenna's horizontal aperture width ($D$) measured in wavelengths ($\theta_H \approx \frac{70\lambda}{D}$ degrees):
 
-Because the horizontal beamwidth ($\theta_H$) of a radar antenna is **inversely proportional** to its physical horizontal width ($D$) measured in wavelengths ($\theta_H \approx \frac{70\lambda}{D}$ degrees!):
-- **Longer antenna bar** $\implies$ **Narrower horizontal beamwidth** (e.g., a 6-foot X-band array focuses a razor-sharp $1.2^\circ$ horizontal beam, whereas a 2-foot dome spreads a blurry $4^\circ$ beam!).
-- **Narrower horizontal beamwidth** $\implies$ **Crisper bearing resolution** (allowing two closely spaced buoys or passing ships at the same distance to paint as two separate dots instead of merging into one smeared arc!).
-- *(Meanwhile, the antenna's vertical height stays purposely **short** so the vertical beam stays **wide**—roughly $20^\circ\text{–}25^\circ$ tall—keeping targets illuminated even while the ship rolls side-to-side in heavy ocean swells!)*
+- **Longer antenna aperture:** A longer horizontal bar concentrates energy into a **narrower horizontal beamwidth**—for example, a 6-foot X-band array forms roughly a $1.2^\circ$ horizontal beam, whereas a 2-foot dome spreads energy across roughly $4^\circ$ {{< q "8-39E5" >}}.
+- **Sharper bearing resolution:** A narrower horizontal beam allows two closely spaced buoys or vessels at the same range to appear as separate echoes rather than merging into a single arc, as introduced in [Display & Control Systems]({{< relref "/element-8/kt-38-miscellaneous.md" >}}). Good **bearing resolution** therefore depends primarily on a **narrow antenna beam in the horizontal plane** {{< q "8-39E3" >}}, not the vertical plane.
+- **Wide vertical beamwidth:** Conversely, the antenna's vertical height stays compact so the vertical beam remains wide (roughly $20^\circ\text{–}25^\circ$), keeping surface targets illuminated even as the vessel rolls in heavy seas.
 
-Verify both beamwidth exam rules:
-1. **Bearing Resolution (`8-39E3`):** **sharp bearing resolution relies primarily on a narrow antenna beam in the horizontal plane** {{< q "8-39E3" >}} *(never the vertical plane!)*.
-2. **Effect of Antenna Length (`8-39E5`):** **The longer the antenna, the narrower the horizontal beamwidth** {{< q "8-39E5" >}}.
+## End-Fed Slotted Array Physics: Squint Offset and Frequency Scan
 
----
+Marine slotted waveguide arrays are typically **end-fed** traveling-wave antennas, driven from one end through the [transmission line]({{< relref "/element-8/kt-40-transmission-lines.md" >}}) and terminated in a matched load at the far end so unradiated energy is absorbed rather than reflected.
 
-## End-Fed Slotted Array Physics: Squint Offset & Frequency Scan
+If engineers spaced the radiating slots *exactly* one half-guide-wavelength ($\lambda_g/2$) apart so the beam pointed dead perpendicular ($90^\circ$) to the array, small impedance reflections from every slot would return toward the magnetron *in phase*, combining into a high VSWR that could pull or damage the transmitter.
 
-Marine slotted waveguide arrays are typically **end-fed** (traveling-wave arrays fed from one end and terminated into a matched waveguide load at the far end so leftover energy doesn't bounce back!).
+To prevent those reflections from adding in phase, designers space the slots slightly different from $\lambda_g/2$. That offset produces two characteristic behaviors:
 
-Wait—what happens if engineers cut the radiating slots spaced *exactly* one half-guide-wavelength ($\lambda_g/2$) apart so the beam shoots dead-perpendicular ($90^\circ$) to the bar? Every tiny impedance bump from all 40+ slots would reflect back toward the magnetron **in phase**, adding together into a catastrophic **high VSWR** that pulls or ruins the magnetron!
-
-To prevent all those tiny slot reflections from stacking up in phase, antenna designers deliberately space the slots slightly *different* from $\lambda_g/2$! That clever engineering trick creates two distinctive physical behaviors tested directly on Element 8:
-
-1. **Beam Squint Angle (`8-39E4`):** Because each successive slot radiates with a tiny progressive phase offset along the bar, **for a slotted waveguide array, the center of the transmitted lobe points several degrees offset from a line perpendicular to the antenna** {{< q "8-39E4" >}} (usually tilted ~$2^\circ\text{–}5^\circ$ off broadside—compensated automatically during heading-flash alignment!).
-2. **Frequency Scan (`8-39E1`):** Because that progressive phase shift between slots depends directly on the electrical guide wavelength ($\lambda_g$) inside the waveguide, if the magnetron's operating frequency shifts slightly, the beam's squint angle steers slightly side-to-side! In short, **end-fed slotted waveguide arrays exhibit frequency scan** {{< q "8-39E1" >}}.
+1. **Beam squint offset:** Because each successive slot radiates with a small progressive phase shift along the bar, the center of the transmitted lobe points **several degrees offset from a line perpendicular to the antenna** {{< q "8-39E4" >}} (typically $2^\circ\text{–}5^\circ$ off broadside, compensated during heading-flash alignment).
+2. **Frequency scan:** Because that progressive phase shift depends directly on the electrical guide wavelength ($\lambda_g$) inside the waveguide, any shift in operating frequency slightly steers the beam's squint angle. Consequently, end-fed slotted waveguide arrays exhibit **frequency scan** {{< q "8-39E1" >}}.
 
 {{< diagram src="diagrams/e8-kt39/slotted-waveguide-array-and-beamwidth.svg" caption="End-fed slotted waveguide array with squint offset and frequency scan (8-39E1, E2, E4, E6), plus antenna length vs. horizontal beamwidth and bearing resolution (8-39E3, E5)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Horizontal Plane, NOT Vertical Plane (`8-39E3`, `8-39E5`):** Good bearing resolution depends on a narrow beam in the **horizontal** plane (made narrower by making the antenna **longer**!).
-- **Offset From Perpendicular (`8-39E4`):** Do NOT assume a slotted array shoots dead perpendicular (`Choice B`)—its transmitted lobe is **several degrees offset from a line perpendicular to the antenna** (and end-fed arrays exhibit **frequency scan**, `8-39E1`!).
+- **Commercial shipboard standard:** Both typical shipboard radars and commercial maritime vessels primarily use a **slotted waveguide array** {{< q "8-39E2" >}} {{< q "8-39E6" >}}.
+- **Horizontal plane and antenna length:** Good bearing resolution depends on a **narrow beam in the horizontal plane** {{< q "8-39E3" >}}, and making the antenna **longer** produces a **narrower horizontal beamwidth** {{< q "8-39E5" >}}.
+- **Squint angle and frequency scan:** A slotted waveguide array radiates its main lobe **several degrees offset from a line perpendicular to the antenna** {{< q "8-39E4" >}}, and end-fed arrays exhibit **frequency scan** {{< q "8-39E1" >}}.
 
 {{< pool-quiz >}}

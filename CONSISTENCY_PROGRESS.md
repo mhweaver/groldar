@@ -316,7 +316,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-8/kt-37-display-system-power-supplies.md`
 - `content/element-8/kt-38-miscellaneous.md`
 
-### [ ] E8-E: Element 8 Subelement E: Antenna Systems
+### [x] E8-E: Element 8 Subelement E: Antenna Systems
 - `content/element-8/subelement-e/_index.md`
 - `content/element-8/kt-39-antenna-systems.md`
 - `content/element-8/kt-40-transmission-lines.md`

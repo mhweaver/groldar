@@ -20,45 +20,38 @@ sources:
   - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
 ---
 
-## Overview & Shipboard Context
+Whether running low-loss coaxial hardline to an S-band scanner or bolting rectangular flanges to an X-band pedestal, shipboard feedlines follow universal impedance and standing-wave principles (see [Element 3 Transmission Lines]({{< relref "/element-3/kt-66-transmission-lines.md" >}}) for velocity factor and decibel attenuation). Key Topic 40 covers calculating characteristic impedance ($Z_0 = \sqrt{L/C}$), why cutting a cable leaves $Z_0$ unchanged, measuring microwave **VSWR**, preventing **receiver interference** from unshielded runs, and draining moisture from horizontal [waveguide]({{< relref "/element-8/kt-42-waveguides-1.md" >}}) runs.
 
-Whether running low-loss hardline coax up to an S-band scanner or bolting brass waveguide flanges to an X-band pedestal, shipboard transmission lines obey universal RF impedance and standing-wave laws. Key Topic 40 covers calculating characteristic impedance ($Z_0 = \sqrt{L/C}$), why **cutting a cable in half never changes $Z_0$**, measuring microwave **VSWR**, preventing **receiver EMI** from unshielded/unterminated runs, and sloping horizontal waveguide runs with a tiny **elbow drain hole** to purge sea condensation!
+## Characteristic Impedance ($Z_0$): Formula and Length Independence
 
----
-
-## Characteristic Impedance ($Z_0$): Formula & Length Independence
-
-Every uniform transmission line possesses distributed series inductance per unit length ($L$) and distributed shunt capacitance per unit length ($C$). Their ratio defines the cable's **characteristic impedance ($Z_0$)**:
+Every uniform transmission line possesses distributed series inductance per unit length ($L$) and distributed shunt capacitance per unit length ($C$). Their ratio defines the line's **characteristic impedance ($Z_0$)**:
 
 $$Z_0 = \sqrt{\frac{L}{C}}$$
 
-### 1. Worked $Z_0$ Calculation (`8-40E2`)
-A section of transmission line contains **$L = 250\ \mu\text{H}$** ($250 \times 10^{-6}\text{ H}$) and **$C = 1{,}000\text{ pF}$** ($1{,}000 \times 10^{-12}\text{ F} = 1 \times 10^{-9}\text{ F}$). Find its characteristic impedance $Z_0$:
+### Worked $Z_0$ Calculation
+A section of transmission line contains **$L = 250\ \mu\text{H}$** ($250 \times 10^{-6}\text{ H}$) and **$C = 1{,}000\text{ pF}$** ($1{,}000 \times 10^{-12}\text{ F} = 1 \times 10^{-9}\text{ F}$). Substituting into the characteristic impedance equation gives:
 
 $$Z_0 = \sqrt{\frac{250 \times 10^{-6}}{1 \times 10^{-9}}} = \sqrt{250 \times 10^3} = \sqrt{250{,}000} = \mathbf{500\text{ ohms}}$$ {{< q "8-40E2" >}}
 
-### 2. Why Cutting a Transmission Line Never Changes $Z_0$ (`8-40E4`)
-Suppose you take a 100-foot roll of $72\text{-ohm}$ coaxial cable and chop it cleanly in half into two 50-foot pieces! Does $Z_0$ drop to $36\ \Omega$? **NO!** Cutting the length in half cuts total $L$ in half *AND* cuts total $C$ in half simultaneously—so the ratio $L/C$ (which depends purely on conductor diameter, spacing, and dielectric constant!) stays **100% identical**!
+### Why Cutting a Transmission Line Leaves $Z_0$ Unchanged
+If a 100-foot length of $72\text{-ohm}$ coaxial cable is cut cleanly at its center into two 50-foot pieces, the characteristic impedance does *not* drop to $36\ \Omega$. Halving the physical length reduces total inductance $L$ by half *and* reduces total capacitance $C$ by half simultaneously, so the ratio $L/C$—which depends solely on conductor diameter, spacing, and dielectric permittivity—remains identical.
 
-Therefore, **if a 72-ohm transmission line is cut at its center, each half of the transmission line will still have a $Z_0$ of 72 ohms** {{< q "8-40E4" >}}.
+Therefore, if a $72\text{-ohm}$ transmission line is cut at its center, each half still has a $Z_0$ of **72 ohms** {{< q "8-40E4" >}}.
 
----
+## Standing Waves, Microwave VSWR Measurement, Interference, and Drainage
 
-## Standing Waves, Microwave VSWR Measurement, EMI, and Waveguide Drainage
-
-1. **What Standing Waves Indicate (`8-40E5`):** Whenever load impedance ($Z_L$) does not match line characteristic impedance ($Z_0$), part of the forward RF wave bounces back toward the transmitter and interferes with outgoing waves to create standing waves. Formally, **standing waves along a transmission line indicate that some of the energy is not absorbed by the load** {{< q "8-40E5" >}}.
-2. **Measuring Microwave VSWR (`8-40E1`):** At 3–9.4 GHz microwave frequencies, ordinary CB/VHF SWR bridges fail. Bench and field radar technicians measure microwave VSWR accurately using either a **dual directional coupler paired with a power meter** (measuring forward vs. reflected microwave power) OR a swept **network analyzer** (VNA)! Combining both legitimate options in `8-40E1`, choose **D. A dual directional coupler, a power meter, and a network analyzer** {{< q "8-40E1" >}}.
-3. **Shielding & Termination Against Shipboard Radio Interference (`8-40E3`):** Long radar trigger, video, and RF transmission cables running past the radio room act like radiating antennas if shields are broken or ends are improperly terminated—spraying steady PRF pulses straight into the ship's MF/HF/VHF receivers! Therefore, **when long transmission lines lack proper shielding and termination, communications receiver interference might result** {{< q "8-40E3" >}}.
-4. **Preventing Water Pools in Horizontal Waveguides (`8-40E6`):** Warm moist bridge air meeting freezing masthead metal condenses water droplets inside hollow waveguides. Even a tablespoon of water pooling inside a flat waveguide causes massive microwave attenuation and high-voltage arcing! Therefore, **precautions for horizontal waveguide runs are that they should be sloped slightly downwards at the elbow and a small drain hole drilled in the elbow** {{< q "8-40E6" >}} (small enough—much smaller than $\lambda/2$—so zero microwave RF leaks out, while condensed water drips harmlessly away!).
+1. **What standing waves indicate:** Whenever a load impedance ($Z_L$) fails to match the line's characteristic impedance ($Z_0$), part of the forward RF wave reflects back toward the transmitter and interferes with the outgoing wave. Standing waves on a transmission line therefore indicate that **some of the energy is not absorbed by the load** {{< q "8-40E5" >}}.
+2. **Measuring microwave VSWR:** At 3–9.4 GHz microwave frequencies, ordinary VHF/UHF SWR bridges are inaccurate. Technicians measure microwave transmission-line VSWR using a **dual directional coupler**, a **power meter** (to compare forward and reflected microwave power), or a **network analyzer**—all three instruments are standard tools for microwave VSWR measurement {{< q "8-40E1" >}}.
+3. **Shielding and termination against radio interference:** Long radar trigger, video, and RF cables routed near the radio room radiate harmonic and pulse energy if their shields are degraded or their ends are improperly terminated. When long transmission lines lack proper shielding and termination, **communications receiver interference** may result {{< q "8-40E3" >}}.
+4. **Preventing water accumulation in horizontal waveguides:** Warm, humid shipboard air contacting a cold masthead flange condenses water inside hollow waveguides, where even a small puddle causes severe attenuation and arcing (later producing ring artifacts covered in [Maintenance]({{< relref "/element-8/kt-48-maintenance.md" >}})). Horizontal waveguide runs should therefore be **sloped slightly downward at the elbow with a small drain hole drilled in the elbow** {{< q "8-40E6" >}}; a hole much smaller than $\lambda/2$ allows condensation to escape without leaking microwave energy.
 
 {{< diagram src="diagrams/e8-kt40/tx-line-z0-vswr-and-drain.svg" caption="Transmission line engineering: Z₀ = √(L/C) and length independence (8-40E2, E4), standing waves and microwave VSWR tools (8-40E1, E5), shielding (8-40E3), and waveguide elbow drain hole (8-40E6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Cutting Coax Never Halves $Z_0$ (`8-40E4`):** A 72-ohm cable cut in half is still **72 ohms** (NOT 36 ohms and NOT 144 ohms!).
-- **Power-of-Ten Watch on `8-40E2`:** $\frac{250 \times 10^{-6}}{1000 \times 10^{-12}} = \frac{250 \times 10^{-6}}{10^{-9}} = 250{,}000 \implies \sqrt{250{,}000} = \mathbf{500\text{ ohms}}$!
-- **Horizontal Waveguides Must NOT Be Dead Level (`8-40E6`):** Dead-level waveguides trap puddles of condensation—always **slope slightly downwards at the elbow with a small drain hole drilled in the elbow**!
+- **Characteristic impedance and length:** Cutting a 72-ohm transmission line at its center leaves each half with **$Z_0 = 72\text{ ohms}$** {{< q "8-40E4" >}}, because $L$ and $C$ scale proportionally with length.
+- **Impedance calculation:** With $L = 250\ \mu\text{H}$ and $C = 1{,}000\text{ pF}$, watch the powers of ten: $\frac{250 \times 10^{-6}}{10^{-9}} = 250{,}000$, giving $Z_0 = \sqrt{250{,}000} = 500\text{ ohms}$ {{< q "8-40E2" >}}.
+- **Standing waves and microwave VSWR:** Standing waves show that **some energy is not absorbed by the load** {{< q "8-40E5" >}}; microwave VSWR is measured with a **dual directional coupler, a power meter, and a network analyzer** {{< q "8-40E1" >}}.
+- **Horizontal waveguide drainage and shielding:** Slope horizontal waveguide runs **slightly downward at the elbow and drill a small drain hole in the elbow** {{< q "8-40E6" >}}, and maintain proper shielding and termination on long lines to prevent **communications receiver interference** {{< q "8-40E3" >}}.
 
 {{< pool-quiz >}}
