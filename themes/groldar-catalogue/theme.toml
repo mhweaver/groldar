@@ -1,0 +1,12 @@
+name = "groldar-catalogue"
+license = "MIT"
+description = "Full-bleed Swiss architectural specification sheet and master curriculum matrix. No sidebar, zero rounded corners, zero drop shadows—just crisp 1px grid rules, a multi-cell telemetry masthead, a live filterable home index table, sticky left spec columns on chapters, and a 2-column examination sheet."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-catalogue"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-catalogue/"
+min_version = "0.173.0"
+tags = ["study-guide", "swiss", "catalogue", "data-table", "zero-radius", "minimal", "dark-mode", "accessible"]
+features = ["master-index-matrix", "multi-cell-masthead", "spec-column", "two-col-exam-sheet", "modal-index-dialog", "question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

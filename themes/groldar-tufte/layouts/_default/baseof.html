@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+{{- $prefix := site.Params.storage_prefix | default "studyguide" -}}
+{{- $elements := site.Params.elements | default (slice) -}}
+<html lang="{{ site.Language.Lang | default "en" }}" data-storage-prefix="{{ $prefix }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var s = localStorage.getItem({{ printf "%s-color-scheme" $prefix | jsonify | safeJS }});
+      if (s === "light" || s === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = s;
+      }
+    } catch (e) {}
+  </script>
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Params.shortTitle | default site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+  <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+  {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+  {{ $printCss := resources.Get "css/print.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $printCss.RelPermalink }}" media="print" integrity="{{ $printCss.Data.Integrity }}">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+
+  <header class="tufte-bar" id="topbar">
+    <div class="tufte-bar-inner">
+      <a class="tufte-brand" href="{{ "" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>
+        <span class="tufte-brand-mark">{{ site.Params.shortTitle | default site.Title }}</span>
+      </a>
+
+      <nav class="tufte-nav" aria-label="Primary">
+        {{ $currentRel := .RelPermalink }}
+        {{ $currentSection := .Section }}
+        {{ range $gp := (site.Params.guide_pages | default (slice)) }}
+          {{ with site.GetPage $gp.page }}
+            <a class="tufte-nav-link" href="{{ .RelPermalink }}"{{ if eq $currentRel .RelPermalink }} aria-current="page"{{ end }}>{{ $gp.label | default .Title }}</a>
+          {{ end }}
+        {{ end }}
+        {{ range $el := $elements }}
+          {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
+          <a class="tufte-nav-link" href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}"{{ if eq $currentSection $el.section }} aria-current="page"{{ end }}>Part {{ $el.num }}</a>
+        {{ end }}
+      </nav>
+
+      <div class="tufte-bar-actions">
+        {{ $sectionNames := slice }}
+        {{ range $elements }}{{ $sectionNames = $sectionNames | append .section }}{{ end }}
+        {{ $allPages := where site.RegularPages "Section" "in" $sectionNames }}
+        {{ $drafted := where $allPages "Params.status" "in" (slice "draft" "fact-checked" "ai-reviewed" "approved" "verified") }}
+        <span class="tufte-tally" id="global-progress" title="Drafted or reviewed chapters and studied count">
+          <span>{{ len $drafted }}/{{ len $allPages }}</span>
+          <span class="tufte-tally-sep" aria-hidden="true">&middot;</span>
+          <span>Studied <strong id="studied-count">0</strong></span>
+        </span>
+        <button type="button" class="tufte-ctrl-btn" id="index-open" aria-haspopup="dialog" aria-controls="site-index-dialog">
+          <span>Index</span>
+          <kbd aria-hidden="true">/</kbd>
+        </button>
+        <button type="button" class="tufte-ctrl-btn theme-toggle" id="theme-toggle">
+          <span class="theme-opt theme-opt-to-dark">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <span class="theme-label">Dark</span>
+            <span class="sr-only">Switch to dark theme</span>
+          </span>
+          <span class="theme-opt theme-opt-to-light">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <span class="theme-label">Light</span>
+            <span class="sr-only">Switch to light theme</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="tufte-main">
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  <footer class="tufte-colophon-foot">
+    <div class="tufte-foot-inner">
+      <p>{{ site.Params.shortTitle | default site.Title }} — {{ site.Params.brand_title | default "Open Monograph" }}</p>
+      <p class="tufte-foot-links">
+        <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Contents" }}</a>
+        <button type="button" class="tufte-link-btn" data-open-index>Search Index (/)</button>
+        {{ with site.Params.repoURL }}<a href="{{ . }}" target="_blank" rel="noopener">Source</a>{{ end }}
+      </p>
+    </div>
+  </footer>
+
+  {{ partial "index-dialog.html" . }}
+
+  {{ $js := resources.Get "js/site.js" | minify | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+
+  {{ if .Store.Get "hasMermaid" }}
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+    const meta = document.querySelector('meta[name="color-scheme"]');
+    const isDark = meta && (meta.content === "dark" || (meta.content === "light dark" && window.matchMedia("(prefers-color-scheme: dark)").matches));
+    mermaid.initialize({ startOnLoad: true, theme: isDark ? "dark" : "neutral" });
+  </script>
+  {{ end }}
+</body>
+</html>

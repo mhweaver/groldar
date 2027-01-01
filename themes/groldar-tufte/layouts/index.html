@@ -1,0 +1,160 @@
+{{ define "main" }}
+{{ $elements := site.Params.elements | default (slice) }}
+{{ $draftedStatuses := slice "draft" "fact-checked" "ai-reviewed" "approved" "verified" }}
+{{ $sectionNames := slice }}
+{{ range $elements }}{{ $sectionNames = $sectionNames | append .section }}{{ end }}
+{{ $allChapters := where site.RegularPages "Section" "in" $sectionNames }}
+{{ $allDrafted := where $allChapters "Params.status" "in" $draftedStatuses }}
+{{ $isCompactSite := le (len $allChapters) 30 }}
+{{ $defaultOpen := site.Params.default_open_element }}
+
+<div class="tufte-sheet">
+  <header class="frontispiece">
+    <p class="tufte-eyebrow">{{ site.Params.hero_eyebrow | default "Open-Source Monograph & Study Guide" }}</p>
+    <h1>{{ site.Title }}</h1>
+    <p class="frontispiece-deck">{{ site.Params.description }}</p>
+    <div class="frontispiece-links">
+      {{ with site.Params.featured_page }}
+        {{ with site.GetPage . }}
+        <a class="front-primary" href="{{ .RelPermalink }}">{{ site.Params.featured_label | default (printf "Begin Reading: %s →" .Title) }}</a>
+        {{ end }}
+      {{ end }}
+      {{ with site.Params.secondary_page }}
+        {{ with site.GetPage . }}
+        <a class="front-secondary" href="{{ .RelPermalink }}">{{ site.Params.secondary_label | default (printf "%s →" .Title) }}</a>
+        {{ end }}
+      {{ end }}
+      {{ with site.Params.repoURL }}
+        <a class="front-secondary" href="{{ . }}" target="_blank" rel="noopener">Source Repository ↗</a>
+      {{ end }}
+      <button type="button" class="tufte-link-btn front-secondary" data-open-index>Search Index (/)</button>
+    </div>
+  </header>
+
+  <div class="tufte-book-grid">
+    <section class="book-main toc-column" aria-label="{{ site.Params.element_grid_aria_label | default "Table of Contents" }}">
+      <div class="toc-heading-row">
+        <h2>Table of Contents</h2>
+        <span class="toc-note">{{ len $allChapters }} chapters compiled</span>
+      </div>
+
+      {{ range $el := $elements }}
+        {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
+        {{ $pool := false }}
+        {{ with hugo.Data.pools }}{{ $pool = index . (printf "element%v" $el.num) }}{{ end }}
+        {{ $poolCount := 0 }}
+        {{ $isSample := false }}
+        {{ if $pool }}{{ $poolCount = len $pool.questions }}{{ $isSample = $pool.is_sample_fixture }}{{ end }}
+        {{ $pages := slice }}
+        {{ if $sectionPage }}{{ $pages = $sectionPage.RegularPages.ByWeight }}{{ end }}
+        {{ $drafted := where $pages "Params.status" "in" $draftedStatuses }}
+        {{ $openPart := or $isCompactSite (and (ne $defaultOpen nil) (eq (printf "%v" $el.num) (printf "%v" $defaultOpen))) }}
+
+        <section class="toc-part">
+          <div class="toc-part-head">
+            <div>
+              <p class="toc-part-num">Part {{ $el.num }}</p>
+              <h3><a href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}">{{ $el.title }}</a></h3>
+              {{ with $el.desc }}<p class="toc-part-desc">{{ . }}</p>{{ end }}
+            </div>
+            <p class="toc-part-meta">
+              {{ len $drafted }}/{{ len $pages }} drafted<br>
+              {{ $poolCount }} pool Qs{{ if $isSample }} (sample){{ end }}
+            </p>
+          </div>
+
+          {{ if gt (len $pages) 0 }}
+            <details class="toc-part-body"{{ if $openPart }} open{{ end }}>
+              <summary class="toc-part-toggle">{{ len $pages }} chapters{{ with $el.exam_meta }} &middot; {{ . }}{{ end }}</summary>
+              {{ $subKeys := slice }}
+              {{ range $p := $pages }}
+                {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+                {{ if not (in $subKeys $sk) }}{{ $subKeys = $subKeys | append $sk }}{{ end }}
+              {{ end }}
+
+              {{ range $sk := $subKeys }}
+                {{ $parts := split $sk "|" }}
+                {{ $subCode := index $parts 0 }}
+                {{ $subTitle := index $parts 1 }}
+                {{ $subPage := site.GetPage (printf "/%s/subelement-%s" $el.section (lower $subCode)) }}
+                <div class="toc-sub">
+                  <p class="toc-sub-head">
+                    {{ if $subPage }}
+                      <a href="{{ $subPage.RelPermalink }}">{{ $subCode }}. {{ $subTitle }}</a>
+                    {{ else }}
+                      <span>{{ $subCode }}. {{ $subTitle }}</span>
+                    {{ end }}
+                  </p>
+                  <ol class="toc-list">
+                    {{ range $p := $pages }}
+                      {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+                      {{ if eq $psk $sk }}
+                        {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+                        {{ $rawStatus := lower (default "stub" $p.Params.status) }}
+                        {{ $status := cond (eq $rawStatus "verified") "approved" $rawStatus }}
+                        <li>
+                          <a class="toc-entry" href="{{ $p.RelPermalink }}" data-topic-id="{{ $tid }}">
+                            <span class="toc-sec">§{{ $p.Params.key_topic }}</span>
+                            <span class="toc-title">{{ $p.Title }}</span>
+                            <span class="toc-leader" aria-hidden="true"></span>
+                            <span class="toc-end">
+                              <span class="nav-topic-check" data-check-for="{{ $tid }}" aria-label="Studied" hidden>✓</span>
+                              <span class="status-dot status-{{ $status }}" title="Status: {{ $status }}" aria-hidden="true"></span>
+                              {{ with $p.Params.questions }}<span class="toc-q">{{ len . }} Q</span>{{ end }}
+                            </span>
+                          </a>
+                        </li>
+                      {{ end }}
+                    {{ end }}
+                  </ol>
+                </div>
+              {{ end }}
+            </details>
+          {{ else }}
+            <p class="toc-empty-note">Not yet compiled — 0 chapters, 0 pool items. Reserved for empty-state verification.</p>
+          {{ end }}
+        </section>
+      {{ end }}
+
+      {{ with .Content }}
+      <div class="chapter-body home-epilogue">{{ . }}</div>
+      {{ end }}
+    </section>
+
+    <aside class="book-margin" aria-label="Editorial colophon and reading tally">
+      <div class="margin-sticky">
+        <div class="margin-block">
+          <p class="margin-label">Reading Tally</p>
+          <p class="margin-stat"><strong>{{ len $allDrafted }}</strong> of {{ len $allChapters }} drafted</p>
+          <p class="margin-stat"><strong id="margin-studied-count">0</strong> marked studied</p>
+        </div>
+
+        {{ if or site.Params.home_callout_title site.Params.home_callout_body }}
+        <div class="margin-block">
+          {{ with site.Params.home_callout_title }}<p class="margin-label">{{ . }}</p>{{ end }}
+          {{ with site.Params.home_callout_body }}<div class="margin-prose">{{ . | safeHTML }}</div>{{ end }}
+        </div>
+        {{ end }}
+
+        <div class="margin-block">
+          <p class="margin-label">Editorial Marks</p>
+          <ul class="margin-legend">
+            <li><span class="status-dot status-approved" aria-hidden="true"></span> Human approved</li>
+            <li><span class="status-dot status-ai-reviewed" aria-hidden="true"></span> AI reviewed</li>
+            <li><span class="status-dot status-fact-checked" aria-hidden="true"></span> AI fact-checked</li>
+            <li><span class="status-dot status-draft" aria-hidden="true"></span> Drafted</li>
+            <li><span class="status-dot status-stub" aria-hidden="true"></span> Stub outline</li>
+          </ul>
+        </div>
+
+        <div class="margin-block">
+          <p class="margin-label">Keyboard Shortcut</p>
+          <p class="margin-prose">Press <kbd>/</kbd> or <kbd>Ctrl+K</kbd> from any page to open the full monograph index.</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  {{ partial "page-nav.html" . }}
+</div>
+{{ end }}

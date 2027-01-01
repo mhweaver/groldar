@@ -1,0 +1,12 @@
+name = "groldar-atlas"
+license = "MIT"
+description = "Distraction-free exhibition reader with zero sticky top bar and zero left sidebar. Navigation lives in a floating frosted bottom command dock with an embedded scroll-progress hairline, Prev/Next triggers, synced Studied toggle, and a bottom-anchored Syllabus Sheet dialog. Chapters use a full-bleed CSS Grid breakout canvas where diagrams and quizzes breathe wider than the 66ch text measure."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-atlas"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-atlas/"
+min_version = "0.173.0"
+tags = ["study-guide", "atlas", "floating-dock", "bottom-sheet", "breakout-grid", "minimal", "dark-mode", "accessible"]
+features = ["floating-bottom-dock", "bottom-sheet-dialog", "breakout-prose-grid", "exhibition-home-spread", "scroll-progress", "question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

@@ -1,0 +1,140 @@
+{{ define "main" }}
+{{ $isTopic := and (ne .Params.element nil) (ne .Params.key_topic nil) }}
+{{ $hasToc := in .TableOfContents "<li>" }}
+{{ $hasQuiz := gt (len (.Params.questions | default (slice))) 0 }}
+
+{{ if $isTopic }}
+  {{ $tid := printf "E%v-KT%v" .Params.element .Params.key_topic }}
+  {{ $subPage := false }}
+  {{ with .Params.subelement }}
+    {{ $subPage = site.GetPage (printf "/%s/subelement-%s" $.Section (lower .)) }}
+  {{ end }}
+  {{ $siblings := slice }}
+  {{ if and .CurrentSection .Params.subelement }}
+    {{ $siblings = where .CurrentSection.RegularPages.ByWeight "Params.subelement" .Params.subelement }}
+  {{ end }}
+
+  <div class="sd-split-desk" data-topic-page="{{ $tid }}" data-has-quiz="{{ $hasQuiz }}">
+    <article class="sd-read-pane">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Desk" }}</a>
+        <span aria-hidden="true">›</span>
+        {{ with .CurrentSection }}<a href="{{ .RelPermalink }}">E{{ $.Params.element }}</a><span aria-hidden="true">›</span>{{ end }}
+        {{ if $subPage }}
+          <a href="{{ $subPage.RelPermalink }}">{{ .Params.subelement }}{{ with .Params.subelement_title }}: {{ . }}{{ end }}</a>
+        {{ else }}
+          <span>Subelement {{ .Params.subelement }}</span>
+        {{ end }}
+        <span aria-hidden="true">›</span>
+        <span>KT {{ .Params.key_topic }}</span>
+      </nav>
+
+      <header class="sd-chapter-head">
+        <div>
+          <p class="sd-eyebrow">Element {{ .Params.element }} &middot; Key Topic {{ .Params.key_topic }}</p>
+          <h1>{{ .Title }}</h1>
+        </div>
+        <div class="sd-head-meta">
+          {{ partial "status-badge.html" . }}
+          {{ with .Params.questions }}<span class="sd-q-chip">{{ len . }} {{ site.Params.question_count_label | default "questions" }}</span>{{ end }}
+          <button type="button" class="studied-btn" id="studied-toggle" data-topic-id="{{ $tid }}" aria-pressed="false">
+            <span class="studied-icon" aria-hidden="true">○</span>
+            <span class="studied-label">Mark as Studied</span>
+          </button>
+        </div>
+      </header>
+
+      {{ partial "review-pipeline.html" . }}
+
+      <div class="chapter-body" id="chapter-prose">
+        {{ .Content }}
+      </div>
+
+      {{ with .Params.sources }}
+      <aside class="sources-box" aria-label="{{ site.Params.sources_aria_label | default "Reference sources" }}">
+        <h2>{{ site.Params.sources_heading | default "Reference Sources" }}</h2>
+        <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+      </aside>
+      {{ end }}
+
+      {{ partial "page-nav.html" . }}
+    </article>
+
+    <aside class="sd-companion-pane" id="companion-pane" aria-label="Active recall companion">
+      <div class="sd-companion-inner">
+        <div id="companion-quiz-slot" class="sd-companion-quiz-slot"></div>
+
+        <div class="sd-companion-meta" id="companion-fallback">
+          {{ if $hasToc }}
+          <section class="sd-comp-card">
+            <h2 class="sd-comp-h">Section Outline</h2>
+            <div class="sd-comp-toc">{{ .TableOfContents }}</div>
+          </section>
+          {{ end }}
+
+          {{ if gt (len $siblings) 1 }}
+          <section class="sd-comp-card">
+            <h2 class="sd-comp-h">In Subelement {{ .Params.subelement }}</h2>
+            <ul class="sd-sib-list">
+              {{ range $s := $siblings }}
+                <li>
+                  <a class="sd-sib-link{{ if eq $.RelPermalink $s.RelPermalink }} active{{ end }}" href="{{ $s.RelPermalink }}"{{ if eq $.RelPermalink $s.RelPermalink }} aria-current="page"{{ end }}>
+                    <span class="sd-row-code">KT{{ $s.Params.key_topic }}</span>
+                    <span>{{ $s.Title }}</span>
+                  </a>
+                </li>
+              {{ end }}
+            </ul>
+          </section>
+          {{ end }}
+        </div>
+      </div>
+    </aside>
+  </div>
+{{ else }}
+  <div class="sd-split-desk">
+    <article class="sd-read-pane">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Desk" }}</a>
+        <span aria-hidden="true">›</span>
+        <span>{{ .Title }}</span>
+      </nav>
+
+      <header class="sd-chapter-head">
+        <div>
+          {{ with .Params.kicker }}<p class="sd-eyebrow">{{ . }}</p>{{ end }}
+          <h1>{{ .Title }}</h1>
+        </div>
+        <div class="sd-head-meta">{{ partial "status-badge.html" . }}</div>
+      </header>
+
+      {{ partial "review-pipeline.html" . }}
+      <div class="chapter-body">{{ .Content }}</div>
+
+      {{ with .Params.sources }}
+      <aside class="sources-box" aria-label="{{ site.Params.sources_aria_label | default "Reference sources" }}">
+        <h2>{{ site.Params.sources_heading | default "Reference Sources" }}</h2>
+        <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+      </aside>
+      {{ end }}
+
+      {{ partial "page-nav.html" . }}
+    </article>
+
+    <aside class="sd-companion-pane" aria-label="Guide outline">
+      <div class="sd-companion-inner">
+        {{ if $hasToc }}
+        <section class="sd-comp-card">
+          <h2 class="sd-comp-h">On This Page</h2>
+          <div class="sd-comp-toc">{{ .TableOfContents }}</div>
+        </section>
+        {{ end }}
+        <section class="sd-comp-card">
+          <h2 class="sd-comp-h">Navigation Tip</h2>
+          <p class="sd-comp-note">Click <strong>Find</strong> on the left rail or press <kbd>/</kbd> from any page to open the full syllabus shelf.</p>
+        </section>
+      </div>
+    </aside>
+  </div>
+{{ end }}
+{{ end }}

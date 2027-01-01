@@ -1,0 +1,151 @@
+{{ define "main" }}
+{{ $elements := site.Params.elements | default (slice) }}
+{{ $draftedStatuses := slice "draft" "fact-checked" "ai-reviewed" "approved" "verified" }}
+{{ $sectionNames := slice }}
+{{ range $elements }}{{ $sectionNames = $sectionNames | append .section }}{{ end }}
+{{ $allChapters := where site.RegularPages "Section" "in" $sectionNames }}
+{{ $allDrafted := where $allChapters "Params.status" "in" $draftedStatuses }}
+{{ $draftPct := 0 }}
+{{ if gt (len $allChapters) 0 }}{{ $draftPct = div (mul (len $allDrafted) 100) (len $allChapters) }}{{ end }}
+
+<div class="sd-workbench">
+  <section class="sd-pane sd-ledger-pane" aria-label="{{ site.Params.element_grid_aria_label | default "Syllabus Ledger" }}">
+    <header class="sd-desk-head">
+      <p class="sd-eyebrow">{{ site.Params.hero_eyebrow | default "Dual-Pane Study Workspace" }}</p>
+      <h1>{{ site.Title }}</h1>
+      <p class="sd-lead">{{ site.Params.description }}</p>
+    </header>
+
+    <div class="sd-ledger-tabs" role="group" aria-label="Filter syllabus by element">
+      <button type="button" class="sd-ledger-tab" data-home-el="all" aria-pressed="true">All ({{ len $allChapters }})</button>
+      {{ range $el := $elements }}
+        {{ $sp := site.GetPage (printf "/%s" $el.section) }}
+        {{ $pgs := slice }}
+        {{ if $sp }}{{ $pgs = $sp.RegularPages }}{{ end }}
+        <button type="button" class="sd-ledger-tab" data-home-el="{{ $el.num }}" aria-pressed="false">E{{ $el.num }} ({{ len $pgs }})</button>
+      {{ end }}
+    </div>
+
+    <div class="sd-ledger-list" id="sd-ledger-list">
+      {{ range $el := $elements }}
+        {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
+        {{ $pool := false }}
+        {{ with hugo.Data.pools }}{{ $pool = index . (printf "element%v" $el.num) }}{{ end }}
+        {{ $poolCount := 0 }}
+        {{ $isSample := false }}
+        {{ if $pool }}{{ $poolCount = len $pool.questions }}{{ $isSample = $pool.is_sample_fixture }}{{ end }}
+        {{ $pages := slice }}
+        {{ if $sectionPage }}{{ $pages = $sectionPage.RegularPages.ByWeight }}{{ end }}
+        {{ $drafted := where $pages "Params.status" "in" $draftedStatuses }}
+
+        <section class="sd-ledger-group" data-home-group="{{ $el.num }}">
+          <div class="sd-group-head">
+            <div>
+              <h2><a href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}">{{ $el.title }}</a></h2>
+              {{ with $el.exam_meta }}<p class="sd-group-meta">{{ . }}</p>{{ end }}
+            </div>
+            <span class="sd-group-stat">{{ len $drafted }}/{{ len $pages }} drafted &middot; {{ $poolCount }} Qs{{ if $isSample }} (sample){{ end }}</span>
+          </div>
+
+          {{ if gt (len $pages) 0 }}
+            <ul class="sd-rows">
+              {{ range $p := $pages }}
+                {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+                {{ $qJoined := "" }}
+                {{ with $p.Params.questions }}{{ $qJoined = delimit . " " }}{{ end }}
+                {{ $rawStatus := lower (default "stub" $p.Params.status) }}
+                {{ $status := cond (eq $rawStatus "verified") "approved" $rawStatus }}
+                <li class="sd-row-item" data-home-search="{{ lower (printf "%s %s key topic %v element %v %s" $p.Title (default "" $p.Params.subelement_title) $p.Params.key_topic $p.Params.element $qJoined) }}">
+                  <a class="sd-row" href="{{ $p.RelPermalink }}" data-topic-id="{{ $tid }}">
+                    <span class="sd-row-code">E{{ $p.Params.element }}·KT{{ $p.Params.key_topic }}</span>
+                    <span class="sd-row-main">
+                      <span class="sd-row-title">{{ $p.Title }}</span>
+                      {{ with $p.Params.subelement_title }}<span class="sd-row-sub">Subelement {{ $p.Params.subelement }}: {{ . }}</span>{{ end }}
+                    </span>
+                    <span class="sd-row-end">
+                      <span class="nav-topic-check" data-check-for="{{ $tid }}" aria-label="Studied" hidden>✓</span>
+                      {{ with $p.Params.questions }}<span class="sd-q-chip">{{ len . }} Q</span>{{ end }}
+                      <span class="status-dot status-{{ $status }}" title="Status: {{ $status }}" aria-hidden="true"></span>
+                    </span>
+                  </a>
+                </li>
+              {{ end }}
+            </ul>
+          {{ else }}
+            <p class="sd-empty-ledger">No chapters or question pool file found for Element {{ $el.num }} — empty state verified.</p>
+          {{ end }}
+        </section>
+      {{ end }}
+      <p class="sd-empty-ledger" id="home-no-results" hidden>No syllabus entries match your filter.</p>
+    </div>
+
+    {{ with .Content }}
+    <div class="chapter-body sd-home-notes">{{ . }}</div>
+    {{ end }}
+  </section>
+
+  <aside class="sd-pane sd-cockpit-pane" aria-label="Study cockpit and quick actions">
+    <div class="sd-cockpit-sticky">
+      <div class="sd-cockpit-card sd-progress-card">
+        <p class="sd-eyebrow">Live Progress</p>
+        <div class="sd-meter-grid">
+          <div>
+            <span class="sd-big-num">{{ len $allDrafted }}<span class="sd-dim">/{{ len $allChapters }}</span></span>
+            <span class="sd-meter-lbl">Chapters drafted</span>
+          </div>
+          <div>
+            <span class="sd-big-num"><span id="cockpit-studied">0</span><span class="sd-dim">/{{ len $allChapters }}</span></span>
+            <span class="sd-meter-lbl">Marked studied</span>
+          </div>
+        </div>
+        <div class="sd-bar-track" aria-hidden="true">
+          <div class="sd-bar-fill" style="--fill: {{ $draftPct }}%;"></div>
+        </div>
+        <p class="sd-bar-caption">{{ $draftPct }}% of chapters drafted or reviewed</p>
+      </div>
+
+      <div class="sd-cockpit-card">
+        <search aria-label="Filter syllabus ledger">
+          <label class="sd-field-label" for="home-search">Quick Jump Search</label>
+          <input id="home-search" class="sd-input" type="search" placeholder="{{ site.Params.filter_placeholder | default "Filter syllabus or Q-ID…" }}" autocomplete="off">
+        </search>
+        <div class="sd-action-stack">
+          {{ with site.Params.featured_page }}
+            {{ with site.GetPage . }}
+            <a class="sd-btn sd-btn-primary" href="{{ .RelPermalink }}">{{ site.Params.featured_label | default (printf "Start: %s →" .Title) }}</a>
+            {{ end }}
+          {{ end }}
+          {{ with site.Params.secondary_page }}
+            {{ with site.GetPage . }}
+            <a class="sd-btn" href="{{ .RelPermalink }}">{{ site.Params.secondary_label | default (printf "%s →" .Title) }}</a>
+            {{ end }}
+          {{ end }}
+          {{ with site.Params.repoURL }}
+            <a class="sd-btn" href="{{ . }}" target="_blank" rel="noopener">View Source on GitHub ↗</a>
+          {{ end }}
+        </div>
+      </div>
+
+      {{ if or site.Params.home_callout_title site.Params.home_callout_body }}
+      <div class="sd-cockpit-card sd-callout">
+        {{ with site.Params.home_callout_title }}<h2 class="sd-callout-title">{{ . }}</h2>{{ end }}
+        {{ with site.Params.home_callout_body }}<p class="sd-callout-body">{{ . | safeHTML }}</p>{{ end }}
+      </div>
+      {{ end }}
+
+      <div class="sd-cockpit-card sd-legend-card">
+        <p class="sd-field-label">Status Key</p>
+        <ul class="sd-legend">
+          <li><span class="status-dot status-approved" aria-hidden="true"></span> approved</li>
+          <li><span class="status-dot status-ai-reviewed" aria-hidden="true"></span> ai-reviewed</li>
+          <li><span class="status-dot status-fact-checked" aria-hidden="true"></span> fact-checked</li>
+          <li><span class="status-dot status-draft" aria-hidden="true"></span> draft</li>
+          <li><span class="status-dot status-stub" aria-hidden="true"></span> stub</li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<div class="sd-home-pager">{{ partial "page-nav.html" . }}</div>
+{{ end }}

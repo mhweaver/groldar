@@ -1,0 +1,111 @@
+{{ define "main" }}
+{{ $elements := site.Params.elements | default (slice) }}
+{{ $draftedStatuses := slice "draft" "fact-checked" "ai-reviewed" "approved" "verified" }}
+
+<div class="atlas-home">
+  <section class="atlas-spread">
+    <div class="atlas-spread-copy">
+      <p class="atlas-eyebrow">{{ site.Params.hero_eyebrow | default "Open Study Atlas" }}</p>
+      <h1>{{ site.Title }}</h1>
+      <p class="atlas-lead">{{ site.Params.description }}</p>
+      <div class="atlas-spread-actions">
+        {{ with site.Params.featured_page }}
+          {{ with site.GetPage . }}
+          <a class="atlas-pill-cta" href="{{ .RelPermalink }}">{{ site.Params.featured_label | default .Title }}</a>
+          {{ end }}
+        {{ end }}
+        {{ with site.Params.secondary_page }}
+          {{ with site.GetPage . }}
+          <a class="atlas-text-cta" href="{{ .RelPermalink }}">{{ site.Params.secondary_label | default .Title }}</a>
+          {{ end }}
+        {{ end }}
+        {{ with site.Params.repoURL }}
+          <a class="atlas-text-cta" href="{{ . }}" target="_blank" rel="noopener">Source ↗</a>
+        {{ end }}
+      </div>
+    </div>
+
+    <aside class="atlas-map" aria-label="{{ site.Params.element_grid_aria_label | default "Curriculum Atlas" }}">
+      <p class="atlas-map-lbl">Curriculum Map</p>
+      <ol class="atlas-map-list">
+        {{ range $idx, $el := $elements }}
+          {{ $sp := site.GetPage (printf "/%s" $el.section) }}
+          {{ $pages := slice }}
+          {{ if $sp }}{{ $pages = $sp.RegularPages.ByWeight }}{{ end }}
+          {{ $drafted := where $pages "Params.status" "in" $draftedStatuses }}
+          {{ $pct := 0 }}
+          {{ if gt (len $pages) 0 }}{{ $pct = div (mul (len $drafted) 100) (len $pages) }}{{ end }}
+          {{ $pool := false }}
+          {{ with hugo.Data.pools }}{{ $pool = index . (printf "element%v" $el.num) }}{{ end }}
+          <li class="atlas-track">
+            <a class="atlas-track-link" href="{{ if $sp }}{{ $sp.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}">
+              <span class="atlas-track-num">{{ printf "%02d" (add $idx 1) }}</span>
+              <span class="atlas-track-info">
+                <span class="atlas-track-title">{{ $el.short }}</span>
+                <span class="atlas-track-meta">{{ len $drafted }}/{{ len $pages }} drafted · {{ if $pool }}{{ len $pool.questions }}{{ else }}0{{ end }} Qs</span>
+              </span>
+              <span class="atlas-track-arrow" aria-hidden="true">→</span>
+            </a>
+            <div class="atlas-track-bar" aria-hidden="true"><span style="--fill: {{ $pct }}%;"></span></div>
+          </li>
+        {{ end }}
+      </ol>
+    </aside>
+  </section>
+
+  <section class="atlas-exhibition" aria-label="Detailed Element Index">
+    {{ range $idx, $el := $elements }}
+      {{ $sp := site.GetPage (printf "/%s" $el.section) }}
+      {{ $pages := slice }}
+      {{ if $sp }}{{ $pages = $sp.RegularPages.ByWeight }}{{ end }}
+      {{ $pool := false }}
+      {{ with hugo.Data.pools }}{{ $pool = index . (printf "element%v" $el.num) }}{{ end }}
+      <article class="ex-band">
+        <div class="ex-num" aria-hidden="true">{{ printf "%02d" (add $idx 1) }}</div>
+        <div class="ex-main">
+          <p class="atlas-eyebrow">Element {{ $el.num }}{{ if $pool }} · {{ len $pool.questions }} Pool Qs{{ if $pool.is_sample_fixture }} (sample){{ end }}{{ else }} · 0 Pool Qs{{ end }}</p>
+          <h2><a href="{{ if $sp }}{{ $sp.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}">{{ $el.title }}</a></h2>
+          {{ with $el.exam_meta }}<p class="ex-meta">{{ . }}</p>{{ end }}
+          {{ with $el.desc }}<p class="ex-desc">{{ . }}</p>{{ end }}
+        </div>
+        <div class="ex-links">
+          {{ if gt (len $pages) 0 }}
+            {{ $subKeys := slice }}
+            {{ range $p := $pages }}
+              {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+              {{ if not (in $subKeys $sk) }}{{ $subKeys = $subKeys | append $sk }}{{ end }}
+            {{ end }}
+            <p class="atlas-map-lbl">Subelements</p>
+            <ul class="ex-sub-list">
+              {{ range $sk := $subKeys }}
+                {{ $parts := split $sk "|" }}
+                {{ $subCode := index $parts 0 }}
+                {{ $subTitle := index $parts 1 }}
+                {{ $subPage := site.GetPage (printf "/%s/subelement-%s" $el.section (lower $subCode)) }}
+                <li>
+                  {{ if $subPage }}<a href="{{ $subPage.RelPermalink }}">{{ $subCode }} · {{ $subTitle }} →</a>{{ else }}<span>{{ $subCode }} · {{ $subTitle }}</span>{{ end }}
+                </li>
+              {{ end }}
+            </ul>
+          {{ else }}
+            <p class="ex-empty">Reserved — no chapters published yet.</p>
+          {{ end }}
+        </div>
+      </article>
+    {{ end }}
+  </section>
+
+  {{ if or site.Params.home_callout_title site.Params.home_callout_body }}
+  <section class="atlas-colophon-note">
+    {{ with site.Params.home_callout_title }}<h2>{{ . }}</h2>{{ end }}
+    {{ with site.Params.home_callout_body }}<p>{{ . | safeHTML }}</p>{{ end }}
+  </section>
+  {{ end }}
+
+  {{ with .Content }}
+  <section class="atlas-prose atlas-home-extra">{{ . }}</section>
+  {{ end }}
+
+  <div class="atlas-wrap">{{ partial "page-nav.html" . }}</div>
+</div>
+{{ end }}

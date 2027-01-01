@@ -1,0 +1,33 @@
+{{- $order := partialCached "content-order.html" site -}}
+{{- $currentRel := .RelPermalink -}}
+{{- $currentEl := .Params.element -}}
+{{- $prev := false -}}
+{{- $next := false -}}
+{{- $found := false -}}
+
+{{- range $p := $order -}}
+  {{- if $found -}}
+    {{- if not $next -}}{{- $next = $p -}}{{- end -}}
+  {{- else if eq $p.RelPermalink $currentRel -}}
+    {{- $found = true -}}
+  {{- else -}}
+    {{- $prev = $p -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if and $found (or $prev $next) -}}
+<nav class="sd-pager" aria-label="Pagination">
+  {{- with $prev -}}
+    <a class="sd-pager-btn sd-pager-prev" href="{{ .RelPermalink }}" rel="prev">
+      <span class="sd-pager-dir">← Previous</span>
+      <span class="sd-pager-title">{{ if .IsHome }}{{ site.Params.home_nav_label | default "Desk" }}{{ else }}{{ .Title }}{{ end }}</span>
+    </a>
+  {{- else -}}<span></span>{{- end -}}
+  {{- with $next -}}
+    <a class="sd-pager-btn sd-pager-next" href="{{ .RelPermalink }}" rel="next">
+      <span class="sd-pager-dir">Next →</span>
+      <span class="sd-pager-title">{{ if .IsHome }}{{ site.Params.home_nav_label | default "Desk" }}{{ else }}{{ .Title }}{{ end }}</span>
+    </a>
+  {{- end -}}
+</nav>
+{{- end -}}

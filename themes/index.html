@@ -69,9 +69,23 @@
       border-radius: 2px;
     }
     .badge.current { background: #0f7a46; }
+    .badge.paradigm { background: #9e2a2b; }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 16px;
+      margin: 0 0 18px;
+      padding: 0 0 10px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .section-head h2 { margin: 0; font: 700 1.45rem/1.15 var(--font-serif); }
+    .section-head p { margin: 0; font: 600 12px/1 var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+    .section-head.spaced { margin-top: 52px; border-bottom-width: 1px; border-bottom-color: var(--rule); }
     .body { display: flex; flex-direction: column; gap: 12px; flex: 1; padding: 20px 22px 22px; }
-    .body h2 { margin: 0; font: 700 1.45rem/1.2 var(--font-serif); }
-    .body h2 code { font: 500 0.62em/1 var(--font-mono); color: var(--muted); display: block; margin-bottom: 6px; letter-spacing: 0.02em; }
+    .body h2, .body h3 { margin: 0; font: 700 1.45rem/1.2 var(--font-serif); }
+    .body h2 code, .body h3 code { font: 500 0.62em/1 var(--font-mono); color: var(--muted); display: block; margin-bottom: 6px; letter-spacing: 0.02em; }
     .body p { margin: 0; color: var(--muted); font-size: 15.5px; text-wrap: pretty; }
     .swatches { display: flex; gap: 0; margin: 2px 0 2px; padding: 0; list-style: none; border: 1px solid var(--rule); border-radius: 3px; overflow: hidden; width: fit-content; }
     .swatches li { width: 34px; height: 20px; }
@@ -101,13 +115,133 @@
 <body>
   <header class="top">
     <div class="wrap">
-      <p class="kicker">GROLDAR · Hugo themes</p>
-      <h1>Pick how the study guide <span>should look</span></h1>
-      <p class="lede">Every theme below renders the exact same content, question-pool quizzes, popovers, formulas and diagrams. Only the design changes. Open a demo, flip its light/dark toggle, and resize the window to see the mobile drawer.</p>
+      <p class="kicker">GROLDAR · Hugo themes (22 total)</p>
+      <h1>Pick how the study guide <span>should work &amp; look</span></h1>
+      <p class="lede">Every theme below renders the exact same content, question-pool quizzes, popovers, formulas and diagrams. The five newest themes introduce completely different navigation, layout, and quiz paradigms—no persistent left sidebar—while the seventeen classic variations swap palette and typography over the baseline shell. Open any demo, toggle light/dark mode, and resize the window to inspect responsive behavior.</p>
     </div>
   </header>
 
   <main class="wrap" id="main">
+    <div class="section-head">
+      <h2>New Layout &amp; Interaction Paradigms</h2>
+      <p>5 themes · bespoke layouts</p>
+    </div>
+    <ul class="grid">
+      <li>
+        <article class="card">
+          <a class="shot" href="groldar-tufte/" tabindex="-1" aria-hidden="true">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="previews/groldar-tufte-dark.jpg">
+              <img src="previews/groldar-tufte-light.jpg" width="880" height="550" alt="">
+            </picture>
+            <span class="badge paradigm">New · Paradigm</span>
+          </a>
+          <div class="body">
+            <h3><code>groldar-tufte</code>Tufte Monograph</h3>
+            <p>Open-page academic book with no left sidebar. Auto-hiding running editorial header, keyboard modal index dialog (<code>/</code> or <code>⌘K</code>), frontispiece Table of Contents, sticky right margin column with live outline &amp; question marginalia, and lettered problem sets.</p>
+            <ul class="swatches" aria-label="Palette"><li style="background:#fcfaf5"></li><li style="background:#f4f0e7"></li><li style="background:#1a1917"></li><li style="background:#9e2a2b"></li><li style="background:#2a5c45"></li><li style="background:#161513"></li></ul>
+            <ul class="traits"><li>no sidebar</li><li>margin TOC</li><li>⌘K index</li><li>monograph</li></ul>
+            <div class="actions">
+              <a class="open" href="groldar-tufte/">Open demo →</a>
+              <a class="src" href="https://github.com/mhweaver/groldar/tree/main/themes/groldar-tufte">Source</a>
+            </div>
+          </div>
+        </article>
+      </li>
+
+      <li>
+        <article class="card">
+          <a class="shot" href="groldar-splitdeck/" tabindex="-1" aria-hidden="true">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="previews/groldar-splitdeck-dark.jpg">
+              <img src="previews/groldar-splitdeck-light.jpg" width="880" height="550" alt="">
+            </picture>
+            <span class="badge paradigm">New · Paradigm</span>
+          </a>
+          <div class="body">
+            <h3><code>groldar-splitdeck</code>Split Deck</h3>
+            <p>Dual-pane active-recall workspace with no horizontal desktop navbar. Slim 64px dark vertical element rail, slide-over Syllabus Shelf, tabbed home ledger with live search cockpit, and chapters that dock the quiz beside the prose with Card View.</p>
+            <ul class="swatches" aria-label="Palette"><li style="background:#181c22"></li><li style="background:#f3f3ef"></li><li style="background:#ffffff"></li><li style="background:#1d4ed8"></li><li style="background:#0f766e"></li><li style="background:#0e1116"></li></ul>
+            <ul class="traits"><li>vertical rail</li><li>docked quiz</li><li>split-pane</li><li>card view</li></ul>
+            <div class="actions">
+              <a class="open" href="groldar-splitdeck/">Open demo →</a>
+              <a class="src" href="https://github.com/mhweaver/groldar/tree/main/themes/groldar-splitdeck">Source</a>
+            </div>
+          </div>
+        </article>
+      </li>
+
+      <li>
+        <article class="card">
+          <a class="shot" href="groldar-catalogue/" tabindex="-1" aria-hidden="true">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="previews/groldar-catalogue-dark.jpg">
+              <img src="previews/groldar-catalogue-light.jpg" width="880" height="550" alt="">
+            </picture>
+            <span class="badge paradigm">New · Paradigm</span>
+          </a>
+          <div class="body">
+            <h3><code>groldar-catalogue</code>Swiss Catalogue</h3>
+            <p>Full-bleed architectural spec sheet with zero rounded corners, zero cards, and zero shadows. Multi-cell telemetry masthead, live filterable master curriculum matrix table above the fold, sticky left spec column, and a 2-column examination sheet.</p>
+            <ul class="swatches" aria-label="Palette"><li style="background:#f2f2ee"></li><li style="background:#ffffff"></li><li style="background:#141414"></li><li style="background:#d9480f"></li><li style="background:#136f45"></li><li style="background:#111214"></li></ul>
+            <ul class="traits"><li>zero radius</li><li>data matrix</li><li>spec sheet</li><li>2-col quiz</li></ul>
+            <div class="actions">
+              <a class="open" href="groldar-catalogue/">Open demo →</a>
+              <a class="src" href="https://github.com/mhweaver/groldar/tree/main/themes/groldar-catalogue">Source</a>
+            </div>
+          </div>
+        </article>
+      </li>
+
+      <li>
+        <article class="card">
+          <a class="shot" href="groldar-binder/" tabindex="-1" aria-hidden="true">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="previews/groldar-binder-dark.jpg">
+              <img src="previews/groldar-binder-light.jpg" width="880" height="550" alt="">
+            </picture>
+            <span class="badge paradigm">New · Paradigm</span>
+          </a>
+          <div class="body">
+            <h3><code>groldar-binder</code>Loose-Leaf Binder</h3>
+            <p>Physical archival ring-binder resting on a warm desk backdrop. Overlapping colored folder divider tabs fused to the active paper sheet, ruled 3×5 index card cover note, stacked element dossiers, Cornell margins, and dual-mode Flashcard Drill quiz.</p>
+            <ul class="swatches" aria-label="Palette"><li style="background:#e5dccb"></li><li style="background:#fffdf8"></li><li style="background:#325274"></li><li style="background:#38614e"></li><li style="background:#9a3426"></li><li style="background:#1d1b18"></li></ul>
+            <ul class="traits"><li>folder tabs</li><li>flashcard drill</li><li>index card</li><li>tactile</li></ul>
+            <div class="actions">
+              <a class="open" href="groldar-binder/">Open demo →</a>
+              <a class="src" href="https://github.com/mhweaver/groldar/tree/main/themes/groldar-binder">Source</a>
+            </div>
+          </div>
+        </article>
+      </li>
+
+      <li>
+        <article class="card">
+          <a class="shot" href="groldar-atlas/" tabindex="-1" aria-hidden="true">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="previews/groldar-atlas-dark.jpg">
+              <img src="previews/groldar-atlas-light.jpg" width="880" height="550" alt="">
+            </picture>
+            <span class="badge paradigm">New · Paradigm</span>
+          </a>
+          <div class="body">
+            <h3><code>groldar-atlas</code>Zen Atlas</h3>
+            <p>Distraction-free exhibition reader with zero sticky top bar and zero left sidebar. Navigation floats in a frosted bottom command dock with scroll progress, bottom-sheet Syllabus dialog, synced Studied toggle, and full-bleed breakout prose grid.</p>
+            <ul class="swatches" aria-label="Palette"><li style="background:#f9f8f5"></li><li style="background:#ffffff"></li><li style="background:#151615"></li><li style="background:#0c6b63"></li><li style="background:#a45c22"></li><li style="background:#0e1011"></li></ul>
+            <ul class="traits"><li>bottom dock</li><li>bottom sheet</li><li>breakout grid</li><li>zero chrome</li></ul>
+            <div class="actions">
+              <a class="open" href="groldar-atlas/">Open demo →</a>
+              <a class="src" href="https://github.com/mhweaver/groldar/tree/main/themes/groldar-atlas">Source</a>
+            </div>
+          </div>
+        </article>
+      </li>
+    </ul>
+
+    <div class="section-head spaced">
+      <h2>Classic Sidebar Layout Variations</h2>
+      <p>17 themes · shared layout shell</p>
+    </div>
     <ul class="grid">
       <li>
         <article class="card">
@@ -116,7 +250,7 @@
               <source media="(prefers-color-scheme: dark)" srcset="previews/groldar-handbook-dark.jpg">
               <img src="previews/groldar-handbook-light.jpg" width="880" height="550" alt="">
             </picture>
-            <span class="badge">New</span>
+            <span class="badge">Proposed</span>
           </a>
           <div class="body">
             <h2><code>groldar-handbook</code>Handbook</h2>
@@ -138,7 +272,7 @@
               <source media="(prefers-color-scheme: dark)" srcset="previews/groldar-broadsheet-dark.jpg">
               <img src="previews/groldar-broadsheet-light.jpg" width="880" height="550" alt="">
             </picture>
-            <span class="badge">New</span>
+            <span class="badge">Proposed</span>
           </a>
           <div class="body">
             <h2><code>groldar-broadsheet</code>Broadsheet</h2>
@@ -160,7 +294,7 @@
               <source media="(prefers-color-scheme: dark)" srcset="previews/groldar-graphite-dark.jpg">
               <img src="previews/groldar-graphite-light.jpg" width="880" height="550" alt="">
             </picture>
-            <span class="badge">New</span>
+            <span class="badge">Proposed</span>
           </a>
           <div class="body">
             <h2><code>groldar-graphite</code>Graphite</h2>

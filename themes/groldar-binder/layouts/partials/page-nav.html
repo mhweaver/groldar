@@ -1,0 +1,32 @@
+{{- $order := partialCached "content-order.html" site -}}
+{{- $currentRel := .RelPermalink -}}
+{{- $prev := false -}}
+{{- $next := false -}}
+{{- $found := false -}}
+
+{{- range $p := $order -}}
+  {{- if $found -}}
+    {{- if not $next -}}{{- $next = $p -}}{{- end -}}
+  {{- else if eq $p.RelPermalink $currentRel -}}
+    {{- $found = true -}}
+  {{- else -}}
+    {{- $prev = $p -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if and $found (or $prev $next) -}}
+<nav class="binder-pager" aria-label="Pagination">
+  {{- with $prev -}}
+    <a class="binder-page-turn" href="{{ .RelPermalink }}" rel="prev">
+      <span class="turn-dir">← Previous Sheet</span>
+      <span class="turn-title">{{ if .IsHome }}{{ site.Params.home_nav_label | default "Cover" }}{{ else }}{{ .Title }}{{ end }}</span>
+    </a>
+  {{- else -}}<span></span>{{- end -}}
+  {{- with $next -}}
+    <a class="binder-page-turn turn-next" href="{{ .RelPermalink }}" rel="next">
+      <span class="turn-dir">Turn Page →</span>
+      <span class="turn-title">{{ if .IsHome }}{{ site.Params.home_nav_label | default "Cover" }}{{ else }}{{ .Title }}{{ end }}</span>
+    </a>
+  {{- end -}}
+</nav>
+{{- end -}}

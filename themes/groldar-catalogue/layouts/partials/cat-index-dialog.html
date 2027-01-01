@@ -1,0 +1,42 @@
+{{ $elements := site.Params.elements | default (slice) }}
+{{ $currentRel := .RelPermalink }}
+<dialog class="cat-dialog" id="cat-index-dialog" closedby="any" aria-labelledby="cat-idx-title">
+  <div class="cat-dialog-head">
+    <h2 id="cat-idx-title">QUICK INDEX / ALL CHAPTERS</h2>
+    <button type="button" class="cat-btn" id="cat-index-close">CLOSE [ESC]</button>
+  </div>
+  <div class="cat-dialog-bar">
+    <search aria-label="Search quick index">
+      <label class="sr-only" for="cat-dialog-search">Filter chapters or Q-IDs</label>
+      <input id="cat-dialog-search" class="cat-input" type="search" placeholder="{{ site.Params.filter_placeholder | default "Filter code, title, subelement, or Q-ID…" }}" autocomplete="off">
+    </search>
+  </div>
+  <div class="cat-dialog-body">
+    <table class="cat-table cat-dialog-table">
+      <thead>
+        <tr><th scope="col">Code</th><th scope="col">Title</th><th scope="col">Stage</th><th scope="col">Done</th></tr>
+      </thead>
+      <tbody>
+        {{ range $el := $elements }}
+          {{ $sp := site.GetPage (printf "/%s" $el.section) }}
+          {{ if $sp }}
+            {{ range $p := $sp.RegularPages.ByWeight }}
+              {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+              {{ $qJoined := "" }}
+              {{ with $p.Params.questions }}{{ $qJoined = delimit . " " }}{{ end }}
+              {{ $raw := lower (default "stub" $p.Params.status) }}
+              {{ $st := cond (eq $raw "verified") "approved" $raw }}
+              <tr data-dlg-search="{{ lower (printf "e%v kt%v %s %s %s" $p.Params.element $p.Params.key_topic $p.Title (default "" $p.Params.subelement_title) $qJoined) }}">
+                <td class="cat-mono">E{{ $p.Params.element }}·{{ printf "%02d" $p.Params.key_topic }}</td>
+                <td><a href="{{ $p.RelPermalink }}"{{ if eq $currentRel $p.RelPermalink }} aria-current="page"{{ end }}>{{ $p.Title }}</a></td>
+                <td><span class="cat-tag cat-tag-{{ $st }}">{{ $st }}</span></td>
+                <td class="cat-center"><span class="nav-topic-check" data-check-for="{{ $tid }}" hidden>✓</span></td>
+              </tr>
+            {{ end }}
+          {{ end }}
+        {{ end }}
+      </tbody>
+    </table>
+    <p class="cat-empty" id="cat-dlg-empty" hidden>0 matching entries.</p>
+  </div>
+</dialog>

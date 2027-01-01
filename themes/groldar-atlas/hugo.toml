@@ -1,0 +1,19 @@
+[module]
+  [module.hugoVersion]
+    extended = false
+    min = "0.173.0"
+
+[params]
+  shortTitle = "Study Guide"
+  brand_title = "Zen Atlas · Exhibition Study Reader"
+  storage_prefix = "studyguide"
+  hero_eyebrow = "Open Study Atlas"
+  home_nav_label = "Atlas"
+  filter_placeholder = "Filter chapter, subelement, or Q-ID…"
+  element_grid_aria_label = "Curriculum Atlas"
+  question_count_label = "questions"
+  question_aria_prefix = "Question"
+  figure_alt_prefix = ""
+  quiz_question_label = "Questions"
+  sources_heading = "Reference Sources"
+  sources_aria_label = "Reference sources"

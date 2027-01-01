@@ -1,0 +1,30 @@
+@media print {
+  :root {
+    color-scheme: light !important;
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #f4f4f4;
+    --rule: #000000;
+    --rule-soft: #999999;
+    --ink: #000000;
+    --muted: #333333;
+    --accent: #000000;
+    --svg-bg: #ffffff;
+    --svg-surface: #ffffff;
+    --svg-ink: #000000;
+    --svg-muted: #333333;
+    --svg-accent: #d9480f;
+    --svg-teal: #136f45;
+    --svg-amber: #9a4d04;
+    --svg-red: #b91c1c;
+    --svg-grid: #cccccc;
+    --svg-core: #dcdcdc;
+    --svg-core-stroke: #444444;
+  }
+  body { background: #fff !important; color: #000 !important; font-size: 10pt; }
+  .cat-masthead, .cat-strip, .cat-spec-col, .cat-footer, .cat-pager, .cat-dialog, .quiz-controls, .studied-btn, .skip-link, .review-pipeline, [popover] {
+    display: none !important;
+  }
+  .cat-3zone, .cat-read-col, .cat-exam-row { display: block !important; padding: 0 !important; border: 0 !important; }
+  .cat-exam-row, .diagram-figure, .formula-box, .math-block, .sources-box { break-inside: avoid; page-break-inside: avoid; }
+}

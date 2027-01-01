@@ -1,0 +1,12 @@
+name = "groldar-tufte"
+license = "MIT"
+description = "Open-page academic monograph theme inspired by classic printed reference books. Replaces the left sidebar with a compact auto-hiding editorial running header, keyboard-driven modal index dialog, live frontispiece table of contents, and sticky right margin column with chapter outline and question marginalia."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-tufte"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-tufte/"
+min_version = "0.173.0"
+tags = ["study-guide", "monograph", "tufte", "editorial", "serif", "margin-notes", "dark-mode", "accessible"]
+features = ["modal-index-dialog", "margin-toc", "question-marginalia", "auto-hiding-header", "scroll-progress", "question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

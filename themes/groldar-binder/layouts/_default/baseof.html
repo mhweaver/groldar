@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+{{- $prefix := site.Params.storage_prefix | default "studyguide" -}}
+{{- $elements := site.Params.elements | default (slice) -}}
+{{- $sectionNames := slice -}}
+{{- range $elements }}{{ $sectionNames = $sectionNames | append .section }}{{ end -}}
+{{- $allPages := where site.RegularPages "Section" "in" $sectionNames -}}
+{{- $drafted := where $allPages "Params.status" "in" (slice "draft" "fact-checked" "ai-reviewed" "approved" "verified") -}}
+{{- $currentRel := .RelPermalink -}}
+{{- $currentSection := .Section -}}
+<html lang="{{ site.Language.Lang | default "en" }}" data-storage-prefix="{{ $prefix }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var s = localStorage.getItem({{ printf "%s-color-scheme" $prefix | jsonify | safeJS }});
+      if (s === "light" || s === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = s;
+      }
+    } catch (e) {}
+  </script>
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Params.shortTitle | default site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+  <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+  {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+  {{ $printCss := resources.Get "css/print.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $printCss.RelPermalink }}" media="print" integrity="{{ $printCss.Data.Integrity }}">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="binder-desk">
+    <header class="desk-utility">
+      <a class="desk-brand" href="{{ "" | relURL }}">
+        <span class="desk-label">{{ site.Params.shortTitle | default site.Title }}</span>
+        <span class="desk-sub">{{ site.Params.brand_title | default "Study Binder" }}</span>
+      </a>
+      <div class="desk-actions">
+        <span class="desk-stamp" id="global-progress">{{ len $drafted }}/{{ len $allPages }} filed &middot; <strong id="studied-count">0</strong> studied</span>
+        <button type="button" class="desk-btn" id="binder-find-open" aria-haspopup="dialog" aria-controls="binder-find-dialog">Find /</button>
+        <button type="button" class="desk-btn theme-toggle" id="theme-toggle">
+          <span class="theme-opt theme-opt-to-dark">Night Lamp<span class="sr-only"> Switch to dark theme</span></span>
+          <span class="theme-opt theme-opt-to-light">Daylight<span class="sr-only"> Switch to light theme</span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="binder-frame">
+      <nav class="binder-tabs" aria-label="Binder section dividers">
+        <a class="folder-tab tab-tone-0{{ if .IsHome }} is-active{{ end }}" href="{{ "" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>
+          <span>{{ site.Params.home_nav_label | default "Cover" }}</span>
+        </a>
+        {{ range $gp := (site.Params.guide_pages | default (slice)) }}
+          {{ with site.GetPage $gp.page }}
+            {{ $active := eq $currentRel .RelPermalink }}
+            <a class="folder-tab tab-tone-3{{ if $active }} is-active{{ end }}" href="{{ .RelPermalink }}"{{ if $active }} aria-current="page"{{ end }}>
+              <span>{{ $gp.label | default .Title }}</span>
+            </a>
+          {{ end }}
+        {{ end }}
+        {{ range $idx, $el := $elements }}
+          {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
+          {{ $active := eq $currentSection $el.section }}
+          {{ $tone := add (mod $idx 4) 1 }}
+          <a class="folder-tab tab-tone-{{ $tone }}{{ if $active }} is-active{{ end }}" href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}"{{ if $active }} aria-current="page"{{ end }}>
+            <span>Element {{ $el.num }}</span>
+          </a>
+        {{ end }}
+      </nav>
+
+      <main id="main-content" class="binder-sheet">
+        <div class="binder-holes" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="binder-inner">
+          {{ block "main" . }}{{ end }}
+        </div>
+      </main>
+    </div>
+
+    <footer class="desk-footer">
+      <span>{{ site.Params.shortTitle | default site.Title }} — Loose-Leaf Archival Edition</span>
+      {{ with site.Params.repoURL }}<a href="{{ . }}" target="_blank" rel="noopener">Repository Source ↗</a>{{ end }}
+    </footer>
+  </div>
+
+  {{ partial "binder-find-dialog.html" . }}
+
+  {{ $js := resources.Get "js/site.js" | minify | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+
+  {{ if .Store.Get "hasMermaid" }}
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+    const meta = document.querySelector('meta[name="color-scheme"]');
+    const isDark = meta && (meta.content === "dark" || (meta.content === "light dark" && window.matchMedia("(prefers-color-scheme: dark)").matches));
+    mermaid.initialize({ startOnLoad: true, theme: isDark ? "dark" : "neutral" });
+  </script>
+  {{ end }}
+</body>
+</html>

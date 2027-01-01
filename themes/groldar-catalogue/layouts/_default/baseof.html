@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+{{- $prefix := site.Params.storage_prefix | default "studyguide" -}}
+{{- $elements := site.Params.elements | default (slice) -}}
+{{- $sectionNames := slice -}}
+{{- range $elements }}{{ $sectionNames = $sectionNames | append .section }}{{ end -}}
+{{- $allPages := where site.RegularPages "Section" "in" $sectionNames -}}
+{{- $drafted := where $allPages "Params.status" "in" (slice "draft" "fact-checked" "ai-reviewed" "approved" "verified") -}}
+<html lang="{{ site.Language.Lang | default "en" }}" data-storage-prefix="{{ $prefix }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var s = localStorage.getItem({{ printf "%s-color-scheme" $prefix | jsonify | safeJS }});
+      if (s === "light" || s === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = s;
+      }
+    } catch (e) {}
+  </script>
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Params.shortTitle | default site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+  <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+  {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+  {{ $printCss := resources.Get "css/print.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $printCss.RelPermalink }}" media="print" integrity="{{ $printCss.Data.Integrity }}">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="cat-masthead">
+    <a class="cat-cell cat-brand" href="{{ "" | relURL }}">
+      <span class="cat-brand-code">{{ site.Params.shortTitle | default site.Title }}</span>
+      <span class="cat-brand-sub">{{ site.Params.brand_title | default "Curriculum Catalogue" }}</span>
+    </a>
+    <div class="cat-cell cat-telemetry" title="Drafted chapters out of total">
+      <span class="cat-k">Topics</span>
+      <strong class="cat-v">{{ len $drafted }}/{{ len $allPages }}</strong>
+    </div>
+    <div class="cat-cell cat-telemetry" id="global-progress" title="Chapters marked studied">
+      <span class="cat-k">Studied</span>
+      <strong class="cat-v" id="studied-count">0</strong>
+    </div>
+    <button type="button" class="cat-cell cat-cell-btn" id="cat-index-open" aria-haspopup="dialog" aria-controls="cat-index-dialog">
+      <span class="cat-k">Find</span>
+      <strong class="cat-v">INDEX /</strong>
+    </button>
+    <button type="button" class="cat-cell cat-cell-btn theme-toggle" id="theme-toggle">
+      <span class="theme-opt theme-opt-to-dark">
+        <span class="cat-k">Mode</span>
+        <strong class="cat-v">DARK</strong>
+        <span class="sr-only">Switch to dark theme</span>
+      </span>
+      <span class="theme-opt theme-opt-to-light">
+        <span class="cat-k">Mode</span>
+        <strong class="cat-v">LIGHT</strong>
+        <span class="sr-only">Switch to light theme</span>
+      </span>
+    </button>
+  </header>
+
+  <nav class="cat-strip" aria-label="Sections">
+    {{ $currentRel := .RelPermalink }}
+    {{ $currentSection := .Section }}
+    <a class="cat-strip-link" href="{{ "" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ site.Params.home_nav_label | default "00 Overview" }}</a>
+    {{ range $gp := (site.Params.guide_pages | default (slice)) }}
+      {{ with site.GetPage $gp.page }}
+        <a class="cat-strip-link" href="{{ .RelPermalink }}"{{ if eq $currentRel .RelPermalink }} aria-current="page"{{ end }}>{{ $gp.label | default .Title }}</a>
+      {{ end }}
+    {{ end }}
+    {{ range $el := $elements }}
+      {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
+      <a class="cat-strip-link" href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}"{{ if eq $currentSection $el.section }} aria-current="page"{{ end }}>E{{ printf "%02d" $el.num }} · {{ $el.short }}</a>
+    {{ end }}
+  </nav>
+
+  <main id="main-content" class="cat-main">
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  <footer class="cat-footer">
+    <span>{{ site.Params.shortTitle | default site.Title }}</span>
+    <span>{{ site.Params.brand_title | default "Technical Specification & Catalogue" }}</span>
+    {{ with site.Params.repoURL }}<a href="{{ . }}" target="_blank" rel="noopener">Source Repository ↗</a>{{ end }}
+  </footer>
+
+  {{ partial "cat-index-dialog.html" . }}
+
+  {{ $js := resources.Get "js/site.js" | minify | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+
+  {{ if .Store.Get "hasMermaid" }}
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+    const meta = document.querySelector('meta[name="color-scheme"]');
+    const isDark = meta && (meta.content === "dark" || (meta.content === "light dark" && window.matchMedia("(prefers-color-scheme: dark)").matches));
+    mermaid.initialize({ startOnLoad: true, theme: isDark ? "dark" : "neutral" });
+  </script>
+  {{ end }}
+</body>
+</html>

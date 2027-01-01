@@ -1,0 +1,76 @@
+{{ define "main" }}
+{{ $isTopic := and (ne .Params.element nil) (ne .Params.key_topic nil) }}
+{{ $hasToc := in .TableOfContents "<li>" }}
+
+{{ if $isTopic }}
+  {{ $tid := printf "E%v-KT%v" .Params.element .Params.key_topic }}
+  {{ $subPage := false }}
+  {{ with .Params.subelement }}
+    {{ $subPage = site.GetPage (printf "/%s/subelement-%s" $.Section (lower .)) }}
+  {{ end }}
+
+  <article class="atlas-article" data-topic-page="{{ $tid }}">
+    <header class="atlas-chapter-head">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Atlas" }}</a>
+        <span aria-hidden="true">·</span>
+        {{ with .CurrentSection }}<a href="{{ .RelPermalink }}">Element {{ $.Params.element }}</a><span aria-hidden="true">·</span>{{ end }}
+        {{ if $subPage }}<a href="{{ $subPage.RelPermalink }}">Subelement {{ .Params.subelement }}</a>{{ else }}<span>Subelement {{ .Params.subelement }}</span>{{ end }}
+        <span aria-hidden="true">·</span>
+        <span>KT {{ .Params.key_topic }}</span>
+      </nav>
+      <p class="atlas-eyebrow">Element {{ .Params.element }} &middot; Key Topic {{ .Params.key_topic }}</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .RawSummary }}<p class="atlas-chapter-dek">{{ . }}</p>{{ end }}
+      <div class="atlas-head-meta">
+        {{ partial "status-badge.html" . }}
+        {{ with .Params.questions }}<span class="atlas-meta-pill">{{ len . }} {{ site.Params.question_count_label | default "questions" }}</span>{{ end }}
+        <button type="button" class="studied-btn" id="studied-toggle" data-topic-id="{{ $tid }}" aria-pressed="false">
+          <span class="studied-icon" aria-hidden="true">○</span>
+          <span class="studied-label">Mark as Studied</span>
+        </button>
+      </div>
+      {{ partial "review-pipeline.html" . }}
+      {{ if $hasToc }}
+      <details class="atlas-toc">
+        <summary>On This Page</summary>
+        <div class="atlas-toc-body">{{ .TableOfContents }}</div>
+      </details>
+      {{ end }}
+    </header>
+
+    <div class="atlas-prose chapter-body">
+      {{ .Content }}
+    </div>
+
+    {{ with .Params.sources }}
+    <aside class="atlas-wrap sources-box" aria-label="{{ site.Params.sources_aria_label | default "Reference sources" }}">
+      <h2>{{ site.Params.sources_heading | default "Reference Sources" }}</h2>
+      <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+    </aside>
+    {{ end }}
+
+    <div class="atlas-wrap">{{ partial "page-nav.html" . }}</div>
+  </article>
+{{ else }}
+  <article class="atlas-article">
+    <header class="atlas-chapter-head">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Atlas" }}</a>
+        <span aria-hidden="true">·</span>
+        <span>{{ .Title }}</span>
+      </nav>
+      {{ with .Params.kicker }}<p class="atlas-eyebrow">{{ . }}</p>{{ end }}
+      <h1>{{ .Title }}</h1>
+      {{ with .RawSummary }}<p class="atlas-chapter-dek">{{ . }}</p>{{ end }}
+      <div class="atlas-head-meta">{{ partial "status-badge.html" . }}</div>
+      {{ partial "review-pipeline.html" . }}
+    </header>
+    <div class="atlas-prose chapter-body">{{ .Content }}</div>
+    {{ with .Params.sources }}
+    <aside class="atlas-wrap sources-box"><h2>{{ site.Params.sources_heading | default "Reference Sources" }}</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></aside>
+    {{ end }}
+    <div class="atlas-wrap">{{ partial "page-nav.html" . }}</div>
+  </article>
+{{ end }}
+{{ end }}

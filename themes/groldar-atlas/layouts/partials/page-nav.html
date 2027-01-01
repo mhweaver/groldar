@@ -1,0 +1,32 @@
+{{- $order := partialCached "content-order.html" site -}}
+{{- $currentRel := .RelPermalink -}}
+{{- $prev := false -}}
+{{- $next := false -}}
+{{- $found := false -}}
+
+{{- range $p := $order -}}
+  {{- if $found -}}
+    {{- if not $next -}}{{- $next = $p -}}{{- end -}}
+  {{- else if eq $p.RelPermalink $currentRel -}}
+    {{- $found = true -}}
+  {{- else -}}
+    {{- $prev = $p -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if and $found (or $prev $next) -}}
+<nav class="atlas-pager" aria-label="Pagination">
+  {{- with $prev -}}
+    <a class="atlas-pager-link" href="{{ .RelPermalink }}" rel="prev">
+      <span class="atlas-eyebrow">← Previous</span>
+      <span class="atlas-pager-title">{{ if .IsHome }}{{ site.Params.home_nav_label | default "Atlas" }}{{ else }}{{ .Title }}{{ end }}</span>
+    </a>
+  {{- else -}}<span></span>{{- end -}}
+  {{- with $next -}}
+    <a class="atlas-pager-link atlas-pager-next" href="{{ .RelPermalink }}" rel="next">
+      <span class="atlas-eyebrow">Continue →</span>
+      <span class="atlas-pager-title">{{ if .IsHome }}{{ site.Params.home_nav_label | default "Atlas" }}{{ else }}{{ .Title }}{{ end }}</span>
+    </a>
+  {{- end -}}
+</nav>
+{{- end -}}

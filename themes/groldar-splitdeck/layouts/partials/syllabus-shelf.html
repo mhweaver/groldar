@@ -1,0 +1,94 @@
+{{ $elements := site.Params.elements | default (slice) }}
+{{ $draftedStatuses := slice "draft" "fact-checked" "ai-reviewed" "approved" "verified" }}
+{{ $currentRel := .RelPermalink }}
+{{ $currentSection := .Section }}
+{{ $currentSub := default "" .Params.subelement }}
+
+<dialog class="sd-shelf" id="syllabus-shelf" closedby="any" aria-labelledby="shelf-title">
+  <div class="sd-shelf-head">
+    <div>
+      <p class="sd-eyebrow">{{ site.Params.shortTitle | default site.Title }}</p>
+      <h2 id="shelf-title">Syllabus Shelf</h2>
+    </div>
+    <button type="button" class="sd-btn" id="shelf-close" aria-label="Close syllabus shelf">Close &times;</button>
+  </div>
+
+  <div class="sd-shelf-controls">
+    <search aria-label="Filter syllabus shelf">
+      <label class="sr-only" for="shelf-filter">Filter chapters or Q-IDs</label>
+      <input id="shelf-filter" class="sd-input" type="search" placeholder="{{ site.Params.filter_placeholder | default "Filter syllabus or Q-ID…" }}" autocomplete="off">
+    </search>
+    <div class="sd-tab-row" role="group" aria-label="Filter shelf by element">
+      <button type="button" class="sd-chip active" data-shelf-el="all" aria-pressed="true">All</button>
+      {{ range $el := $elements }}
+      <button type="button" class="sd-chip" data-shelf-el="{{ $el.num }}" aria-pressed="false">E{{ $el.num }}</button>
+      {{ end }}
+    </div>
+  </div>
+
+  <nav class="sd-shelf-body" aria-label="Full curriculum tree">
+    <a class="sd-tree-top{{ if .IsHome }} active{{ end }}" href="{{ "" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ site.Params.home_nav_label | default "Desk Overview" }}</a>
+    {{ range $gp := (site.Params.guide_pages | default (slice)) }}
+      {{ with site.GetPage $gp.page }}
+        <a class="sd-tree-top{{ if eq $currentRel .RelPermalink }} active{{ end }}" href="{{ .RelPermalink }}"{{ if eq $currentRel .RelPermalink }} aria-current="page"{{ end }}>{{ $gp.label | default .Title }}</a>
+      {{ end }}
+    {{ end }}
+
+    {{ range $el := $elements }}
+      {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
+      {{ $pages := slice }}
+      {{ if $sectionPage }}{{ $pages = $sectionPage.RegularPages.ByWeight }}{{ end }}
+      {{ $drafted := where $pages "Params.status" "in" $draftedStatuses }}
+      {{ $examTopics := default (len $pages) $el.exam_topics }}
+      {{ $elOpen := or (eq $currentSection $el.section) (le (len site.RegularPages) 40) }}
+      <details class="sd-tree-el" data-shelf-group="{{ $el.num }}"{{ if $elOpen }} open{{ end }}>
+        <summary class="sd-tree-el-sum">
+          <span>{{ $el.short }}</span>
+          <span class="sd-count">{{ len $drafted }}/{{ $examTopics }}</span>
+        </summary>
+        {{ if $sectionPage }}
+          <a class="sd-tree-ov" href="{{ $sectionPage.RelPermalink }}">Element {{ $el.num }} Overview →</a>
+        {{ end }}
+        {{ if gt (len $pages) 0 }}
+          {{ $subKeys := slice }}
+          {{ range $p := $pages }}
+            {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+            {{ if not (in $subKeys $sk) }}{{ $subKeys = $subKeys | append $sk }}{{ end }}
+          {{ end }}
+          {{ range $sk := $subKeys }}
+            {{ $parts := split $sk "|" }}
+            {{ $subCode := index $parts 0 }}
+            {{ $subTitle := index $parts 1 }}
+            {{ $subOpen := or (and (eq $currentSection $el.section) (eq $currentSub $subCode)) (le (len site.RegularPages) 40) }}
+            <details class="sd-tree-sub"{{ if $subOpen }} open{{ end }}>
+              <summary class="sd-tree-sub-sum">{{ $subCode }} · {{ $subTitle }}</summary>
+              <ul class="sd-tree-list">
+                {{ range $p := $pages }}
+                  {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+                  {{ if eq $psk $sk }}
+                    {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+                    {{ $qJoined := "" }}
+                    {{ with $p.Params.questions }}{{ $qJoined = delimit . " " }}{{ end }}
+                    {{ $rawStatus := lower (default "stub" $p.Params.status) }}
+                    {{ $status := cond (eq $rawStatus "verified") "approved" $rawStatus }}
+                    <li class="sd-tree-item" data-search="{{ lower (printf "%s %s key topic %v %s" $p.Title $subTitle $p.Params.key_topic $qJoined) }}">
+                      <a class="sd-tree-link{{ if eq $currentRel $p.RelPermalink }} active{{ end }}" href="{{ $p.RelPermalink }}" data-topic-id="{{ $tid }}"{{ if eq $currentRel $p.RelPermalink }} aria-current="page"{{ end }}>
+                        <span class="status-dot status-{{ $status }}" aria-hidden="true"></span>
+                        <span class="sd-tree-kt">KT {{ $p.Params.key_topic }}</span>
+                        <span class="sd-tree-title">{{ $p.Title }}</span>
+                        <span class="nav-topic-check" data-check-for="{{ $tid }}" aria-label="Studied" hidden>✓</span>
+                      </a>
+                    </li>
+                  {{ end }}
+                {{ end }}
+              </ul>
+            </details>
+          {{ end }}
+        {{ else }}
+          <p class="sd-empty-msg">No topics scaffolded yet.</p>
+        {{ end }}
+      </details>
+    {{ end }}
+    <p class="sd-empty-msg" id="shelf-no-results" hidden>No matching chapters found.</p>
+  </nav>
+</dialog>

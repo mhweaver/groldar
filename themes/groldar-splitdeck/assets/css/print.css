@@ -1,0 +1,36 @@
+@media print {
+  :root {
+    color-scheme: light !important;
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #f3f3f3;
+    --border: #999999;
+    --text: #000000;
+    --muted: #333333;
+    --accent: #000000;
+    --teal: #000000;
+    --svg-bg: #ffffff;
+    --svg-surface: #ffffff;
+    --svg-ink: #000000;
+    --svg-muted: #333333;
+    --svg-accent: #1d4ed8;
+    --svg-teal: #0f766e;
+    --svg-amber: #a1520a;
+    --svg-red: #b91c1c;
+    --svg-grid: #cccccc;
+    --svg-core: #dcdcdc;
+    --svg-core-stroke: #444444;
+  }
+  body { background: #fff !important; color: #000 !important; font-size: 10.5pt; }
+  .sd-rail, .sd-shelf, .sd-companion-pane, .sd-pager, .quiz-toolbar, .sd-deck-nav, .studied-btn, .skip-link, .review-pipeline, [popover] {
+    display: none !important;
+  }
+  .sd-shell, .sd-split-desk, .sd-workbench, .sd-read-pane {
+    display: block !important;
+    inline-size: 100% !important;
+    padding: 0 !important;
+    border: 0 !important;
+  }
+  .q-card { display: block !important; break-inside: avoid; page-break-inside: avoid; margin-block-end: 0.75rem; }
+  .diagram-figure, .formula-box, .math-block, .sources-box { break-inside: avoid; page-break-inside: avoid; }
+}

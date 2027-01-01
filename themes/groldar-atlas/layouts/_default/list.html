@@ -1,0 +1,110 @@
+{{ define "main" }}
+{{ $isSubelement := and .Params.subelement (not .Params.key_topic) }}
+<div class="atlas-home">
+  <header class="atlas-chapter-head">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Atlas" }}</a>
+      <span aria-hidden="true">·</span>
+      {{ if and $isSubelement .Parent }}<a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a><span aria-hidden="true">·</span>{{ end }}
+      <span>{{ .Title }}</span>
+    </nav>
+    {{ with .Params.element }}<p class="atlas-eyebrow">Element {{ . }}{{ if $isSubelement }} &middot; Subelement {{ $.Params.subelement }}{{ end }}</p>{{ end }}
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.exam_meta }}<p class="atlas-chapter-dek">{{ . }}</p>{{ end }}
+    <div class="atlas-head-meta">
+      {{ partial "status-badge.html" . }}
+      {{ if and (not $isSubelement) .Params.element }}
+        {{ $pool := index hugo.Data.pools (printf "element%v" .Params.element) }}
+        {{ if $pool }}<span class="atlas-meta-pill">Pool: {{ len $pool.questions }} Qs{{ if $pool.is_sample_fixture }} (sample){{ end }}</span>{{ end }}
+      {{ end }}
+    </div>
+    {{ partial "review-pipeline.html" . }}
+  </header>
+
+  {{ with .Content }}<div class="atlas-prose chapter-body">{{ . }}</div>{{ end }}
+
+  <div class="atlas-wrap">
+  {{ $pages := slice }}
+  {{ if $isSubelement }}
+    {{ if .Parent }}{{ $pages = where .Parent.RegularPages.ByWeight "Params.subelement" .Params.subelement }}{{ end }}
+  {{ else }}
+    {{ $pages = .RegularPages.ByWeight }}
+  {{ end }}
+
+  {{ if gt (len $pages) 0 }}
+    {{ if $isSubelement }}
+      <ol class="atlas-list">
+        {{ range $p := $pages }}
+          {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+          {{ $raw := lower (default "stub" $p.Params.status) }}
+          {{ $st := cond (eq $raw "verified") "approved" $raw }}
+          <li>
+            <a class="atlas-list-row" href="{{ $p.RelPermalink }}" data-topic-id="{{ $tid }}">
+              <span class="atlas-list-num">{{ printf "%02d" $p.Params.key_topic }}</span>
+              <span class="atlas-list-main">
+                <strong>{{ $p.Title }}</strong>
+                {{ with $p.RawSummary }}<span>{{ . }}</span>{{ end }}
+              </span>
+              <span class="atlas-list-end">
+                <span class="nav-topic-check" data-check-for="{{ $tid }}" hidden>✓</span>
+                <span class="status-dot status-{{ $st }}" aria-hidden="true"></span>
+                {{ with $p.Params.questions }}<span class="atlas-meta-pill">{{ len . }} Q</span>{{ end }}
+              </span>
+            </a>
+          </li>
+        {{ end }}
+      </ol>
+    {{ else }}
+      {{ $subKeys := slice }}
+      {{ range $p := $pages }}
+        {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+        {{ if not (in $subKeys $sk) }}{{ $subKeys = $subKeys | append $sk }}{{ end }}
+      {{ end }}
+      {{ range $sk := $subKeys }}
+        {{ $parts := split $sk "|" }}
+        {{ $subCode := index $parts 0 }}
+        {{ $subTitle := index $parts 1 }}
+        {{ $subPage := site.GetPage (printf "/%s/subelement-%s" $.Section (lower $subCode)) }}
+        <section class="atlas-sub-group">
+          <div class="atlas-sub-head">
+            <h2>{{ if $subPage }}<a href="{{ $subPage.RelPermalink }}">Subelement {{ $subCode }}: {{ $subTitle }}</a>{{ else }}Subelement {{ $subCode }}: {{ $subTitle }}{{ end }}</h2>
+            {{ with $subPage }}{{ partial "status-badge.html" . }}{{ end }}
+          </div>
+          <ol class="atlas-list">
+            {{ range $p := $pages }}
+              {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+              {{ if eq $psk $sk }}
+                {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+                {{ $raw := lower (default "stub" $p.Params.status) }}
+                {{ $st := cond (eq $raw "verified") "approved" $raw }}
+                <li>
+                  <a class="atlas-list-row" href="{{ $p.RelPermalink }}" data-topic-id="{{ $tid }}">
+                    <span class="atlas-list-num">{{ printf "%02d" $p.Params.key_topic }}</span>
+                    <span class="atlas-list-main">
+                      <strong>{{ $p.Title }}</strong>
+                      {{ with $p.RawSummary }}<span>{{ . }}</span>{{ end }}
+                    </span>
+                    <span class="atlas-list-end">
+                      <span class="nav-topic-check" data-check-for="{{ $tid }}" hidden>✓</span>
+                      <span class="status-dot status-{{ $st }}" aria-hidden="true"></span>
+                      {{ with $p.Params.questions }}<span class="atlas-meta-pill">{{ len . }} Q</span>{{ end }}
+                    </span>
+                  </a>
+                </li>
+              {{ end }}
+            {{ end }}
+          </ol>
+        </section>
+      {{ end }}
+    {{ end }}
+  {{ else }}
+    <p class="ex-empty">No chapters published for this Element yet.</p>
+  {{ end }}
+
+  {{ with .Params.sources }}
+  <aside class="sources-box"><h2>{{ site.Params.sources_heading | default "Reference Sources" }}</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></aside>
+  {{ end }}
+  {{ partial "page-nav.html" . }}
+  </div>
+</div>
+{{ end }}

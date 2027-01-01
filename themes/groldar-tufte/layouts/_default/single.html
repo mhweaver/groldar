@@ -1,0 +1,130 @@
+{{ define "main" }}
+{{ $isTopic := and (ne .Params.element nil) (ne .Params.key_topic nil) }}
+{{ $hasToc := in .TableOfContents "<li>" }}
+<div class="tufte-sheet">
+{{ if $isTopic }}
+  {{ $tid := printf "E%v-KT%v" .Params.element .Params.key_topic }}
+  {{ $subPage := false }}
+  {{ with .Params.subelement }}
+    {{ $subPage = site.GetPage (printf "/%s/subelement-%s" $.Section (lower .)) }}
+  {{ end }}
+  <article class="tufte-book-grid" data-topic-page="{{ $tid }}">
+    <div class="book-main">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Contents" }}</a>
+        <span aria-hidden="true">/</span>
+        {{ with .CurrentSection }}<a href="{{ .RelPermalink }}">Part {{ $.Params.element }}</a><span aria-hidden="true">/</span>{{ end }}
+        {{ if $subPage }}
+          <a href="{{ $subPage.RelPermalink }}">Subelement {{ .Params.subelement }}</a>
+        {{ else }}
+          <span>Subelement {{ .Params.subelement }}</span>
+        {{ end }}
+        <span aria-hidden="true">/</span>
+        <span>§{{ .Params.key_topic }}</span>
+      </nav>
+
+      <header class="chapter-head">
+        <p class="tufte-eyebrow">Part {{ .Params.element }}{{ with .Params.subelement }} &middot; Subelement {{ . }}{{ end }} &middot; Section {{ .Params.key_topic }}</p>
+        <h1 class="chapter-title">{{ .Title }}</h1>
+        {{ with .RawSummary }}<p class="chapter-dek">{{ . }}</p>{{ end }}
+      </header>
+
+      <div class="chapter-body">
+        {{ .Content }}
+      </div>
+
+      {{ partial "page-nav.html" . }}
+    </div>
+
+    <aside class="book-margin" aria-label="Chapter marginalia and outline">
+      <div class="margin-sticky">
+        <div class="margin-block margin-controls">
+          {{ partial "status-badge.html" . }}
+          <button type="button" class="studied-btn" id="studied-toggle" data-topic-id="{{ $tid }}" aria-pressed="false">
+            <span class="studied-icon" aria-hidden="true">○</span>
+            <span class="studied-label">Mark as Studied</span>
+          </button>
+          {{ with .Params.questions }}
+            <p class="margin-meta">{{ len . }} {{ site.Params.question_count_label | default "questions" }}</p>
+          {{ end }}
+        </div>
+
+        {{ partial "review-pipeline.html" . }}
+
+        {{ if $hasToc }}
+        <div class="margin-block margin-toc-wrap">
+          <p class="margin-label">In This Chapter</p>
+          <div class="margin-toc">{{ .TableOfContents }}</div>
+        </div>
+        {{ end }}
+
+        {{ with .Params.questions }}
+        <div class="margin-block">
+          <p class="margin-label">Pool Questions</p>
+          <ul class="margin-q-list">
+            {{ range . }}
+              <li><a class="q-jump-link margin-q-link" href="#q-{{ . }}">{{ . }}</a></li>
+            {{ end }}
+          </ul>
+        </div>
+        {{ end }}
+
+        {{ with .Params.sources }}
+        <div class="margin-block sources-box" aria-label="{{ site.Params.sources_aria_label | default "Reference sources" }}">
+          <p class="margin-label">{{ site.Params.sources_heading | default "Reference Sources" }}</p>
+          <ul class="margin-sources">
+            {{ range . }}<li>{{ . }}</li>{{ end }}
+          </ul>
+        </div>
+        {{ end }}
+      </div>
+    </aside>
+  </article>
+{{ else }}
+  <article class="tufte-book-grid">
+    <div class="book-main">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Contents" }}</a>
+        <span aria-hidden="true">/</span>
+        <span>{{ .Title }}</span>
+      </nav>
+
+      <header class="chapter-head">
+        {{ with .Params.kicker }}<p class="tufte-eyebrow">{{ . }}</p>{{ end }}
+        <h1 class="chapter-title">{{ .Title }}</h1>
+        {{ with .RawSummary }}<p class="chapter-dek">{{ . }}</p>{{ end }}
+      </header>
+
+      <div class="chapter-body">
+        {{ .Content }}
+      </div>
+
+      {{ partial "page-nav.html" . }}
+    </div>
+
+    <aside class="book-margin" aria-label="Page metadata and outline">
+      <div class="margin-sticky">
+        <div class="margin-block margin-controls">
+          {{ partial "status-badge.html" . }}
+        </div>
+        {{ partial "review-pipeline.html" . }}
+        {{ if $hasToc }}
+        <div class="margin-block margin-toc-wrap">
+          <p class="margin-label">In This Guide</p>
+          <div class="margin-toc">{{ .TableOfContents }}</div>
+        </div>
+        {{ end }}
+        {{ with .Params.sources }}
+        <div class="margin-block sources-box" aria-label="{{ site.Params.sources_aria_label | default "Reference sources" }}">
+          <p class="margin-label">{{ site.Params.sources_heading | default "Reference Sources" }}</p>
+          <ul class="margin-sources">
+            {{ range . }}<li>{{ . }}</li>{{ end }}
+          </ul>
+        </div>
+        {{ end }}
+      </div>
+    </aside>
+  </article>
+{{ end }}
+</div>
+{{ end }}

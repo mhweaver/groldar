@@ -1,0 +1,94 @@
+{{ $elements := site.Params.elements | default (slice) }}
+{{ $draftedStatuses := slice "draft" "fact-checked" "ai-reviewed" "approved" "verified" }}
+{{ $currentRel := .RelPermalink }}
+{{ $currentSection := .Section }}
+{{ $currentSub := default "" .Params.subelement }}
+
+<dialog class="atlas-sheet" id="atlas-sheet" closedby="any" aria-labelledby="atlas-sheet-title">
+  <div class="as-grab" aria-hidden="true"></div>
+  <div class="as-head">
+    <div>
+      <p class="atlas-eyebrow">Syllabus Atlas</p>
+      <h2 id="atlas-sheet-title">{{ site.Params.shortTitle | default site.Title }}</h2>
+    </div>
+    <button type="button" class="as-close" id="atlas-close" aria-label="Close syllabus sheet">Close &times;</button>
+  </div>
+
+  <div class="as-controls">
+    <search aria-label="Search syllabus atlas">
+      <label class="sr-only" for="atlas-filter">Filter chapters or Q-IDs</label>
+      <input id="atlas-filter" class="as-input" type="search" placeholder="{{ site.Params.filter_placeholder | default "Filter chapter, subelement, or Q-ID…" }}" autocomplete="off">
+    </search>
+    <div class="as-pills" role="group" aria-label="Filter by element">
+      <button type="button" class="as-pill active" data-as-el="all" aria-pressed="true">All</button>
+      {{ range $el := $elements }}
+      <button type="button" class="as-pill" data-as-el="{{ $el.num }}" aria-pressed="false">E{{ $el.num }}</button>
+      {{ end }}
+    </div>
+  </div>
+
+  <nav class="as-body" aria-label="Atlas directory">
+    <div class="as-top-links">
+      <a class="as-top-link{{ if .IsHome }} active{{ end }}" href="{{ "" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ site.Params.home_nav_label | default "Overview" }}</a>
+      {{ range $gp := (site.Params.guide_pages | default (slice)) }}
+        {{ with site.GetPage $gp.page }}
+          <a class="as-top-link{{ if eq $currentRel .RelPermalink }} active{{ end }}" href="{{ .RelPermalink }}"{{ if eq $currentRel .RelPermalink }} aria-current="page"{{ end }}>{{ $gp.label | default .Title }}</a>
+        {{ end }}
+      {{ end }}
+    </div>
+
+    {{ range $el := $elements }}
+      {{ $sp := site.GetPage (printf "/%s" $el.section) }}
+      {{ $pages := slice }}
+      {{ if $sp }}{{ $pages = $sp.RegularPages.ByWeight }}{{ end }}
+      {{ $drafted := where $pages "Params.status" "in" $draftedStatuses }}
+      {{ $elOpen := or (eq $currentSection $el.section) (le (len site.RegularPages) 40) }}
+      <details class="as-el" data-as-group="{{ $el.num }}"{{ if $elOpen }} open{{ end }}>
+        <summary class="as-el-sum">
+          <span>{{ $el.short }}</span>
+          <span class="as-count">{{ len $drafted }}/{{ len $pages }}</span>
+        </summary>
+        {{ if $sp }}<a class="as-ov" href="{{ $sp.RelPermalink }}">Explore {{ $el.title }} →</a>{{ end }}
+        {{ if gt (len $pages) 0 }}
+          {{ $subKeys := slice }}
+          {{ range $p := $pages }}
+            {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+            {{ if not (in $subKeys $sk) }}{{ $subKeys = $subKeys | append $sk }}{{ end }}
+          {{ end }}
+          {{ range $sk := $subKeys }}
+            {{ $parts := split $sk "|" }}
+            {{ $subCode := index $parts 0 }}
+            {{ $subTitle := index $parts 1 }}
+            {{ $subOpen := or (and (eq $currentSection $el.section) (eq $currentSub $subCode)) (le (len site.RegularPages) 40) }}
+            <details class="as-sub"{{ if $subOpen }} open{{ end }}>
+              <summary class="as-sub-sum">{{ $subCode }} · {{ $subTitle }}</summary>
+              <ul class="as-list">
+                {{ range $p := $pages }}
+                  {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+                  {{ if eq $psk $sk }}
+                    {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+                    {{ $qJoined := "" }}
+                    {{ with $p.Params.questions }}{{ $qJoined = delimit . " " }}{{ end }}
+                    {{ $raw := lower (default "stub" $p.Params.status) }}
+                    {{ $st := cond (eq $raw "verified") "approved" $raw }}
+                    <li class="as-item" data-as-search="{{ lower (printf "%s %s kt %v %s" $p.Title $subTitle $p.Params.key_topic $qJoined) }}">
+                      <a class="as-link{{ if eq $currentRel $p.RelPermalink }} active{{ end }}" href="{{ $p.RelPermalink }}" data-topic-id="{{ $tid }}"{{ if eq $currentRel $p.RelPermalink }} aria-current="page"{{ end }}>
+                        <span class="status-dot status-{{ $st }}" aria-hidden="true"></span>
+                        <span class="as-kt">KT {{ $p.Params.key_topic }}</span>
+                        <span class="as-title">{{ $p.Title }}</span>
+                        <span class="nav-topic-check" data-check-for="{{ $tid }}" hidden>✓</span>
+                      </a>
+                    </li>
+                  {{ end }}
+                {{ end }}
+              </ul>
+            </details>
+          {{ end }}
+        {{ else }}
+          <p class="as-empty">No chapters published in this element yet.</p>
+        {{ end }}
+      </details>
+    {{ end }}
+    <p class="as-empty" id="as-no-results" hidden>No matching chapters found.</p>
+  </nav>
+</dialog>

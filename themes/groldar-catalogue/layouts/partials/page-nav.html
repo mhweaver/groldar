@@ -1,0 +1,32 @@
+{{- $order := partialCached "content-order.html" site -}}
+{{- $currentRel := .RelPermalink -}}
+{{- $prev := false -}}
+{{- $next := false -}}
+{{- $found := false -}}
+
+{{- range $p := $order -}}
+  {{- if $found -}}
+    {{- if not $next -}}{{- $next = $p -}}{{- end -}}
+  {{- else if eq $p.RelPermalink $currentRel -}}
+    {{- $found = true -}}
+  {{- else -}}
+    {{- $prev = $p -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if and $found (or $prev $next) -}}
+<nav class="cat-pager" aria-label="Pagination">
+  {{- with $prev -}}
+    <a class="cat-pager-cell" href="{{ .RelPermalink }}" rel="prev">
+      <span class="cat-k">← Previous</span>
+      <span class="cat-pager-v">{{ if .IsHome }}{{ site.Params.home_nav_label | default "00 Overview" }}{{ else }}{{ .Title }}{{ end }}</span>
+    </a>
+  {{- else -}}<span class="cat-pager-cell cat-pager-empty" aria-hidden="true"></span>{{- end -}}
+  {{- with $next -}}
+    <a class="cat-pager-cell cat-pager-next" href="{{ .RelPermalink }}" rel="next">
+      <span class="cat-k">Next →</span>
+      <span class="cat-pager-v">{{ if .IsHome }}{{ site.Params.home_nav_label | default "00 Overview" }}{{ else }}{{ .Title }}{{ end }}</span>
+    </a>
+  {{- else -}}<span class="cat-pager-cell cat-pager-empty" aria-hidden="true"></span>{{- end -}}
+</nav>
+{{- end -}}

@@ -1,0 +1,31 @@
+@media print {
+  :root {
+    color-scheme: light !important;
+    --desk: #ffffff;
+    --sheet: #ffffff;
+    --card: #f8f8f8;
+    --border: #999999;
+    --ink: #000000;
+    --muted: #333333;
+    --accent: #000000;
+    --svg-bg: #ffffff;
+    --svg-surface: #ffffff;
+    --svg-ink: #000000;
+    --svg-muted: #333333;
+    --svg-accent: #325274;
+    --svg-teal: #38614e;
+    --svg-amber: #8d5b28;
+    --svg-red: #9a3426;
+    --svg-grid: #cccccc;
+    --svg-core: #dcdcdc;
+    --svg-core-stroke: #444444;
+  }
+  body { background: #fff !important; color: #000 !important; font-size: 10.5pt; }
+  .desk-utility, .binder-tabs, .binder-holes, .sub-strip, .desk-footer, .binder-pager, .binder-dialog, .quiz-controls, .fc-bar, .studied-btn, .skip-link, .review-pipeline, [popover] {
+    display: none !important;
+  }
+  .binder-desk, .binder-sheet, .binder-inner { inline-size: 100% !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; }
+  .binder-sheet::before { display: none !important; }
+  .binder-card { display: block !important; background: #fff !important; box-shadow: none !important; break-inside: avoid; page-break-inside: avoid; }
+  .diagram-figure, .formula-box, .math-block, .sources-box { break-inside: avoid; page-break-inside: avoid; }
+}

@@ -1,0 +1,54 @@
+{{- $order := partialCached "content-order.html" site -}}
+{{- $currentRel := .RelPermalink -}}
+{{- $currentEl := .Params.element -}}
+{{- $prev := false -}}
+{{- $next := false -}}
+{{- $found := false -}}
+
+{{- range $p := $order -}}
+  {{- if $found -}}
+    {{- if not $next -}}{{- $next = $p -}}{{- end -}}
+  {{- else if eq $p.RelPermalink $currentRel -}}
+    {{- $found = true -}}
+  {{- else -}}
+    {{- $prev = $p -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if and $found (or $prev $next) -}}
+<nav class="folio-nav" aria-label="Pagination">
+  {{- with $prev -}}
+    {{- $label := .Title -}}
+    {{- if .IsHome -}}
+      {{- $label = site.Params.home_nav_label | default .Title | default "Contents" -}}
+    {{- else if and (ne .Params.element nil) (ne .Params.key_topic nil) -}}
+      {{- if and (ne $currentEl nil) (eq (printf "%v" .Params.element) (printf "%v" $currentEl)) -}}
+        {{- $label = printf "§%v %s" .Params.key_topic .Title -}}
+      {{- else -}}
+        {{- $label = printf "Part %v · §%v %s" .Params.element .Params.key_topic .Title -}}
+      {{- end -}}
+    {{- end -}}
+    <a class="folio-link folio-prev" href="{{ .RelPermalink }}" rel="prev">
+      <span class="folio-dir">← Previous</span>
+      <span class="folio-title">{{ $label }}</span>
+    </a>
+  {{- else -}}<span></span>{{- end -}}
+
+  {{- with $next -}}
+    {{- $label := .Title -}}
+    {{- if .IsHome -}}
+      {{- $label = site.Params.home_nav_label | default .Title | default "Contents" -}}
+    {{- else if and (ne .Params.element nil) (ne .Params.key_topic nil) -}}
+      {{- if and (ne $currentEl nil) (eq (printf "%v" .Params.element) (printf "%v" $currentEl)) -}}
+        {{- $label = printf "§%v %s" .Params.key_topic .Title -}}
+      {{- else -}}
+        {{- $label = printf "Part %v · §%v %s" .Params.element .Params.key_topic .Title -}}
+      {{- end -}}
+    {{- end -}}
+    <a class="folio-link folio-next" href="{{ .RelPermalink }}" rel="next">
+      <span class="folio-dir">Next →</span>
+      <span class="folio-title">{{ $label }}</span>
+    </a>
+  {{- end -}}
+</nav>
+{{- end -}}

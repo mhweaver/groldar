@@ -1,0 +1,86 @@
+{
+  "element": 1,
+  "title": "Demo Element 1: Content Features",
+  "source": "groldar-catalogue Theme Demo Synthetic Pool (invented for UI testing)",
+  "source_url": "https://github.com/mhweaver/groldar/tree/main/themes/groldar-catalogue/exampleSite",
+  "pool_date": "2026-12-31",
+  "is_sample_fixture": true,
+  "questions": [
+    {
+      "id": "1-2A1",
+      "element": 1,
+      "subelement": "A",
+      "subelement_title": "Core Content Components",
+      "key_topic": 2,
+      "key_topic_title": "Question Badges & Quiz",
+      "question": "Which shortcode renders the interactive self-check quiz and answer key at the end of a chapter?",
+      "choices": {
+        "A": "The pool-quiz shortcode, reading frontmatter questions from canonical pool JSON.",
+        "B": "The formula shortcode with a reveal=\"true\" parameter.",
+        "C": "The diagram shortcode pointing to a static HTML file.",
+        "D": "A raw Markdown unordered list marked with a custom HTML comment."
+      },
+      "answer": "A",
+      "cfr_citation": null,
+      "figure": null,
+      "figure_image": null
+    },
+    {
+      "id": "1-2A2",
+      "element": 1,
+      "subelement": "A",
+      "subelement_title": "Core Content Components",
+      "key_topic": 2,
+      "key_topic_title": "Question Badges & Quiz",
+      "question": "Why does the inline question popover omit the correct answer?",
+      "choices": {
+        "A": "Hugo cannot read the answer field from JSON data files.",
+        "B": "To avoid spoiling the question while reading the prose before trying the self-check quiz.",
+        "C": "Because the Popover API strips any field named answer for security.",
+        "D": "To keep the popover height fixed at exactly two lines."
+      },
+      "answer": "B",
+      "cfr_citation": "Demo Ref §2.1",
+      "figure": null,
+      "figure_image": null
+    },
+    {
+      "id": "1-2A3",
+      "element": 1,
+      "subelement": "A",
+      "subelement_title": "Core Content Components",
+      "key_topic": 2,
+      "key_topic_title": "Question Badges & Quiz",
+      "question": "Which asset contract allows site-specific SVG diagrams to adapt automatically between light and dark mode?",
+      "choices": {
+        "A": "Embedding two separate PNG files and toggling them with JavaScript.",
+        "B": "Applying CSS filter: invert(1) to all images in dark mode.",
+        "C": "Using the theme's --svg-* CSS custom properties with light-mode fallback values.",
+        "D": "Serving different SVG directories based on a query string."
+      },
+      "answer": "C",
+      "cfr_citation": null,
+      "figure": "Figure D-1",
+      "figure_image": "figures/demo/fig-d1.png"
+    },
+    {
+      "id": "1-2A4",
+      "element": 1,
+      "subelement": "A",
+      "subelement_title": "Core Content Components",
+      "key_topic": 2,
+      "key_topic_title": "Question Badges & Quiz",
+      "question": "What happens when the demo site defines its own storage_prefix param separate from the main site?",
+      "choices": {
+        "A": "Hugo refuses to build both sites into the same GitHub Pages origin.",
+        "B": "CSS custom properties are automatically prefixed with that string.",
+        "C": "All question IDs are rewritten to include the prefix during build.",
+        "D": "Browser localStorage keys for color scheme and studied progress stay isolated between the two sites."
+      },
+      "answer": "D",
+      "cfr_citation": "Demo Ref §4.3",
+      "figure": null,
+      "figure_image": null
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+name = "groldar-binder"
+license = "MIT"
+description = "Tactile loose-leaf study binder resting on a warm desk surface. Features physical overlapping color-coded folder divider tabs connected seamlessly to the active archival paper sheet, a ruled 3×5 library index card cover note, stacked element dossiers, Cornell-style reading margins, and a dual-mode Flashcard Drill quiz."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-binder"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-binder/"
+min_version = "0.173.0"
+tags = ["study-guide", "binder", "folder-tabs", "flashcards", "archival", "tactile", "dark-mode", "accessible"]
+features = ["folder-divider-tabs", "flashcard-drill-mode", "ruled-index-card", "cornell-margin", "element-dossiers", "modal-finder-dialog", "question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

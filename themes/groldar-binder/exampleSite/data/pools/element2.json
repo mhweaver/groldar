@@ -1,0 +1,64 @@
+{
+  "element": 2,
+  "title": "Demo Element 2: Navigation & Progress",
+  "source": "groldar-binder Theme Demo Synthetic Pool (invented for UI testing)",
+  "source_url": "https://github.com/mhweaver/groldar/tree/main/themes/groldar-binder/exampleSite",
+  "pool_date": "2026-12-31",
+  "is_sample_fixture": true,
+  "questions": [
+    {
+      "id": "2-2A1",
+      "element": 2,
+      "subelement": "A",
+      "subelement_title": "Navigation & Reading Flow",
+      "key_topic": 2,
+      "key_topic_title": "Long-Form Chapter Layout",
+      "question": "What attributes can readers search using the sidebar filter input?",
+      "choices": {
+        "A": "Only exact page filenames ending in .md.",
+        "B": "Topic title, subelement title, key topic number, and referenced question IDs.",
+        "C": "Full-text body paragraphs indexed on a remote server.",
+        "D": "Author names and git commit hashes."
+      },
+      "answer": "B",
+      "cfr_citation": "Demo Ref §3.1",
+      "figure": null
+    },
+    {
+      "id": "2-2A2",
+      "element": 2,
+      "subelement": "A",
+      "subelement_title": "Navigation & Reading Flow",
+      "key_topic": 2,
+      "key_topic_title": "Long-Form Chapter Layout",
+      "question": "How does clicking 'Mark as Studied' persist across page reloads with zero backend?",
+      "choices": {
+        "A": "By writing a JSON file back to GitHub Pages via the Pages API.",
+        "B": "By setting a session cookie that expires on browser close.",
+        "C": "By storing a JSON map in browser localStorage under the configured storage prefix.",
+        "D": "By appending a query parameter to every sidebar link."
+      },
+      "answer": "C",
+      "cfr_citation": null,
+      "figure": null
+    },
+    {
+      "id": "2-2A3",
+      "element": 2,
+      "subelement": "A",
+      "subelement_title": "Navigation & Reading Flow",
+      "key_topic": 2,
+      "key_topic_title": "Long-Form Chapter Layout",
+      "question": "How does the theme keep internal links working when deployed inside a GitHub Pages subdirectory?",
+      "choices": {
+        "A": "By hardcoding the repository name in every HTML template.",
+        "B": "By using Hugo's .RelPermalink and relURL helpers instead of root-relative strings.",
+        "C": "By redirecting 404 responses with a client-side router.",
+        "D": "By rewriting URLs in a post-deploy GitHub Action using sed."
+      },
+      "answer": "B",
+      "cfr_citation": "Demo Ref §1.4",
+      "figure": null
+    }
+  ]
+}

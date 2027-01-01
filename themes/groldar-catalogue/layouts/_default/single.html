@@ -1,0 +1,117 @@
+{{ define "main" }}
+{{ $isTopic := and (ne .Params.element nil) (ne .Params.key_topic nil) }}
+{{ $hasToc := in .TableOfContents "<li>" }}
+
+{{ if $isTopic }}
+  {{ $tid := printf "E%v-KT%v" .Params.element .Params.key_topic }}
+  {{ $subPage := false }}
+  {{ with .Params.subelement }}
+    {{ $subPage = site.GetPage (printf "/%s/subelement-%s" $.Section (lower .)) }}
+  {{ end }}
+  {{ $siblings := slice }}
+  {{ if and .CurrentSection .Params.subelement }}
+    {{ $siblings = where .CurrentSection.RegularPages.ByWeight "Params.subelement" .Params.subelement }}
+  {{ end }}
+
+  <div class="cat-3zone" data-topic-page="{{ $tid }}">
+    <aside class="cat-spec-col" aria-label="Chapter specification and outline">
+      <div class="cat-spec-sticky">
+        <dl class="cat-dl">
+          <div><dt>Element</dt><dd>E{{ printf "%02d" .Params.element }}</dd></div>
+          <div><dt>Subelement</dt><dd>{{ .Params.subelement | default "—" }}</dd></div>
+          <div><dt>Key Topic</dt><dd>KT {{ printf "%02d" .Params.key_topic }}</dd></div>
+          <div><dt>Questions</dt><dd>{{ with .Params.questions }}{{ len . }}{{ else }}0{{ end }}</dd></div>
+        </dl>
+
+        <div class="cat-spec-block">
+          {{ partial "status-badge.html" . }}
+          <button type="button" class="studied-btn" id="studied-toggle" data-topic-id="{{ $tid }}" aria-pressed="false">
+            <span class="studied-icon" aria-hidden="true">[ ]</span>
+            <span class="studied-label">Mark Studied</span>
+          </button>
+        </div>
+
+        {{ if $hasToc }}
+        <div class="cat-spec-block">
+          <p class="cat-k">Section Contents</p>
+          <div class="cat-toc">{{ .TableOfContents }}</div>
+        </div>
+        {{ end }}
+
+        {{ if gt (len $siblings) 1 }}
+        <div class="cat-spec-block">
+          <p class="cat-k">Subelement {{ .Params.subelement }} Siblings</p>
+          <ul class="cat-sib-list">
+            {{ range $s := $siblings }}
+              <li><a class="cat-sib-link{{ if eq $.RelPermalink $s.RelPermalink }} active{{ end }}" href="{{ $s.RelPermalink }}"{{ if eq $.RelPermalink $s.RelPermalink }} aria-current="page"{{ end }}><span>{{ printf "%02d" $s.Params.key_topic }}</span> {{ $s.Title }}</a></li>
+            {{ end }}
+          </ul>
+        </div>
+        {{ end }}
+      </div>
+    </aside>
+
+    <article class="cat-read-col">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "00 Overview" }}</a>
+        <span>/</span>
+        {{ with .CurrentSection }}<a href="{{ .RelPermalink }}">E{{ printf "%02d" $.Params.element }}</a><span>/</span>{{ end }}
+        {{ if $subPage }}<a href="{{ $subPage.RelPermalink }}">{{ .Params.subelement }}</a>{{ else }}<span>{{ .Params.subelement }}</span>{{ end }}
+        <span>/</span>
+        <span>KT {{ printf "%02d" .Params.key_topic }}</span>
+      </nav>
+
+      <header class="cat-chapter-head">
+        <p class="cat-eyebrow">E{{ printf "%02d" .Params.element }} · {{ .Params.subelement }} · KT {{ printf "%02d" .Params.key_topic }}</p>
+        <h1>{{ .Title }}</h1>
+        {{ with .RawSummary }}<p class="cat-chapter-sum">{{ . }}</p>{{ end }}
+      </header>
+
+      {{ partial "review-pipeline.html" . }}
+
+      <div class="chapter-body">{{ .Content }}</div>
+
+      {{ with .Params.sources }}
+      <aside class="sources-box" aria-label="{{ site.Params.sources_aria_label | default "Reference sources" }}">
+        <h2>{{ site.Params.sources_heading | default "Reference Specification" }}</h2>
+        <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+      </aside>
+      {{ end }}
+
+      {{ partial "page-nav.html" . }}
+    </article>
+  </div>
+{{ else }}
+  <div class="cat-3zone">
+    <aside class="cat-spec-col" aria-label="Document metadata">
+      <div class="cat-spec-sticky">
+        <div class="cat-spec-block">{{ partial "status-badge.html" . }}</div>
+        {{ if $hasToc }}
+        <div class="cat-spec-block">
+          <p class="cat-k">Section Contents</p>
+          <div class="cat-toc">{{ .TableOfContents }}</div>
+        </div>
+        {{ end }}
+      </div>
+    </aside>
+
+    <article class="cat-read-col">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "00 Overview" }}</a>
+        <span>/</span>
+        <span>{{ .Title }}</span>
+      </nav>
+      <header class="cat-chapter-head">
+        {{ with .Params.kicker }}<p class="cat-eyebrow">{{ . }}</p>{{ end }}
+        <h1>{{ .Title }}</h1>
+      </header>
+      {{ partial "review-pipeline.html" . }}
+      <div class="chapter-body">{{ .Content }}</div>
+      {{ with .Params.sources }}
+      <aside class="sources-box"><h2>{{ site.Params.sources_heading | default "Reference Specification" }}</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></aside>
+      {{ end }}
+      {{ partial "page-nav.html" . }}
+    </article>
+  </div>
+{{ end }}
+{{ end }}

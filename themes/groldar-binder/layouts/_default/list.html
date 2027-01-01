@@ -1,0 +1,106 @@
+{{ define "main" }}
+{{ $isSubelement := and .Params.subelement (not .Params.key_topic) }}
+<article class="cornell-sheet">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Cover" }}</a>
+    <span aria-hidden="true">›</span>
+    {{ if and $isSubelement .Parent }}<a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a><span aria-hidden="true">›</span>{{ end }}
+    <span>{{ .Title }}</span>
+  </nav>
+
+  <header class="sheet-head">
+    <div>
+      {{ with .Params.element }}<p class="binder-kicker">Element {{ . }}{{ if $isSubelement }} &middot; Subelement {{ $.Params.subelement }}{{ end }}</p>{{ end }}
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.exam_meta }}<p class="dossier-meta">{{ . }}</p>{{ end }}
+    </div>
+    <div class="sheet-meta">
+      {{ partial "status-badge.html" . }}
+      {{ if and (not $isSubelement) .Params.element }}
+        {{ $pool := index hugo.Data.pools (printf "element%v" .Params.element) }}
+        {{ if $pool }}<span class="binder-chip">Pool: {{ len $pool.questions }} Qs{{ if $pool.is_sample_fixture }} (sample){{ end }}</span>{{ end }}
+      {{ end }}
+    </div>
+  </header>
+
+  {{ partial "review-pipeline.html" . }}
+  {{ with .Content }}<div class="chapter-body">{{ . }}</div>{{ end }}
+
+  {{ $pages := slice }}
+  {{ if $isSubelement }}
+    {{ if .Parent }}{{ $pages = where .Parent.RegularPages.ByWeight "Params.subelement" .Params.subelement }}{{ end }}
+  {{ else }}
+    {{ $pages = .RegularPages.ByWeight }}
+  {{ end }}
+
+  {{ if gt (len $pages) 0 }}
+    {{ if $isSubelement }}
+      <ul class="sheet-list">
+        {{ range $p := $pages }}
+          {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+          <li>
+            <a class="sheet-row" href="{{ $p.RelPermalink }}" data-topic-id="{{ $tid }}">
+              <span class="bd-code">Sheet {{ $p.Params.key_topic }}</span>
+              <span class="sheet-row-main">
+                <strong>{{ $p.Title }}</strong>
+                {{ with $p.RawSummary }}<span>{{ . }}</span>{{ end }}
+              </span>
+              <span class="sheet-row-end">
+                <span class="nav-topic-check" data-check-for="{{ $tid }}" hidden>✓</span>
+                {{ with $p.Params.questions }}<span class="binder-chip">{{ len . }} Qs</span>{{ end }}
+                {{ partial "status-badge.html" $p }}
+              </span>
+            </a>
+          </li>
+        {{ end }}
+      </ul>
+    {{ else }}
+      {{ $subKeys := slice }}
+      {{ range $p := $pages }}
+        {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+        {{ if not (in $subKeys $sk) }}{{ $subKeys = $subKeys | append $sk }}{{ end }}
+      {{ end }}
+      {{ range $sk := $subKeys }}
+        {{ $parts := split $sk "|" }}
+        {{ $subCode := index $parts 0 }}
+        {{ $subTitle := index $parts 1 }}
+        {{ $subPage := site.GetPage (printf "/%s/subelement-%s" $.Section (lower $subCode)) }}
+        <section class="sheet-group">
+          <div class="sheet-group-head">
+            <h2>{{ if $subPage }}<a href="{{ $subPage.RelPermalink }}">Subelement {{ $subCode }}: {{ $subTitle }}</a>{{ else }}Subelement {{ $subCode }}: {{ $subTitle }}{{ end }}</h2>
+            {{ with $subPage }}{{ partial "status-badge.html" . }}{{ end }}
+          </div>
+          <ul class="sheet-list">
+            {{ range $p := $pages }}
+              {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+              {{ if eq $psk $sk }}
+                {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+                <li>
+                  <a class="sheet-row" href="{{ $p.RelPermalink }}" data-topic-id="{{ $tid }}">
+                    <span class="bd-code">KT {{ $p.Params.key_topic }}</span>
+                    <span class="sheet-row-main">
+                      <strong>{{ $p.Title }}</strong>
+                      {{ with $p.RawSummary }}<span>{{ . }}</span>{{ end }}
+                    </span>
+                    <span class="sheet-row-end">
+                      <span class="nav-topic-check" data-check-for="{{ $tid }}" hidden>✓</span>
+                      {{ with $p.Params.questions }}<span class="binder-chip">{{ len . }} Qs</span>{{ end }}
+                    </span>
+                  </a>
+                </li>
+              {{ end }}
+            {{ end }}
+          </ul>
+        </section>
+      {{ end }}
+    {{ end }}
+  {{ else }}
+    <p class="dossier-empty-stamp">Divider reserved — no Key Topic sheets filed yet.</p>
+  {{ end }}
+
+  {{ with .Params.sources }}
+  <aside class="sources-box"><h2>{{ site.Params.sources_heading | default "Filed Reference Sources" }}</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></aside>
+  {{ end }}
+  {{ partial "page-nav.html" . }}
+</article>
+{{ end }}

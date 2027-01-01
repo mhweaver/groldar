@@ -1,0 +1,30 @@
+@media print {
+  :root {
+    color-scheme: light !important;
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #f4f4f4;
+    --rule: #bbbbbb;
+    --ink: #000000;
+    --muted: #333333;
+    --accent: #000000;
+    --svg-bg: #ffffff;
+    --svg-surface: #ffffff;
+    --svg-ink: #000000;
+    --svg-muted: #333333;
+    --svg-accent: #0c6b63;
+    --svg-teal: #0c6b63;
+    --svg-amber: #a45c22;
+    --svg-red: #b42318;
+    --svg-grid: #cccccc;
+    --svg-core: #dcdcdc;
+    --svg-core-stroke: #444444;
+  }
+  body { background: #fff !important; color: #000 !important; font-size: 10.5pt; padding-block-end: 0 !important; }
+  .atlas-dock, .atlas-sheet, .atlas-footer, .atlas-pager, .atlas-toc, .quiz-controls, .studied-btn, .skip-link, .review-pipeline, [popover] {
+    display: none !important;
+  }
+  .atlas-prose { display: block !important; inline-size: 100% !important; }
+  .atlas-chapter-head, .atlas-wrap { inline-size: 100% !important; margin: 0 !important; padding: 0 !important; }
+  .diagram-figure, .q-card, .formula-box, .math-block, .sources-box { break-inside: avoid; page-break-inside: avoid; }
+}

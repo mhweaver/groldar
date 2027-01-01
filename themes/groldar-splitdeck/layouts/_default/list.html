@@ -1,0 +1,141 @@
+{{ define "main" }}
+{{ $isSubelement := and .Params.subelement (not .Params.key_topic) }}
+<div class="sd-list-wrap">
+{{ if $isSubelement }}
+  {{ $parent := .Parent }}
+  {{ $pages := slice }}
+  {{ if $parent }}{{ $pages = where $parent.RegularPages.ByWeight "Params.subelement" .Params.subelement }}{{ end }}
+  {{ $qTotal := 0 }}
+  {{ range $p := $pages }}{{ with $p.Params.questions }}{{ $qTotal = add $qTotal (len .) }}{{ end }}{{ end }}
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Desk" }}</a>
+    <span aria-hidden="true">›</span>
+    {{ if $parent }}<a href="{{ $parent.RelPermalink }}">{{ $parent.Title }}</a><span aria-hidden="true">›</span>{{ end }}
+    <span>Subelement {{ .Params.subelement }}</span>
+  </nav>
+
+  <header class="sd-chapter-head">
+    <div>
+      <p class="sd-eyebrow">Element {{ .Params.element }} &middot; Subelement {{ .Params.subelement }}</p>
+      <h1>{{ .Title }}</h1>
+    </div>
+    <div class="sd-head-meta">
+      {{ partial "status-badge.html" . }}
+      <span class="sd-q-chip">{{ len $pages }} Key {{ if eq (len $pages) 1 }}Topic{{ else }}Topics{{ end }}{{ if gt $qTotal 0 }} &middot; {{ $qTotal }} Qs{{ end }}</span>
+    </div>
+  </header>
+
+  {{ partial "review-pipeline.html" . }}
+  {{ with .Content }}<div class="chapter-body">{{ . }}</div>{{ end }}
+
+  {{ if gt (len $pages) 0 }}
+  <section class="sd-ledger-group">
+    <h2>Chapters in Subelement {{ .Params.subelement }}</h2>
+    <ul class="sd-rows">
+      {{ range $p := $pages }}
+        {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+        {{ $rawStatus := lower (default "stub" $p.Params.status) }}
+        {{ $status := cond (eq $rawStatus "verified") "approved" $rawStatus }}
+        <li>
+          <a class="sd-row" href="{{ $p.RelPermalink }}" data-topic-id="{{ $tid }}">
+            <span class="sd-row-code">KT {{ $p.Params.key_topic }}</span>
+            <span class="sd-row-main">
+              <span class="sd-row-title">{{ $p.Title }}</span>
+              {{ with $p.RawSummary }}<span class="sd-row-sub">{{ . }}</span>{{ end }}
+            </span>
+            <span class="sd-row-end">
+              <span class="nav-topic-check" data-check-for="{{ $tid }}" aria-label="Studied" hidden>✓</span>
+              {{ with $p.Params.questions }}<span class="sd-q-chip">{{ len . }} Q</span>{{ end }}
+              <span class="status-dot status-{{ $status }}" aria-hidden="true"></span>
+            </span>
+          </a>
+        </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
+  {{ with .Params.sources }}
+  <aside class="sources-box"><h2>{{ site.Params.sources_heading | default "Reference Sources" }}</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></aside>
+  {{ end }}
+  {{ partial "page-nav.html" . }}
+{{ else }}
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Desk" }}</a>
+    <span aria-hidden="true">›</span>
+    <span>{{ .Title }}</span>
+  </nav>
+
+  <header class="sd-chapter-head">
+    <div>
+      {{ with .Params.element }}<p class="sd-eyebrow">Element {{ . }}</p>{{ end }}
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.exam_meta }}<p class="sd-group-meta">{{ . }}</p>{{ end }}
+    </div>
+    <div class="sd-head-meta">
+      {{ partial "status-badge.html" . }}
+      {{ with .Params.element }}
+        {{ $pool := index hugo.Data.pools (printf "element%v" .) }}
+        {{ if $pool }}<span class="sd-q-chip">Pool: {{ len $pool.questions }} Qs{{ if $pool.is_sample_fixture }} (sample){{ end }}</span>{{ end }}
+      {{ end }}
+    </div>
+  </header>
+
+  {{ partial "review-pipeline.html" . }}
+  {{ with .Content }}<div class="chapter-body">{{ . }}</div>{{ end }}
+
+  {{ $pages := .RegularPages.ByWeight }}
+  {{ if gt (len $pages) 0 }}
+    {{ $subKeys := slice }}
+    {{ range $p := $pages }}
+      {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+      {{ if not (in $subKeys $sk) }}{{ $subKeys = $subKeys | append $sk }}{{ end }}
+    {{ end }}
+    {{ range $sk := $subKeys }}
+      {{ $parts := split $sk "|" }}
+      {{ $subCode := index $parts 0 }}
+      {{ $subTitle := index $parts 1 }}
+      {{ $subPage := site.GetPage (printf "/%s/subelement-%s" $.Section (lower $subCode)) }}
+      <section class="sd-ledger-group">
+        <div class="sd-group-head">
+          <h2>{{ if $subPage }}<a href="{{ $subPage.RelPermalink }}">Subelement {{ $subCode }}: {{ $subTitle }}</a>{{ else }}Subelement {{ $subCode }}: {{ $subTitle }}{{ end }}</h2>
+          {{ with $subPage }}{{ partial "status-badge.html" . }}{{ end }}
+        </div>
+        <ul class="sd-rows">
+          {{ range $p := $pages }}
+            {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+            {{ if eq $psk $sk }}
+              {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+              {{ $rawStatus := lower (default "stub" $p.Params.status) }}
+              {{ $status := cond (eq $rawStatus "verified") "approved" $rawStatus }}
+              <li>
+                <a class="sd-row" href="{{ $p.RelPermalink }}" data-topic-id="{{ $tid }}">
+                  <span class="sd-row-code">KT {{ $p.Params.key_topic }}</span>
+                  <span class="sd-row-main">
+                    <span class="sd-row-title">{{ $p.Title }}</span>
+                    {{ with $p.RawSummary }}<span class="sd-row-sub">{{ . }}</span>{{ end }}
+                  </span>
+                  <span class="sd-row-end">
+                    <span class="nav-topic-check" data-check-for="{{ $tid }}" aria-label="Studied" hidden>✓</span>
+                    {{ with $p.Params.questions }}<span class="sd-q-chip">{{ len . }} Q</span>{{ end }}
+                    <span class="status-dot status-{{ $status }}" aria-hidden="true"></span>
+                  </span>
+                </a>
+              </li>
+            {{ end }}
+          {{ end }}
+        </ul>
+      </section>
+    {{ end }}
+  {{ else }}
+    <p class="sd-empty-ledger">No Key Topic chapters have been created for this Element yet.</p>
+  {{ end }}
+
+  {{ with .Params.sources }}
+  <aside class="sources-box"><h2>{{ site.Params.sources_heading | default "Reference Sources" }}</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></aside>
+  {{ end }}
+  {{ partial "page-nav.html" . }}
+{{ end }}
+</div>
+{{ end }}

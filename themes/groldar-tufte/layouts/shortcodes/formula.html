@@ -1,0 +1,7 @@
+{{- $label := .Get "label" -}}
+{{- $note := .Get "note" -}}
+<div class="formula-box">
+  {{- with $label }}<span class="formula-label">{{ . }}</span>{{ end }}
+  <div class="formula-expr">{{ strings.TrimSpace .Inner | safeHTML }}</div>
+  {{- with $note }}<p class="formula-note">{{ . | markdownify }}</p>{{ end }}
+</div>

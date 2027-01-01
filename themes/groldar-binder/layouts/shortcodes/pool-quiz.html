@@ -1,0 +1,83 @@
+{{- $elNum := .Page.Params.element -}}
+{{- $qids := .Page.Params.questions -}}
+{{- if not $elNum -}}{{- errorf "pool-quiz shortcode requires `element` in frontmatter of %s" .Page.File.Path -}}{{- end -}}
+{{- $poolKey := printf "element%v" $elNum -}}
+{{- $pool := index hugo.Data.pools $poolKey -}}
+{{- if not $pool -}}{{- errorf "pool-quiz could not load data/pools/%s.json for %s" $poolKey .Page.File.Path -}}{{- end -}}
+{{- if not $qids -}}{{- errorf "pool-quiz requires a non-empty `questions` list in frontmatter of %s" .Page.File.Path -}}{{- end -}}
+
+{{- $resolved := slice -}}
+{{- range $qid := $qids -}}
+  {{- $matches := where $pool.questions "id" $qid -}}
+  {{- if eq (len $matches) 0 -}}{{- errorf "pool-quiz: question ID %q not found in data/pools/%s.json (in %s)" $qid $poolKey $.Page.File.Path -}}{{- end -}}
+  {{- $resolved = $resolved | append (index $matches 0) -}}
+{{- end -}}
+
+<section class="quiz-panel binder-quiz" id="self-check-quiz" aria-labelledby="quiz-heading">
+  <header class="quiz-header">
+    <div>
+      <p class="binder-kicker">Review Drill &middot; {{ $poolKey }}</p>
+      <h2 id="quiz-heading">Index Card Quiz ({{ len $resolved }} {{ site.Params.quiz_question_label | default "Cards" }})</h2>
+    </div>
+    <div class="quiz-controls">
+      <div class="mode-seg" role="group" aria-label="Quiz layout mode">
+        <button type="button" class="seg-btn active" data-mode="all" aria-pressed="true">All Questions</button>
+        <button type="button" class="seg-btn" data-mode="flashcard" aria-pressed="false">Flashcard Drill</button>
+      </div>
+      <span class="score-badge" aria-live="polite">0 / {{ len $resolved }} correct</span>
+      <button type="button" class="binder-btn binder-btn-sm" data-quiz-reveal>Reveal All</button>
+      <button type="button" class="binder-btn binder-btn-sm" data-quiz-reset>Reset</button>
+    </div>
+  </header>
+
+  <div class="fc-bar" data-fc-bar hidden>
+    <button type="button" class="binder-btn binder-btn-sm" data-fc-prev>← Prev Card</button>
+    <div class="fc-progress">
+      <span class="fc-count" data-fc-count>Card 1 of {{ len $resolved }}</span>
+      <div class="fc-pips" role="group" aria-label="Jump to card">
+        {{ range $idx, $q := $resolved }}
+          <button type="button" class="fc-pip" data-fc-jump="{{ $idx }}" aria-label="Card {{ add $idx 1 }} ({{ $q.id }})">{{ add $idx 1 }}</button>
+        {{ end }}
+      </div>
+    </div>
+    <button type="button" class="binder-btn binder-btn-sm" data-fc-next>Next Card →</button>
+  </div>
+
+  <div class="binder-cards-wrap">
+  {{ range $idx, $q := $resolved }}
+  <article class="q-card binder-card" id="q-{{ $q.id }}" data-answer="{{ $q.answer }}" data-card-index="{{ $idx }}">
+    <div class="q-card-top">
+      <span class="q-card-id">{{ $q.id }}</span>
+      {{ with $q.cfr_citation }}<span class="binder-chip">{{ . }}</span>{{ end }}
+      {{ with $q.figure }}<span class="binder-chip">Ref: {{ . }}</span>{{ end }}
+      <span class="card-seq">Card {{ add $idx 1 }} / {{ len $resolved }}</span>
+    </div>
+    {{ with $q.figure_image }}
+      {{- $figRes := resources.Get . -}}
+      {{- if not $figRes -}}{{- errorf "pool-quiz: figure asset %q not found (in %s)" . $.Page.File.Path -}}{{- end -}}
+      {{- $figAlt := trim (printf "%s %s" (site.Params.figure_alt_prefix | default "") $q.figure) " " -}}
+      <figure class="q-figure"><img src="{{ $figRes.RelPermalink }}" alt="{{ $figAlt }} for question {{ $q.id }}" width="{{ $figRes.Width }}" height="{{ $figRes.Height }}" loading="lazy"></figure>
+    {{ end }}
+    <p class="q-card-stem">{{ $q.question }}</p>
+    <div class="choices" role="group" aria-label="Answer choices for {{ $q.id }}">
+      {{ range $letter := (slice "A" "B" "C" "D") }}
+      <button type="button" class="choice-btn" data-choice="{{ $letter }}">
+        <span class="choice-letter">{{ $letter }}.</span>
+        <span class="choice-text">{{ index $q.choices $letter }}</span>
+      </button>
+      {{ end }}
+    </div>
+    <div class="q-feedback" aria-live="polite"></div>
+  </article>
+  {{ end }}
+  </div>
+
+  <details class="answer-key">
+    <summary>Filed Answer Key</summary>
+    <ol class="ak-list">
+      {{ range $q := $resolved }}
+      <li><strong>{{ $q.id }}:</strong> {{ $q.answer }} — {{ index $q.choices $q.answer }}</li>
+      {{ end }}
+    </ol>
+  </details>
+</section>

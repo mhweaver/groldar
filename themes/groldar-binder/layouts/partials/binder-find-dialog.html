@@ -1,0 +1,41 @@
+{{ $elements := site.Params.elements | default (slice) }}
+{{ $currentRel := .RelPermalink }}
+<dialog class="binder-dialog" id="binder-find-dialog" closedby="any" aria-labelledby="binder-find-title">
+  <div class="binder-dlg-head">
+    <h2 id="binder-find-title">Binder Tab Finder</h2>
+    <button type="button" class="desk-btn" id="binder-find-close">Close &times;</button>
+  </div>
+  <div class="binder-dlg-bar">
+    <search aria-label="Search filed binder pages">
+      <label class="sr-only" for="binder-search">Filter topics or Q-IDs</label>
+      <input id="binder-search" class="binder-input" type="search" placeholder="{{ site.Params.filter_placeholder | default "Search filed chapters or Q-ID…" }}" autocomplete="off">
+    </search>
+  </div>
+  <nav class="binder-dlg-body" aria-label="Filed chapters">
+    {{ range $el := $elements }}
+      {{ $sp := site.GetPage (printf "/%s" $el.section) }}
+      <div class="bd-group" data-bd-group="{{ $el.num }}">
+        <p class="bd-group-title">{{ $el.short }}</p>
+        {{ if and $sp (gt (len $sp.RegularPages) 0) }}
+          <ul class="bd-list">
+            {{ range $p := $sp.RegularPages.ByWeight }}
+              {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+              {{ $qJoined := "" }}
+              {{ with $p.Params.questions }}{{ $qJoined = delimit . " " }}{{ end }}
+              <li class="bd-item" data-bd-search="{{ lower (printf "e%v kt%v %s %s %s" $el.num $p.Params.key_topic $p.Title (default "" $p.Params.subelement_title) $qJoined) }}">
+                <a class="bd-link{{ if eq $currentRel $p.RelPermalink }} active{{ end }}" href="{{ $p.RelPermalink }}"{{ if eq $currentRel $p.RelPermalink }} aria-current="page"{{ end }}>
+                  <span class="bd-code">KT {{ $p.Params.key_topic }}</span>
+                  <span class="bd-name">{{ $p.Title }}</span>
+                  <span class="nav-topic-check" data-check-for="{{ $tid }}" hidden>✓</span>
+                </a>
+              </li>
+            {{ end }}
+          </ul>
+        {{ else }}
+          <p class="bd-empty">Divider reserved — no sheets filed.</p>
+        {{ end }}
+      </div>
+    {{ end }}
+    <p class="bd-empty" id="bd-no-results" hidden>No matching sheets found in this binder.</p>
+  </nav>
+</dialog>

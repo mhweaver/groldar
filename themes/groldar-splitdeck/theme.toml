@@ -1,0 +1,12 @@
+name = "groldar-splitdeck"
+license = "MIT"
+description = "Dual-pane active-recall workspace with no horizontal desktop top bar. Features a slim dark vertical element rail, slide-over syllabus shelf, tabbed home workbench with live progress telemetry, and side-by-side chapter reading with a sticky right-hand quiz companion deck."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-splitdeck"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-splitdeck/"
+min_version = "0.173.0"
+tags = ["study-guide", "split-pane", "vertical-rail", "active-recall", "workspace", "dark-mode", "accessible"]
+features = ["vertical-element-rail", "docked-quiz-companion", "card-deck-mode", "syllabus-shelf", "tabbed-home-ledger", "question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

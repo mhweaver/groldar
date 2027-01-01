@@ -1,0 +1,133 @@
+{{ define "main" }}
+{{ $elements := site.Params.elements | default (slice) }}
+{{ $sectionNames := slice }}
+{{ range $elements }}{{ $sectionNames = $sectionNames | append .section }}{{ end }}
+{{ $allChapters := where site.RegularPages "Section" "in" $sectionNames }}
+
+<section class="cat-split-band">
+  <div class="cat-split-left">
+    <p class="cat-eyebrow">{{ site.Params.hero_eyebrow | default "INDEX / SPECIFICATION CATALOGUE" }}</p>
+    <h1>{{ site.Title }}</h1>
+    <p class="cat-lead">{{ site.Params.description }}</p>
+  </div>
+
+  <div class="cat-split-right">
+    <div class="cat-actions-list">
+      {{ $n := 1 }}
+      {{ with site.Params.featured_page }}
+        {{ with site.GetPage . }}
+        <a class="cat-action-row cat-action-primary" href="{{ .RelPermalink }}">
+          <span class="cat-mono">{{ printf "%02d" $n }}</span>
+          <span class="cat-action-text">{{ site.Params.featured_label | default .Title }}</span>
+        </a>
+        {{ $n = add $n 1 }}
+        {{ end }}
+      {{ end }}
+      {{ with site.Params.secondary_page }}
+        {{ with site.GetPage . }}
+        <a class="cat-action-row" href="{{ .RelPermalink }}">
+          <span class="cat-mono">{{ printf "%02d" $n }}</span>
+          <span class="cat-action-text">{{ site.Params.secondary_label | default .Title }}</span>
+        </a>
+        {{ $n = add $n 1 }}
+        {{ end }}
+      {{ end }}
+      {{ with site.Params.repoURL }}
+      <a class="cat-action-row" href="{{ . }}" target="_blank" rel="noopener">
+        <span class="cat-mono">{{ printf "%02d" $n }}</span>
+        <span class="cat-action-text">Source Repository ↗</span>
+      </a>
+      {{ end }}
+    </div>
+
+    {{ if or site.Params.home_callout_title site.Params.home_callout_body }}
+    <div class="cat-spec-note">
+      {{ with site.Params.home_callout_title }}<p class="cat-k">{{ . }}</p>{{ end }}
+      {{ with site.Params.home_callout_body }}<p class="cat-spec-body">{{ . | safeHTML }}</p>{{ end }}
+    </div>
+    {{ end }}
+  </div>
+</section>
+
+<section class="cat-matrix-section" aria-label="{{ site.Params.element_grid_aria_label | default "Master Curriculum Matrix" }}">
+  <div class="cat-toolbar">
+    <div class="cat-filter-group" role="group" aria-label="Filter matrix by element">
+      <button type="button" class="cat-tab active" data-mx-el="all" aria-pressed="true">ALL</button>
+      {{ range $el := $elements }}
+      <button type="button" class="cat-tab" data-mx-el="{{ $el.num }}" aria-pressed="false">E{{ $el.num }}</button>
+      {{ end }}
+    </div>
+    <search class="cat-toolbar-search" aria-label="Filter master curriculum matrix">
+      <label class="sr-only" for="mx-search">Filter curriculum matrix</label>
+      <input id="mx-search" class="cat-input" type="search" placeholder="{{ site.Params.filter_placeholder | default "Filter code, title, subelement, or Q-ID…" }}" autocomplete="off">
+    </search>
+    <span class="cat-toolbar-count" id="mx-count" aria-live="polite">SHOWING {{ len $allChapters }} OF {{ len $allChapters }}</span>
+  </div>
+
+  <div class="cat-table-wrap">
+    <table class="cat-table cat-matrix">
+      <caption>Complete chapter and element specification index</caption>
+      <thead>
+        <tr>
+          <th scope="col">Code</th>
+          <th scope="col">Subelement</th>
+          <th scope="col">Topic &amp; Summary</th>
+          <th scope="col">Pool</th>
+          <th scope="col">Stage</th>
+          <th scope="col">Done</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{ range $el := $elements }}
+          {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
+          {{ $pages := slice }}
+          {{ if $sectionPage }}{{ $pages = $sectionPage.RegularPages.ByWeight }}{{ end }}
+          {{ if gt (len $pages) 0 }}
+            {{ range $p := $pages }}
+              {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+              {{ $qJoined := "" }}
+              {{ with $p.Params.questions }}{{ $qJoined = delimit . " " }}{{ end }}
+              {{ $raw := lower (default "stub" $p.Params.status) }}
+              {{ $st := cond (eq $raw "verified") "approved" $raw }}
+              <tr class="cat-mx-row" data-mx-group="{{ $el.num }}" data-mx-search="{{ lower (printf "e%v kt%v %s %s %s %s" $el.num $p.Params.key_topic $p.Title (default "" $p.Params.subelement_title) (default "" $p.RawSummary) $qJoined) }}">
+                <td data-label="Code" class="cat-mono cat-code-cell">E{{ $el.num }}·KT{{ printf "%02d" $p.Params.key_topic }}</td>
+                <td data-label="Subelement" class="cat-sub-cell">{{ with $p.Params.subelement }}{{ . }} — {{ $p.Params.subelement_title }}{{ else }}—{{ end }}</td>
+                <td data-label="Topic" class="cat-topic-cell">
+                  <a class="cat-row-link" href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
+                  {{ with $p.RawSummary }}<span class="cat-row-sum">{{ . }}</span>{{ end }}
+                </td>
+                <td data-label="Pool" class="cat-mono cat-center">{{ with $p.Params.questions }}{{ len . }} Q{{ else }}—{{ end }}</td>
+                <td data-label="Stage"><span class="cat-tag cat-tag-{{ $st }}">{{ $st }}</span></td>
+                <td data-label="Done" class="cat-center"><span class="nav-topic-check" data-check-for="{{ $tid }}" aria-label="Studied" hidden>✓</span><span class="cat-unmarked" data-uncheck-for="{{ $tid }}" aria-hidden="true">·</span></td>
+              </tr>
+            {{ end }}
+          {{ else }}
+            {{ $pool := false }}
+            {{ with hugo.Data.pools }}{{ $pool = index . (printf "element%v" $el.num) }}{{ end }}
+            <tr class="cat-mx-row cat-mx-empty" data-mx-group="{{ $el.num }}" data-mx-search="{{ lower (printf "e%v %s empty" $el.num $el.title) }}">
+              <td data-label="Code" class="cat-mono cat-code-cell">E{{ $el.num }}·00</td>
+              <td data-label="Subelement" class="cat-sub-cell">Empty Section</td>
+              <td data-label="Topic" class="cat-topic-cell">
+                <a class="cat-row-link" href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}">{{ $el.title }}</a>
+                <span class="cat-row-sum">{{ $el.desc | default "No chapters or pool JSON file present." }}</span>
+              </td>
+              <td data-label="Pool" class="cat-mono cat-center">{{ if $pool }}{{ len $pool.questions }} Q{{ else }}0 Q{{ end }}</td>
+              <td data-label="Stage"><span class="cat-tag cat-tag-stub">empty</span></td>
+              <td data-label="Done" class="cat-center">—</td>
+            </tr>
+          {{ end }}
+        {{ end }}
+      </tbody>
+    </table>
+    <p class="cat-empty" id="mx-no-results" hidden>0 matrix rows match the active filter.</p>
+  </div>
+</section>
+
+{{ with .Content }}
+<section class="cat-home-prose">
+  <div class="chapter-body">{{ . }}</div>
+</section>
+{{ end }}
+
+{{ partial "page-nav.html" . }}
+{{ end }}

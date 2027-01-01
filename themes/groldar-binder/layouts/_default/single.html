@@ -1,0 +1,83 @@
+{{ define "main" }}
+{{ $isTopic := and (ne .Params.element nil) (ne .Params.key_topic nil) }}
+{{ if $isTopic }}
+  {{ $tid := printf "E%v-KT%v" .Params.element .Params.key_topic }}
+  {{ $subPage := false }}
+  {{ with .Params.subelement }}
+    {{ $subPage = site.GetPage (printf "/%s/subelement-%s" $.Section (lower .)) }}
+  {{ end }}
+  {{ $siblings := slice }}
+  {{ if and .CurrentSection .Params.subelement }}
+    {{ $siblings = where .CurrentSection.RegularPages.ByWeight "Params.subelement" .Params.subelement }}
+  {{ end }}
+
+  {{ if gt (len $siblings) 1 }}
+  <nav class="sub-strip" aria-label="Chapters in Subelement {{ .Params.subelement }}">
+    <span class="sub-strip-lbl">Div. {{ .Params.subelement }}:</span>
+    {{ range $s := $siblings }}
+      <a class="sub-strip-link" href="{{ $s.RelPermalink }}"{{ if eq $.RelPermalink $s.RelPermalink }} aria-current="page"{{ end }}>KT {{ $s.Params.key_topic }}: {{ $s.Title }}</a>
+    {{ end }}
+  </nav>
+  {{ end }}
+
+  <article class="cornell-sheet" data-topic-page="{{ $tid }}">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Cover" }}</a>
+      <span aria-hidden="true">›</span>
+      {{ with .CurrentSection }}<a href="{{ .RelPermalink }}">Element {{ $.Params.element }}</a><span aria-hidden="true">›</span>{{ end }}
+      {{ if $subPage }}<a href="{{ $subPage.RelPermalink }}">Subelement {{ .Params.subelement }}</a>{{ else }}<span>Subelement {{ .Params.subelement }}</span>{{ end }}
+      <span aria-hidden="true">›</span>
+      <span>KT {{ .Params.key_topic }}</span>
+    </nav>
+
+    <header class="sheet-head">
+      <div>
+        <p class="binder-kicker">Element {{ .Params.element }} &middot; Subelement {{ .Params.subelement }} &middot; Sheet {{ .Params.key_topic }}</p>
+        <h1>{{ .Title }}</h1>
+      </div>
+      <div class="sheet-meta">
+        {{ partial "status-badge.html" . }}
+        {{ with .Params.questions }}<span class="binder-chip">{{ len . }} {{ site.Params.question_count_label | default "questions" }}</span>{{ end }}
+        <button type="button" class="studied-btn" id="studied-toggle" data-topic-id="{{ $tid }}" aria-pressed="false">
+          <span class="studied-icon" aria-hidden="true">○</span>
+          <span class="studied-label">Mark Studied</span>
+        </button>
+      </div>
+    </header>
+
+    {{ partial "review-pipeline.html" . }}
+
+    <div class="chapter-body">{{ .Content }}</div>
+
+    {{ with .Params.sources }}
+    <aside class="sources-box" aria-label="{{ site.Params.sources_aria_label | default "Reference sources" }}">
+      <h2>{{ site.Params.sources_heading | default "Filed Reference Sources" }}</h2>
+      <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+    </aside>
+    {{ end }}
+
+    {{ partial "page-nav.html" . }}
+  </article>
+{{ else }}
+  <article class="cornell-sheet">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Cover" }}</a>
+      <span aria-hidden="true">›</span>
+      <span>{{ .Title }}</span>
+    </nav>
+    <header class="sheet-head">
+      <div>
+        {{ with .Params.kicker }}<p class="binder-kicker">{{ . }}</p>{{ end }}
+        <h1>{{ .Title }}</h1>
+      </div>
+      <div class="sheet-meta">{{ partial "status-badge.html" . }}</div>
+    </header>
+    {{ partial "review-pipeline.html" . }}
+    <div class="chapter-body">{{ .Content }}</div>
+    {{ with .Params.sources }}
+    <aside class="sources-box"><h2>{{ site.Params.sources_heading | default "Filed Reference Sources" }}</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></aside>
+    {{ end }}
+    {{ partial "page-nav.html" . }}
+  </article>
+{{ end }}
+{{ end }}

@@ -1,0 +1,95 @@
+{{ define "main" }}
+{{ $elements := site.Params.elements | default (slice) }}
+{{ $draftedStatuses := slice "draft" "fact-checked" "ai-reviewed" "approved" "verified" }}
+
+<div class="binder-cover">
+  <div class="binder-cover-main">
+    <p class="binder-kicker">{{ site.Params.hero_eyebrow | default "Archival Study Binder · Open Edition" }}</p>
+    <h1>{{ site.Title }}</h1>
+    <p class="binder-lead">{{ site.Params.description }}</p>
+    <div class="binder-cover-actions">
+      {{ with site.Params.featured_page }}
+        {{ with site.GetPage . }}
+        <a class="binder-btn binder-btn-primary" href="{{ .RelPermalink }}">{{ site.Params.featured_label | default .Title }}</a>
+        {{ end }}
+      {{ end }}
+      {{ with site.Params.secondary_page }}
+        {{ with site.GetPage . }}
+        <a class="binder-btn" href="{{ .RelPermalink }}">{{ site.Params.secondary_label | default .Title }}</a>
+        {{ end }}
+      {{ end }}
+      {{ with site.Params.repoURL }}
+        <a class="binder-btn" href="{{ . }}" target="_blank" rel="noopener">Source Repository ↗</a>
+      {{ end }}
+    </div>
+  </div>
+
+  {{ if or site.Params.home_callout_title site.Params.home_callout_body }}
+  <aside class="index-card" aria-label="Scope note">
+    {{ with site.Params.home_callout_title }}<h2 class="index-card-head">{{ . }}</h2>{{ end }}
+    {{ with site.Params.home_callout_body }}<p class="index-card-body">{{ . | safeHTML }}</p>{{ end }}
+  </aside>
+  {{ end }}
+</div>
+
+<section class="dossier-stack" aria-label="{{ site.Params.element_grid_aria_label | default "Binder Dividers" }}">
+  {{ range $idx, $el := $elements }}
+    {{ $sectionPage := site.GetPage (printf "/%s" $el.section) }}
+    {{ $pool := false }}
+    {{ with hugo.Data.pools }}{{ $pool = index . (printf "element%v" $el.num) }}{{ end }}
+    {{ $poolCount := 0 }}
+    {{ $isSample := false }}
+    {{ if $pool }}{{ $poolCount = len $pool.questions }}{{ $isSample = $pool.is_sample_fixture }}{{ end }}
+    {{ $pages := slice }}
+    {{ if $sectionPage }}{{ $pages = $sectionPage.RegularPages.ByWeight }}{{ end }}
+    {{ $drafted := where $pages "Params.status" "in" $draftedStatuses }}
+    {{ $tone := add (mod $idx 4) 1 }}
+
+    <article class="dossier dossier-tone-{{ $tone }}">
+      <div class="dossier-spine">
+        <span class="dossier-el">EL {{ $el.num }}</span>
+        <span class="dossier-count">{{ len $drafted }}/{{ len $pages }}</span>
+      </div>
+      <div class="dossier-body">
+        <div class="dossier-top">
+          <h2><a href="{{ if $sectionPage }}{{ $sectionPage.RelPermalink }}{{ else }}{{ printf "%s/" $el.section | relURL }}{{ end }}">{{ $el.title }}</a></h2>
+          <span class="dossier-pool">{{ $poolCount }} pool Qs{{ if $isSample }} (sample){{ end }}</span>
+        </div>
+        {{ with $el.exam_meta }}<p class="dossier-meta">{{ . }}</p>{{ end }}
+        {{ with $el.desc }}<p class="dossier-desc">{{ . }}</p>{{ end }}
+
+        {{ if gt (len $pages) 0 }}
+          {{ $subKeys := slice }}
+          {{ range $p := $pages }}
+            {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+            {{ if not (in $subKeys $sk) }}{{ $subKeys = $subKeys | append $sk }}{{ end }}
+          {{ end }}
+          <ul class="dossier-links" aria-label="Subelements in Element {{ $el.num }}">
+            {{ range $sk := $subKeys }}
+              {{ $parts := split $sk "|" }}
+              {{ $subCode := index $parts 0 }}
+              {{ $subTitle := index $parts 1 }}
+              {{ $subPage := site.GetPage (printf "/%s/subelement-%s" $el.section (lower $subCode)) }}
+              <li>
+                {{ if $subPage }}
+                  <a href="{{ $subPage.RelPermalink }}"><strong>{{ $subCode }}</strong> {{ $subTitle }}</a>
+                {{ else }}
+                  <span><strong>{{ $subCode }}</strong> {{ $subTitle }}</span>
+                {{ end }}
+              </li>
+            {{ end }}
+          </ul>
+        {{ else }}
+          <p class="dossier-empty-stamp">Divider reserved — 0 chapters filed</p>
+        {{ end }}
+      </div>
+    </article>
+  {{ end }}
+</section>
+
+{{ with .Content }}
+<section class="chapter-body binder-home-notes">{{ . }}</section>
+{{ end }}
+
+{{ partial "page-nav.html" . }}
+{{ end }}

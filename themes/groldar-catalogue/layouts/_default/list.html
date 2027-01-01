@@ -1,0 +1,78 @@
+{{ define "main" }}
+{{ $isSubelement := and .Params.subelement (not .Params.key_topic) }}
+<div class="cat-list-page">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "00 Overview" }}</a>
+    <span>/</span>
+    {{ if and $isSubelement .Parent }}<a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a><span>/</span>{{ end }}
+    <span>{{ .Title }}</span>
+  </nav>
+
+  <header class="cat-list-head">
+    <div>
+      {{ with .Params.element }}<p class="cat-eyebrow">E{{ printf "%02d" . }}{{ if $isSubelement }} · SUBELEMENT {{ $.Params.subelement }}{{ end }}</p>{{ end }}
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.exam_meta }}<p class="cat-chapter-sum">{{ . }}</p>{{ end }}
+    </div>
+    <div class="cat-list-meta">
+      {{ partial "status-badge.html" . }}
+      {{ if and (not $isSubelement) .Params.element }}
+        {{ $pool := index hugo.Data.pools (printf "element%v" .Params.element) }}
+        {{ if $pool }}<span class="cat-tag">POOL: {{ len $pool.questions }} Q{{ if $pool.is_sample_fixture }} (SAMPLE){{ end }}</span>{{ end }}
+      {{ end }}
+    </div>
+  </header>
+
+  {{ partial "review-pipeline.html" . }}
+  {{ with .Content }}<div class="cat-home-prose"><div class="chapter-body">{{ . }}</div></div>{{ end }}
+
+  {{ $pages := slice }}
+  {{ if $isSubelement }}
+    {{ if .Parent }}{{ $pages = where .Parent.RegularPages.ByWeight "Params.subelement" .Params.subelement }}{{ end }}
+  {{ else }}
+    {{ $pages = .RegularPages.ByWeight }}
+  {{ end }}
+
+  {{ if gt (len $pages) 0 }}
+  <div class="cat-table-wrap">
+    <table class="cat-table cat-matrix">
+      <thead>
+        <tr>
+          <th scope="col">Code</th>
+          <th scope="col">Subelement</th>
+          <th scope="col">Topic &amp; Summary</th>
+          <th scope="col">Pool</th>
+          <th scope="col">Stage</th>
+          <th scope="col">Done</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{ range $p := $pages }}
+          {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+          {{ $raw := lower (default "stub" $p.Params.status) }}
+          {{ $st := cond (eq $raw "verified") "approved" $raw }}
+          <tr>
+            <td data-label="Code" class="cat-mono cat-code-cell">KT {{ printf "%02d" $p.Params.key_topic }}</td>
+            <td data-label="Subelement" class="cat-sub-cell">{{ with $p.Params.subelement }}{{ . }} — {{ $p.Params.subelement_title }}{{ else }}—{{ end }}</td>
+            <td data-label="Topic" class="cat-topic-cell">
+              <a class="cat-row-link" href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
+              {{ with $p.RawSummary }}<span class="cat-row-sum">{{ . }}</span>{{ end }}
+            </td>
+            <td data-label="Pool" class="cat-mono cat-center">{{ with $p.Params.questions }}{{ len . }} Q{{ else }}—{{ end }}</td>
+            <td data-label="Stage"><span class="cat-tag cat-tag-{{ $st }}">{{ $st }}</span></td>
+            <td data-label="Done" class="cat-center"><span class="nav-topic-check" data-check-for="{{ $tid }}" hidden>✓</span><span class="cat-unmarked" data-uncheck-for="{{ $tid }}" aria-hidden="true">·</span></td>
+          </tr>
+        {{ end }}
+      </tbody>
+    </table>
+  </div>
+  {{ else }}
+    <p class="cat-empty">No chapters catalogued for this section yet.</p>
+  {{ end }}
+
+  {{ with .Params.sources }}
+  <aside class="sources-box cat-sources-pad"><h2>{{ site.Params.sources_heading | default "Reference Specification" }}</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></aside>
+  {{ end }}
+  {{ partial "page-nav.html" . }}
+</div>
+{{ end }}

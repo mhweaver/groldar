@@ -1,0 +1,173 @@
+{{ define "main" }}
+{{ $isSubelement := and .Params.subelement (not .Params.key_topic) }}
+<div class="tufte-sheet">
+{{ if $isSubelement }}
+  {{ $parent := .Parent }}
+  {{ $pages := slice }}
+  {{ if $parent }}{{ $pages = where $parent.RegularPages.ByWeight "Params.subelement" .Params.subelement }}{{ end }}
+  {{ $qTotal := 0 }}
+  {{ range $p := $pages }}{{ with $p.Params.questions }}{{ $qTotal = add $qTotal (len .) }}{{ end }}{{ end }}
+
+  <article class="tufte-book-grid">
+    <div class="book-main">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Contents" }}</a>
+        <span aria-hidden="true">/</span>
+        {{ if $parent }}<a href="{{ $parent.RelPermalink }}">Part {{ .Params.element }}</a><span aria-hidden="true">/</span>{{ end }}
+        <span>Subelement {{ .Params.subelement }}</span>
+      </nav>
+
+      <header class="chapter-head">
+        <p class="tufte-eyebrow">Part {{ .Params.element }} &middot; Subelement {{ .Params.subelement }}</p>
+        <h1 class="chapter-title">{{ .Title }}</h1>
+        {{ with .RawSummary }}<p class="chapter-dek">{{ . }}</p>{{ end }}
+      </header>
+
+      {{ with .Content }}<div class="chapter-body">{{ . }}</div>{{ end }}
+
+      {{ if gt (len $pages) 0 }}
+      <section class="toc-part">
+        <h2 class="list-section-title">Chapters in Subelement {{ .Params.subelement }}</h2>
+        <ol class="toc-list toc-list-rich">
+          {{ range $p := $pages }}
+            {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+            {{ $rawStatus := lower (default "stub" $p.Params.status) }}
+            {{ $status := cond (eq $rawStatus "verified") "approved" $rawStatus }}
+            <li>
+              <a class="toc-rich-row" href="{{ $p.RelPermalink }}" data-topic-id="{{ $tid }}">
+                <div class="toc-rich-main">
+                  <span class="toc-rich-title">
+                    <span class="toc-sec">§{{ $p.Params.key_topic }}</span>
+                    <span>{{ $p.Title }}</span>
+                  </span>
+                  {{ with $p.RawSummary }}<span class="toc-rich-sum">{{ . }}</span>{{ end }}
+                </div>
+                <div class="toc-rich-meta">
+                  <span class="nav-topic-check" data-check-for="{{ $tid }}" aria-label="Studied" hidden>✓</span>
+                  <span class="status-dot status-{{ $status }}" title="Status: {{ $status }}" aria-hidden="true"></span>
+                  {{ with $p.Params.questions }}<span class="toc-q">{{ len . }} Q</span>{{ end }}
+                </div>
+              </a>
+            </li>
+          {{ end }}
+        </ol>
+      </section>
+      {{ end }}
+
+      {{ partial "page-nav.html" . }}
+    </div>
+
+    <aside class="book-margin" aria-label="Subelement metadata">
+      <div class="margin-sticky">
+        <div class="margin-block margin-controls">
+          {{ partial "status-badge.html" . }}
+          <p class="margin-meta">{{ len $pages }} Key {{ if eq (len $pages) 1 }}Topic{{ else }}Topics{{ end }}{{ if gt $qTotal 0 }} &middot; {{ $qTotal }} {{ site.Params.question_count_label | default "questions" }}{{ end }}</p>
+        </div>
+        {{ partial "review-pipeline.html" . }}
+        {{ with .Params.sources }}
+        <div class="margin-block sources-box">
+          <p class="margin-label">{{ site.Params.sources_heading | default "Reference Sources" }}</p>
+          <ul class="margin-sources">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+        </div>
+        {{ end }}
+      </div>
+    </aside>
+  </article>
+{{ else }}
+  <article class="tufte-book-grid">
+    <div class="book-main">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ "" | relURL }}">{{ site.Params.home_nav_label | default "Contents" }}</a>
+        <span aria-hidden="true">/</span>
+        <span>{{ .Title }}</span>
+      </nav>
+
+      <header class="chapter-head">
+        {{ with .Params.element }}<p class="tufte-eyebrow">Part {{ . }}</p>{{ end }}
+        <h1 class="chapter-title">{{ .Title }}</h1>
+        {{ with .Params.exam_meta }}<p class="chapter-dek">{{ . }}</p>{{ end }}
+      </header>
+
+      {{ with .Content }}<div class="chapter-body">{{ . }}</div>{{ end }}
+
+      {{ $pages := .RegularPages.ByWeight }}
+      {{ if gt (len $pages) 0 }}
+        {{ $subKeys := slice }}
+        {{ range $p := $pages }}
+          {{ $sk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+          {{ if not (in $subKeys $sk) }}{{ $subKeys = $subKeys | append $sk }}{{ end }}
+        {{ end }}
+        {{ range $sk := $subKeys }}
+          {{ $parts := split $sk "|" }}
+          {{ $subCode := index $parts 0 }}
+          {{ $subTitle := index $parts 1 }}
+          {{ $subPage := site.GetPage (printf "/%s/subelement-%s" $.Section (lower $subCode)) }}
+          <section class="toc-part">
+            <div class="toc-part-head">
+              <div>
+                <h2 class="list-section-title">
+                  {{ if $subPage }}<a href="{{ $subPage.RelPermalink }}">Subelement {{ $subCode }}: {{ $subTitle }}</a>{{ else }}Subelement {{ $subCode }}: {{ $subTitle }}{{ end }}
+                </h2>
+                {{ with $subPage }}{{ with .RawSummary }}<p class="toc-part-desc">{{ . }}</p>{{ end }}{{ end }}
+              </div>
+              {{ with $subPage }}{{ partial "status-badge.html" . }}{{ end }}
+            </div>
+            <ol class="toc-list toc-list-rich">
+              {{ range $p := $pages }}
+                {{ $psk := printf "%s|%s" (default "A" $p.Params.subelement) (default "General" $p.Params.subelement_title) }}
+                {{ if eq $psk $sk }}
+                  {{ $tid := printf "E%v-KT%v" $p.Params.element $p.Params.key_topic }}
+                  {{ $rawStatus := lower (default "stub" $p.Params.status) }}
+                  {{ $status := cond (eq $rawStatus "verified") "approved" $rawStatus }}
+                  <li>
+                    <a class="toc-rich-row" href="{{ $p.RelPermalink }}" data-topic-id="{{ $tid }}">
+                      <div class="toc-rich-main">
+                        <span class="toc-rich-title">
+                          <span class="toc-sec">§{{ $p.Params.key_topic }}</span>
+                          <span>{{ $p.Title }}</span>
+                        </span>
+                        {{ with $p.RawSummary }}<span class="toc-rich-sum">{{ . }}</span>{{ end }}
+                      </div>
+                      <div class="toc-rich-meta">
+                        <span class="nav-topic-check" data-check-for="{{ $tid }}" aria-label="Studied" hidden>✓</span>
+                        <span class="status-dot status-{{ $status }}" title="Status: {{ $status }}" aria-hidden="true"></span>
+                        {{ with $p.Params.questions }}<span class="toc-q">{{ len . }} Q</span>{{ end }}
+                      </div>
+                    </a>
+                  </li>
+                {{ end }}
+              {{ end }}
+            </ol>
+          </section>
+        {{ end }}
+      {{ else }}
+        <p class="toc-empty-note">No Key Topic chapters have been compiled for this Part yet.</p>
+      {{ end }}
+
+      {{ partial "page-nav.html" . }}
+    </div>
+
+    <aside class="book-margin" aria-label="Part metadata">
+      <div class="margin-sticky">
+        <div class="margin-block margin-controls">
+          {{ partial "status-badge.html" . }}
+          {{ with .Params.element }}
+            {{ $pool := index hugo.Data.pools (printf "element%v" .) }}
+            {{ if $pool }}
+              <p class="margin-meta">Pool JSON: <strong>{{ len $pool.questions }}</strong> Qs{{ if $pool.is_sample_fixture }} (sample){{ end }}</p>
+            {{ end }}
+          {{ end }}
+        </div>
+        {{ partial "review-pipeline.html" . }}
+        {{ with .Params.sources }}
+        <div class="margin-block sources-box">
+          <p class="margin-label">{{ site.Params.sources_heading | default "Reference Sources" }}</p>
+          <ul class="margin-sources">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+        </div>
+        {{ end }}
+      </div>
+    </aside>
+  </article>
+{{ end }}
+</div>
+{{ end }}

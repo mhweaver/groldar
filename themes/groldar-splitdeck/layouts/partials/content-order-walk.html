@@ -1,0 +1,61 @@
+{{- /*
+  Recursively appends a section page and its descendants to `$state` in prefix
+  (pre-order) traversal order, honoring GROLDAR's logical hierarchy where
+  subelement index pages (`subelement-<a>/_index.md`) precede the key-topic
+  regular pages that reference them via `Params.subelement`.
+
+  Expected context dict:
+    "page"  - current section *Page
+    "state" - shared Scratch holding:
+                "pages" (slice of *Page)
+                "seen"  (map[string]bool keyed by RelPermalink)
+*/ -}}
+{{- $sec := .page -}}
+{{- $state := .state -}}
+{{- if $sec -}}
+  {{- $seen := $state.Get "seen" -}}
+  {{- if not (index $seen $sec.RelPermalink) -}}
+    {{- $state.Set "pages" (($state.Get "pages") | append $sec) -}}
+    {{- $state.Set "seen" (merge $seen (dict $sec.RelPermalink true)) -}}
+  {{- end -}}
+
+  {{- $regular := $sec.RegularPages.ByWeight -}}
+  {{- $childSections := $sec.Sections.ByWeight -}}
+
+  {{- /* 1. Direct regular pages without a subelement grouping */ -}}
+  {{- range $p := $regular -}}
+    {{- if not $p.Params.subelement -}}
+      {{- $seen = $state.Get "seen" -}}
+      {{- if not (index $seen $p.RelPermalink) -}}
+        {{- $state.Set "pages" (($state.Get "pages") | append $p) -}}
+        {{- $state.Set "seen" (merge $seen (dict $p.RelPermalink true)) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- /* 2. Child sections in weight order (including subelement sections + their regular pages) */ -}}
+  {{- range $child := $childSections -}}
+    {{- partial "content-order-walk.html" (dict "page" $child "state" $state) -}}
+    {{- with $child.Params.subelement -}}
+      {{- $subCode := . -}}
+      {{- range $p := $regular -}}
+        {{- if eq $p.Params.subelement $subCode -}}
+          {{- $seen = $state.Get "seen" -}}
+          {{- if not (index $seen $p.RelPermalink) -}}
+            {{- $state.Set "pages" (($state.Get "pages") | append $p) -}}
+            {{- $state.Set "seen" (merge $seen (dict $p.RelPermalink true)) -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- /* 3. Any remaining regular pages (e.g., key topics whose subelement has no _index.md page) */ -}}
+  {{- range $p := $regular -}}
+    {{- $seen = $state.Get "seen" -}}
+    {{- if not (index $seen $p.RelPermalink) -}}
+      {{- $state.Set "pages" (($state.Get "pages") | append $p) -}}
+      {{- $state.Set "seen" (merge $seen (dict $p.RelPermalink true)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
