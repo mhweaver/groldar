@@ -65,13 +65,21 @@ An optional Gemini API File Search backend adapter is available at `scripts/rag/
 
 ---
 
-## Theme
+## Themes
 
-The site layout lives as a standalone Hugo theme under [`themes/groldar-classic/`](themes/groldar-classic/README.md) with zero external build dependencies and a self-contained `exampleSite/` demo showcasing every component, shortcode, diagram token, and empty state.
+The site layout lives in standalone Hugo themes under `themes/`, each with zero external build dependencies and a self-contained `exampleSite/` demo showcasing every component, shortcode, diagram token, and empty state. The main site currently uses [`groldar-classic`](themes/groldar-classic/README.md); three alternative looks are proposed:
 
-- **Theme Demo:** <https://mhweaver.github.io/groldar/themes/groldar-classic/>
-- **Run Demo Locally:** `hugo server --source themes/groldar-classic/exampleSite`
-- **Try Another Theme:** Create `themes/<name>/` and run `hugo server --theme <name>`
+| Theme | Look | Demo |
+| :--- | :--- | :--- |
+| [`groldar-classic`](themes/groldar-classic/README.md) | Neutral blue/teal documentation style *(live site)* | [demo](https://mhweaver.github.io/groldar/themes/groldar-classic/) |
+| [`groldar-field-manual`](themes/groldar-field-manual/README.md) | Printed technical manual: paper, serif, stamps, numbered sections | [demo](https://mhweaver.github.io/groldar/themes/groldar-field-manual/) |
+| [`groldar-radar-scope`](themes/groldar-radar-scope/README.md) | Phosphor-green bridge console with an animated radar hero | [demo](https://mhweaver.github.io/groldar/themes/groldar-radar-scope/) |
+| [`groldar-signal-flag`](themes/groldar-signal-flag/README.md) | Bold neo-brutalist maritime signal-flag palette | [demo](https://mhweaver.github.io/groldar/themes/groldar-signal-flag/) |
+
+- **Theme Gallery (all demos side by side):** <https://mhweaver.github.io/groldar/themes/> (source: [`themes/index.html`](themes/index.html))
+- **Run a Demo Locally:** `hugo server --source themes/<theme-name>/exampleSite`
+- **Preview a Theme on the Real Guide:** `hugo server --theme <theme-name>`
+- **Add a Theme:** copy an existing `themes/<name>/`, restyle it, and CI automatically builds its demo to `/themes/<name>/`; add a card for it to `themes/index.html` (and thumbnails under `themes/previews/`).
 
 ---
 

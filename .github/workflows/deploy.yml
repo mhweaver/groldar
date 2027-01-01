@@ -54,17 +54,33 @@ jobs:
         if: github.event_name != 'pull_request'
         run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
 
-      - name: Build theme demo site (main / Pages)
+      - name: Build theme demo sites (main / Pages)
         if: github.event_name != 'pull_request'
-        run: hugo --source themes/groldar-classic/exampleSite --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/themes/groldar-classic/" --destination "$GITHUB_WORKSPACE/public/themes/groldar-classic"
+        run: |
+          for src in themes/*/exampleSite; do
+            theme="$(basename "$(dirname "$src")")"
+            hugo --source "$src" --gc --minify \
+              --baseURL "${{ steps.pages.outputs.base_url }}/themes/${theme}/" \
+              --destination "$GITHUB_WORKSPACE/public/themes/${theme}"
+          done
 
       - name: Build Hugo site (PR validation)
         if: github.event_name == 'pull_request'
         run: hugo --gc --minify
 
-      - name: Build theme demo site (PR validation)
+      - name: Build theme demo sites (PR validation)
         if: github.event_name == 'pull_request'
-        run: hugo --source themes/groldar-classic/exampleSite --gc --minify --destination "$GITHUB_WORKSPACE/public/themes/groldar-classic"
+        run: |
+          for src in themes/*/exampleSite; do
+            theme="$(basename "$(dirname "$src")")"
+            hugo --source "$src" --gc --minify --destination "$GITHUB_WORKSPACE/public/themes/${theme}"
+          done
+
+      - name: Add theme gallery landing page (/themes/)
+        run: |
+          mkdir -p public/themes
+          cp themes/index.html public/themes/index.html
+          cp -r themes/previews public/themes/previews
 
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'

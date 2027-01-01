@@ -1,0 +1,12 @@
+name = "groldar-signal-flag"
+license = "MIT"
+description = "A bold neo-brutalist Hugo study-guide theme built on the maritime signal-flag palette: thick outlines, hard offset shadows, heavy uppercase display type and a pennant-strip top bar."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-signal-flag"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-signal-flag/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "maritime", "brutalist", "high-contrast", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

@@ -1,0 +1,12 @@
+name = "groldar-radar-scope"
+license = "MIT"
+description = "A bridge-watch console theme for Hugo study guides: phosphor-green on near-black, monospaced chrome, reticle corner ticks and an animated radar sweep on the home page, with a daylight chart-room light mode."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-radar-scope"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-radar-scope/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "radar", "monospace", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"

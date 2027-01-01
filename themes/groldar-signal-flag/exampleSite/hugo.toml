@@ -1,0 +1,74 @@
+baseURL = "https://mhweaver.github.io/groldar/themes/groldar-signal-flag/"
+locale = "en-us"
+title = "groldar-signal-flag Theme Demo"
+theme = "groldar-signal-flag"
+themesDir = "../.."
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [['\[', '\]'], ['$$', '$$']]
+          inline = [['\(', '\)'], ['$', '$']]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  shortTitle = "THEME DEMO"
+  subtitle = "Interactive Feature Showcase for the groldar-signal-flag Hugo Theme"
+  description = "Standalone demo site exercising every template, shortcode, navigation control, diagram token, quiz interaction, dark-mode toggle, and empty state provided by the groldar-signal-flag Hugo theme."
+  repoURL = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-signal-flag"
+  brand_title = "groldar-signal-flag Theme Demo"
+  storage_prefix = "groldar-signal-flag-demo"
+  hero_eyebrow = "Hugo Theme Showcase & Feature Verification Suite"
+  featured_page = "/element-1/kt-01-typography"
+  featured_label = "Start Demo Tour: Typography & Markdown →"
+  secondary_page = "/introduction"
+  secondary_label = "Read Demo Introduction →"
+  home_callout_title = "About This Demo Site"
+  home_callout_body = """This standalone Hugo site lives inside <code>themes/groldar-signal-flag/exampleSite/</code> and is built with zero dependencies using the exact same theme templates that power the main site. Every question below is <strong>invented strictly for demonstration</strong> and stored under <code>data/pools/</code> using a separate <code>storage_prefix</code> so theme toggle and studied progress never collide with the main study guide."""
+  home_nav_label = "Theme Overview"
+  filter_placeholder = "Filter demo topic or Q-ID (e.g. 1-2A1)…"
+  default_open_element = 1
+  element_grid_aria_label = "Demo Elements"
+  question_count_label = "demo questions"
+  question_aria_prefix = "Demo Question"
+  figure_alt_prefix = "Demo"
+  quiz_question_label = "Demo Questions"
+  sources_heading = "Demo Reference Sources"
+  sources_aria_label = "Demo reference sources"
+
+[[params.guide_pages]]
+  page = "/introduction"
+  label = "Introduction & Demo Guide"
+
+[[params.elements]]
+  num = 1
+  section = "element-1"
+  short = "Element 1 — Content"
+  title = "Demo Element 1: Content Features"
+  exam_meta = "5 demo pages · typography, badges, formulas, diagrams & stub"
+  desc = "Exercises Markdown prose styling, inline question popovers, end-of-page quizzes, formula callouts, dark-mode-aware SVG diagrams, Mermaid charts, and minimal stub pages."
+  exam_topics = 5
+
+[[params.elements]]
+  num = 2
+  section = "element-2"
+  short = "Element 2 — Navigation"
+  title = "Demo Element 2: Navigation & Progress"
+  exam_meta = "2 demo pages · search, tabs, drawer, progress & long-form reading"
+  desc = "Exercises sidebar filtering, element tabs, breadcrumb trails, previous/next links, studied progress persistence, print styles, and long scrolling chapter layout."
+  exam_topics = 2
+
+[[params.elements]]
+  num = 9
+  section = "element-9"
+  short = "Element 9 — Empty State"
+  title = "Demo Element 9: Empty State"
+  exam_meta = "0 pages · exercises empty section and missing pool fallbacks"
+  desc = "Intentionally has no content directory and no pool JSON file to verify graceful empty-state rendering in the sidebar and home overview cards."
+  exam_topics = 10

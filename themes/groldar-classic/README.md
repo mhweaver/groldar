@@ -194,4 +194,6 @@ python3 themes/groldar-classic/exampleSite/scripts/generate_demo_diagram.py
    hugo server --theme <new-theme>
    ```
 3. To switch permanently, update `theme = "<new-theme>"` in the root `hugo.toml`.
-4. Add a corresponding `themes/<new-theme>/exampleSite/` build step to `.github/workflows/deploy.yml` so the new theme's demo is published at `/groldar/themes/<new-theme>/`.
+4. CI builds every `themes/*/exampleSite/` automatically and publishes it at `/groldar/themes/<new-theme>/`. Add a card for the new theme (plus light/dark thumbnails in `themes/previews/`) to the gallery landing page at `themes/index.html`.
+
+See `groldar-field-manual`, `groldar-radar-scope`, and `groldar-signal-flag` for worked examples of fully restyled, drop-in alternatives.

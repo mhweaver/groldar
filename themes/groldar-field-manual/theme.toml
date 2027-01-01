@@ -1,0 +1,12 @@
+name = "groldar-field-manual"
+license = "MIT"
+description = "A printed technical manual for Hugo study guides: warm paper, ink-navy serif text, stamped status marks, numbered sections and figures, booktabs tables, and the full interactive question-pool quiz."
+homepage = "https://github.com/mhweaver/groldar/tree/main/themes/groldar-field-manual"
+demosite = "https://mhweaver.github.io/groldar/themes/groldar-field-manual/"
+min_version = "0.173.0"
+tags = ["study-guide", "education", "textbook", "serif", "print-inspired", "dark-mode", "accessible"]
+features = ["question-pool-quiz", "inline-popovers", "svg-diagrams", "mermaid", "formulas", "dark-mode", "print-stylesheet", "progress-tracking"]
+
+[author]
+  name = "GROLDAR Contributors"
+  homepage = "https://github.com/mhweaver/groldar"
