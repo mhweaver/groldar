@@ -20,39 +20,31 @@ sources:
   - "Original engineering synthesis (public-domain HF WEFAX & international 518 kHz NAVTEX MSI systems)"
 ---
 
-## Overview & Commercial Radio Context
-
-Ocean-going vessels receive two continuous automated streams of vital meteorological and navigational intelligence without paying a penny in satellite airtime: **HF Weather Facsimile (WEFAX)** charts showing live synoptic surface pressure isobars, hurricanes, and wave-height forecasts across the open ocean, and **NAVTEX** (*Navigational Telex*), the GMDSS automated medium-frequency safety printer delivering urgent gale warnings, buoy outages, piracy notices, and search-and-rescue bulletins up to 200–400 nautical miles offshore.
-
----
+Ocean-going vessels receive two continuous automated streams of meteorological and navigational broadcasts without satellite airtime charges: **HF Weather Facsimile (WEFAX)** charts showing synoptic surface pressure isobars, storms, and wave forecasts, and **NAVTEX** (*Navigational Telex*), the automated medium-frequency GMDSS safety printer covered operationally in [Element 1 NAVTEX]({{< relref "/element-1/kt-24-navtex.md" >}}). At the technician level, servicing these systems focuses on facsimile scan rates, IF filter bandwidth, SITOR-B broadcast mode, and message-header filtering.
 
 ## HF Radio Weather Facsimile (WEFAX)
 
-* **Definition of Facsimile (`3-88N1`):** Unlike live motion television or slow-scan TV displayed transiently on a CRT, **facsimile is the transmission of printed pictures for permanent display on paper** {{< q "3-88N1" >}} (scanning a weather map line-by-line into audio tones—black = 1,500 Hz, white = 2,300 Hz, shifted by $\pm 400\text{ Hz}$—so the ship's thermal printer or chart recorder reproduces a crisp permanent weather chart!).
-* **Standard HF WEFAX Scan Rate (`3-88N2`):** Coast Guard and NOAA high-frequency weather fax broadcasts across $3\text{–}23\text{ MHz}$ synchronize drum/printer scanning to an international standard speed: **the standard scan rate for high-frequency 3 MHz – 23 MHz weather facsimile reception from shore stations is 120 lines per minute (LPM)** {{< q "3-88N2" >}} (with an Index of Cooperation, IOC, of 576).
-* **Optimal HF WEFAX Crystal Filter Bandwidth (`3-88N3`):** Because an HF weather fax signal shifts cleanly by $\pm 400\text{ Hz}$ around its center frequency ($800\text{ Hz}$ total black-to-white frequency shift), a standard $2.4\text{ kHz}$ SSB voice filter lets in far too much adjacent HF static while a $500\text{ Hz}$ CW filter clips off the black/white tones! Therefore, **the bandwidth of a good crystal lattice band-pass filter for weather facsimile HF reception is 1 kHz at -6 dB** {{< q "3-88N3" >}}—tightly framing the $800\text{ Hz}$ FSK shift while rejecting neighboring HF interference!
-
----
+* **Definition of Facsimile:** Unlike motion video or slow-scan television displayed transiently on a screen, **facsimile is the transmission of printed pictures for permanent display on paper** {{< q "3-88N1" >}}. A weather map is scanned line by line into audio tones ($1{,}500\text{ Hz}$ black, $2{,}300\text{ Hz}$ white, shifted $\pm 400\text{ Hz}$ around a $1{,}900\text{ Hz}$ center) so the vessel's thermal printer or recorder produces a permanent paper chart.
+* **Standard HF WEFAX Scan Rate:** Coast Guard and NOAA high-frequency weather facsimile broadcasts across $3\text{–}23\text{ MHz}$ synchronize drum and printer timing to an international standard scan rate of **120 lines per minute (LPM)** {{< q "3-88N2" >}} (with an Index of Cooperation of 576).
+* **Optimal HF WEFAX Crystal Filter Bandwidth:** Because an HF WEFAX signal shifts $\pm 400\text{ Hz}$ ($800\text{ Hz}$ total black-to-white shift), a $2.4\text{ kHz}$ SSB voice filter admits excess adjacent static while a $500\text{ Hz}$ CW filter clips the shifted tones. A crystal lattice band-pass filter with a bandwidth of **1 kHz at -6 dB** {{< q "3-88N3" >}} frames the $800\text{ Hz}$ FSK shift cleanly while rejecting neighboring HF interference.
 
 ## NAVTEX: International Maritime Safety Information (MSI)
 
-**NAVTEX** is a receive-only, automated direct-printing GMDSS radio system delivering **Maritime Safety Information (MSI)**—coastal weather warnings, navigational hazards, ice reports, and SAR alerts—automatically onto a bridge screen or thermal paper roll 24 hours a day.
+**NAVTEX** is a receive-only, automated direct-printing GMDSS radio system delivering **Maritime Safety Information (MSI)**—coastal weather warnings, navigational hazards, ice reports, and SAR bulletins—to a bridge screen or thermal paper roll 24 hours a day.
 
-* **Transmission Mode — SITOR-B / FEC (`3-88N4`):** Because NAVTEX is a one-way shore-to-all-ships broadcast (ships NEVER transmit on NAVTEX frequencies!), it uses the exact one-way time-diversity error-correcting mode you learned in Key Topic 86: **NAVTEX receives MSI broadcasts using SITOR-B or FEC (Forward Error Correction) mode** {{< q "3-88N4" >}}.
-* **Primary International Frequency (`3-88N5`):** **518 kHz is the primary frequency used exclusively for NAVTEX broadcasts internationally** {{< q "3-88N5" >}} (always transmitted in English! *(Note for completeness: `490 kHz` is used for local-language NAVTEX, and `4,209.5 kHz` is for tropical HF NAVTEX, but **`518 kHz`** is the exclusive primary international frequency!)*).
-* **Smart Message Filtering — Station ID & Subject Indicator (`3-88N6`):** Every NAVTEX broadcast begins with a 4-character header `B1 B2 B3 B4` (`B1` = shore transmitting station letter `A–Z`; `B2` = **subject indicator letter** `A–Z`, such as `A` = Navigational Warning, `B` = Meteorological Warning, `D` = SAR, `E` = Routine Weather Forecast; `B3 B4` = message serial number `01–99`).
-  - Essential safety categories (`A` Navigational Warnings, `B` Met Warnings, `D` SAR, and `L` Nav Warnings) can **never** be rejected!
-  - For non-mandatory subjects (like routine ice or pilot notices), a bridge officer can program unwanted subject indicator letters to be skipped so the printer isn't buried in irrelevant paper!
-  - Accordingly, the receiver suppresses a given message category whenever its **subject indicator matches a letter the operator programmed for rejection** {{< q "3-88N6" >}}. *(Watch the opposite phrasing in the distractors: a category that has NOT been programmed for rejection still prints!)*
+* **Transmission Mode — SITOR-B / FEC:** Because NAVTEX is a one-way shore-to-ship broadcast where vessels never transmit back on the NAVTEX frequency, it uses the one-way time-diversity error-correcting protocol explained in [MF-HF, SSB-SITOR]({{< relref "/element-3/kt-86-mf-hf-ssb-sitor.md" >}}): **SITOR-B or FEC (Forward Error Correction) mode** {{< q "3-88N4" >}}.
+* **Primary International Frequency:** The primary frequency used exclusively for international English-language NAVTEX broadcasts is **518 kHz** {{< q "3-88N5" >}}. Local-language broadcasts use $490\text{ kHz}$ and tropical HF NAVTEX uses $4{,}209.5\text{ kHz}$, but $518\text{ kHz}$ is the sole primary international frequency.
+* **Message Filtering — Station ID and Subject Indicator:** Every NAVTEX broadcast begins with a four-character header `B1 B2 B3 B4`, where `B1` identifies the coast transmitting station (`A–Z`), `B2` is the **subject indicator** letter (`A` = Navigational Warning, `B` = Meteorological Warning, `D` = SAR, `E` = Routine Weather Forecast, and so on), and `B3 B4` gives the serial number (`01–99`).
+  - Mandatory safety categories (`A`, `B`, `D`, and `L`) cannot be deselected by the operator.
+  - For non-mandatory subjects such as routine ice or pilot notices, the watch officer can program unwanted subject letters to be ignored so routine traffic does not clutter the printout.
+  - Accordingly, the receiver suppresses a given message category whenever its **subject indicator matches a letter the operator programmed for rejection** {{< q "3-88N6" >}}.
 
 {{< diagram src="diagrams/e3-kt88/weather-fax-and-navtex.svg" caption="HF weather facsimile (120 LPM, 1 kHz crystal filter, paper output) and international 518 kHz NAVTEX SITOR-B MSI filtering (3-88N1–3-88N6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **120 Lines Per MINUTE (Not Second!) (`3-88N2`):** Check the units carefully—standard HF WEFAX scan rate is **120 lines per minute**!
-- **WEFAX Filter Width (`3-88N3`):** **1 kHz at -6 dB** (not 500 Hz, not 6 kHz!).
-- **NAVTEX Frequency (`3-88N5`) & Mode (`3-88N4`):** Always **518 kHz** and **SITOR-B / FEC** (never 2187.5 kHz, which is MF DSC, and never SITOR-A/ARQ!).
+- **WEFAX Purpose and Scan Rate:** Facsimile transmits **printed pictures for permanent display on paper** {{< q "3-88N1" >}} at **120 lines per minute** (not per second) across $3\text{–}23\text{ MHz}$ {{< q "3-88N2" >}}.
+- **WEFAX Filter Bandwidth:** An HF weather fax receiver uses a **1 kHz at -6 dB** crystal lattice band-pass filter {{< q "3-88N3" >}} rather than 500 Hz or 6 kHz.
+- **NAVTEX Frequency, Mode, and Filtering:** International NAVTEX broadcasts on **518 kHz** {{< q "3-88N5" >}} using **SITOR-B / FEC** {{< q "3-88N4" >}}, and the receiver skips a category only when its **subject indicator letter is programmed for rejection** {{< q "3-88N6" >}}.
 
 {{< pool-quiz >}}

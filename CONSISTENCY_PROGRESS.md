@@ -232,7 +232,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-3/kt-83-coding-and-multiplexing.md`
 - `content/element-3/kt-84-signal-processing-software-and-codes.md`
 
-### [ ] E3-N: Element 3 Subelement N: Marine
+### [x] E3-N: Element 3 Subelement N: Marine
 - `content/element-3/subelement-n/_index.md`
 - `content/element-3/kt-85-vhf.md`
 - `content/element-3/kt-86-mf-hf-ssb-sitor.md`
