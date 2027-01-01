@@ -20,49 +20,32 @@ sources:
   - "Original engineering synthesis (public-domain marine radar receiving systems)"
 ---
 
-## Overview & Shipboard Context
+A high-power cavity magnetron has no electronic fine-tuning electrode, so its operating frequency drifts by several megahertz during warm-up, aging, or antenna SWR changes. Rather than trying to pull the magnetron back on frequency, the receiver steers its [local oscillator]({{< relref "/element-8/kt-21-local-oscillators.md" >}})—typically a reflex klystron or Gunn diode—to track that drift and hold the difference frequency $|f_{\text{LO}} - f_{\text{mag}}|$ centered on the $30\text{ MHz}$ or $60\text{ MHz}$ IF passband. That closed-loop tracking circuit is the **Automatic Frequency Control (AFC)** system.
 
-A high-power cavity magnetron has no electronic fine-tuning pin—its frequency wanders slightly by several megahertz as the tube warms up, ages, or sees changing waveguide SWR from sea spray on the scanner! Since you cannot steer the magnetron back, the radar receiver steers its own **local oscillator (klystron or Gunn diode)** to follow the magnetron wherever it drifts, keeping the difference frequency $|f_{\text{LO}} - f_{\text{mag}}|$ locked squarely on $60\text{ MHz}$ (or $30\text{ MHz}$). That self-tracking servo loop is the **Automatic Frequency Control (AFC)** system.
+## How the RADAR AFC Loop Works
 
----
+Trace one trip around the AFC servo loop shown in **Fig. 8A1** (introduced in [Components - 1]({{< relref "/element-8/kt-07-components-1.md" >}})):
 
-## How the RADAR AFC Loop Works (Blocks & Fig. 8A1 Block 50)
+1. Each time the magnetron fires, a small attenuated sample of its transmitted RF pulse (stepped down by **RF Attenuator Block 47**) beats against the **Klystron Local Oscillator (Block 48)** inside a dedicated AFC crystal mixer.
+2. The resulting beat pulse passes through an AFC IF amplifier to a center-tuned **frequency discriminator**:
+   - **Block 50 in Fig. 8A1:** **Block 50 is the discriminator** {{< q "8-24C6" >}}.
+   - **Developing the AFC control voltage:** **The discriminator is the circuit used to develop the AFC voltage in a RADAR receiver** {{< q "8-24C2" >}}.
+   - **Comparing transmitter and LO frequencies:** Because the AFC mixer's intermediate frequency equals $|f_{\text{klystron}} - f_{\text{magnetron}}|$, **the discriminator compares the magnetron and klystron frequencies** {{< q "8-24C3" >}}.
+3. When $|f_{\text{LO}} - f_{\text{mag}}|$ sits at the exact center IF ($60.0\text{ MHz}$), the discriminator outputs $0\text{ V}$. Any frequency drift swings the discriminator output positive or negative, feeding a proportional DC error voltage back to steer the local oscillator back onto the $60.0\text{ MHz}$ offset:
+   - **Controlled stage:** **The AFC system controls the frequency of the klystron** {{< q "8-24C1" >}}, keeping the receiver tuned to the transmitted signal by **varying the local oscillator frequency** {{< q "8-24C4" >}} rather than the magnetron. When an AFC crystal diode fails and breaks this feedback loop, the hunting AFC circuit produces flashing pie sections on the PPI, as described in [Equipment Faults-2]({{< relref "/element-8/kt-45-equipment-faults-2.md" >}}).
 
-Trace one full trip around the AFC servo loop (matching **Fig. 8A1** from Key Topic 7!):
-1. Every time the magnetron fires, a tiny attenuated sample of the magnetron's actual transmitted RF frequency (stepped down through **RF Attenuator Block 47**) beats against the **Klystron Local Oscillator (Block 48)** inside a dedicated **AFC crystal mixer**.
-2. The resulting beat pulse enters an AFC IF amplifier and hits a center-tuned **frequency discriminator** (**Block 50 in Fig. 8A1**).
-   - **Block 50 Identification (`8-24C6`):** **In Fig. 8A1, block 50 is the discriminator** {{< q "8-24C6" >}}.
-   - **Circuit Developing AFC Voltage (`8-24C2`):** **The circuit used to develop AFC voltage in a RADAR receiver is called the discriminator** {{< q "8-24C2" >}}.
-   - **What Two Frequencies Are Compared (`8-24C3`):** Because the AFC mixer's IF equals $|f_{\text{klystron}} - f_{\text{magnetron}}|$, **the AFC discriminator continuously compares magnetron and klystron frequencies** {{< q "8-24C3" >}}.
-3. Whenever $|f_{\text{LO}} - f_{\text{mag}}|$ equals the exact center IF ($60.0\text{ MHz}$), the discriminator outputs $0\text{ V}$ error. If either tube drifts by even a fraction of a megahertz, the discriminator swings positive or negative and feeds that corrective DC error voltage back to steer the local oscillator right back to $60.0\text{ MHz}$ separation!
-   - **What AFC Controls (`8-24C1` & `8-24C4`):** **The AFC system is used to control the frequency of the klystron** {{< q "8-24C1" >}}—more generally, **AFC tracks the transmitted carrier by shifting the local oscillator frequency** {{< q "8-24C4" >}} *(NEVER the magnetron!)*.
+## Repeller Polarity Physics and Drift Tracking
 
----
+Consider a high-side injection arrangement in which the magnetron transmitter operates at $3.000\text{ GHz}$ and the reflex klystron local oscillator operates at $3.060\text{ GHz}$, producing a $60\text{ MHz}$ IF ($3.060 - 3.000 = 0.060\text{ GHz}$). If the magnetron drifts *higher* in frequency (for instance, toward $3.005\text{ GHz}$), maintaining the $60\text{ MHz}$ IF separation requires the klystron local oscillator to move *higher* in frequency as well (toward $3.065\text{ GHz}$).
 
-## Repeller Polarity Physics: Which Way Does Repeller Voltage Move? (`8-24C5`)
-
-Here is a classic Element 8 physics question that becomes 100% intuitive once you visualize electrons bouncing off the klystron's negatively charged **repeller plate**:
-
-* **Scenario (`8-24C5`):**
-  - Magnetron transmitter = $3.000\text{ GHz}$
-  - Reflex klystron local oscillator = $3.060\text{ GHz}$ (high-side injection, giving $3.060 - 3.000 = 60\text{ MHz}$ IF).
-  - Now suppose **the magnetron drifts HIGHER in frequency** (say up to $3.005\text{ GHz}$)!
-  - To maintain the exact $60\text{ MHz}$ IF, the klystron LO must ALSO move **HIGHER in frequency** (up to $3.065\text{ GHz}$)!
-* **How Do You Make a Reflex Klystron Oscillate HIGHER in Frequency?**
-  Think physically about pushing negatively charged electrons back toward the cavity:
-  - Making the repeller plate **MORE NEGATIVE** creates a stronger repulsive push!
-  - Electrons turn around **sooner / faster** (shorter round-trip transit time $T$)!
-  - Shorter cycle time $T$ directly equals **HIGHER frequency** ($f = 1/T$)!
-
-Therefore, **when the magnetron drifts higher in frequency (with high-side LO at 3.060 GHz), the AFC system must cause the klystron repeller plate to become MORE NEGATIVE** {{< q "8-24C5" >}}! *(Easy memory anchor: **"More Negative Repeller = Stronger Push = Faster Bounce = Higher Klystron Frequency!"**)*
+Inside a reflex klystron, electrons pass through the resonant cavity and are turned back by the negatively charged **repeller (reflector) plate**. Making the repeller voltage **more negative** exerts a stronger repulsive force on those electrons, returning them toward the cavity in a shorter round-trip transit time $T$. Because oscillation frequency scales inversely with transit time ($f \propto 1/T$), **when a $3.0\text{ GHz}$ magnetron drifts higher against a $3.060\text{ GHz}$ high-side reflex klystron, the AFC system causes the klystron repeller plate to become more negative** {{< q "8-24C5" >}}.
 
 {{< diagram src="diagrams/e8-kt24/radar-afc-servo-loop.svg" caption="Closed-loop RADAR AFC servo tracker with discriminator (Fig. 8A1 Block 50) steering the klystron LO repeller plate and worked 3.000/3.060 GHz polarity rule (8-24C1–8-24C6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **AFC Steers the LO, NEVER the Magnetron (`8-24C1`, `8-24C4`):** Always pick **klystron** / **local oscillator**—a cavity magnetron cannot be electronically fine-tuned by AFC!
-- **Repeller Polarity Rule (`8-24C5`):** Higher klystron frequency requires a **more negative** repeller plate (do NOT confuse "more negative" with "less negative"!).
+- **AFC controlled stage:** The AFC circuit steers the **klystron** {{< q "8-24C1" >}} / **local oscillator** {{< q "8-24C4" >}}, never the cavity magnetron.
+- **Error-voltage circuit and Fig. 8A1:** The **discriminator** develops the AFC voltage {{< q "8-24C2" >}}, corresponds to **block 50 in Fig. 8A1** {{< q "8-24C6" >}}, and compares the **magnetron and klystron** frequencies {{< q "8-24C3" >}}.
+- **Repeller polarity rule:** With high-side LO injection ($3.060\text{ GHz}$ against a $3.0\text{ GHz}$ magnetron), an upward magnetron drift requires a higher LO frequency, so the AFC circuit makes the klystron repeller plate **more negative** {{< q "8-24C5" >}}.
 
 {{< pool-quiz >}}

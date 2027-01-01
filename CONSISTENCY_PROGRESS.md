@@ -294,7 +294,7 @@ Process remaining batches in small parallel waves of 2–3 disjoint batches usin
 - `content/element-8/kt-22-amplifiers.md`
 - `content/element-8/kt-23-detectors-video-amplifiers.md`
 
-### [ ] E8-C2: Element 8 Subelement C: Receiving Systems (Part 2: KT 24–28)
+### [x] E8-C2: Element 8 Subelement C: Receiving Systems (Part 2: KT 24–28)
 - `content/element-8/kt-24-automatic-frequency-control-afc.md`
 - `content/element-8/kt-25-sea-clutter-stc.md`
 - `content/element-8/kt-26-power-supplies.md`

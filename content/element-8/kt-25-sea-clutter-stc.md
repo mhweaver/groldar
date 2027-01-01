@@ -20,39 +20,32 @@ sources:
   - "Original engineering synthesis (public-domain marine radar receiving systems)"
 ---
 
-## Overview & Shipboard Context
+In rough seas, wind-driven wave crests surrounding a vessel reflect microwave energy back to the radar antenna from every azimuth out to several nautical miles. Left unattenuated, those close-in wave echoes saturate the center of the display and obscure buoys, channel markers, and small craft near the bow. **Sensitivity Time Control (STC)** suppresses that close-range clutter automatically by shaping receiver gain as a function of time after each transmit pulse.
 
-In choppy 6-to-12-foot seas, thousands of steep, wind-whipped whitecaps surrounding a ship bounce strong microwave echoes straight back into the radar antenna from every direction out to 2 to 5 nautical miles! Left unchecked, that dense glowing cloud of wave echoes paints the entire inner center of the PPI radar screen solid bright green/amber—completely hiding real steel buoys, channel markers, or small boats sitting right in front of your bow! All six questions in Key Topic 25 focus on this single vital maritime radar feature: **Sea Return (Sea Clutter)** and the **Sensitivity Time Control (STC)** stage that tames it.
+## Sea Return and Time-Varying Gain Control
 
----
+### Defining Sea Return
+In marine radar terminology, **sea return is the reflection of RADAR signals from nearby waves** {{< q "8-25C3" >}}. Because the radar beam strikes close waves at steep grazing angles and two-way path loss is small at short ranges, sea clutter concentrates within the first few miles around the ship and tapers off naturally with distance.
 
-## What Is Sea Return — And How Does STC Suppress It?
+### How Sensitivity Time Control (STC) Works
+Because steel buoys and vessels within 1–3 miles reflect significantly stronger echoes than breaking waves at the same range—while distant targets 15–20 miles away still require full receiver sensitivity—turning down manual gain across the entire sweep would erase distant ships along with the waves.
 
-### 1. Defining Sea Return / Sea Clutter (`8-25C3`)
-Formally, **sea return is the reflection of RADAR signals from nearby waves** {{< q "8-25C3" >}} (strongest right around the ship where the radar beam strikes wave faces at steeper grazing angles, and fading naturally as distance increases beyond a few miles!).
+Instead, the **STC (Sensitivity Time Control)** stage (often labeled `SEA` or `A/C SEA` on the display console) applies a synchronized, time-varying bias to the early [IF amplifier]({{< relref "/element-8/kt-22-amplifiers.md" >}}) stages, working alongside AGC and IAGC:
+1. Immediately following each magnetron transmit pulse ($t = 0$, zero range), STC drives a strong negative bias onto the early IF stages, sharply reducing gain for nearby echoes.
+2. Over the next 20 to 60 microseconds (corresponding to roughly 2 to 5 nautical miles of sweep travel), that bias decays smoothly back to zero along an exponential curve, restoring full receiver sensitivity for medium- and long-range targets.
 
-### 2. How Sensitivity Time Control (STC) Works (`8-25C1`, `C2`, `C5`, `C6`)
-Because real buoys and ships within 1–3 miles reflect *far* stronger echoes than breaking wave crests at the exact same range—while distant targets 15 miles away still need 100% full receiver sensitivity!—turning down the manual RF Gain knob globally would erase distant ships along with the waves.
-
-Instead, every marine radar incorporates an automatic time-varying gain circuit synchronized to the master trigger called **Sensitivity Time Control (STC)** (often labeled **SEA** or **A/C SEA** on the bridge front panel!):
-1. At the exact microsecond each magnetron pulse finishes ($t = 0$, Range = 0 miles), the STC circuit slams a sharp negative bias voltage onto the early IF amplifier stages, **drastically reducing receiver sensitivity for close-in objects**!
-2. Over the next 20 to 60 microseconds (as the radar sweep moves outward from 0 to ~5 nautical miles), that STC bias decays smoothly back to zero along a tailored exponential curve ($1/R^4$ or $1/R^3$ law), restoring **full 100% receiver sensitivity** for all medium- and long-range targets!
-
-Result: Nearby wave reflections drop below the display threshold and vanish, nearby buoys and ships shine clearly through the cleared water, and distant vessels 20 miles away remain completely untouched!
-
-Verify all five STC exam questions against that single physical mechanism:
-- **Purpose (`8-25C1` & `8-25C2`):** **The STC circuit is used to decrease sea return on a RADAR receiver / PPI scope** {{< q "8-25C1" >}} {{< q "8-25C2" >}}.
-- **Circuit Identification (`8-25C5`):** **The STC circuit controls the suppression of sea clutter** {{< q "8-25C5" >}}.
-- **Exact Gain Action (`8-25C6`):** **STC lowers receiver sensitivity for close-in targets right after each transmit pulse** {{< q "8-25C6" >}} *(never increases close sensitivity, and never touches the transmitter!)*.
-- **Troubleshooting Clutter Failure (`8-25C4`):** **If sea clutter on the RADAR scope cannot be effectively reduced using front-panel controls, suspect a faulty STC stage** {{< q "8-25C4" >}}! *(Contrast: **FTC — Fast Time Constant / RAIN** is a high-pass differentiator used to break up solid **rain/weather** squalls—not close-in sea clutter!)*
+This single gain-versus-time profile explains all five STC operational and troubleshooting behaviors:
+- **Reducing sea return on receiver and scope:** **The STC circuit is used to decrease sea return on a RADAR receiver** {{< q "8-25C1" >}} and **on the PPI scope** {{< q "8-25C2" >}}.
+- **Clutter suppression control:** **The STC circuit controls the suppression of sea clutter** {{< q "8-25C5" >}}.
+- **Close-range receiver action:** **STC decreases receiver sensitivity for close objects** immediately after each transmit pulse {{< q "8-25C6" >}}, rather than increasing close sensitivity or modifying the transmitter.
+- **Diagnosing persistent sea clutter:** **If sea clutter on the scope cannot be reduced effectively using the front-panel controls, the STC (Sensitivity Time Control) stage is the likely fault** {{< q "8-25C4" >}}. *(By contrast, a **Fast Time Constant [FTC]** differentiator stage targets extended rain squalls rather than close-in wave reflections, a distinction revisited under [Interference Issues]({{< relref "/element-8/kt-27-interference-issues.md" >}}).)*
 
 {{< diagram src="diagrams/e8-kt25/stc-sea-clutter-curve.svg" caption="Sensitivity Time Control (STC) gain-vs-range curve reducing close-in sensitivity and side-by-side PPI displays comparing STC off vs. on for sea clutter suppression (8-25C1–8-25C6)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **STC (Sea Clutter) vs. FTC (Rain Clutter) (`8-25C4`):** Always pair **Sea Clutter / Sea Return** with **STC (Sensitivity Time Control)**! (FTC / Anti-Clutter Rain handles rain squalls!)
-- **STC *DECREASES* Close-In *RECEIVER* Sensitivity (`8-25C6`):** Read all four choices carefully—STC modifies the **receiver** (not transmitter) by **decreasing** sensitivity for **close** objects!
+- **Sea return definition:** Sea return is the **reflection of RADAR signals from nearby waves** {{< q "8-25C3" >}}.
+- **STC function and gain direction:** The **STC circuit** suppresses **sea clutter** {{< q "8-25C5" >}} and reduces **sea return** {{< q "8-25C1" >}} {{< q "8-25C2" >}} by **decreasing receiver sensitivity for close objects** {{< q "8-25C6" >}}, not transmitter sensitivity.
+- **STC vs. FTC troubleshooting:** Persistent sea clutter that does not respond to front-panel adjustment points to a faulty **STC circuit** {{< q "8-25C4" >}}; FTC addresses rain clutter.
 
 {{< pool-quiz >}}

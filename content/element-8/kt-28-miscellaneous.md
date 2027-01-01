@@ -20,43 +20,33 @@ sources:
   - "Original engineering synthesis (public-domain marine radar receiving systems)"
 ---
 
-## Overview & Shipboard Context
+Rounding out the receiver topics, **Moving Target Indicator (MTI)** processing uses pulse-to-pulse phase comparison to suppress stationary land returns while isolating moving vessels—along with its characteristic failure symptom, **glint**. Alongside MTI, three front-end principles tie the receiver back to **Fig. 8A1**: the control role of the **AFC discriminator**, the placement of the **RF attenuator**, and the protective action of the **ion-discharge TR cell**.
 
-Subelement C concludes by introducing one more powerful radar signal-processing tool—**Moving Target Indicator (MTI)** Doppler filtering (and its classic malfunction symptom called **"glint"**)—while reinforcing three indispensable receiver front-end facts: the exact job of the **AFC discriminator**, the exact placement of the **RF attenuator**, and the protective mission of the **ion-discharge TR cell**.
+## Moving Target Indicator (MTI) Filtering and Glint
 
----
+In harbors, narrow channels, and coastal waters, strong fixed echoes from cliffs, bridges, and breakwaters can obscure moving vessels near shore. An **MTI (Moving Target Indicator)** circuit applies Doppler phase comparison across consecutive transmit pulses to separate motion from fixed clutter:
+- Echoes from *stationary* objects return with the same phase from pulse to pulse, so subtracting one pulse's stored return from the next cancels stationary clutter.
+- Echoes from *moving* targets shift slightly in phase and frequency between pulses, surviving subtraction to remain visible on screen.
 
-## Moving Target Indicator (MTI) Filtering & "Glint"
+This Doppler filtering mechanism explains three core MTI concepts:
+1. **Filter function:** **The MTI circuit is a filter that blocks out stationary targets so only moving targets are detected** {{< q "8-28C2" >}}.
+2. **Display presentation:** **When a radar receiver employs an MTI circuit, only moving targets are displayed** {{< q "8-28C6" >}}, rather than increasing gain with time or disabling AGC.
+3. **Glint fault symptom:** If the MTI cancellation loop loses calibration or malfunctions, stationary clutter fails to cancel uniformly and shifts position erratically from pulse to pulse. **This shifting clutter condition, known as glint, can be caused by an improperly functioning MTI filter** {{< q "8-28C4" >}}.
 
-Imagine operating a harbor surveillance or shipboard radar surrounded by massive bridges, breakwaters, cliffs, and shoreline buildings. Stationary land reflections can clutter the display so heavily that a moving vessel or fast patrol craft crossing near shore blends right into the shoreline!
+## Receiver Front-End Review: Discriminator, RF Attenuator, and TR Cell
 
-An **MTI (Moving Target Indicator)** circuit exploits the **Doppler effect**:
-- Echoes bouncing off **stationary objects** (bridges, mountains, anchored breakwaters) return at the *exact same phase/frequency* pulse after pulse—so subtracting one pulse's stored return from the next pulse's return **cancels stationary targets completely to zero**!
-- Echoes bouncing off **moving targets** (ships, boats, aircraft) experience a tiny Doppler frequency/phase shift from pulse to pulse—so they survive the subtraction filter cleanly and shine brightly on the display!
+Three front-end relationships connect Subelement C back to the radar duplexer and **Fig. 8A1**:
 
-Master all three Element 8 MTI questions:
-1. **What MTI Does (`8-28C2`):** **The MTI circuit is a filter that blocks out stationary targets, allowing only moving targets to be detected** {{< q "8-28C2" >}}.
-2. **Display Result With MTI Active (`8-28C6`):** **With an active MTI circuit, only moving targets remain on the display** {{< q "8-28C6" >}}.
-3. **Fault Symptom — "Glint" (`8-28C4`):** What happens if the MTI cancellation filter drifts out of alignment or malfunctions? Residual clutter returns fail to cancel cleanly from pulse to pulse and appear to jump/shift erratically across the screen! Accordingly, **"glint" (clutter shifting from pulse to pulse) typically points to a malfunctioning MTI filter** {{< q "8-28C4" >}}.
-
----
-
-## Receiver Front-End Review: AFC Discriminator, RF Attenuator, and TR Cell
-
-Three quick, rock-solid capstone reviews tie Subelement C directly back to **Fig. 8A1**:
-
-1. **Purpose of the Discriminator in a RADAR Set (`8-28C1`):** Do *not* confuse a radar discriminator with an FM voice radio's audio demodulator (Choice D)! In a pulse radar, **the purpose of the discriminator circuit is to generate a corrective voltage for controlling the frequency of the klystron local oscillator** {{< q "8-28C1" >}}.
-2. **Where the RF Attenuator Lives (`8-28C3`):** Recall **Block 47 in Fig. 8A1**! To prevent the multi-kilowatt magnetron transmit pulse from instantly frying the delicate 3 mA AFC crystal mixer diode, **an RF attenuator is used between the magnetron and the AFC section of the receiver** {{< q "8-28C3" >}} *(NEVER between the magnetron and the antenna, where it would throw away your transmitter power!)*.
-3. **Purpose of the Ion-Discharge TR Cell (`8-28C5`):** When the magnetron fires, the ionized gas inside the TR tube shorts the receiver waveguide branch cleanly to ground. Therefore, **the ion-discharge TR cell shields the receiver mixer while the transmitter fires** {{< q "8-28C5" >}}.
+1. **Purpose of the radar discriminator:** Unlike an FM voice receiver where a discriminator recovers audio modulation, in a pulse radar set **the discriminator generates a corrective voltage to control the frequency of the klystron local oscillator** {{< q "8-28C1" >}}, closing the [AFC]({{< relref "/element-8/kt-24-automatic-frequency-control-afc.md" >}}) tracking loop.
+2. **Placement of the RF attenuator:** Referring to Block 47 in **Fig. 8A1**, **an RF attenuator is placed between the magnetron and the AFC section of the receiver** {{< q "8-28C3" >}} so a tiny, safe sample of the multi-kilowatt transmit pulse reaches the AFC crystal mixer without damaging it—never in the main antenna path where it would waste transmitted power.
+3. **Ion-discharge TR cell protection:** As covered in [TR and ATR duplexer operation]({{< relref "/element-8/kt-15-tr-atr-circulators-directional-couplers-1.md" >}}), high transmit power ionizes the gas inside the TR tube and shorts the receiver branch during each pulse. **An ion-discharge TR cell therefore protects the receiver [mixer]({{< relref "/element-8/kt-20-mixers.md" >}}) during the transmit pulse** {{< q "8-28C5" >}}.
 
 {{< diagram src="diagrams/e8-kt28/mti-glint-tr-and-afc-attenuator.svg" caption="Receiving systems capstone: MTI moving-target Doppler cancellation and glint fault (8-28C2, C4, C6), discriminator LO control (8-28C1), RF attenuator placement (8-28C3), and ion-discharge TR cell protection (8-28C5)." >}}
 
----
+## Quick Exam Checkpoints
 
-## Common Exam Pitfalls & Concept Contrasts
-
-- **Radar Discriminator ≠ FM Voice Demodulator (`8-28C1`):** Watch out for Choice D (*"demodulate or remove intelligence from the FM signal"*)—that's for a VHF marine voice radio! In a **RADAR set**, the discriminator **generates a corrective voltage to control the klystron LO**!
-- **RF Attenuator Location (`8-28C3`):** Strictly **between the magnetron and the AFC section of the receiver** (never between magnetron and antenna, and never between antenna and main receiver!).
-- **MTI & Glint (`8-28C2`, `C4`, `C6`):** MTI = **Moving** Target Indicator (displays **only moving targets**); **Glint** = shifting clutter caused by an **improperly functioning MTI filter**.
+- **MTI and glint:** An **MTI circuit** filters out stationary targets so **only moving targets are displayed** {{< q "8-28C2" >}} {{< q "8-28C6" >}}; pulse-to-pulse shifting clutter (**glint**) points to an **improperly functioning MTI filter** {{< q "8-28C4" >}}.
+- **Radar discriminator role:** In a RADAR set, the discriminator **generates a corrective voltage to control the klystron local oscillator** {{< q "8-28C1" >}}, rather than demodulating FM voice intelligence.
+- **RF attenuator and TR cell:** The **RF attenuator** sits **between the magnetron and the AFC section of the receiver** {{< q "8-28C3" >}}, while the **ion-discharge TR cell** **protects the receiver mixer during the transmit pulse** {{< q "8-28C5" >}}.
 
 {{< pool-quiz >}}
