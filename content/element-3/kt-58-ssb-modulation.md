@@ -5,7 +5,7 @@ subelement: "H"
 subelement_title: "Modulation"
 key_topic: 58
 weight: 58
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Official FCC Figure 3H17 SSB transmitter block diagram and two-tone amplitude linearity oscilloscope testing."
 questions:
   - "3-58H1"
@@ -16,7 +16,9 @@ questions:
   - "3-58H6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 Unlike the constant-envelope carrier examined in [Frequency Modulation]({{< relref "/element-3/kt-57-frequency-modulation.md" >}}), a **single-sideband suppressed-carrier (`J3E`)** transmitter varies continuously in amplitude with spoken voice—operated in marine service as described in [MF-HF Equipment Controls]({{< relref "/element-1/kt-15-mf-hf-equipment-controls.md" >}}) and analyzed stage-by-stage in [SSB Transmitters]({{< relref "/element-3/kt-55-ssb-transmitters.md" >}}). Because all transmit power concentrates inside a single narrow voice sideband, every stage after modulation must remain linear until the signal reaches a receiver's [product detector]({{< relref "/element-3/kt-48-detectors.md" >}}). Reading the architecture on **Figure 3H17**, verifying amplitude linearity with a **two-tone oscilloscope test**, and contrasting suppressed-carrier SSB with high-level **double-sideband AM** tie the transmitter chain together.

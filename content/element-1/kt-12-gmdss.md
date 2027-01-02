@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Communications Procedures"
 key_topic: 12
 weight: 12
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Fundamental concept and purpose of GMDSS, linking shore SAR authorities with nearby ships, vessel safety responsibilities, and SOLAS 300-GT applicability."
 questions:
   - "1-12B1"

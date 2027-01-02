@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 11
 weight: 11
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Frequency counter accuracy in parts per million (MHz × ppm = Hz), period/frequency conversion, and harmonic integer multiples."
 questions:
   - "3-11B1"

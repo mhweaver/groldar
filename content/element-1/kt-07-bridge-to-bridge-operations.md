@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Communications Procedures"
 key_topic: 7
 weight: 7
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Coast Guard Vessel Traffic Service (VTS), Channel 13 navigational purpose, 1-watt default with high-power exceptions, and vessel-name identification."
 questions:
   - "1-7B1"

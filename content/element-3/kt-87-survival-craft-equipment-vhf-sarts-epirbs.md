@@ -5,7 +5,7 @@ subelement: "N"
 subelement_title: "Marine"
 key_topic: 87
 weight: 87
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "9 GHz X-band SART radar-interrogated 12-dot return and 406 MHz satellite EPIRB global identification and locating."
 questions:
   - "3-87N1"
@@ -17,7 +17,7 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "USCG NAVCEN GMDSS / EPIRB & 47 CFR Part 80 Subpart W (public domain)"
-  - "Original engineering synthesis (public-domain GMDSS survival craft SART & 406 MHz EPIRB engineering)"
+
 ---
 
 Under the **Global Maritime Distress and Safety System (GMDSS)**, survival craft carry dedicated locating beacons so search-and-rescue aircraft and nearby vessels can pinpoint a liferaft from thousands of miles away down to the final hundred yards. A **406 MHz satellite EPIRB** handles long-range global alerting and identification, while a **9 GHz SART** provides close-in X-band radar homing—complementing the watertight, battery-powered [survival craft VHF radios]({{< relref "/element-1/kt-23-survival-craft-vhf.md" >}}) required to operate on **Channel 16** (156.8 MHz simplex, at least 0.25 W ERP / 1 W nominal output, permanently attached antenna, excluding DSC Ch 70) for on-scene voice coordination. Operating and inspection rules are covered in the Element 1 chapters on [EPIRBs]({{< relref "/element-1/kt-21-epirbs.md" >}}) and [SARTs]({{< relref "/element-1/kt-22-sarts.md" >}}); this chapter examines the RF signals and identification payloads of both beacons.

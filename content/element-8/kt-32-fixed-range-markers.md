@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 32
 weight: 32
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Timer-gated LC oscillator and blocking oscillator shaping narrow fixed range-ring pulses using f(kHz) ≈ 81 ÷ NM."
 questions:
   - "8-32D1"
@@ -17,7 +17,7 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar display and control systems)"
+
 ---
 
 Concentric **fixed range rings** spaced at regular intervals (such as 0.25 NM, 1 NM, 3 NM, or 10 NM) give the bridge watch officer a calibrated on-screen distance scale. Because both the target echoes and the range rings share the same sweep timebase, modest sweep-linearity drift affects both equally, while any drift in the range-ring oscillator itself shifts measured target distances—such as an erroneous distance reading to a charted lighthouse, a fault diagnosed in [Equipment Faults-2]({{< relref "/element-8/kt-45-equipment-faults-2.md" >}}). Fixed rings also serve as the calibration reference for [Variable Range Markers]({{< relref "/element-8/kt-33-variable-range-markers.md" >}}).

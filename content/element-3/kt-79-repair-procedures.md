@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 79
 weight: 79
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "PCB safety glasses, vacuum desoldering, hot gas bonder reflow, thermal wire strippers, flush-cut pliers, and CMOS ESD wrist straps."
 questions:
   - "3-79L1"
@@ -16,7 +16,10 @@ questions:
   - "3-79L6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain IPC/NASA electronics rework, soldering, and bench safety standards)"
+  - "U.S. Navy NEETS Module 3 — Introduction to Circuit Protection, Control, and Measurement (NAVEDTRA 14175)"
+  - "U.S. Navy NEETS Module 4 — Introduction to Electrical Conductors, Wiring Techniques, and Schematic Reading (NAVEDTRA 14176)"
+  - "U.S. Navy NEETS Module 16 — Introduction to Test Equipment (NAVEDTRA 14188)"
+
 ---
 
 High-reliability marine and aviation circuit boards use multi-layer fiberglass substrates, thin copper plated-through holes, fine-pitch surface-mount (SMT) ICs, and silver-plated Teflon hookup wires. Once [troubleshooting]({{< relref "/element-3/kt-81-troubleshooting.md" >}}) isolates a failed stage, disciplined bench technique prevents turning a routine part replacement into board damage or personal injury.

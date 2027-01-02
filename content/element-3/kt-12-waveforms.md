@@ -5,8 +5,8 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 12
 weight: 12
-status: "fact-checked"
-summary: "Instantaneous sine-wave voltage using e = E_peak sin(θ), radian-to-degree conversion, and reading phase lead/lag on dual-trace waveforms."
+status: "ai-reviewed"
+summary: "Instantaneous sine-wave voltage calculations, radian-to-degree conversion, and reading phase lead/lag on dual-trace waveforms."
 questions:
   - "3-12B1"
   - "3-12B2"
@@ -34,7 +34,7 @@ Remember the sign of the sine function across the four quadrants of a $360^\circ
 - **Quadrants I & II ($0^\circ$ to $180^\circ$):** Positive half-cycle ($\sin\theta > 0$).
 - **Quadrants III & IV ($180^\circ$ to $360^\circ$):** Negative half-cycle ($\sin\theta < 0$).
 
-And memorize just three landmark sine values ($30^\circ, 45^\circ, 60^\circ$):
+Three benchmark sine values handle most mental calculations ($30^\circ, 45^\circ, 60^\circ$):
 - $\sin 30^\circ = \mathbf{0.500}$
 - $\sin 45^\circ = \mathbf{0.707}$
 - $\sin 60^\circ = \mathbf{0.866}$

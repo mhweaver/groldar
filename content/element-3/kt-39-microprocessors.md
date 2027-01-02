@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 39
 weight: 39
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Microcontroller/microprocessor subsystems including clock timing, ALU, data bus, DAC output, and watchdog timer auto-reset."
 questions:
   - "3-39E1"
@@ -16,7 +16,9 @@ questions:
   - "3-39E6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement E, Key Topic 39 — 3-39E1 through 3-39E6)"
-  - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
+  - "U.S. Navy NEETS Module 13 — Introduction to Number Systems and Logic (NAVEDTRA 14185)"
+  - "U.S. Navy NEETS Module 22 — Introduction to Digital Computers (NAVEDTRA 14194)"
+
 ---
 
 Modern commercial VHF marine radios, handheld aircraft transceivers, and digital repeater controllers rely on a **Microcontroller Unit (MCU)** or microprocessor system to manage frequency synthesis, DSC messaging, transmitter power control, and fault recovery. Understanding the six core functional blocks—the **clock**, **ALU**, **data bus**, **on-chip MCU subsystems**, **DAC**, and **watchdog timer**—shows how digital control circuits interact with analog RF hardware.

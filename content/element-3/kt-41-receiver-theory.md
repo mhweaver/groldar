@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 41
 weight: 41
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Receiver sensitivity and noise floor, front-end noise figure, dynamic range, and adjacent-channel desensitizing."
 questions:
   - "3-41F1"
@@ -16,10 +16,12 @@ questions:
   - "3-41F6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain superheterodyne receiver performance & RF noise theory)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
-A commercial marine VHF transceiver in a crowded harbor or an aviation receiver on a busy airport ramp must perform across two extremes: recovering a faint distress call—sometimes less than $0.5\ \mu\text{V}$ at the antenna jack—from background hiss while refusing to overload when a nearby 25-to-50-watt transmitter keys on an adjacent channel. Four cornerstone specifications describe how well a receiver manages that balance: **sensitivity and noise floor**, **noise figure**, **dynamic range**, and resistance to **receiver desensitizing**.
+A commercial marine VHF transceiver in a crowded harbor or an aviation receiver on a busy airport ramp must perform across two extremes: recovering a faint distress call—sometimes less than $0.5\ \mu\text{V}$ at the antenna jack—from background hiss while refusing to overload when a nearby 25-to-50-watt transmitter keys on an adjacent channel. Four core specifications describe how well a receiver manages that balance: **sensitivity and noise floor**, **noise figure**, **dynamic range**, and resistance to **receiver desensitizing**.
 
 ## Sensitivity, Noise Floor, and Noise Figure
 

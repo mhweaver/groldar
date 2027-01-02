@@ -2,7 +2,7 @@
 title: "Element 8: Ship Radar Endorsement"
 element: 8
 weight: 8
-status: "fact-checked"
+status: "ai-reviewed"
 exam_meta: "Written exam · 50 questions · 38 correct (76%) to pass"
 summary: "Specialized theory, pulse timing, microwave transmitters and receivers, stabilized displays and ARPA, waveguides and slotted arrays, and fault diagnosis for the FCC Ship Radar Endorsement."
 sources:

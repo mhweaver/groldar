@@ -4,7 +4,7 @@ element: 1
 subelement: "A"
 subelement_title: "Rules & Regulations"
 weight: 1
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Foundational FCC Part 13 and Part 80 rules covering approved shipboard gear, operator licensing, distress watches, station logs, and international authority."
 sources:
   - "2009 FCC Commercial Element 1 Question Pool (Subelement A: Key Topics 1–6)"

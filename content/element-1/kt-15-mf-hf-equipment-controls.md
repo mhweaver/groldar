@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Equipment Operations"
 key_topic: 15
 weight: 15
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Selecting J3E voice vs. F1B/J2B telex modes, receiving traffic lists (SSB/FEC), simplex distress frequencies, power discipline, and RIT/Clarifier tuning."
 questions:
   - "1-15C1"

@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 44
 weight: 44
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Superheterodyne mixing products, image frequency calculations (2 × IF), RF-stage image rejection, and mixer overdrive."
 questions:
   - "3-44F1"
@@ -16,7 +16,9 @@ questions:
   - "3-44F6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain superheterodyne heterodyning & image-frequency math)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 Commercial marine, aviation, and radar receivers convert incoming radio frequencies to a fixed **Intermediate Frequency (IF)** rather than amplifying and filtering every channel directly at VHF or microwave frequencies. Building sharp, tunable bandpass filters across tens of megahertz of spectrum is impractical, whereas translating every desired station onto one fixed IF (such as $455\text{ kHz}$, $10.7\text{ MHz}$, or $45\text{ MHz}$) lets one permanently tuned crystal or ceramic filter provide uniform selectivity. That frequency translation takes place in the **mixer**, whose nonlinear operation also introduces **image frequencies** and **spurious overdrive products**.
@@ -27,7 +29,7 @@ In RF engineering, **mixing** (also called *heterodyning*) differs fundamentally
 
 By the trigonometric product-to-sum identity ($\cos A \cdot \cos B = \frac{1}{2}[\cos(A - B) + \cos(A + B)]$):
 - **Mixing** combines two signals to create **sum and difference** frequencies {{< q "3-44F2" >}}.
-- As snapshot-mapped in [PLLs, VCOs, and Mixers]({{< relref "/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md" >}}), the principal outputs prior to filtering include both **original frequencies** alongside the **sum and difference** {{< q "3-44F4" >}}.
+- As introduced in [PLLs, VCOs, and Mixers]({{< relref "/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md" >}}), the principal outputs prior to filtering include both **original frequencies** alongside the **sum and difference** {{< q "3-44F4" >}}.
 
 ### What Happens When You Overdrive a Mixer?
 Mixers are designed to accept a strong, steady Local Oscillator injection drive alongside a small linear incoming RF signal. If excessive incoming RF signal energy floods into the mixer (for instance, from an over-gained RF preamplifier or a nearby kilowatt broadcast tower), higher-order nonlinear terms ($2f_1 \pm f_2$, $3f_1 \pm 2f_2$, $2f_{\text{RF}} \pm f_{\text{LO}}$, and so on) appear across the spectrum. Overdriving the mixer generates **spurious mixer products** {{< q "3-44F6" >}}, creating false phantom stations ("birdies" and intermodulation chatter) across the receiver band.

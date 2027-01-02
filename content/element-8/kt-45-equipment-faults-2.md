@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 45
 weight: 45
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Fig. 8F12 4-bit binary-weighted inverting summing DAC diagnostics plus AFC crystal pie sections, nearby-ship spoking, TR damage, and range-ring oscillator error."
 questions:
   - "8-45F1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
+  - "47 CFR Part 80 (§ 80.169 — Operators required for ship radar maintenance)"
+
 ---
 
 This second troubleshooting chapter extends the visual PPI diagnostics of [Equipment Faults-1]({{< relref "/element-8/kt-44-equipment-faults-1.md" >}}) into four shipboard system faults—AFC crystal failure, nearby-ship spoking interference, TR-tube damage to the receiver, and range-ring calibration errors—before dropping to circuit-card level on the 4-bit summing DAC in **Fig. 8F12**.

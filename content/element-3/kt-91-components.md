@@ -5,7 +5,7 @@ subelement: "O"
 subelement_title: "RADAR"
 key_topic: 91
 weight: 91
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Shipboard RADAR subsystems: magnetron, ATR box, duplexer/circulator, echo box testing, synchro bearing link, and DSP."
 questions:
   - "3-91O1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar hardware architecture)"
+  - "47 CFR Part 80 (§ 80.169 — Operators required to adjust transmitters or radar)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 A marine radar system places a multi-kilowatt microwave transmitter and a sensitive microwave receiver behind a single rotating antenna, switching between transmitting and listening up to 2,000 times per second with no mechanical relay contacts. Six core hardware stages form that shipboard radar loop: the **magnetron**, **duplexer / circulator**, **ATR box**, **synchro bearing link**, **echo box performance monitor**, and **DSP target processor**.

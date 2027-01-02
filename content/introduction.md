@@ -2,7 +2,7 @@
 title: "Introduction & Exam Guide"
 kicker: "Study Guide Introduction"
 weight: 1
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "What the three FCC commercial exams cover, how they fit together, what to expect on test day, and how to use this guide."
 sources:
   - "47 CFR Part 13 — Commercial Radio Operators (§§ 13.7, 13.8, 13.9, 13.10, 13.13, 13.15, 13.201, 13.207–13.215)"

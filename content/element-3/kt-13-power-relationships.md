@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 13
 weight: 13
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "AC power factor (cos θ = true power / apparent power) and power-triangle relationships at 30°, 45°, and 60° phase angles."
 questions:
   - "3-13B1"

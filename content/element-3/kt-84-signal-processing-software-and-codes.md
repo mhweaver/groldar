@@ -5,7 +5,7 @@ subelement: "M"
 subelement_title: "Communications Technology"
 key_topic: 84
 weight: 84
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Software Defined Radio (SDR) and DSP boundaries, 10-bit GMDSS-DSC error coding, 7-bit SITOR constant-ratio code, idle signal (a), and GSM TDM."
 questions:
   - "3-84M1"
@@ -16,7 +16,10 @@ questions:
   - "3-84M6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain SDR/DSP architecture, ITU-R M.493 DSC coding, ITU-R M.476 SITOR coding, and GSM TDM)"
+  - "47 CFR Part 80 — Stations in the Maritime Services (eCFR)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+  - "USCG NAVCEN — GMDSS Digital Selective Calling (DSC) and SITOR/NBDP Documentation"
+
 ---
 
 Modern commercial and maritime radios combine reconfigurable software architectures with structured bit-level framing. On the hardware side, **Software Defined Radios (SDRs)** move traditional analog mixers, filters, modulators, and detectors into programmable **DSP** algorithms, though software still cannot alter external antenna impedance. On the air interface, those digital processors handle both **error-control coding**—protecting **GMDSS-DSC** and **SITOR** links across noisy HF ocean paths—and **channel sharing**, slicing a single **GSM** carrier into repeating time slots so multiple callers share one RF channel without colliding.

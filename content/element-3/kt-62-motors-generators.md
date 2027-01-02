@@ -5,7 +5,7 @@ subelement: "I"
 subelement_title: "Power Sources"
 key_topic: 62
 weight: 62
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Series and shunt DC motor runaway physics, AC generator field current control, voltage regulation, and horsepower line current math."
 questions:
   - "3-62I1"
@@ -16,7 +16,9 @@ questions:
   - "3-62I6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
+  - "U.S. Navy NEETS Module 1 — Introduction to Matter, Energy, and Direct Current (NAVEDTRA 14173)"
+  - "U.S. Navy NEETS Module 5 — Introduction to Generators and Motors (NAVEDTRA 14177)"
+
 ---
 
 Commercial vessels and shore stations depend on rotating electrical machinery—DC radar scanner drive motors, cooling blowers, shunt-wound DC battery-charging dynamos, and diesel-driven shipboard AC generators. Governing all of these machines are the magnetic-flux and counter-EMF principles from [Magnetism]({{< relref "/element-3/kt-02-magnetism.md" >}}), which dictate DC motor speed stability, AC alternator voltage control, generator voltage regulation, and horsepower-to-current conversions.

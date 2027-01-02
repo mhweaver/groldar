@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 21
 weight: 21
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "RADAR receiver local oscillators: reflex klystron (Fig. 8A1 Block 48) and Gunn diode, coarse cavity tuning, and fine repeller voltage AFC tracking."
 questions:
   - "8-21C1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar receiving systems)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Because a high-power marine magnetron shifts slightly in operating frequency with warm-up, ambient temperature, and antenna load SWR, the receiver's microwave **Local Oscillator (LO)** must track every magnetron drift automatically so the beat difference remains centered inside the 30 MHz or 60 MHz IF passband. Building on the device physics introduced in [Components - 2]({{< relref "/element-8/kt-08-components-2.md" >}}), this chapter examines the two primary radar local oscillator devices (**reflex klystron** and **Gunn diode**), locates **Block 48 in Fig. 8A1**, and traces how the discriminator error voltage steers the klystron's repeller.

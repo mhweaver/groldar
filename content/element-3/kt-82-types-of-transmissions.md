@@ -5,7 +5,7 @@ subelement: "M"
 subelement_title: "Communications Technology"
 key_topic: 82
 weight: 82
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Frequency-hopping and direct-sequence spread spectrum, TDMA time slots, PCS CDMA/GSM techniques, and J3E SSB voice emission."
 questions:
   - "3-82M1"
@@ -16,7 +16,10 @@ questions:
   - "3-82M6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain ITU emission designators, spread-spectrum, TDMA, and PCS wireless standards)"
+  - "47 CFR Part 80 — Stations in the Maritime Services (eCFR)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+  - "USCG NAVCEN — GMDSS Digital Selective Calling (DSC) and SITOR/NBDP Documentation"
+
 ---
 
 Modern commercial radio systems share crowded allocations by shifting from fixed single-user channels to **spread-spectrum** techniques (**Direct Sequence** and **Frequency Hopping**), **Time-Division Multiple Access (TDMA)** digital two-way radios, and **Personal Communications Systems (PCS)** cellular standards (**CDMA** and **GSM**), operating alongside enduring analog emissions such as HF marine **J3E** single-sideband voice.

@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Principles"
 key_topic: 2
 weight: 2
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "How electric current generates magnetic fields, permeability vs. reluctance, Lenz's law, and self-induced back EMF."
 questions:
   - "3-2A1"
@@ -37,9 +37,8 @@ In DC circuits, we care about how easily a material passes electric current (con
 - **Permeability (μ)** describes how effectively a material supports and concentrates magnetic flux when exposed to a magnetizing force. It is defined as the ratio of magnetic flux density (*B*) inside a substance to the magnetizing force (*H*) producing it {{< q "3-2A6" >}}. Slipping a soft-iron or ferrite core inside a coil drastically increases *B* for the same coil current compared with air or vacuum.
 - **Reluctance (R)** is the magnetic equivalent of electrical resistance—it is the opposition a path offers to establishing magnetic lines of force {{< q "3-2A4" >}}.
 
-{{< formula label="Permeability & Magnetic Reluctance" note="Where *B* is magnetic flux density, *H* is magnetizing force, *L* is magnetic path length, *A* is cross-sectional area, and μ is permeability." >}}
-μ = B / H &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; R = L / (μ · A)
-{{< /formula >}}
+$$\mu = \frac{B}{H} \qquad \Big| \qquad \mathcal{R} = \frac{L}{\mu A}$$
+*(Where $B$ is magnetic flux density, $H$ is magnetizing force, $L$ is magnetic path length, $A$ is cross-sectional area, $\mu$ is permeability, and $\mathcal{R}$ is magnetic reluctance.)*
 
 Because permeability sits in the denominator of the reluctance equation, the two properties move inversely: ferromagnetic cores with high permeability offer very low reluctance, guiding magnetic flux tightly inside the core instead of letting it leak widely into surrounding space. Widening the cross-sectional area or shortening the magnetic path also reduces reluctance—the same reason transformer and inductor cores are shaped as compact closed loops rather than long, thin rods.
 

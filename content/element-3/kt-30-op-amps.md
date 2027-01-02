@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Circuits"
 key_topic: 30
 weight: 30
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Op-amp negative feedback, closed-loop inverting gain and 180° phase shift, active audio filters, open-loop comparators, and Figure 3D6."
 questions:
   - "3-30D1"
@@ -16,7 +16,10 @@ questions:
   - "3-30D6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement D, Key Topic 30 — 3-30D1 through 3-30D6)"
-  - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+  - "U.S. Navy NEETS Module 9 — Introduction to Wave-Generation and Wave-Shaping Circuits (NAVEDTRA 14181)"
+
 ---
 
 An **operational amplifier (op-amp)** is a high-gain, direct-coupled differential amplifier integrated circuit with two inputs—an **inverting input (`-`)** and a **non-inverting input (`+`)**—and a single-ended output. Inside marine and aviation transceivers, op-amps handle microphone preamplification, active CW and voice audio filtering without heavy iron-core inductors, squelch threshold detection, sub-audible tone generation, and DC voltage summing. This chapter examines how **external negative feedback** stabilizes closed-loop gain, why active op-amp filters outperform passive LC audio networks, how open-loop operation turns an op-amp into a comparator, and how timing capacitance controls oscillation frequency in official FCC **Figure 3D6**.

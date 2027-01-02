@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 49
 weight: 49
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "FM pre-emphasis and de-emphasis, noise/CTCSS/DCS squelch mechanisms, and DSP adaptive filtering and autocorrelation."
 questions:
   - "3-49F1"
@@ -16,7 +16,9 @@ questions:
   - "3-49F6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain FM audio conditioning, squelch gating, and DSP fundamentals)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 An unconditioned VHF FM receiver monitoring an idle channel produces continuous broadband static at the output of its [discriminator]({{< relref "/element-3/kt-48-detectors.md" >}}), while high-frequency FM demodulator noise can obscure speech consonants on weak signals. Modern receivers address these baseband challenges with three complementary techniques: **pre-emphasis and de-emphasis** networks for FM noise reduction, **squelch gating** (noise-operated, CTCSS tone-coded, and Digital Coded Squelch), and **Digital Signal Processing (DSP)** for mathematical noise subtraction.
@@ -29,7 +31,7 @@ Transceivers counteract this effect with a complementary pair of RC filters:
 1. **Transmitter Pre-Emphasis (High-Pass Boost):** Before modulating the FM carrier, a $6\text{ dB/octave}$ boost network elevates higher audio frequencies (above roughly 300–500 Hz) so speech consonants sit well above the channel's high-frequency noise floor.
 2. **Receiver De-Emphasis (Low-Pass Cut):** Immediately after the receiver's FM discriminator, a mirror-image $6\text{ dB/octave}$ cut network attenuates those boosted treble frequencies back down to natural, **flat** tonal balance—simultaneously pulling down the high-frequency FM noise introduced along the path.
 
-Receiver **de-emphasis**, coupled with transmitter pre-emphasis, returns **flat audio** alongside **noise reduction** {{< q "3-49F2" >}}. Both outcomes are essential: flat audio alone would not justify adding pre-emphasis and de-emphasis circuits if high-frequency noise were not reduced in the process.
+Receiver **de-emphasis**, paired with transmitter pre-emphasis, restores **flat audio** while delivering significant **noise reduction** {{< q "3-49F2" >}} across the treble end of the voice passband.
 
 ## Three Types of Receiver Squelch Systems
 

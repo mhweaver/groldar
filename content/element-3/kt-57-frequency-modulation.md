@@ -5,7 +5,7 @@ subelement: "H"
 subelement_title: "Modulation"
 key_topic: 57
 weight: 57
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Direct FM generation, modulation index versus deviation ratio, and worked FM deviation-ratio calculations."
 questions:
   - "3-57H1"
@@ -16,7 +16,9 @@ questions:
   - "3-57H6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 Two closely related dimensionless ratios govern how widely a commercial VHF FM transmitter swings relative to its modulating audio: **modulation index** ($m_f = \Delta f / f_m$, introduced alongside Carson's bandwidth rule in [Oscillators & Modulators]({{< relref "/element-3/kt-53-oscillators-modulators.md" >}})) and **deviation ratio** (the transmitter's worst-case design specification). Distinguishing those two ratios—and seeing how direct FM is generated at the oscillator—connects transmitter alignment straight to receiver stages such as the [frequency discriminator]({{< relref "/element-3/kt-48-detectors.md" >}}) and [de-emphasis network]({{< relref "/element-3/kt-49-audio-squelch-circuits.md" >}}).

@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 12
 weight: 12
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Cavity magnetron diode structure with external magnetic field, grounded anode safety with negative HV cathode pulsing, and pulse rise time for accurate range measurement."
 questions:
   - "8-12B1"
@@ -15,9 +15,10 @@ questions:
   - "8-12B5"
   - "8-12B6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 11 & Module 18 — Cavity Magnetrons (public domain)"
-  - "Original engineering synthesis (public-domain magnetron physics, grounding safety, and pulse rise-time ranging)"
+  - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190)"
+
 ---
 
 Developed in 1940 and still powering most commercial marine navigation radars, the **cavity magnetron** is a crossed-field vacuum tube capable of converting a brief $-10\text{ kV}$ DC pulse directly into a $25\text{ kW}$ burst of 9.4 GHz microwave energy at 40%–60% efficiency. Understanding its diode-plus-external-magnet structure (introduced in [Components]({{< relref "/element-3/kt-91-components.md" >}})), why its anode is grounded while negative high voltage pulses the cathode, and why pulse rise time governs range accuracy ties microwave physics directly to shipboard safety and ranging precision.

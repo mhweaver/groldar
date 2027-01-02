@@ -4,7 +4,7 @@ element: 8
 subelement: "E"
 subelement_title: "Antenna Systems"
 weight: 5
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "How microwave energy travels cleanly from transceiver to masthead through rectangular waveguides and rotary joints, radiates from a narrow-beam slotted array, and reports exact bearing back to the bridge."
 sources:
   - "2009 FCC Commercial Element 8 Question Pool (updated 6 March 2024; Subelement E: Key Topics 39–43)"

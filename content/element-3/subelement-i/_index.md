@@ -4,7 +4,7 @@ element: 3
 subelement: "I"
 subelement_title: "Power Sources"
 weight: 9
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "How chemical storage batteries and rotating DC/AC machines deliver reliable primary and emergency power to commercial radio stations under heavy transmit loads."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement I: Key Topics 60–62)"

@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Equipment Operations"
 key_topic: 16
 weight: 16
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Calling other ships on 2182 kHz or Ch 16, J3E SSB emission on 2182 kHz, simplex vs. paired (duplex) frequencies, and decoding ITU HF channel numbers."
 questions:
   - "1-16C1"

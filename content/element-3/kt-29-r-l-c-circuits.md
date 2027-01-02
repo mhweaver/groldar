@@ -5,8 +5,8 @@ subelement: "D"
 subelement_title: "Circuits"
 key_topic: 29
 weight: 29
-status: "fact-checked"
-summary: "Series vs. parallel R-L-C resonance, impedance curves, circulating current, resonance voltage rise, and in-phase voltage/current at f_r."
+status: "ai-reviewed"
+summary: "Series vs. parallel R-L-C resonance, impedance curves, circulating current, resonance voltage rise, and in-phase voltage/current at resonance."
 questions:
   - "3-29D1"
   - "3-29D2"
@@ -16,7 +16,10 @@ questions:
   - "3-29D6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement D, Key Topic 29 — 3-29D1 through 3-29D6)"
-  - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+  - "U.S. Navy NEETS Module 9 — Introduction to Wave-Generation and Wave-Shaping Circuits (NAVEDTRA 14181)"
+
 ---
 
 Every antenna simultaneously intercepts thousands of broadcast, marine, aviation, and radar signals across the spectrum, and resonant **R-L-C tuned circuits** act as frequency-selective gates that admit a desired channel while rejecting everything else. Inside a commercial transceiver, resonant circuits form front-end preselectors, intermediate-frequency (IF) [filters]({{< relref "/element-3/kt-47-filters.md" >}}), local oscillator tanks, and transmitter [resonance tuning networks]({{< relref "/element-3/kt-54-resonance-tuning-networks.md" >}}). Although **series** and **parallel** R-L-C circuits share the same resonant frequency equation ($f_r = \frac{1}{2\pi\sqrt{LC}}$), they behave as opposites in impedance and current flow at resonance.

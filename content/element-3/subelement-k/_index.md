@@ -4,7 +4,7 @@ element: 3
 subelement: "K"
 subelement_title: "Aircraft"
 weight: 11
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "How airborne navigation, instrument landing, surveillance transponders, and specialized airframe antennas and 400 Hz power systems work together in commercial aviation."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement K: Key Topics 68–73)"

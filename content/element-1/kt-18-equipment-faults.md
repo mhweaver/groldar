@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Equipment Operations"
 key_topic: 18
 weight: 18
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Shutting down off-frequency or distorted transmitters, normal SITOR SSB meter swings, 24 VDC battery over-voltage faults, tuner bypass resonance, and logging missing 2182 kHz output."
 questions:
   - "1-18C1"
@@ -40,9 +40,8 @@ Normally, an automatic [antenna tuner]({{< relref "/element-1/kt-19-antennas.md"
 
 Why does 30 feet work on both bands without a tuner? A vertical monopole against a ship's hull resonates naturally at odd multiples of a quarter wavelength (`λ/4`, `3λ/4`, `5λ/4`), putting a ~30 ft whip near quarter-wave resonance at 8 MHz and three-quarter-wave resonance at 22 MHz. As optional practical intuition (Element 1 itself requires no math), the approximate quarter-wave formula confirms the match:
 
-{{< formula label="Optional Intuition: Resonant Length (Feet) for a Vertical Whip" note="Using 234 / f(MHz) for a quarter-wavelength (λ/4) whip with typical end-effect correction." >}}
-L<sub>λ/4</sub> (8 MHz) ≈ 234 / 8 ≈ 29.3 ft &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; L<sub>3λ/4</sub> (22 MHz) ≈ 3 × (234 / 22) ≈ 31.9 ft
-{{< /formula >}}
+*(Optional intuition for a quarter-wavelength vertical whip using $234 / f_{\text{MHz}}$ with typical end-effect correction:)*
+$$L_{\lambda/4}\ (8\text{ MHz}) \approx \frac{234}{8} \approx 29.3\text{ ft} \qquad \Big| \qquad L_{3\lambda/4}\ (22\text{ MHz}) \approx 3 \times \frac{234}{22} \approx 31.9\text{ ft}$$
 
 ## Quick Exam Checkpoints
 

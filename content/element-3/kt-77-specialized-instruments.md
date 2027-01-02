@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 77
 weight: 77
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Spectrum analyzer axes and spurs, time-domain and frequency-domain reflectometers (TDR/FDR), and communications service monitors."
 questions:
   - "3-77L1"
@@ -16,7 +16,10 @@ questions:
   - "3-77L6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain RF spectrum analysis, TDR/FDR cable testing, and radio service monitors)"
+  - "U.S. Navy NEETS Module 3 — Introduction to Circuit Protection, Control, and Measurement (NAVEDTRA 14175)"
+  - "U.S. Navy NEETS Module 4 — Introduction to Electrical Conductors, Wiring Techniques, and Schematic Reading (NAVEDTRA 14176)"
+  - "U.S. Navy NEETS Module 16 — Introduction to Test Equipment (NAVEDTRA 14188)"
+
 ---
 
 Commercial radio service shops, antenna-rigging crews, and marine electronics integrators rely on four specialized RF instruments beyond basic voltmeters and [oscilloscopes]({{< relref "/element-3/kt-76-oscilloscopes.md" >}}): the **spectrum analyzer** for exposing transmitter spurious emissions, the **time-domain reflectometer (TDR)** for locating cable faults, the **frequency-domain reflectometer (FDR)** for sweeping antenna systems at their operating frequency, and the integrated **communications service monitor** for complete two-way radio maintenance.

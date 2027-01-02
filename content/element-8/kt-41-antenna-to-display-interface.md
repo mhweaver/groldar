@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Antenna Systems"
 key_topic: 41
 weight: 41
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Antenna-to-display bearing interfaces comparing 3-phase synchros, modern 2-phase 90-degree resolvers, and optical encoders."
 questions:
   - "8-41E1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
+  - "U.S. Navy NEETS Module 10 — Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Accurate range timing means little on the bridge if the display sweep does not track the rotating masthead scanner degree-for-degree. Working alongside the gyrocompass stabilization introduced in [EBL, Azimuth and True Bearing]({{< relref "/element-8/kt-34-ebl-azimuth-and-true-bearing.md" >}}), commercial marine radars and ARPAs transmit scanner orientation from the antenna pedestal down to the wheelhouse display using three types of angular transducers: **3-phase synchros**, **2-phase resolvers**, and **optical encoders**.

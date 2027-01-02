@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Equipment Operations"
 key_topic: 17
 weight: 17
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Proper radiotelephone testing procedure, 10-second limit on 2182 kHz/Ch 16, daily GMDSS VHF-DSC tests, NBDP ARQ testing, and Inmarsat-C self-tests."
 questions:
   - "1-17C1"

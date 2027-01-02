@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Antenna Systems"
 key_topic: 43
 weight: 43
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Waveguide rotary joints, X-band >2-inch bend radius, TE10 edge H-field density, low resistive loss, and valid coupling methods."
 questions:
   - "8-43E1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
+  - "U.S. Navy NEETS Module 10 — Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Building on the waveguide propagation and skin-effect principles in [Waveguides-1]({{< relref "/element-8/kt-42-waveguides-1.md" >}}), practical shipboard installations must route rectangular waveguide from the transceiver up to a continuously rotating masthead scanner without distorting internal fields or introducing reflections. Key Topic 43 covers **rotary joints**, the minimum X-band **bend radius**, why waveguide **resistive losses** remain low, valid **coupling methods**, and where the **magnetic field** concentrates inside a rectangular guide.

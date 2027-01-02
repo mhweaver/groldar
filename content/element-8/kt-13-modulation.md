@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 13
 weight: 13
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Line-type marine radar pulse modulators: PFN pulse duration and shape, SCR and thyratron switching, step-up pulse transformer cathode drive, and FCC modulation frequency spec."
 questions:
   - "8-13B1"
@@ -15,9 +15,10 @@ questions:
   - "8-13B5"
   - "8-13B6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain line-type radar pulse modulators)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 In a voice radio, a modulator impresses speech onto a continuous RF carrier. In a marine pulse radar, the **modulator** switches the transmitter sharply on for a fraction of a microsecond and cleanly off during the listening interval. Commercial shipboard radars typically employ a **line-type pulse modulator** pairing a [Pulse Forming Network (PFN)]({{< relref "/element-8/kt-14-pulse-forming-networks-modulation.md" >}}), a fast **thyratron or SCR switch**, and a **step-up pulse transformer**.

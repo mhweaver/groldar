@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 38
 weight: 38
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Display and processing essentials: heading flash, bearing resolution, DSP weak-target enhancement, Nyquist >2× sampling, RC integrator, and Doppler discriminator."
 questions:
   - "8-38D1"
@@ -17,8 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar display and control systems)"
+
 ---
+
 Display and signal-processing design brings together several foundational concepts across analog scopes and digital radar receivers: the **dead-ahead heading flash**, **bearing resolution**, **digital weak-target enhancement**, the **Nyquist sampling criterion** for practical analog-to-digital converters, **RC integration** of square waves, and using a **discriminator as a second detector** to suppress stationary land clutter.
 
 ## PPI Presentation: Heading Flash and Bearing Resolution

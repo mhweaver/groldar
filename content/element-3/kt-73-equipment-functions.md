@@ -5,7 +5,7 @@ subelement: "K"
 subelement_title: "Aircraft"
 key_topic: 73
 weight: 73
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "400 Hz lightweight aircraft magnetics, dynamic microphones, HF vs. VHF airborne power, ground radar safety, VOR/LOC polarization, and SELCAL."
 questions:
   - "3-73K1"
@@ -16,7 +16,9 @@ questions:
   - "3-73K6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
+  - "47 CFR Part 87 — Aviation Services (§ 87.73)"
+  - "FAA Instrument Flying Handbook (FAA-H-8083-15B) and Aviation Maintenance Technician Handbook (public domain)"
+
 ---
 
 Walk through a commercial airliner from its electrical bay up to the cockpit and out onto the ramp, and every airframe-wide radio design decision serves one of three practical goals: saving weight on the power bus, keeping voice and navigation links dependable across long flights, and protecting ground crews during radar checks.

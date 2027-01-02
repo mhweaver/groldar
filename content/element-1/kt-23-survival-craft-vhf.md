@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Other Equipment"
 key_topic: 23
 weight: 23
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "GMDSS survival craft portable two-way VHF requirements: Channel 16 simplex, watertight fixed-antenna design, permitted on-scene links, and minimum power."
 questions:
   - "1-23D1"

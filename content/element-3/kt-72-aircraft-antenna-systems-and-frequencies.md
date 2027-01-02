@@ -5,7 +5,7 @@ subelement: "K"
 subelement_title: "Aircraft"
 key_topic: 72
 weight: 72
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Commercial aircraft avionics frequency bands and antenna types from 75 MHz marker beacons and VHF comms to Mode C transponders and radio altimeters."
 questions:
   - "3-72K1"
@@ -16,7 +16,9 @@ questions:
   - "3-72K6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
+  - "47 CFR Part 87 — Aviation Services (§ 87.73)"
+  - "FAA Instrument Flying Handbook (FAA-H-8083-15B) and Aviation Maintenance Technician Handbook (public domain)"
+
 ---
 
 A commercial airliner carries over a dozen specialized low-drag fins, blades, loops, and radomes across its belly, spine, and tail—each engineered for a specific aviation radio band spanning from $190\text{ kHz}$ up to $4.35\text{ GHz}$. Applying the impedance-matching and radiation fundamentals from [Antenna Theory]({{< relref "/element-3/kt-63-antenna-theory.md" >}}), this chapter ties together the aircraft's **VHF voice**, **ELT distress**, and **C-band radio altimeter** bands alongside the airborne and ground **antenna architectures** that complete the marker-beacon and secondary-surveillance links.

@@ -5,7 +5,7 @@ subelement: "J"
 subelement_title: "Antennas"
 key_topic: 65
 weight: 65
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Quarter-wave vertical omnidirectional reception, orthogonal E and H radiation fields, and series coil versus capacitor antenna loading."
 questions:
   - "3-65J1"
@@ -16,7 +16,8 @@ questions:
   - "3-65J6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
+  - "U.S. Navy NEETS Module 10 — Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182)"
+
 ---
 
 Vessels and aircraft rarely have physical space for a full-size 110-foot quarter-wave vertical at 2,182 kHz marine MF distress. Instead, technicians mount physically shorter whips and **electrically lengthen** them with series **loading coils**, or insert **series capacitors** to electrically shorten a longer element, balancing mechanical size against the resulting change in [antenna bandwidth]({{< relref "/element-3/kt-63-antenna-theory.md" >}}). Understanding how vertical antennas radiate, how coupled electric and magnetic fields launch into space, and how series reactance shifts resonance links physical antenna dimensions directly to operating frequency.

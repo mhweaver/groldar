@@ -5,7 +5,7 @@ subelement: "N"
 subelement_title: "Marine"
 key_topic: 89
 weight: 89
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "NMEA 0183 Talker shield grounding compared with NMEA 2000 bi-directional multi-TX/RX backbone design and power limits."
 questions:
   - "3-89N1"
@@ -16,7 +16,9 @@ questions:
   - "3-89N6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain NMEA 0183 & NMEA 2000 marine CAN-bus installation standards)"
+  - "47 CFR Part 80 — Stations in the Maritime Services (Subpart W and general provisions, eCFR)"
+  - "USCG NAVCEN — Global Maritime Distress and Safety System (GMDSS), EPIRB, SART, and NAVTEX Documentation"
+
 ---
 
 Bridge electronics—including [GPS]({{< relref "/element-3/kt-98-gps.md" >}}) receivers, AIS transponders, VHF DSC radios, depth sounders, radar plotters, and autopilots—exchange navigation and sensor data over standardized marine networks defined by the **National Marine Electronics Association (NMEA)**. Technicians service two distinct NMEA architectures aboard commercial vessels: legacy point-to-point serial **NMEA 0183** and modern CAN-bus **NMEA 2000**. Each standard carries specific wiring, grounding, topology, and DC power-budget rules.

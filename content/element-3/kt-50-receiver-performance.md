@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 50
 weight: 50
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Low-pass filter placement, cross-modulation, ignition EMI suppression, and AVC signal-strength monitoring (Figure 3F15)."
 questions:
   - "3-50F1"
@@ -16,7 +16,9 @@ questions:
   - "3-50F6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain mobile/marine EMI suppression, AVC/AGC, and cross-modulation interference)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 A receiver that measures cleanly on a shielded laboratory bench must still operate reliably in vehicles, aircraft, and vessels—mounted near high-voltage spark-plug ignition wiring, powered from noisy DC charging buses, and exposed to overpowering nearby transmitters. Evaluating and troubleshooting real-world receiver performance centers on four practical areas: **low-pass filter** placement inside the chassis, monitoring signal strength on the AVC/AGC line of **Figure 3F15**, diagnosing **cross-modulation interference**, and suppressing engine **ignition pulse noise**.

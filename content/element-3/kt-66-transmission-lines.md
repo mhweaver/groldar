@@ -5,7 +5,7 @@ subelement: "J"
 subelement_title: "Antennas"
 key_topic: 66
 weight: 66
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Coaxial velocity factor, dry nitrogen pressurization to block moisture, quarter-wave shorted harmonic stubs, and feedline attenuation math."
 questions:
   - "3-66J1"
@@ -16,7 +16,8 @@ questions:
   - "3-66J6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
+  - "U.S. Navy NEETS Module 10 — Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182)"
+
 ---
 
 A coaxial cable or rigid waveguide behaves as a distributed-element RF structure rather than a simple wire pair. Its insulating dielectric slows wave propagation, its internal pressurization keeps coastal moisture from degrading insulation and triggering high-voltage flashover, and its quarter-wavelength impedance inversion lets a shorted stub act as a narrowband harmonic filter. Together with impedance-matching networks (see [Resonance & Tuning Networks]({{< relref "/element-3/kt-54-resonance-tuning-networks.md" >}})) and fault-locating tools such as TDRs and directional wattmeters (see [Specialized Instruments]({{< relref "/element-3/kt-77-specialized-instruments.md" >}})), these transmission-line concepts carry directly into microwave radar installations in [Element 8 Transmission Lines]({{< relref "/element-8/kt-40-transmission-lines.md" >}}).

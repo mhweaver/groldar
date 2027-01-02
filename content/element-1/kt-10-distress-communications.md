@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Communications Procedures"
 key_topic: 10
 weight: 10
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Definition of MAYDAY distress traffic, absolute priority over all other maritime traffic, and required contents of a radiotelephone distress call and message."
 questions:
   - "1-10B1"

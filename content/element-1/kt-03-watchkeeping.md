@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Rules & Regulations"
 key_topic: 3
 weight: 3
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Compulsory VHF Ch 16 and 2182 kHz watches, twice-hourly silent periods, VTS Area A1 exceptions, and mandatory GMDSS DSC watchkeeping bands."
 questions:
   - "1-3A1"

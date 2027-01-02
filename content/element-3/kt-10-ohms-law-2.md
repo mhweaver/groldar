@@ -5,8 +5,8 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 10
 weight: 10
-status: "fact-checked"
-summary: "Power-resistance limits (E_max = √(PR)), RF peak-to-peak oscilloscope voltages, parallel weakest-link voltage ceilings, and KVL series/Zener drops."
+status: "ai-reviewed"
+summary: "Power-resistance safe voltage and current limits, RF peak-to-peak oscilloscope voltages, parallel weakest-link voltage ceilings, and KVL series/Zener drops."
 questions:
   - "3-10B1"
   - "3-10B2"

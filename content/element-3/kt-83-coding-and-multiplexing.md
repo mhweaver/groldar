@@ -5,7 +5,7 @@ subelement: "M"
 subelement_title: "Communications Technology"
 key_topic: 83
 weight: 83
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Digital voice CODECs (GSM RPE, P25 Phase 2 AMBE), ASCII text exchange, and ISO 7-layer OSI Physical and Link layers."
 questions:
   - "3-83M1"
@@ -16,7 +16,10 @@ questions:
   - "3-83M6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain digital voice vocoders, ASCII encoding, and ISO/OSI networking layers)"
+  - "47 CFR Part 80 — Stations in the Maritime Services (eCFR)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+  - "USCG NAVCEN — GMDSS Digital Selective Calling (DSC) and SITOR/NBDP Documentation"
+
 ---
 
 Uncompressed toll-quality telephony digital audio (8 kHz, 8-bit PCM) requires 64,000 bits per second, far exceeding the 4,800 to 13,000 bps capacity of a narrow 12.5 kHz VHF/UHF public-safety channel or a cellular TDMA slot. Modern digital radios fit clear, intelligible speech into these narrow allocations using specialized voice **CODECs** (such as **RPE** in GSM and **AMBE** in P25 Phase 2), exchange computer text via **ASCII**, and organize packet-radio networks around the **ISO 7-layer OSI reference model**.

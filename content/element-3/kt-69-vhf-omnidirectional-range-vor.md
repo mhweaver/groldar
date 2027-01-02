@@ -5,7 +5,7 @@ subelement: "K"
 subelement_title: "Aircraft"
 key_topic: 69
 weight: 69
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "VOR azimuth navigation using phase difference between a 30 Hz FM reference and a rotating AM variable signal referenced to Magnetic North."
 questions:
   - "3-69K1"
@@ -16,7 +16,9 @@ questions:
   - "3-69K6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
+  - "47 CFR Part 87 — Aviation Services (§ 87.73)"
+  - "FAA Instrument Flying Handbook (FAA-H-8083-15B) and Aviation Maintenance Technician Handbook (public domain)"
+
 ---
 
 While [DME]({{< relref "/element-3/kt-68-distance-measuring-equipment.md" >}}) tells a pilot how far an aircraft sits from a ground station, **VHF Omnidirectional Range (VOR)** provides the aircraft's compass direction (**azimuth**) relative to that station. Operating in the static-resistant VHF band, VOR stations form the backbone of civil en-route airways by encoding bearing as the phase difference between two synchronized $30\text{ Hz}$ signals.

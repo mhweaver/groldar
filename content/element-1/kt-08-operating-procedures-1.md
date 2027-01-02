@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Communications Procedures"
 key_topic: 8
 weight: 8
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Preventing interference by listening first, coast-station authority and traffic lists, leaving calling channels, and core priority order."
 questions:
   - "1-8B1"

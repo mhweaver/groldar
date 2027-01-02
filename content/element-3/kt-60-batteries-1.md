@@ -5,7 +5,7 @@ subelement: "I"
 subelement_title: "Power Sources"
 key_topic: 60
 weight: 60
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Lead-acid and NiCad cell voltages, hydrogen charging safety, series trickle-charge resistors, and reserve battery sizing."
 questions:
   - "3-60I1"
@@ -16,7 +16,9 @@ questions:
   - "3-60I6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
+  - "U.S. Navy NEETS Module 1 — Introduction to Matter, Energy, and Direct Current (NAVEDTRA 14173)"
+  - "U.S. Navy NEETS Module 5 — Introduction to Generators and Motors (NAVEDTRA 14177)"
+
 ---
 
 Commercial marine and fixed radio stations rely on storage batteries to sustain emergency communications and bridge lighting when primary AC generators fail, complementing the regulatory reserve mandates detailed in [Power Sources]({{< relref "/element-1/kt-20-power-sources.md" >}}). Technicians routinely inspect flooded lead-acid banks, maintain Nickel-Cadmium (NiCad) portable packs, size trickle-charging resistors, and calculate reserve ampere-hour (Ah) capacity before handing off to load-budget modeling in [Batteries-2]({{< relref "/element-3/kt-61-batteries-2.md" >}}).

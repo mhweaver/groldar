@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 5
 weight: 5
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Maximum unambiguous range PRF ceiling (81,000 ÷ NM), pulse-width minimum range blind zone, and short-range narrow/fast pulse design."
 questions:
   - "8-5A1"
@@ -15,9 +15,10 @@ questions:
   - "8-5A5"
   - "8-5A6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain unambiguous range PRF ceiling & minimum range physics)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 If a radar transmitter fires its *second* microwave burst before the returning echo from its *first* burst arrives back from a distant coastline, the display resets its range timer to zero and plots that distant island falsely at close range. That physical constraint sets an exact upper limit on **Pulse Repetition Frequency (PRF)** for any chosen maximum range, while **transmitted pulse width** establishes the closest **minimum range** a radar can detect—building on the duty-cycle math in [Power, Pulse Width, PRR]({{< relref "/element-8/kt-04-power-pulse-width-prr.md" >}}) and the range-scale trade-offs in [Range, Pulse Width & Repetition Rate]({{< relref "/element-3/kt-92-range-pulse-width-repetition-rate.md" >}}).

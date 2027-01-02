@@ -5,7 +5,7 @@ subelement: "K"
 subelement_title: "Aircraft"
 key_topic: 68
 weight: 68
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Aviation DME slant-range geometry, 962–1213 MHz pulse round-trip timing, built-in 50 µs reply delay, and VOR/LOC channel pairing."
 questions:
   - "3-68K1"
@@ -16,7 +16,9 @@ questions:
   - "3-68K6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
+  - "47 CFR Part 87 — Aviation Services (§ 87.73)"
+  - "FAA Instrument Flying Handbook (FAA-H-8083-15B) and Aviation Maintenance Technician Handbook (public domain)"
+
 ---
 
 **Distance Measuring Equipment (DME)** is a UHF pulse-ranging navigation aid used aboard commercial aircraft under **47 CFR Part 87** to measure continuous nautical-mile distance to a ground VORTAC, VOR/DME, or ILS/DME station. Whereas passive navigation receivers only listen to ground broadcasts, DME operates as an active two-way transponder link whose round-trip pulse timing resembles secondary [RADAR]({{< relref "/element-3/kt-90-radar-theory.md" >}}).

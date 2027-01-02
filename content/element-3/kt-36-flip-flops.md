@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 36
 weight: 36
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Bistable flip-flops, 1-bit storage, shift registers, cascaded divide-by-4 frequency division, and R-S vs. J-K toggle behavior."
 questions:
   - "3-36E1"
@@ -16,7 +16,9 @@ questions:
   - "3-36E6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement E, Key Topic 36 — 3-36E1 through 3-36E6)"
-  - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
+  - "U.S. Navy NEETS Module 13 — Introduction to Number Systems and Logic (NAVEDTRA 14185)"
+  - "U.S. Navy NEETS Module 22 — Introduction to Digital Computers (NAVEDTRA 14194)"
+
 ---
 
 Combinational [logic gates]({{< relref "/element-3/kt-34-logic-gates.md" >}}) (`AND`, `OR`, `NAND`, `NOR`) have no memory—the moment an input changes, the output responds immediately. Building a radio's channel-memory register, a programmable frequency divider, a digital frequency counter, or a microprocessor CPU register requires **sequential logic** elements capable of retaining past states. The foundational building block of sequential digital hardware is the **flip-flop**.

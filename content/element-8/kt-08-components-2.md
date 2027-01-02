@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 8
 weight: 8
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Gunn diode vs. reflex klystron microwave local oscillators, valid ADC topologies, and CMOS vs. TTL power consumption at high frequency."
 questions:
   - "8-8A1"
@@ -15,9 +15,10 @@ questions:
   - "8-8A5"
   - "8-8A6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 11 — Microwave Principles & Module 18 — Radar Principles (public domain)"
-  - "Original engineering synthesis (public-domain Gunn diodes, reflex klystrons, ADC architectures, and CMOS dynamic power)"
+  - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190)"
+
 ---
 
 A shipboard radar receiver needs a stable microwave local oscillator—typically near $9.46\text{ GHz}$ to beat against returning $9.40\text{ GHz}$ X-band echoes—to produce a $60\text{ MHz}$ intermediate frequency. Classic installations used a vacuum-tube **reflex klystron**, whereas modern solid-state transceivers use a low-voltage **Gunn diode oscillator** housed inside a machined resonant cavity, both examined further in [Local Oscillators]({{< relref "/element-8/kt-21-local-oscillators.md" >}}). Alongside microwave oscillators, modern radar processors rely on **analog-to-digital converters (ADCs)** and high-speed **CMOS** logic whose dynamic power rises sharply with clock frequency.

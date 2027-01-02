@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Circuits"
 key_topic: 31
 weight: 31
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Phase-locked loops (PLLs), varactor-tuned VCOs, direct digital synthesizers (DDS), broadband phase noise vs. spurs, and unfiltered mixer products."
 questions:
   - "3-31D1"
@@ -16,7 +16,10 @@ questions:
   - "3-31D6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement D, Key Topic 31 — 3-31D1 through 3-31D6)"
-  - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+  - "U.S. Navy NEETS Module 9 — Introduction to Wave-Generation and Wave-Shaping Circuits (NAVEDTRA 14181)"
+
 ---
 
 Older marine VHF and aircraft transceivers required a separate quartz crystal soldered into the circuit for every operating channel. Modern commercial radios tune across thousands of marine, aviation, and HF channels using a single stable crystal reference paired with a **frequency synthesizer**—either a **Phase-Locked Loop (PLL)** or a **Direct Digital Synthesizer (DDS)**—and translate received signals to a fixed intermediate frequency using an **RF mixer**. This chapter breaks down the building blocks of PLL and DDS synthesizers, contrasts their characteristic spectral impurities, and determines all four frequency products emerging from an unfiltered mixer.

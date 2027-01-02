@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 75
 weight: 75
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Frequency counters, rubidium time-base standards, analog wattmeter upper-1/3 accuracy, SINAD notch meters, and portable AM EMI hunting."
 questions:
   - "3-75L1"
@@ -16,7 +16,10 @@ questions:
   - "3-75L6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain RF test instrumentation, SINAD metrology, and EMI hunting)"
+  - "U.S. Navy NEETS Module 3 — Introduction to Circuit Protection, Control, and Measurement (NAVEDTRA 14175)"
+  - "U.S. Navy NEETS Module 4 — Introduction to Electrical Conductors, Wiring Techniques, and Schematic Reading (NAVEDTRA 14176)"
+  - "U.S. Navy NEETS Module 16 — Introduction to Test Equipment (NAVEDTRA 14188)"
+
 ---
 
 Moving beyond the basic voltage, current, logic, and SWR indicators covered in [Indicating Meters]({{< relref "/element-3/kt-74-indicating-meters.md" >}}), certifying a commercial marine or aviation radio installation calls for precision RF metrology gear: a **frequency counter** referenced to a portable **rubidium frequency standard**, an **analog wattmeter** read within its calibrated upper third, a **SINAD** notch meter for receiver sensitivity, and a simple **portable AM receiver** to track down broadband **electromagnetic interference (EMI)**.

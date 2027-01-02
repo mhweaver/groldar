@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Antenna Systems"
 key_topic: 40
 weight: 40
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Characteristic impedance formula and length independence, standing waves, microwave VSWR tools, shielding, and horizontal waveguide elbow drainage."
 questions:
   - "8-40E1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
+  - "U.S. Navy NEETS Module 10 — Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Whether running low-loss coaxial hardline to an S-band scanner or bolting rectangular flanges to an X-band pedestal, shipboard feedlines follow universal impedance and standing-wave principles (see [Element 3 Transmission Lines]({{< relref "/element-3/kt-66-transmission-lines.md" >}}) for velocity factor and decibel attenuation). Key Topic 40 covers calculating characteristic impedance ($Z_0 = \sqrt{L/C}$), why cutting a cable leaves $Z_0$ unchanged, measuring microwave **VSWR**, preventing **receiver interference** from unshielded runs, and draining moisture from horizontal [waveguide]({{< relref "/element-8/kt-42-waveguides-1.md" >}}) runs.

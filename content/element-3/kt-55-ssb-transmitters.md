@@ -5,7 +5,7 @@ subelement: "G"
 subelement_title: "Transmitters"
 key_topic: 55
 weight: 55
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "SSB transmitter carrier cancellation and sideband filtering, linear PA requirements, 2.5:1 voice PEP-to-average ratio, and 50 Ω power math."
 questions:
   - "3-55G1"
@@ -16,7 +16,10 @@ questions:
   - "3-55G6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 Single-Sideband Suppressed-Carrier (SSB, emission `J3E`) is the standard voice mode for long-range marine HF and oceanic aviation links because it concentrates transmitter output power into a single narrow 2.4 kHz voice sideband instead of dividing energy between a steady carrier and a duplicate sideband. Achieving that reach requires **canceling** the carrier and **filtering** the unwanted sideband (further analyzed with block diagrams and two-tone tests in [SSB Modulation]({{< relref "/element-3/kt-58-ssb-modulation.md" >}})), amplifying the finished envelope exclusively through **linear** stages, and measuring output power in **Peak Envelope Power (PEP)** rather than ordinary average power.

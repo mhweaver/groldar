@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 7
 weight: 7
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Microwave front-end block diagram (Fig. 8A1), sample-and-hold circuits, silicon crystal diode handling, and TTL vs. CMOS active pull-up."
 questions:
   - "8-7A1"
@@ -15,9 +15,10 @@ questions:
   - "8-7A5"
   - "8-7A6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain microwave crystal diodes, sample-and-hold circuits, and TTL/CMOS outputs)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Inside the marine radar transceiver chassis, the microwave front end bridges high-power transmit waveguide plumbing and sensitive milliwatt receiver stages. Classic X-band and S-band front ends rely on the five-block layout of **Fig. 8A1** and delicate **silicon point-contact crystal diodes**, while modern digital signal-processing stages add **sample-and-hold** analog front ends and **TTL** or **CMOS** logic gates—a hardware survey continued in [Components-2]({{< relref "/element-8/kt-08-components-2.md" >}}).

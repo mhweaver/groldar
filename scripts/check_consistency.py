@@ -50,6 +50,12 @@ CHOICE_LETTER_RE = re.compile(
     r"distractor\s+[A-D]\b)",
     re.IGNORECASE,
 )
+SUMMARY_ASCII_MATH_RE = re.compile(r"[A-Za-z]_[A-Za-z0-9]")
+SVG_TEXT_RE = re.compile(r"<text[^>]*>(.*?)</text>", re.DOTALL)
+SVG_EXAM_META_RE = re.compile(
+    r"\b(exam key|exam tip|exam trap|memorize|choice [A-D]|distractor|pool key|answer key|wrong answer|correct answer)\b",
+    re.IGNORECASE,
+)
 
 
 @dataclass
@@ -70,6 +76,7 @@ class FileAudit:
     pitfalls_h2: int = 0
     heading_qid: int = 0
     choice_letter: int = 0
+    summary_math: int = 0
     relref_count: int = 0
 
     @property
@@ -87,20 +94,27 @@ class FileAudit:
             flags.append(f"heading_qid={self.heading_qid}")
         if self.choice_letter > 0:
             flags.append(f"choice_letter={self.choice_letter}")
+        if self.summary_math > 0:
+            flags.append(f"summary_math={self.summary_math}")
         return flags
+
+
+def split_frontmatter_and_body(text: str) -> tuple[str, str]:
+    """Return (yaml_frontmatter, markdown_body) split on frontmatter delimiters."""
+    text = text.replace("\r\n", "\n")
+    if not text.startswith("---\n"):
+        return "", text
+    end = text.find("\n---\n", 4)
+    if end == -1:
+        if text.endswith("\n---"):
+            return text[4:-4], ""
+        return "", text
+    return text[4:end], text[end + 5 :]
 
 
 def split_frontmatter(text: str) -> str:
     """Return Markdown body after YAML frontmatter delimiters."""
-    text = text.replace("\r\n", "\n")
-    if not text.startswith("---\n"):
-        return text
-    end = text.find("\n---\n", 4)
-    if end == -1:
-        if text.endswith("\n---"):
-            return ""
-        return text
-    return text[end + 5 :]
+    return split_frontmatter_and_body(text)[1]
 
 
 def parse_batches(tracker_path: Path) -> list[Batch]:
@@ -129,7 +143,7 @@ def parse_batches(tracker_path: Path) -> list[Batch]:
 
 
 def count_prose_exclamations(body: str) -> int:
-    """Count editorial exclamation marks, skipping comments, shortcodes, URLs, images, and math factorials."""
+    """Count editorial exclamation marks, skipping comments, shortcodes, URLs, images, and math factorials/spacing."""
     cleaned = HTML_COMMENT_RE.sub("", body)
     cleaned = SHORTCODE_RE.sub("", cleaned)
     cleaned = IMG_MD_RE.sub("", cleaned)
@@ -137,17 +151,39 @@ def count_prose_exclamations(body: str) -> int:
     # Remove fenced code blocks and inline code spans
     cleaned = re.sub(r"```.*?```", "", cleaned, flags=re.DOTALL)
     cleaned = re.sub(r"`[^`]*`", "", cleaned)
-    # Remove LaTeX math factorials like n! or 5! or )! inside $...$ / $$...$$
-    cleaned = re.sub(r"\$\$[^$]*\$\$", lambda m: re.sub(r"(?<=[0-9a-zA-Z\)\}])!", "", m.group(0)), cleaned, flags=re.DOTALL)
-    cleaned = re.sub(r"\$[^$\n]+\$", lambda m: re.sub(r"(?<=[0-9a-zA-Z\)\}])!", "", m.group(0)), cleaned)
-    # Also remove Markdown link syntax ![alt](...) already stripped, and logical !=
+    # Remove LaTeX negative thin-space \! and factorials like n! or 5! inside $...$ / $$...$$
+    def _strip_math_excl(m: re.Match[str]) -> str:
+        s = m.group(0).replace(r"\!", "")
+        return re.sub(r"(?<=[0-9a-zA-Z\)\}])!", "", s)
+
+    cleaned = re.sub(r"\$\$[^$]*\$\$", _strip_math_excl, cleaned, flags=re.DOTALL)
+    cleaned = re.sub(r"\$[^$\n]+\$", _strip_math_excl, cleaned)
+    # Also remove logical !=
     cleaned = cleaned.replace("!=", "")
     return cleaned.count("!")
 
 
+def audit_svgs(repo_root: Path) -> list[str]:
+    """Audit SVG <text> nodes under assets/diagrams/ for exclamation marks and exam-meta wording."""
+    diagrams_dir = repo_root / "assets" / "diagrams"
+    if not diagrams_dir.is_dir():
+        return []
+    flags: list[str] = []
+    for svg in sorted(diagrams_dir.rglob("*.svg")):
+        raw = svg.read_text(encoding="utf-8")
+        rel = svg.resolve().relative_to(repo_root.resolve()).as_posix()
+        for tx in SVG_TEXT_RE.findall(raw):
+            clean = re.sub(r"<[^>]+>", "", tx).replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
+            if "!" in clean:
+                flags.append(f"{rel}: svg_excl ({clean.strip()[:80]})")
+            if SVG_EXAM_META_RE.search(clean):
+                flags.append(f"{rel}: svg_exam_meta ({clean.strip()[:80]})")
+    return flags
+
+
 def audit_file(path: Path, repo_root: Path) -> FileAudit:
     rel = path.resolve().relative_to(repo_root.resolve()).as_posix()
-    body = split_frontmatter(path.read_text(encoding="utf-8"))
+    fm, body = split_frontmatter_and_body(path.read_text(encoding="utf-8"))
     content_dir = repo_root / "content"
     result = FileAudit(rel_path=rel, errors=[])
 
@@ -186,6 +222,9 @@ def audit_file(path: Path, repo_root: Path) -> FileAudit:
     result.pitfalls_h2 = len(PITFALLS_H2_RE.findall(body_no_comments))
     result.heading_qid = sum(1 for _, heading_text in HEADING_RE.findall(body_no_comments) if QID_RE.search(heading_text))
     result.choice_letter = len(CHOICE_LETTER_RE.findall(body_no_comments))
+    m_sum = re.search(r'^summary:\s*"(.*)"', fm, re.MULTILINE)
+    if m_sum and SUMMARY_ASCII_MATH_RE.search(m_sum.group(1)):
+        result.summary_math = 1
     return result
 
 
@@ -247,13 +286,19 @@ def cmd_audit(args: argparse.Namespace) -> int:
             flagged_files += 1
             print(f"[STYLE] {res.rel_path}: {', '.join(flags)} (relref={res.relref_count})")
 
+    svg_flags: list[str] = []
+    if not args.paths:
+        svg_flags = audit_svgs(repo_root)
+        for sf in svg_flags:
+            print(f"[SVG] {sf}")
+
     print(
         f"\nAudited {len(files)} file(s): {total_errors} link error(s), "
-        f"{flagged_files} file(s) with style flags, {total_relrefs} relref link(s)."
+        f"{flagged_files} file(s) with style flags, {len(svg_flags)} SVG flag(s), {total_relrefs} relref link(s)."
     )
     if total_errors > 0:
         return 1
-    if args.strict and flagged_files > 0:
+    if args.strict and (flagged_files > 0 or svg_flags):
         return 1
     return 0
 

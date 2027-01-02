@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 25
 weight: 25
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "BJT terminals, alpha and beta current gain ratios, the -3 dB (0.707) beta cutoff frequency, full saturation, and unijunction transistor (UJT) terminals."
 questions:
   - "3-25C1"
@@ -16,7 +16,10 @@ questions:
   - "3-25C6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 25 — 3-25C1 through 3-25C6)"
-  - "Original engineering synthesis (public-domain BJT & UJT semiconductor fundamentals)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 7 — Introduction to Solid-State Devices and Power Supplies (NAVEDTRA 14179)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+
 ---
 
 Evaluating an audio driver stage or a VHF RF preamplifier starts with standard bipolar junction transistor (BJT) parameters: the three terminal currents (**Base**, **Collector**, and **Emitter**), the current-gain ratios **Alpha ($\alpha$)** and **Beta ($\beta$)**, the **beta cutoff frequency**, and **saturation**. Alongside linear BJTs, timing and thyristor trigger circuits also employ the **Unijunction Transistor (UJT)**, a single-junction negative-resistance switching device.

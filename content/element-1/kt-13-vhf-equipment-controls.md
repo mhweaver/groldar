@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Equipment Operations"
 key_topic: 13
 weight: 13
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "INT vs. USA channel maps, 1-watt low-power capability, Dual Watch and Scan functions, proper squelch setting, and simplex distress/VTS operation."
 questions:
   - "1-13C1"

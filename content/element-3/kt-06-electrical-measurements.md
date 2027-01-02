@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Principles"
 key_topic: 6
 weight: 6
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Effective (RMS) AC voltage and sine wave conversion multipliers for peak, average, and peak-to-peak measurements including the 117 V household example."
 questions:
   - "3-6A1"

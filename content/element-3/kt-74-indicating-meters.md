@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 74
 weight: 74
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Analog voltmeter multipliers, ammeter shunts, half-scale D'Arsonval math, 3½-digit DMMs, logic probes, and SWR meters."
 questions:
   - "3-74L1"
@@ -16,7 +16,10 @@ questions:
   - "3-74L6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain analog/digital meter instrumentation fundamentals)"
+  - "U.S. Navy NEETS Module 3 — Introduction to Circuit Protection, Control, and Measurement (NAVEDTRA 14175)"
+  - "U.S. Navy NEETS Module 4 — Introduction to Electrical Conductors, Wiring Techniques, and Schematic Reading (NAVEDTRA 14176)"
+  - "U.S. Navy NEETS Module 16 — Introduction to Test Equipment (NAVEDTRA 14188)"
+
 ---
 
 Every bench diagnosis—whether tracing a blown fuse on a vessel's 24 V radio bus, verifying a marine VHF antenna match, or checking digital logic pins inside a frequency synthesizer—relies on selecting the right **indicating meter** and interpreting its scale accurately. Alongside the AC RMS relationships covered in [Electrical Measurements]({{< relref "/element-3/kt-06-electrical-measurements.md" >}}), practical bench work depends on **D'Arsonval analog meter movements** (extended with multipliers and shunts), **digital multimeters (DMMs)** with half-digit displays, **logic probes**, and **SWR meters**.

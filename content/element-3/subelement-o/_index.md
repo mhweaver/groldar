@@ -4,7 +4,7 @@ element: 3
 subelement: "O"
 subelement_title: "RADAR"
 weight: 15
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "An architectural bridge into marine pulse radar—connecting echo-delay ranging, pulse-width and PRR trade-offs, microwave waveguides and slotted arrays, core subsystems, and shipboard safety."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement O: Key Topics 90–94)"

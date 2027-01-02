@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 49
 weight: 49
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Shipboard RADAR installation standards: unshadowed mast location, straight non-horizontal waveguide runs, S-band coax balance, and EMI grounding/bonding/shielding."
 questions:
   - "8-49F1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
+  - "47 CFR Part 80 (§ 80.169 — Operators required for ship radar maintenance)"
+
 ---
 
 Physical installation choices determine a shipboard radar's coverage, feedline reliability, and electromagnetic compatibility throughout its service life. Careful antenna siting avoids blind shadow sectors, straight vertical waveguide runs prevent moisture accumulation, S-band coaxial lines balance attenuation against installation cost, and thorough bonding keeps pulsed transmitter noise out of communications receivers.

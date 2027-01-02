@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 26
 weight: 26
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Silicon NPN 0.7 V turn-on barrier, junction bias states for cutoff, Class A active, and saturation, and CB vs. CE vs. CC (emitter-follower) amplifier strengths."
 questions:
   - "3-26C1"
@@ -16,7 +16,10 @@ questions:
   - "3-26C6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 26 — 3-26C1 through 3-26C6)"
-  - "Original engineering synthesis (public-domain BJT biasing & amplifier topology theory)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 7 — Introduction to Solid-State Devices and Power Supplies (NAVEDTRA 14179)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+
 ---
 
 Following the BJT current-gain and saturation fundamentals in [Transistors-1]({{< relref "/element-3/kt-25-transistors-1.md" >}}), DC voltage measurements across a transistor's pins reveal which operating region a stage occupies. On a silicon NPN device, $V_{BE} \approx 0.7\text{ V}$ with collector voltage near half of $V_{CC}$ confirms linear active biasing, $V_{BE} = 0\text{ V}$ with $V_C = V_{CC}$ indicates cutoff, and $V_{CE} \approx 0.2\text{ V}$ indicates full saturation. Those two P-N junction bias states—combined with how the signal enters and leaves the **Common-Base**, **Common-Emitter**, and **Common-Collector (Emitter-Follower)** terminals—determine whether a stage acts as an open switch, a closed switch, a voltage amplifier, or a current buffer.

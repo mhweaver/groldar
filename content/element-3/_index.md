@@ -2,7 +2,7 @@
 title: "Element 3: General Radiotelephone (GROL)"
 element: 3
 weight: 3
-status: "fact-checked"
+status: "ai-reviewed"
 exam_meta: "Written exam · 100 questions · 75 correct (75%) to pass"
 summary: "Electronic fundamentals, RF circuits, digital logic, receivers, transmitters, antennas, avionics, maritime systems, test equipment, and safety for the FCC General Radiotelephone Operator License."
 sources:

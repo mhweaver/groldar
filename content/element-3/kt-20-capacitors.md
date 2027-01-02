@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 20
 weight: 20
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Physical factors controlling capacitance, coupling vs. bypass capacitor roles, and schematic analysis of official FCC Figures 3C4 and 3C5."
 questions:
   - "3-20C1"
@@ -16,7 +16,10 @@ questions:
   - "3-20C6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 20 — 3-20C1 through 3-20C6)"
-  - "Original engineering synthesis (public-domain capacitor geometry, RF neutralization, and audio circuit analysis)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 7 — Introduction to Solid-State Devices and Power Supplies (NAVEDTRA 14179)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+
 ---
 
 In commercial transceivers, linear amplifiers, and aviation audio panels, capacitors perform distinctly different jobs depending on where they are wired in the circuit. Placed in **series** between stages, a capacitor couples AC signals while blocking DC bias; wired in **shunt** to chassis ground, it establishes a low-impedance signal ground; connected from output back to input, a small variable capacitor **neutralizes** an RF stage against self-oscillation; and wired in series with a potentiometer across an audio line, it shapes **tone** by bleeding off treble frequencies.

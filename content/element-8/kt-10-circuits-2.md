@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 10
 weight: 10
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Schematic and truth-table analysis of official FCC Figures 8A4 through 8A8: dual D flip-flop, photodiode, TTL NAND gate, LED dropping resistor, and 3-state flip-flop."
 questions:
   - "8-10A1"
@@ -15,8 +15,10 @@ questions:
   - "8-10A5"
   - "8-10A6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain digital flip-flops, TTL gate internals, photodiode circuits, and datasheet truth tables)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+  - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190)"
+
 ---
 
 Board-level radar troubleshooting relies on reading schematic diagrams and integrated-circuit truth tables across both analog sensor interfaces and digital logic stages. Building on the timing and microprocessor blocks in [Circuits-1]({{< relref "/element-8/kt-09-circuits-1.md" >}}), **Figures 8A4 through 8A8** test D-type flip-flop clocking, reverse-biased photodiode conduction, internal TTL NAND gate switching, LED current-limiting resistance, microprocessor register pointers, and 3-state inverting flip-flop truth tables.

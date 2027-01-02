@@ -5,7 +5,7 @@ subelement: "N"
 subelement_title: "Marine"
 key_topic: 88
 weight: 88
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "HF weather facsimile (120 LPM, 1 kHz filter, paper charts) and international 518 kHz NAVTEX SITOR-B/FEC broadcast filtering."
 questions:
   - "3-88N1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "USCG NAVCEN NAVTEX Broadcast Info (public domain)"
-  - "Original engineering synthesis (public-domain HF WEFAX & international 518 kHz NAVTEX MSI systems)"
+  - "47 CFR Part 80 — Stations in the Maritime Services (Subpart W and general provisions, eCFR)"
+
 ---
 
 Ocean-going vessels receive two continuous automated streams of meteorological and navigational broadcasts without satellite airtime charges: **HF Weather Facsimile (WEFAX)** charts showing synoptic surface pressure isobars, storms, and wave forecasts, and **NAVTEX** (*Navigational Telex*), the automated medium-frequency GMDSS safety printer covered operationally in [Element 1 NAVTEX]({{< relref "/element-1/kt-24-navtex.md" >}}). At the technician level, servicing these systems focuses on facsimile scan rates, IF filter bandwidth, SITOR-B broadcast mode, and message-header filtering.

@@ -4,7 +4,7 @@ element: 3
 subelement: "N"
 subelement_title: "Marine"
 weight: 14
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Technician-level integration of shipboard marine electronics—linking VHF/DSC, MF-HF SSB and SITOR, GMDSS survival beacons, weather FAX and NAVTEX, and bridge NMEA data buses."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement N: Key Topics 85–89)"

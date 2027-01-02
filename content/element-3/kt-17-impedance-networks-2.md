@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 17
 weight: 17
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Polar coordinate impedance (|Z| ∠ θ) for series and parallel RL, RC, and RLC circuits with phase-angle sign rules."
 questions:
   - "3-17B1"

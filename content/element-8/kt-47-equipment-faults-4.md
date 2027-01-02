@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 47
 weight: 47
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Field fault isolation for missing magnetron magnets, bearing errors, wet-weather waveguide leaks, array termination VSWR, and dual-radar range checks."
 questions:
   - "8-47F1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
+  - "47 CFR Part 80 (§ 80.169 — Operators required for ship radar maintenance)"
+
 ---
 
 Field troubleshooting beyond the receiver rack involves isolating magnetron magnetic-field failures, weather-related waveguide leaks, masthead VSWR faults, antenna bearing discrepancies, and range disagreements between dual shipboard installations.

@@ -4,7 +4,7 @@ element: 8
 subelement: "C"
 subelement_title: "Receiving Systems"
 weight: 3
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Following faint returning radar echoes from the duplexer to the video output—linking crystal mixers, AFC-locked local oscillators, logarithmic IF strips, Sea Clutter (STC), clean power, and clutter rejection."
 sources:
   - "2009 FCC Commercial Element 8 Question Pool (updated 6 March 2024; Subelement C: Key Topics 19–28)"

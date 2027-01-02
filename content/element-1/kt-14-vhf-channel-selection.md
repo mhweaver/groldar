@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Equipment Operations"
 key_topic: 14
 weight: 14
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Key marine VHF channel roles (Ch 16, 70, 13, 08, 28, 06, 22A), simplex vs. duplex operation, and the 121.5 MHz A3E aircraft distress frequency."
 questions:
   - "1-14C1"

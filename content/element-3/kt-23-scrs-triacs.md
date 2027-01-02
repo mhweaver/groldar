@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 23
 weight: 23
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Thyristor fundamentals: SCR terminals and applications, inverse-parallel SCR AC load sharing, and TRIAC bidirectional AC control."
 questions:
   - "3-23C1"
@@ -16,7 +16,10 @@ questions:
   - "3-23C6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 23 — 3-23C1 through 3-23C6)"
-  - "Original engineering synthesis (public-domain thyristor power-control theory)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 7 — Introduction to Solid-State Devices and Power Supplies (NAVEDTRA 14179)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+
 ---
 
 When a shipboard battery charger, bridge instrument-panel dimmer, AC motor controller, or DC power-supply overvoltage "crowbar" circuit must switch tens or hundreds of amperes without mechanical relay contacts burning out, designers use **thyristors**—specifically **Silicon Controlled Rectifiers (SCRs)** and **TRIACs**. Unlike a [bipolar transistor]({{< relref "/element-3/kt-25-transistors-1.md" >}}) that needs continuous base current to stay conducting, a thyristor latches on from a brief trigger pulse at its gate and remains latched until main current drops to zero.

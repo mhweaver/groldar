@@ -5,8 +5,8 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 11
 weight: 11
-status: "fact-checked"
-summary: "Shipboard radar transmitter architecture: synchronizer PRR timing, PFN pulse width, modulator HV pulses, magnetron RF output, split LV/HV DC supplies, and klystron exclusion."
+status: "ai-reviewed"
+summary: "Shipboard radar transmitter architecture: synchronizer PRR timing, PFN pulse width, modulator HV pulses, magnetron RF output, and split LV/HV DC supplies."
 questions:
   - "8-11B1"
   - "8-11B2"
@@ -15,9 +15,10 @@ questions:
   - "8-11B5"
   - "8-11B6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar transmitter architecture)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Unlike a continuous-wave (CW) or voice marine communications transmitter—which starts with a low-level crystal oscillator and builds power through a chain of linear RF multiplier and amplifier stages—a commercial marine pulse radar generates its entire 4 kW to 50+ kW microwave burst inside a single self-excited oscillator tube: the **magnetron**. Because the magnetron has no continuous RF exciter ahead of it, the transmitter section stores electrical energy between pulses, shapes it into a rectangular high-voltage DC pulse of exact microsecond duration, and applies that pulse to the magnetron cathode at the rate commanded by the system timer.

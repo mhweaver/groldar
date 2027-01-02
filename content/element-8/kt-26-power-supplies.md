@@ -5,8 +5,8 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 26
 weight: 26
-status: "fact-checked"
-summary: "Receiver switching power supplies: line isolation safety, buck converter math (89.1 V DC), MOSFET gate swing (>2 V), Fig. 8C10 pulsating DC, and Fig. 8C11 comparator trip points."
+status: "ai-reviewed"
+summary: "Receiver switching power supplies: line isolation safety, buck converter duty-cycle math, MOSFET gate drive, Fig. 8C10 rectifiers, and Fig. 8C11 comparator."
 questions:
   - "8-26C1"
   - "8-26C2"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar receiving systems)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Receiver and logic rails inside modern marine radars are powered by compact **off-line switching power supplies (SMPS)** that share the same PWM switching principles and MOSFET drive characteristics introduced for transmitter supplies in [Power Supplies]({{< relref "/element-8/kt-18-power-supplies.md" >}}). Troubleshooting these stages safely and accurately requires line-isolation awareness, buck-converter duty-cycle math, MOSFET gate-drive checks, and waveform analysis on reference schematics **Fig. 8C10** and **Fig. 8C11**.

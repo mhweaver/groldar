@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 21
 weight: 21
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Transformer turns-ratio voltage calculations, multi-secondary DC winding resistance, primary power-factor correction, and full-wave rectifier 2:1 ripple frequency."
 questions:
   - "3-21C1"
@@ -16,7 +16,10 @@ questions:
   - "3-21C6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 21 — 3-21C1 through 3-21C6)"
-  - "Original engineering synthesis (public-domain transformer & rectifier power-supply theory)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 7 — Introduction to Solid-State Devices and Power Supplies (NAVEDTRA 14179)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+
 ---
 
 Linear DC power supplies, audio impedance matchers, RF baluns, and shipboard isolation transformers all rely on mutual [magnetic induction]({{< relref "/element-3/kt-02-magnetism.md" >}}) between wire coils wound on a shared core. An alternating current in the **primary winding** generates an expanding and collapsing magnetic flux in the iron or ferrite core; that changing flux sweeps across the **secondary winding(s)** and induces an AC voltage proportional to the number of wire turns, with no direct electrical connection between primary and secondary.

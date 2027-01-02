@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Other Equipment"
 key_topic: 22
 weight: 22
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "9 GHz X-band SART operation, the 12-dot radar PPI signature, standby-until-interrogated behavior, audible alert tone, and maximizing range by elevation."
 questions:
   - "1-22D1"

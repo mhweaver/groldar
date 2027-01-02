@@ -4,7 +4,7 @@ element: 3
 subelement: "H"
 subelement_title: "Modulation"
 weight: 8
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "How intelligence is impressed onto radio carriers via frequency modulation, single-sideband suppression, and pulse techniques—and how technicians verify clean modulation on the bench."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement H: Key Topics 57–59)"

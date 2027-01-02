@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 40
 weight: 40
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "RF prescalers, divide-by-10 decade counters, binary and BCD place values (0010 = 2), and ADC vs. DAC signal conversion."
 questions:
   - "3-40E1"
@@ -16,7 +16,9 @@ questions:
   - "3-40E6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement E, Key Topic 40 — 3-40E1 through 3-40E6)"
-  - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
+  - "U.S. Navy NEETS Module 13 — Introduction to Number Systems and Logic (NAVEDTRA 14185)"
+  - "U.S. Navy NEETS Module 22 — Introduction to Digital Computers (NAVEDTRA 14194)"
+
 ---
 
 Digital logic bridges directly into RF test equipment, frequency synthesizers, and digital signal processing. Inside a UHF frequency counter or [PLL synthesizer]({{< relref "/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md" >}}), a high-speed **prescaler** scales down RF signals so standard counters can handle them, chains of **decade counters** divide by ten to drive decimal digits encoded in **BCD (Binary Coded Decimal)**, and **ADCs** and **DACs** translate between continuous analog waveforms and binary data.

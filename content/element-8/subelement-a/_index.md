@@ -4,7 +4,7 @@ element: 8
 subelement: "A"
 subelement_title: "RADAR Principles"
 weight: 1
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Establishing the pulse-timing physics, S-band vs. X-band propagation trade-offs, power and duty-cycle geometry, and core microwave and digital circuit primitives that anchor all of Element 8."
 sources:
   - "2009 FCC Commercial Element 8 Question Pool (updated 6 March 2024; Subelement A: Key Topics 1–10)"

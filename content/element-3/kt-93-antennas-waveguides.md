@@ -5,7 +5,7 @@ subelement: "O"
 subelement_title: "RADAR"
 key_topic: 93
 weight: 93
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Rectangular waveguides, probe and J-hook coupling, slotted waveguide array scanners, gain vs. beamwidth, and dish frequency doubling."
 questions:
   - "3-93O1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "U.S. Navy NEETS Module 18 — Radar Principles & Module 11 — Microwave Principles (public domain)"
-  - "Original engineering synthesis (public-domain microwave waveguide & radar antenna physics)"
+  - "47 CFR Part 80 (§ 80.169 — Operators required to adjust transmitters or radar)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 At 3 GHz and 9.4 GHz microwave frequencies, conventional coaxial [transmission lines]({{< relref "/element-3/kt-66-transmission-lines.md" >}}) suffer severe dielectric loss and skin-effect attenuation—especially when carrying 25-kilowatt pulses up a shipboard mast. Commercial marine radars instead pipe microwave energy through hollow rectangular metal tubes called **waveguides**, couple energy with quarter-wave wire probes and **J-hooks**, and radiate narrow horizontal fan beams from rotating **slotted waveguide arrays** or parabolic dish reflectors.

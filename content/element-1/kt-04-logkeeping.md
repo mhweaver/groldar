@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Rules & Regulations"
 key_topic: 4
 weight: 4
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Responsibility for station logs, onboard storage location, non-destructive correction rules, and 2-year vs. 3-year log retention requirements."
 questions:
   - "1-4A1"
@@ -39,7 +39,7 @@ That tamper-evident rule protects both mariners and investigators: if a dispute 
 
 ## Log Retention Periods
 
-How long must a licensee keep completed station logs before disposing of them? Under **47 CFR § 80.409(b)**, the clock starts from the date of entry:
+How long must a licensee keep completed station logs before disposing of them? Under **47 CFR § 80.409(b)**, the clock starts from the last date of entry:
 
 - **Routine logs (no distress or disaster entries):** Retain for **two years** from the last date of entry {{< q "1-4A6" >}}.
 - **Logs containing distress or disaster entries:** Retain for **three years** from the last date of entry, unless notified otherwise by the FCC {{< q "1-4A5" >}}.

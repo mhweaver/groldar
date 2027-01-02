@@ -5,7 +5,7 @@ subelement: "P"
 subelement_title: "Satellite"
 key_topic: 98
 weight: 98
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "GPS space segment (24 satellites, 6 planes at 55°, 12,554 mi, L1/L2 frequencies), 4-satellite fix, and DGPS corrections."
 questions:
   - "3-98P1"
@@ -17,7 +17,7 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "U.S. Government GPS.gov / USCG NAVCEN GPS documentation (public domain)"
-  - "Original engineering synthesis (public-domain GPS MEO constellation, L1/L2 frequencies, 4-satellite timing, and DGPS)"
+
 ---
 
 The **Global Positioning System (GPS)** operates in **Medium Earth Orbit (MEO)**—circling Earth roughly twice per sidereal day between low-flying LEO satellites and stationary equatorial GEO spacecraft—so receivers anywhere on the planet view multiple navigation signals simultaneously. On commercial vessels, GPS feeds continuous latitude, longitude, course, speed, and UTC time over [NMEA]({{< relref "/element-3/kt-89-nmea-data.md" >}}) data buses to chartplotters, ARPA radars, and [DSC]({{< relref "/element-1/kt-01-equipment-requirements.md" >}}) controllers, while also serving aviation flight decks and terrestrial timing networks.

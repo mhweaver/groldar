@@ -5,7 +5,7 @@ subelement: "G"
 subelement_title: "Transmitters"
 key_topic: 52
 weight: 52
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Class A peak-voltage headroom, Class AB 50% efficiency power budgets, and Class AB/B/C conduction intervals."
 questions:
   - "3-52G1"
@@ -16,7 +16,10 @@ questions:
   - "3-52G6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 Putting the four operating classes from [Amplifiers-1]({{< relref "/element-3/kt-51-amplifiers-1.md" >}}) to work on a service bench means checking two practical limits before powering up a transmitter: how much input swing a **Class A** driver can accept before clipping, and how much DC supply power a **Class AB** linear amplifier demands to deliver rated RF output. A brief conduction-angle recap then ties those bench limits back to **Class AB**, **Class B**, and **Class C** stages.

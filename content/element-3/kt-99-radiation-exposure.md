@@ -5,7 +5,7 @@ subelement: "Q"
 subelement_title: "SAFETY"
 key_topic: 99
 weight: 99
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "FCC OET Bulletin 65 RF MPE limits, multi-antenna 5% rule, 1,000 W ERP threshold, yearly training, and RF/fiber-optic eye safety."
 questions:
   - "3-99Q1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "FCC Part 1 & OET Bulletin 65 (Evaluating Compliance with FCC Guidelines for Human Exposure to Radiofrequency Electromagnetic Fields — public domain)"
-  - "Original engineering synthesis (public-domain RF MPE biological heating & optical-fiber laser safety)"
+  - "47 CFR Part 1 (§ 1.1310 — Radiofrequency radiation exposure limits)"
+  - "FCC OET Bulletin 65 — Evaluating Compliance with FCC Guidelines for Human Exposure to Radiofrequency Electromagnetic Fields"
+
 ---
 
 Commercial radio technicians climb broadcast towers, service rooftop multi-transmitter repeater sites, operate handheld VHF/UHF transceivers near the face, and splice active fiber-optic backhaul links. Unlike ionizing X-rays or gamma rays, RF and microwave energy is non-ionizing, yet intense RF fields heat biological tissue from within, and invisible infrared laser energy inside optical fibers can permanently damage an unprotected retina in fractions of a second. Under **47 CFR Part 1** and **FCC OET Bulletin 65**, commercial operators must enforce **Maximum Permissible Exposure (MPE)** limits alongside optical and portable-RF eye precautions—rules that complement the shipboard microwave exposure limit in [RADAR Equipment]({{< relref "/element-3/kt-94-radar-equipment.md" >}}) and the marine radar hazards in [Element 8 Safety]({{< relref "/element-8/kt-50-safety.md" >}}).

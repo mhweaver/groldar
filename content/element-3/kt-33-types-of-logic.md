@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 33
 weight: 33
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Transistor-Transistor Logic (TTL) +5 V supply, valid LOW/HIGH input thresholds, indeterminate band, floating-HIGH behavior, and logic probes."
 questions:
   - "3-33E1"
@@ -16,7 +16,9 @@ questions:
   - "3-33E6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement E, Key Topic 33 — 3-33E1 through 3-33E6)"
-  - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
+  - "U.S. Navy NEETS Module 13 — Introduction to Number Systems and Logic (NAVEDTRA 14185)"
+  - "U.S. Navy NEETS Module 22 — Introduction to Digital Computers (NAVEDTRA 14194)"
+
 ---
 
 Digital integrated circuits in marine transceivers, aviation transponders, frequency synthesizers, and radar units represent binary data using defined DC voltage ranges rather than exact voltages. Although low-power CMOS dominates modern hardware, the classic **7400-series TTL** logic standard established the 5-volt supply rails, input voltage thresholds, and bench testing practices that remain foundational across commercial electronics and link directly to [Logic Gates]({{< relref "/element-3/kt-34-logic-gates.md" >}}) and [Logic Levels]({{< relref "/element-3/kt-35-logic-levels.md" >}}).

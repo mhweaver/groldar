@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 46
 weight: 46
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "IF stage roles (1st IF selectivity vs. final IF gain), IF trade-offs, Chebyshev passband ripple, and m-derived notches."
 questions:
   - "3-46F1"
@@ -16,7 +16,9 @@ questions:
   - "3-46F6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain superheterodyne IF architecture & filter network theory)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 A commercial superheterodyne receiver rarely relies on a single intermediate-frequency (IF) stage. Extending the mode-matched passbands introduced in [IF Amplifiers]({{< relref "/element-3/kt-45-if-amplifiers.md" >}}), receiver designers divide labor across the IF strip—placing sharp **selectivity** up front in the first IF stage before strong adjacent signals can overload downstream stages, then building clean **gain** in the final IF stage ahead of the detector. Selecting the intermediate frequency itself balances **image rejection** against **selectivity**, while shaping filter skirts depends on active op-amp stages and classic passive filter prototypes.

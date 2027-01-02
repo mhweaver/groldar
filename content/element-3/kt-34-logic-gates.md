@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 34
 weight: 34
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "ANSI/IEEE symbols, inversion bubbles, and complete truth tables for AND, OR, NOT, NAND, NOR, and XOR logic gates."
 questions:
   - "3-34E1"
@@ -16,10 +16,12 @@ questions:
   - "3-34E6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement E, Key Topic 34 — 3-34E1 through 3-34E6)"
-  - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
+  - "U.S. Navy NEETS Module 13 — Introduction to Number Systems and Logic (NAVEDTRA 14185)"
+  - "U.S. Navy NEETS Module 22 — Introduction to Digital Computers (NAVEDTRA 14194)"
+
 ---
 
-Microprocessors, frequency counters, PLL programmable dividers, and radar timing generators are all constructed from elementary binary decision circuits called **logic gates**. Each gate accepts one or more binary inputs (`0` or `1`, mapped to physical voltage bands as covered in [Types of Logic]({{< relref "/element-3/kt-33-types-of-logic.md" >}})) and produces a single binary output according to an exact Boolean rule. Mastering the five fundamental gates (**AND**, **NAND**, **OR**, **NOR**, **NOT**) along with **XOR** prepares you to trace multi-gate schematics in [Logic Levels]({{< relref "/element-3/kt-35-logic-levels.md" >}}).
+Microprocessors, frequency counters, PLL programmable dividers, and radar timing generators are all constructed from elementary binary decision circuits called **logic gates**. Each gate accepts one or more binary inputs (`0` or `1`, mapped to physical voltage bands as covered in [Types of Logic]({{< relref "/element-3/kt-33-types-of-logic.md" >}})) and produces a single binary output according to an exact Boolean rule. Working with the five fundamental gates (**AND**, **NAND**, **OR**, **NOR**, **NOT**) along with **XOR** prepares you to trace multi-gate schematics in [Logic Levels]({{< relref "/element-3/kt-35-logic-levels.md" >}}).
 
 ## The Five Core Logic Gates (Plus XOR)
 

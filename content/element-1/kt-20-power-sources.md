@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Other Equipment"
 key_topic: 20
 weight: 20
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Small passenger vessel battery inspection intervals, GMDSS emergency vs. Reserve Source of Energy (RSE) requirements, and RSE independence."
 questions:
   - "1-20D1"

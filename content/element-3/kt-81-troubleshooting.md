@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 81
 weight: 81
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "SSB carrier leak faults, .01 µF RF bypass caps, laptop programming, SDR built-in self-test, DSC GPS verification, and 9-digit MMSI activation."
 questions:
   - "3-81L1"
@@ -16,7 +16,10 @@ questions:
   - "3-81L6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain marine SSB/DSC troubleshooting, RF EMI bypassing, and modern transceiver diagnostics)"
+  - "U.S. Navy NEETS Module 3 — Introduction to Circuit Protection, Control, and Measurement (NAVEDTRA 14175)"
+  - "U.S. Navy NEETS Module 4 — Introduction to Electrical Conductors, Wiring Techniques, and Schematic Reading (NAVEDTRA 14176)"
+  - "U.S. Navy NEETS Module 16 — Introduction to Test Equipment (NAVEDTRA 14188)"
+
 ---
 
 Practical field troubleshooting brings circuit diagrams ([Schematics]({{< relref "/element-3/kt-32-schematics.md" >}})), bench meters ([Test Equipment]({{< relref "/element-3/kt-75-test-equipment.md" >}})), and safe rework ([Repair Procedures]({{< relref "/element-3/kt-79-repair-procedures.md" >}})) together on live service calls. Commercial faults typically fall into three diagnostic families: RF hardware defects, digital configuration checks, and marine DSC commissioning.

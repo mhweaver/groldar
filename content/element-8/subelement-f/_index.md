@@ -4,7 +4,7 @@ element: 8
 subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 weight: 6
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Bringing all of Element 8 together aboard ship—reading visual PPI fault patterns, isolating microwave and digital failures, executing preventive care and clean installations, and working safely around HV, CRTs, cargo, and ESD."
 sources:
   - "2009 FCC Commercial Element 8 Question Pool (updated 6 March 2024; Subelement F: Key Topics 44–50)"

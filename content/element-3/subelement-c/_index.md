@@ -4,7 +4,7 @@ element: 3
 subelement: "C"
 subelement_title: "Components"
 weight: 3
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "How real passive, magnetic, optical, power-control, and semiconductor components are built, biased, and selected for specific roles inside commercial radio hardware."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement C: Key Topics 19–28)"

@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 45
 weight: 45
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Mode-specific IF filter bandwidths (SSB 2.4 kHz, AM 10 kHz, FM 15 kHz) and surface acoustic wave (SAW) filters."
 questions:
   - "3-45F1"
@@ -16,7 +16,9 @@ questions:
   - "3-45F6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain superheterodyne IF filtering & selectivity standards)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 After the first mixer translates an incoming signal to a fixed Intermediate Frequency, the **IF amplifier and filter strip** establishes the receiver's adjacent-channel selectivity and supplies most of its overall voltage gain. Matching the IF bandpass width closely to the modulation mode—narrow for marine HF SSB voice, wider for double-sideband AM aviation signals, and wider still for wideband VHF FM marine radiotelephony—rejects interference without distorting the desired signal. In compact handheld and mobile transceivers, micro-miniature **Surface Acoustic Wave (SAW)** filters perform this precision filtering in a package only millimeters across.

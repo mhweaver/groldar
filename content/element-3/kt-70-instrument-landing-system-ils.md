@@ -5,7 +5,7 @@ subelement: "K"
 subelement_title: "Aircraft"
 key_topic: 70
 weight: 70
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "ILS 90/150 Hz localizer centerline lobes, UHF glideslope folded dipole reception, and 75 MHz Outer, Middle, and Inner marker beacons."
 questions:
   - "3-70K1"
@@ -16,7 +16,9 @@ questions:
   - "3-70K6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
+  - "47 CFR Part 87 — Aviation Services (§ 87.73)"
+  - "FAA Instrument Flying Handbook (FAA-H-8083-15B) and Aviation Maintenance Technician Handbook (public domain)"
+
 ---
 
 In low-ceiling and poor-visibility conditions, the **Instrument Landing System (ILS)** provides precision three-dimensional approach guidance down to the runway touchdown zone. An ILS installation combines three dedicated radio subsystems—a VHF **localizer** for horizontal runway-centerline alignment, a UHF **glideslope** for the vertical descent path (typically $3^\circ$), and $75\text{ MHz}$ **marker beacons** providing fixed distance checkpoints along final approach.

@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 28
 weight: 28
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Receiving systems capstone: MTI moving-target Doppler cancellation, glint fault, discriminator LO control, RF attenuator placement, and ion-discharge TR cell protection."
 questions:
   - "8-28C1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar receiving systems)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Rounding out the receiver topics, **Moving Target Indicator (MTI)** processing uses pulse-to-pulse phase comparison to suppress stationary land returns while isolating moving vessels—along with its characteristic failure symptom, **glint**. Alongside MTI, three front-end principles tie the receiver back to **Fig. 8A1**: the control role of the AFC discriminator, the placement of the RF attenuator, and the protective action of the ion-discharge TR cell.

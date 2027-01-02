@@ -5,7 +5,7 @@ subelement: "J"
 subelement_title: "Antennas"
 key_topic: 63
 weight: 63
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Radiation resistance matching, antenna bandwidth and SWR curves, multiband trap operation, and one-way RF isolators."
 questions:
   - "3-63J1"
@@ -16,7 +16,8 @@ questions:
   - "3-63J6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
+  - "U.S. Navy NEETS Module 10 — Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182)"
+
 ---
 
 An antenna acts as a transducer, converting guided RF currents along a coaxial feedline into free-space electromagnetic waves on transmit and reversing the process on receive (see [Antennas]({{< relref "/element-1/kt-19-antennas.md" >}}) for shipboard whip and dipole installations). Even a properly aligned 150 W marine HF transceiver or 50 W commercial repeater performs poorly if its antenna is mismatched, too narrow in bandwidth for its assigned channels, or feeding reflected energy back down the line. The core parameters governing that feedpoint behavior—**radiation resistance**, **standing wave ratio (SWR)**, **antenna bandwidth**, **multiband traps**, and **one-way RF isolators**—underlie both [standing-wave power relationships]({{< relref "/element-3/kt-64-voltage-current-and-power-relationships.md" >}}) and station [Effective Radiated Power]({{< relref "/element-3/kt-67-effective-radiated-power.md" >}}) calculations.

@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 9
 weight: 9
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Ohm's Law formulas (E = IR, I = E/R, R = E/I), voltmeter multiplier resistors, and series relay dropping resistor calculations."
 questions:
   - "3-9B1"

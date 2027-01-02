@@ -5,7 +5,7 @@ subelement: "Q"
 subelement_title: "SAFETY"
 key_topic: 100
 weight: 100
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Station and workshop safety: lightning grounding, shorted-stub protectors, GFCI shock protection, eye protection, and electrical fires."
 questions:
   - "3-100Q1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "OSHA / NFPA / Motorola R56 grounding & electrical safety fundamentals (public domain)"
-  - "Original engineering synthesis (public-domain lightning protection, GFI circuits, and electrical shop safety)"
+  - "47 CFR Part 1 (§ 1.1310 — Radiofrequency radiation exposure limits)"
+  - "FCC OET Bulletin 65 — Evaluating Compliance with FCC Guidelines for Human Exposure to Radiofrequency Electromagnetic Fields"
+
 ---
 
 Station reliability and personal survival depend on physical safeguards applied both outside at the tower base and inside at the service bench. Effective field practice combines **lightning grounding** and **shorted-stub coaxial protectors** with **Ground Fault Interrupter (GFI/GFCI)** AC receptacles, **power-tool eye protection**, and **Class C electrical fire** readiness—complementing the site standards in [Installation Codes & Procedures]({{< relref "/element-3/kt-80-installation-codes-procedures.md" >}}) and the bench rework habits in [Repair Procedures]({{< relref "/element-3/kt-79-repair-procedures.md" >}}).

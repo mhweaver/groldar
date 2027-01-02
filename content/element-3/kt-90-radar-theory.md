@@ -5,7 +5,7 @@ subelement: "O"
 subelement_title: "RADAR"
 key_topic: 90
 weight: 90
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "SHF marine pulse RADAR fundamentals: the 12.346 µs RADAR mile, pulse width, magnetron PRR, and echo-delay ranging."
 questions:
   - "3-90O1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine pulse radar timing & SHF physics)"
+  - "47 CFR Part 80 (§ 80.169 — Operators required to adjust transmitters or radar)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Shipboard **RADAR** (*Radio Detection and Ranging*) provides the microwave sensing that allows commercial vessels to navigate dense fog, narrow shipping lanes, and busy ports safely. A pulse radar fires brief bursts of microwave energy from a rotating directional antenna, listens during the quiet interval between pulses for faint echoes bouncing back off buoys, coastlines, and ships, and converts microsecond round-trip echo timing directly into nautical-mile target range—the foundation expanded across [Element 8: Ship Radar Endorsement]({{< relref "/element-8/_index.md" >}}).

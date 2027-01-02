@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 80
 weight: 80
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "100-pair and 25-pair telecom color codes, mobile cable routing, outdoor UV cable ties, rack plumb leveling, and marine SSB GTO-15 wiring."
 questions:
   - "3-80L1"
@@ -16,7 +16,10 @@ questions:
   - "3-80L6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain telecommunications 25-pair color codes, Motorola R56/site installation practices, and marine HF wiring)"
+  - "U.S. Navy NEETS Module 3 — Introduction to Circuit Protection, Control, and Measurement (NAVEDTRA 14175)"
+  - "U.S. Navy NEETS Module 4 — Introduction to Electrical Conductors, Wiring Techniques, and Schematic Reading (NAVEDTRA 14176)"
+  - "U.S. Navy NEETS Module 16 — Introduction to Test Equipment (NAVEDTRA 14188)"
+
 ---
 
 Commercial installations across telecom equipment rooms, fleet vehicles, radio towers, and ocean-going vessels follow established craft standards—including TIA telecom color codes, site grounding practices covered in [Safety Steps]({{< relref "/element-3/kt-100-safety-steps.md" >}}), and marine electrical rules.

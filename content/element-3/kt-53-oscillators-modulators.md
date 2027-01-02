@@ -5,7 +5,7 @@ subelement: "G"
 subelement_title: "Transmitters"
 key_topic: 53
 weight: 53
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "FM modulation index, Carson's bandwidth rule, PM independence from carrier frequency, and filter-method SSB generation."
 questions:
   - "3-53G1"
@@ -16,7 +16,10 @@ questions:
   - "3-53G6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 Two voice modulation architectures dominate commercial FCC radiotelephone operations: **Frequency Modulation (FM)** (along with **Phase Modulation, PM**) on VHF marine and UHF land-mobile channels, and **Single-Sideband Suppressed-Carrier (SSB)** on long-range MF/HF maritime and aviation circuits. Working with transmitter exciter stages—alongside the carrier [oscillators]({{< relref "/element-3/kt-43-oscillators.md" >}}) introduced earlier—requires calculating the **FM modulation index**, computing occupied **FM transmission bandwidth** via Carson's rule, recognizing how **phase modulation index** relates to RF carrier frequency, and tracing the **balanced modulator and filter** path that generates an SSB signal.

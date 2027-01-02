@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 43
 weight: 43
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Positive feedback oscillation conditions, Colpitts, Hartley, and Pierce oscillators, VCOs, and Figure 3F15."
 questions:
   - "3-43F1"
@@ -16,7 +16,9 @@ questions:
   - "3-43F6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain RF oscillator & superheterodyne block-diagram theory)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 Every superheterodyne receiver relies on an internal precision RF source—the **Local Oscillator (LO)**—to beat against incoming signals in the mixer and translate them to a fixed Intermediate Frequency, just as transmitters rely on carrier oscillators and synthesizers (explored further in [Oscillators & Modulators]({{< relref "/element-3/kt-53-oscillators-modulators.md" >}})) to generate assigned channels. Turning a DC power supply into a continuous, stable RF sine wave requires routing part of an amplifier's output back to its input in phase through a frequency-determining tank circuit or quartz crystal. This chapter covers the **positive feedback** condition for oscillation, the **Colpitts**, **Hartley**, and **Pierce** topologies, the **Voltage-Controlled Oscillator (VCO)** inside frequency synthesizers, and the Local Oscillator block in official FCC **Figure 3F15**.

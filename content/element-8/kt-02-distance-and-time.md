@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 2
 weight: 2
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "One-way (6.17 µs/NM) vs. round-trip RADAR mile (12.34 µs/NM) propagation constants, metric 150 m/µs ranging, and echo-delay calculations."
 questions:
   - "8-2A1"
@@ -15,9 +15,10 @@ questions:
   - "8-2A5"
   - "8-2A6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain electromagnetic ranging constants)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Every distance plotted on a marine radar PPI display is a microsecond time-of-flight measurement. Because microwave pulses propagate through the lower atmosphere at virtually the speed of light ($c = 300{,}000{,}000\text{ m/s} = 300\text{ meters}/\mu\text{s}$), converting elapsed echo time into nautical miles or meters relies on the timing constants introduced in [RADAR Theory]({{< relref "/element-3/kt-90-radar-theory.md" >}})—along with careful attention to whether a problem describes **one-way radio propagation** or a **two-way (out-and-back) radar echo**.

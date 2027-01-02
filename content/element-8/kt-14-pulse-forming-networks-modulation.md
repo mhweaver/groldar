@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 14
 weight: 14
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Guillemin pulse-forming networks (artificial delay/transmission lines) using series inductors and shunt capacitors, SCR/thyratron switching, and resonant charging choke voltage doubling."
 questions:
   - "8-14B1"
@@ -15,9 +15,10 @@ questions:
   - "8-14B5"
   - "8-14B6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain Guillemin PFN artificial delay lines & resonant choke charging)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Discharging a single ordinary capacitor into a magnetron produces an exponentially decaying pulse that causes the magnetron's frequency to drift as voltage drops. To keep the magnetron on a steady microwave frequency with a flat-topped rectangular pulse, [line-type modulators]({{< relref "/element-8/kt-13-modulation.md" >}}) mimic an open-ended coaxial transmission line using a compact ladder of lumped inductors and capacitors called a **Pulse Forming Network (PFN)**—also referred to as an **artificial transmission line** or **artificial delay line**.

@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Antenna Systems"
 key_topic: 42
 weight: 42
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Hollow rectangular waveguide metals, low loss, skin effect, quarter-wave stubs, J-hook probes, and stripline versus microstrip cross-sections."
 questions:
   - "8-42E1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
+  - "U.S. Navy NEETS Module 10 — Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Routing a 9.4 GHz X-band radar pulse 60 feet up a mast through ordinary solid-dielectric coaxial cable would dissipate most of the transmitted power as heat inside the dielectric and narrow center conductor. High-power marine radars therefore replace coax on long mast runs with hollow metal pipes called **waveguides** (introduced alongside coaxial lines in [Transmission Lines]({{< relref "/element-8/kt-40-transmission-lines.md" >}})). Key Topic 42 examines waveguide metals, the electromagnetic principles governing waveguide propagation, **J-hook** signal extraction, and planar **stripline** printed-circuit lines.

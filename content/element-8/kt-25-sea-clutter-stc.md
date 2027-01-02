@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 25
 weight: 25
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Sensitivity Time Control (STC): gain-vs-range suppression of close-in wave reflections (sea return) while preserving distant targets on the PPI scope."
 questions:
   - "8-25C1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar receiving systems)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 In rough seas, wind-driven wave crests surrounding a vessel reflect microwave energy back to the radar antenna from every azimuth out to several nautical miles. Left unattenuated, those close-in wave echoes saturate the center of the display and obscure buoys, channel markers, and small craft near the bow. **Sensitivity Time Control (STC)** suppresses that close-range clutter automatically by shaping receiver gain as a function of time after each transmit pulse.

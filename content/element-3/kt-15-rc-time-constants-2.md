@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 15
 weight: 15
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Why single, two-in-series, and two-in-parallel identical R and C networks share the exact same time constant τ."
 questions:
   - "3-15B1"

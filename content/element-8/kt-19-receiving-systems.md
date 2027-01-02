@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 19
 weight: 19
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Shipboard microwave radar receiver architecture: no front-end RF power amp, logarithmic non-saturating IF, video amp to display, and digital decision thresholds."
 questions:
   - "8-19C1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar receiving systems)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Within microseconds of a multi-kilowatt transmit burst, a marine radar receiver must detect a picowatt echo off a small wooden boat 20 miles away without overloading on a reflection from a steel vessel a few hundred yards off the beam. That extreme dynamic range and SHF operating band dictate a distinct superheterodyne architecture: no RF front-end amplifier, a diode mixer coupled straight to the duplexer, a logarithmic IF strip that resists saturation, a video amplifier feeding the display, and—in digital receivers—binary decision circuitry.

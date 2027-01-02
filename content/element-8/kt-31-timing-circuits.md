@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 31
 weight: 31
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Master timing circuit (synchronizer) outputting pulse or square-wave triggers to the modulator and sweep drive, independent of the antenna resolver."
 questions:
   - "8-31D1"
@@ -17,7 +17,7 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar display and control systems)"
+
 ---
 
 While [Timer - Trigger - Synchronizer Circuits]({{< relref "/element-8/kt-17-timer-trigger-synchronizer-circuits.md" >}}) introduced the master timer from the transmitter's perspective, this chapter examines the same **synchronizer** from the bridge display side. Using one sharp pulse or square-wave reference, the timing circuit locks the transmitter **modulator** and the display [sweep drive]({{< relref "/element-8/kt-30-video-amplifiers-and-sweep-circuits.md" >}}) into microsecond synchronization while remaining completely independent of the mechanically rotating antenna **resolver**.

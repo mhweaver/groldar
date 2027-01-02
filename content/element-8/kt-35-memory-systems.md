@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 35
 weight: 35
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Digitized 360° radar sweep split into 4,096 azimuth segments, DRAM periodic refresh, and dual-memory 2-sweep sea-clutter correlation."
 questions:
   - "8-35D1"
@@ -17,8 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar display and control systems)"
+
 ---
+
 Replacing dim analog phosphor displays with bright digital **raster-scan and LCD indicators** requires high-speed frame-buffer memory to hold incoming radar returns by range and bearing. Once echoes are stored digitally, the display processor can compare successive antenna sweeps to suppress transient sea clutter while keeping steady vessels and navigation aids clearly visible.
 
 ## Azimuth Digitization and Dynamic RAM (DRAM)

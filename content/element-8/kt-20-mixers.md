@@ -5,8 +5,8 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 20
 weight: 20
-status: "fact-checked"
-summary: "RADAR first-detector mixers: silicon crystal and PIN diodes, low-level frequency conversion, Fig. 8A1 Block 49, and zero IF output with no echo (Fig. 8C9)."
+status: "ai-reviewed"
+summary: "Radar first-detector mixers: silicon crystal and PIN diodes, low-level frequency conversion, Fig. 8A1 Block 49, and Fig. 8C9 mixer operation."
 questions:
   - "8-20C1"
   - "8-20C2"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar receiving systems)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Amplifying a faint 9.4 GHz microwave echo directly at RF is impractical in classic radar receivers, so the front end immediately heterodynes the incoming return down to a **30 MHz or 60 MHz Intermediate Frequency (IF)** inside the **RF mixer** (historically called the **first detector**). Understanding how microwave diodes perform low-level frequency conversion connects the duplexer output directly to the [local oscillator]({{< relref "/element-8/kt-21-local-oscillators.md" >}}) and explains both **Fig. 8A1** and **Fig. 8C9**.

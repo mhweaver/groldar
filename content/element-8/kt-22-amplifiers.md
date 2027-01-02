@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 22
 weight: 22
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Marine radar 30/60 MHz IF amplifier strip: adaptive short/long range bandwidth, 120 dB voltage gain math, logarithmic dynamic range, AGC/IAGC span, and overcoupling."
 questions:
   - "8-22C1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar receiving systems)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Because a classic marine radar omits RF amplification ahead of the crystal mixer, nearly all of the receiver's signal gain—boosting microvolt target echoes roughly a million times to volt-level pulses—takes place inside the multi-stage **Intermediate Frequency (IF) amplifier strip**. Here we examine standard radar IF frequencies, automatic range-linked bandwidth switching, logarithmic dynamic range, the $120\text{ dB}$ voltage gain calculation, typical AGC/IAGC control spans, and the instability caused by overcoupling.

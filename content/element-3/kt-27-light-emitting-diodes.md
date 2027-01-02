@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 27
 weight: 27
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "LED forward biasing, semiconductor bandgap color physics, standard 20 mA operating limits, series current-limiting resistors, and optoisolators."
 questions:
   - "3-27C1"
@@ -16,7 +16,10 @@ questions:
   - "3-27C6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 27 — 3-27C1 through 3-27C6)"
-  - "Original engineering synthesis (public-domain LED physics & current-limiting circuit design)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 7 — Introduction to Solid-State Devices and Power Supplies (NAVEDTRA 14179)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+
 ---
 
 Front-panel transmit/receive indicators, DSC alarm strobes, and internal optical isolation links all depend on **Light-Emitting Diodes (LEDs)**. Because an LED behaves as a semiconductor diode rather than a resistive filament lamp, connecting one directly across a 5 V or 12 V supply without current limiting destroys the junction in milliseconds. Reliable LED circuits depend on proper forward biasing, semiconductor bandgap materials that set emitted color, standard 20 mA operating limits, series current-limiting resistors, and light-tight pairings with [photoconductive devices]({{< relref "/element-3/kt-19-photoconductive-devices.md" >}}).

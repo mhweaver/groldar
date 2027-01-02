@@ -4,7 +4,7 @@ element: 3
 subelement: "M"
 subelement_title: "Communications Technology"
 weight: 13
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "How modern digital wireless systems share scarce spectrum, compress speech into coded bit streams, layer network protocols, and move radio processing from fixed hardware into SDR and DSP."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement M: Key Topics 82–84)"

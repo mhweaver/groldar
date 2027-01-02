@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 4
 weight: 4
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Duty cycle, peak power, average power, and equal-area pulse geometry linking pulse width and PRF to transmitter ratings."
 questions:
   - "8-4A1"
@@ -15,9 +15,10 @@ questions:
   - "8-4A5"
   - "8-4A6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain pulse radar duty-cycle & power math)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Pulse-radar power calculations link transmitter timing directly to magnetron thermal and RF output limits. Extending the duty-cycle trade-offs introduced in [Range, Pulse Width & Repetition Rate]({{< relref "/element-3/kt-92-range-pulse-width-repetition-rate.md" >}}), one pair of equations relates **Duty Cycle**, **Pulse Width (PW)**, **Pulse Repetition Frequency (PRF)** (or **Pulse Repetition Interval, PRI**), **Peak Power ($P_{\text{peak}}$)**, and **Average Power ($P_{\text{avg}}$)**. On the bench, this relationship lets a technician convert an average-reading RF calorimeter or power-meter measurement (such as $18\text{ W}$) into true magnetron peak pulse output ($20\text{ kW}$) to verify whether an aging magnetron still meets factory specifications.

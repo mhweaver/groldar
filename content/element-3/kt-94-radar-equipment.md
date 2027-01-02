@@ -5,7 +5,7 @@ subelement: "O"
 subelement_title: "RADAR"
 key_topic: 94
 weight: 94
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "TWT magnetic focusing, magnetron care, radar antenna safety (5.0 mW/cm² limit), and ARPA collision-avoidance inputs."
 questions:
   - "3-94O1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "U.S. Navy NEETS Module 11 & Module 18 (TWTs, magnetrons, radar safety — public domain)"
-  - "Original engineering synthesis (public-domain ARPA marine collision avoidance & microwave safety standards)"
+  - "47 CFR Part 80 (§ 80.169 — Operators required to adjust transmitters or radar)"
+  - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190)"
+
 ---
 
 Servicing a commercial vessel's radar follows a natural deck-to-bridge progression: inspecting microwave tubes in the transceiver cabinet, verifying RF safety clearances before energizing the scanner aloft, and confirming the navigation-sensor feeds entering the wheelhouse **ARPA** collision-avoidance computer.

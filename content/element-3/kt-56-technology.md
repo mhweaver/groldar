@@ -5,7 +5,7 @@ subelement: "G"
 subelement_title: "Transmitters"
 key_topic: 56
 weight: 56
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Transmitter ferrite isolators blocking IMD, push-pull even-harmonic cancellation, neutralization, and spread spectrum modulation."
 questions:
   - "3-56G1"
@@ -16,7 +16,10 @@ questions:
   - "3-56G6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 Modern commercial transmitters solve three distinct engineering problems beyond basic modulation: keeping the amplifier itself **stable and spectrally clean** (`neutralization` and `push-pull` cancellation), protecting co-located radios from **multi-transmitter site interference** (`ferrite isolators / terminated circulators`), and improving resilience against interference or fading through **wideband spread-spectrum modulation**.

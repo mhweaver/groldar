@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 38
 weight: 38
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Semiconductor memory types (RAM, DRAM refresh, non-volatile ROM), program/I/O terminology, and calculating memory cells from address and data pins."
 questions:
   - "3-38E1"
@@ -16,7 +16,9 @@ questions:
   - "3-38E6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement E, Key Topic 38 — 3-38E1 through 3-38E6)"
-  - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
+  - "U.S. Navy NEETS Module 13 — Introduction to Number Systems and Logic (NAVEDTRA 14185)"
+  - "U.S. Navy NEETS Module 22 — Introduction to Digital Computers (NAVEDTRA 14194)"
+
 ---
 
 Modern commercial radios store channel tables, MMSI/DSC identities, receiver tuning presets, DSP filter coefficients, and operating firmware inside semiconductor memory chips wired to the transceiver's processor buses. Distinguishing volatile **RAM** (including **DRAM** that requires periodic refresh) from fixed **ROM**, understanding **programs** and **I/O**, and calculating total storage cells from **address and data bus pin counts** are foundational skills across transceiver boards and digitized [radar memory systems]({{< relref "/element-8/kt-35-memory-systems.md" >}}).

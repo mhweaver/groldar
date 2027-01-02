@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Rules & Regulations"
 key_topic: 2
 weight: 2
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "When FCC operator licenses are required (or waived), MROP privileges in marine and aircraft service, eligibility rules, GMDSS staffing, and license posting."
 questions:
   - "1-2A1"

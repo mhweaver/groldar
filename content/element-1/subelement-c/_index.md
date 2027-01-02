@@ -4,7 +4,7 @@ element: 1
 subelement: "C"
 subelement_title: "Equipment Operations"
 weight: 3
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Hands-on marine VHF and MF/HF transceiver controls, channel and emission selection, on-air testing rules, and recognizing equipment faults."
 sources:
   - "2009 FCC Commercial Element 1 Question Pool (Subelement C: Key Topics 13–18)"

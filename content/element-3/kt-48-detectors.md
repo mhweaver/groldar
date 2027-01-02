@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 48
 weight: 48
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Demodulators matched by mode: AM diode envelope detector, SSB/CW product detector, and FM discriminator with CTCSS filter."
 questions:
   - "3-48F1"
@@ -16,7 +16,9 @@ questions:
   - "3-48F6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain AM, SSB, and FM demodulation theory)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 Even after the IF strip amplifies and filters a desired channel, the signal still rides on an ultrasonic intermediate frequency (such as 455 kHz or 10.7 MHz) far above human hearing. Converting that modulated IF wave back into spoken voice, Morse tones, or digital data is **detection** (or *demodulation*)—the **recovery of intelligence** from the modulated RF signal {{< q "3-48F6" >}}. Because AM, SSB/CW, and FM encode information onto an RF carrier in fundamentally different ways, each modulation mode requires a dedicated detector topology.

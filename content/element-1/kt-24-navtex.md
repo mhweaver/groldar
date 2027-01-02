@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Other Equipment"
 key_topic: 24
 weight: 24
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "International 518 kHz NAVTEX broadcasts, MSI delivery systems, single-letter message category filtering, 200–400 nm range, and nighttime sky-wave extension."
 questions:
   - "1-24D1"
@@ -56,7 +56,7 @@ During daylight, the ionosphere's **D-layer** absorbs MF sky waves, confining `5
 
 {{< diagram src="diagrams/e1-kt24/navtex-propagation-and-header.svg" caption="Figure 1. Daytime 518 kHz ground-wave footprint (200–400 NM) versus nighttime sky-wave skip after D-layer dissipation, paired with the four-character ZCZC B1B2B3B4 NAVTEX header structure." >}}
 
-> **Go deeper:** For emission modes, decoding, and receiver specifics alongside marine weather facsimile, see [Element 3: Weather Fax & NAVTEX]({{< relref "/element-3/kt-88-fax-navtex.md" >}}).
+> **Go deeper:** For emission modes, decoding, and receiver specifics alongside marine weather facsimile, see [Element 3: FAX, NAVTEX]({{< relref "/element-3/kt-88-fax-navtex.md" >}}).
 
 ## Onward to Element 3
 

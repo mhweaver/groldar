@@ -4,7 +4,7 @@ element: 8
 subelement: "B"
 subelement_title: "Transmitting Systems"
 weight: 2
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Tracing how a marine radar transmitter turns steady DC power into sharp, multi-kilowatt SHF pulses—linking synchronizer timing, PFN modulators, cavity magnetrons, switching supplies, and duplexers."
 sources:
   - "2009 FCC Commercial Element 8 Question Pool (updated 6 March 2024; Subelement B: Key Topics 11–18)"

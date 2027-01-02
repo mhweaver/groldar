@@ -19,7 +19,7 @@ This file defines the strict rules and repeatable workflow for authoring, review
 3. **Original, consistent vector art.**
    - Prefer scripted SVG generators under `scripts/diagrams/` using shared helpers in `scripts/diagrams/style.py`.
    - Output SVGs into `assets/diagrams/<slug>/` and embed via `{{< diagram src="diagrams/<slug>/<name>.svg" caption="..." >}}`.
-   - Use CSS custom properties (`--svg-*`) defined in `themes/groldar-classic/assets/css/main.css` (and preserved by any alternative theme) with light-mode fallbacks so diagrams automatically support both light and dark modes.
+   - Use CSS custom properties (`--svg-*`) defined in `themes/groldar-classic/assets/css/main.css` (and preserved by the active `themes/groldar-tufte/` theme and any alternative theme) with light-mode fallbacks so diagrams automatically support both light and dark modes.
    - Always commit **both** the Python generator script and the rendered `.svg` output.
 4. **Subpath-safe Hugo links, standalone themes & zero bloat.**
    - Always use `.RelPermalink` or `relURL` for internal links (GitHub Pages deploys under `/groldar/`, and theme demos under `/groldar/themes/<theme-name>/`).
@@ -114,7 +114,7 @@ Commit work in stages — **1 commit per page / Key Topic** — so any future ru
 4. **Write original textbook prose** in the target `.md` file:
    - Teach the concepts clearly in narrative ARRL-manual style so a reader genuinely understands *why* the answer is true.
    - For Key Topics, weave in `{{< q "ID" >}}` badges right where each concept is taught (every question in `questions:` referenced inline at least once), include a Quick Exam Checkpoints table, and end with `{{< pool-quiz >}}`.
-   - Use `{{< formula label="..." note="..." >}}...{{< /formula >}}` for key equations, `{{< diagram ... >}}` for SVGs, and `{{< mermaid ... >}}` only for simple flow/state diagrams when a scripted SVG isn't better.
+   - Use display `$$...$$` and inline `$...$` LaTeX (rendered to zero-JS MathML at build time via Hugo passthrough) for equations, `{{< diagram ... >}}` for SVGs, and `{{< mermaid ... >}}` only for simple flow/state diagrams when a scripted SVG isn't better.
 
 5. **Update `status:` to `"draft"`**, regenerate `PROGRESS.md`, and verify before committing:
    ```bash

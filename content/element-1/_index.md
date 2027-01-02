@@ -2,7 +2,7 @@
 title: "Element 1: Marine Radio Operator Permit (MROP)"
 element: 1
 weight: 1
-status: "fact-checked"
+status: "ai-reviewed"
 exam_meta: "Written exam · 24 questions · 18 correct (75%) to pass"
 summary: "Basic maritime radio law, operator licensing, distress and safety procedures, VHF/MF-HF operation, and GMDSS survival equipment under 47 CFR Parts 13 and 80."
 sources:

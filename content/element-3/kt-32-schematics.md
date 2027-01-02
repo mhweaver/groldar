@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Circuits"
 key_topic: 32
 weight: 32
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Schematic analysis and troubleshooting across coupling capacitors and official FCC Figures 3D7 through 3D11."
 questions:
   - "3-32D1"
@@ -16,7 +16,10 @@ questions:
   - "3-32D6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement D, Key Topic 32 — 3-32D1 through 3-32D6)"
-  - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+  - "U.S. Navy NEETS Module 9 — Introduction to Wave-Generation and Wave-Shaping Circuits (NAVEDTRA 14181)"
+
 ---
 
 Schematic analysis brings individual component rules and circuit theory together under realistic bench conditions. Five reference diagrams (**Figures 3D7 through 3D11**) tie these skills to practical faults and waveforms—moving from **DC bias and power-supply auditing**, to **current tracing and analog math**, to **passive waveshaping on the oscilloscope**. Verifying DC operating points before chasing AC signal faults and confirming component polarity form the foundation of systematic [troubleshooting]({{< relref "/element-3/kt-81-troubleshooting.md" >}}).

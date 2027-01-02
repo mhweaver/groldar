@@ -5,7 +5,7 @@ subelement: "O"
 subelement_title: "RADAR"
 key_topic: 92
 weight: 92
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Marine RADAR range-scale pairing rules relating short, medium, and long range to pulse width and pulse repetition rate."
 questions:
   - "3-92O1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar range-resolution & unambiguous-range physics)"
+  - "47 CFR Part 80 (§ 80.169 — Operators required to adjust transmitters or radar)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 When a bridge officer switches a marine radar's **Range Scale** control from a close $1.5\text{-mile}$ harbor view out to a $48\text{-mile}$ offshore search, the radar automatically switches both its **Pulse Width (PW)** and its **Pulse Repetition Rate (PRR)**. One physical trade-off governs every range scale—explored further in [Power, Pulse Width, PRR]({{< relref "/element-8/kt-04-power-pulse-width-prr.md" >}}) and [Range, Pulse Width, PRF]({{< relref "/element-8/kt-05-range-pulse-width-prf.md" >}}): short ranges call for narrow, rapid pulses, whereas long ranges call for wide, slow pulses.

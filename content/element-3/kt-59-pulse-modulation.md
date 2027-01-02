@@ -5,7 +5,7 @@ subelement: "H"
 subelement_title: "Modulation"
 key_topic: 59
 weight: 59
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Pulse-width (PWM), pulse-position (PPM), TDM-PCM clock synchronization, and peak versus average pulse power."
 questions:
   - "3-59H1"
@@ -16,7 +16,9 @@ questions:
   - "3-59H6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 Rather than transmitting a continuous RF wave, **pulse modulation** systems concentrate energy into brief, high-intensity bursts separated by quiet resting intervals. Depending on which pulse parameter carries the message—height, width, timing, or rate—those waveforms adapt naturally to switching power and audio stages, aircraft transponders, marine and aviation radar transmitters, and multi-channel digital telemetry links.

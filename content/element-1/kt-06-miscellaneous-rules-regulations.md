@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Rules & Regulations"
 key_topic: 6
 weight: 6
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "International regulations in open waters, supervising unlicensed speakers, ship inspection applications, authority of the master, operating position, and SOLAS thresholds."
 questions:
   - "1-6A1"

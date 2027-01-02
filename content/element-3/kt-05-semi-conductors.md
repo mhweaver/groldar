@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Principles"
 key_topic: 5
 weight: 5
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Diode PIV and junction-temperature forward-current limits, Zener MOSFET gate protection, N/P-channel JFETs, BJT configurations, and FET vs. BJT input impedance."
 questions:
   - "3-5A1"

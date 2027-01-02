@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 35
 weight: 35
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Positive vs. negative logic conventions, truth table definitions, and multi-gate tracing for official FCC Figures 3E12–3E14."
 questions:
   - "3-35E1"
@@ -16,7 +16,9 @@ questions:
   - "3-35E6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement E, Key Topic 35 — 3-35E1 through 3-35E6)"
-  - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
+  - "U.S. Navy NEETS Module 13 — Introduction to Number Systems and Logic (NAVEDTRA 14185)"
+  - "U.S. Navy NEETS Module 22 — Introduction to Digital Computers (NAVEDTRA 14194)"
+
 ---
 
 Physical digital circuits operate not on abstract symbols `1` and `0`, but on defined DC voltage bands—**HIGH** (more positive, such as $+5\text{ V}$ or $+3.3\text{ V}$) and **LOW** (closer to ground, such as $0\text{ V}$), as established for TTL in [Types of Logic]({{< relref "/element-3/kt-33-types-of-logic.md" >}}). Assigning those voltage levels to binary states under a positive- or negative-logic convention, documenting [logic gates]({{< relref "/element-3/kt-34-logic-gates.md" >}}) with truth tables, and tracing multi-gate schematics step by step are essential bench skills demonstrated across official FCC **Figures 3E12, 3E13, and 3E14**.

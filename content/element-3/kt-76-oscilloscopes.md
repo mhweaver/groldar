@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 76
 weight: 76
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Time-domain oscilloscopes vs. frequency-domain spectrum analyzers, 10:1 divider probes, bandwidth limits, and SSB envelope checks."
 questions:
   - "3-76L1"
@@ -16,7 +16,10 @@ questions:
   - "3-76L6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain oscilloscope architecture, 10:1 probes, and time- vs. frequency-domain analysis)"
+  - "U.S. Navy NEETS Module 3 — Introduction to Circuit Protection, Control, and Measurement (NAVEDTRA 14175)"
+  - "U.S. Navy NEETS Module 4 — Introduction to Electrical Conductors, Wiring Techniques, and Schematic Reading (NAVEDTRA 14176)"
+  - "U.S. Navy NEETS Module 16 — Introduction to Test Equipment (NAVEDTRA 14188)"
+
 ---
 
 An **oscilloscope** plots instantaneous voltage vertically against time horizontally, allowing a technician to inspect SSB voice envelopes, measure phase shifts between AC waveforms, verify digital clock edges, and check switching-regulator ripple. Reliable measurements depend on limiting circuit loading with a **10:1 divider probe**, understanding which internal stage sets the **maximum frequency response**, choosing between a time-domain scope and a frequency-domain **spectrum analyzer**, and recognizing the boundaries of what a scope can measure.

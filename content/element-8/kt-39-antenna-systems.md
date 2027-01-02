@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Antenna Systems"
 key_topic: 39
 weight: 39
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "End-fed slotted waveguide arrays, squint angle, frequency scan, and how antenna length controls horizontal beamwidth and bearing resolution."
 questions:
   - "8-39E1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
+  - "U.S. Navy NEETS Module 10 — Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Shipboard marine radar antennas shape high-power microwave pulses into a narrow horizontal fan beam and collect returning echoes for the transceiver. Modern commercial vessels rely almost universally on the **slotted waveguide array**, whose physical length governs horizontal beamwidth and **bearing resolution**, and whose end-fed slot geometry introduces a deliberate **squint angle** and **frequency scan** (see also [Antennas & Waveguides]({{< relref "/element-3/kt-93-antennas-waveguides.md" >}})).

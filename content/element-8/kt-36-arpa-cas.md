@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 36
 weight: 36
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Automatic Radar Plotting Aid (ARPA/CAS) target vectors, CPA, Trial Maneuver mode, GPS/gyro/speed-log inputs, LOG OUT alarm, and excluded anemometer."
 questions:
   - "8-36D1"
@@ -17,8 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar display and control systems)"
+
 ---
+
 In congested waterways, manually plotting dozens of surrounding vessels on a reflection plotter is slow and prone to error. An **ARPA (Automatic RADAR Plotting Aid)**—also referred to as a **CAS (Collision Avoidance System)**—automates target tracking by acquiring surrounding echoes, plotting speed and course **vectors**, calculating **Closest Point of Approach (CPA)** warnings, and simulating proposed course or speed changes in **Trial Mode**.
 
 ## ARPA Core Functions, Vectors, CPA, and Trial Maneuver Mode

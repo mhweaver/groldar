@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 19
 weight: 19
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "How illumination increases conductivity and drops resistance in semiconductors, and how optoisolators (optocouplers) use an LED and photosensitive device for galvanic isolation."
 questions:
   - "3-19C1"
@@ -16,7 +16,10 @@ questions:
   - "3-19C6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 19 — 3-19C1 through 3-19C6)"
-  - "Original engineering synthesis (public-domain optoelectronic semiconductor physics)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 7 — Introduction to Solid-State Devices and Power Supplies (NAVEDTRA 14179)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+
 ---
 
 Shipboard navigation networks, switching power supplies, and microprocessor-controlled transceivers routinely link high-voltage or electrically noisy stages to low-voltage logic—for example, passing [NMEA 0183]({{< relref "/element-3/kt-89-nmea-data.md" >}}) serial data between a GPS receiver and a marine VHF DSC radio, or feeding regulation error signals across the primary-to-secondary isolation barrier of a switch-mode supply. Tying those grounds directly together with copper wire invites ground loops and surge voltages that can corrupt data or damage the microcontroller. Optoelectronic components solve this by converting electricity into light and back into electricity inside a sealed package, relying on the **photoconductive effect** inside **optoisolators** (also called **optocouplers**) to transfer signals across complete galvanic isolation.

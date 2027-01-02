@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 16
 weight: 16
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Branch waveguide TR and ATR gas-discharge duplexer operation during transmit and receive intervals, plus the DC keep-alive voltage that partially ionizes the TR tube."
 questions:
   - "8-16B1"
@@ -15,9 +15,10 @@ questions:
   - "8-16B5"
   - "8-16B6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain gas-discharge TR/ATR radar duplexers)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 While solid-state [ferrite circulators]({{< relref "/element-8/kt-15-tr-atr-circulators-directional-couplers-1.md" >}}) perform antenna switching in modern radars, classic **gas-discharge TR and ATR waveguide duplexers** (introduced in [Marine RADAR Systems]({{< relref "/element-8/kt-01-marine-radar-systems.md" >}})) remain fundamental to Element 8 because their quarter-wave impedance switching principles govern both legacy gas tubes and modern TR-limiter protection circuits. Tracing how both tubes operate during transmit and receive, along with the role of the DC **keep-alive voltage**, clarifies how a shared waveguide protects the receiver without losing weak echoes.

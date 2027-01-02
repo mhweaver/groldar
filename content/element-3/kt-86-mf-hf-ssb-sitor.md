@@ -5,7 +5,7 @@ subelement: "N"
 subelement_title: "Marine"
 key_topic: 86
 weight: 86
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Marine HF SSB wiring diagnostics (dual fuses and GTO-15 backstay lead) and SITOR operating modes (ARQ, FEC, and SFEC)."
 questions:
   - "3-86N1"
@@ -17,7 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "ITU-R M.476 / M.625 (Direct-Printing Telegraph Equipment in the Maritime Mobile Service — public domain)"
-  - "Original engineering synthesis (public-domain marine HF SSB installation & SITOR NBDP networking)"
+  - "47 CFR Part 80 — Stations in the Maritime Services (Subpart W and general provisions, eCFR)"
+  - "USCG NAVCEN — Global Maritime Distress and Safety System (GMDSS), EPIRB, SART, and NAVTEX Documentation"
+
 ---
 
 Once a vessel sails more than 20 to 30 nautical miles offshore beyond VHF line-of-sight, **MF/HF Single-Sideband (SSB)** voice and **SITOR** (*Simplex Teletype Over Radio*, also called NBDP—Narrow-Band Direct Printing) provide long-range ionospheric communications across open ocean. While [MF-HF Equipment Controls]({{< relref "/element-1/kt-15-mf-hf-equipment-controls.md" >}}) and [MF-HF Frequency & Emission Selection]({{< relref "/element-1/kt-16-mf-hf-frequency-emission-selection.md" >}}) cover bridge operation, servicing a 150-watt marine HF installation demands familiarity with shipboard DC power-bus behavior, high-voltage antenna feed wiring, and SITOR's three error-control modes: **ARQ**, **FEC**, and **SFEC**.
@@ -28,8 +30,8 @@ Once a vessel sails more than 20 to 30 nautical miles offshore beyond VHF line-o
 
 A 150-watt marine HF SSB transceiver draws only 1–2 amperes on standby, yet surges to **25–30 amperes** on loud speech peaks—reflecting the voice-driven envelope behavior of [SSB modulation]({{< relref "/element-3/kt-58-ssb-modulation.md" >}}). Because boat DC wiring runs through battery switches and distribution panels, those heavy current swings create brief voltage transients plus a strong local RF field near the navigation station:
 
-- **Normal indicator behavior:** **Panel lamps flickering** with each spoken syllable is a normal occurrence during shipboard SSB voice tests {{< q "3-86N1" >}}, caused by DC bus voltage sag or local RF pickup.
-- **DC bus and tuner behavior:** The 25–30 A speech peaks produce a noticeable DC voltage drop rather than minimal sag; the DC ammeter deflects *upward* on speech peaks; and an automatic antenna tuner holds its stored match instead of re-cycling on every word.
+- **Normal indicator behavior:** **Panel lamps flickering or glowing slightly** with each spoken syllable is a normal occurrence during shipboard SSB voice tests {{< q "3-86N1" >}}, caused by heavy DC bus current draw (sag) or local RF pickup.
+- **DC bus and tuner behavior:** Under 25–30 A speech peaks, the DC ammeter deflects upward in step with voice modulation while an automatic antenna tuner holds its stored match between syllables.
 
 ### Apparent Low Voltage on Transmit: The Blown Black Negative Fuse
 

@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 9
 weight: 9
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Blocking oscillators, phantastron linear ramps, magnetron high-voltage safety, microprocessor architecture (Fig. 8A2), and coax termination (Fig. 8A3)."
 questions:
   - "8-9A1"
@@ -15,9 +15,10 @@ questions:
   - "8-9A5"
   - "8-9A6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain radar timing circuits, coax termination, and microprocessor architecture)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Radar timing, signal distribution, and digital control circuits tie the transmitter, antenna, and display into one synchronized instrument. **Blocking oscillators** generate sharp trigger pulses for the [Timer - Trigger - Synchronizer Circuits]({{< relref "/element-8/kt-17-timer-trigger-synchronizer-circuits.md" >}}), **phantastron** stages produce linear sweep ramps, and **51-ohm coaxial terminations** prevent pulse reflections along masthead cabling. Alongside these timing and interface circuits, servicing the magnetron requires recognizing that its grounded-anode construction places hazardous negative high voltage directly on the **filament**, while **Fig. 8A2** introduces the radar microprocessor architecture continued in [Circuits-2]({{< relref "/element-8/kt-10-circuits-2.md" >}}).

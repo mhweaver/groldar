@@ -5,7 +5,7 @@ subelement: "J"
 subelement_title: "Antennas"
 key_topic: 67
 weight: 67
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Commercial repeater ERP link-budget calculations summing duplexer, circulator, and feedline losses with antenna gain."
 questions:
   - "3-67J1"
@@ -16,7 +16,8 @@ questions:
   - "3-67J6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
+  - "U.S. Navy NEETS Module 10 — Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182)"
+
 ---
 
 Commercial FCC station authorizations for VHF/UHF repeaters, coast stations, and land-mobile base stations regulate **Effective Radiated Power (ERP)** rather than raw transmitter bench output alone. ERP is the net power radiated in the antenna's favored direction after subtracting losses through duplexers, [ferrite isolators and circulators]({{< relref "/element-3/kt-63-antenna-theory.md" >}}), and [coaxial feedlines]({{< relref "/element-3/kt-66-transmission-lines.md" >}}), and then adding the directional gain of the antenna. Using the decibel power relationships from [Power Relationships]({{< relref "/element-3/kt-13-power-relationships.md" >}}), every repeater ERP problem reduces to a straightforward two-step calculation.
@@ -31,7 +32,7 @@ $$\text{ERP} = P_{\text{TX}} \times 10^{(\text{dB}_{\text{net}} / 10)}$$
 
 ### Mental-Math Multiplier Table
 
-Each link-budget combination evaluates to one of six net decibel values (`-3, -2, -1, 0, +1, +3 dB`):
+Common net decibel values in simple repeater link budgets include `-3`, `-2`, `-1`, `0`, `+1`, and `+3 dB`:
 
 | Net System Gain ($\text{dB}_{\text{net}}$) | Exact Power Multiplier ($10^{\text{dB}/10}$) | Approximate Scaling |
 | :---: | :---: | :--- |

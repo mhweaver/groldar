@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 3
 weight: 3
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "SHF marine radar frequency allocation, S-band weather penetration vs. X-band resolution, and microwave wavelength shortcuts."
 questions:
   - "8-3A1"
@@ -15,9 +15,10 @@ questions:
   - "8-3A5"
   - "8-3A6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain S-band vs. X-band marine radar propagation)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Large ocean-going vessels typically mount two independent marine radars on the mast: a wide **S-band** scanner and a more compact **X-band** scanner. Both operate within the **SHF (Super High Frequency)** microwave spectrum introduced in [RADAR Theory]({{< relref "/element-3/kt-90-radar-theory.md" >}}), yet their wavelengths behave very differently in heavy rain, sea spray, and congested harbor channels.

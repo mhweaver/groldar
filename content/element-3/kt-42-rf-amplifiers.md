@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 42
 weight: 42
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Preselector front-end selectivity, low-noise GaAsFET RF amplifiers, and balancing RF gain against mixer IMD."
 questions:
   - "3-42F1"
@@ -16,7 +16,9 @@ questions:
   - "3-42F6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain VHF/UHF low-noise RF front-end design)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 After leaving the antenna feedline, an incoming radio wave first encounters the **front-end RF amplifier**. Although it might seem intuitive that this stage provides most of a receiver's amplification, modern superheterodyne receivers generate nearly all of their voltage gain downstream in the IF strip. Instead, a well-designed VHF or UHF RF stage establishes a low **noise figure** so faint signals clear the noisy first mixer, pairs with a **preselector** for front-end selectivity and image rejection, and limits gain carefully to prevent intermodulation distortion from strong nearby transmitters.

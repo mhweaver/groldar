@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Rules & Regulations"
 key_topic: 5
 weight: 5
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Mandatory log entry fields, test-logging cadence, GMDSS log location, key-letter abbreviations, and the VHF Safety logging exception."
 questions:
   - "1-5A1"

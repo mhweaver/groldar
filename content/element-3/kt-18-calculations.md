@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 18
 weight: 18
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Bench design calculations for Zener midpoint biasing, transformer impedance-matching turns ratios, percent voltage regulation, and conductance."
 questions:
   - "3-18B1"

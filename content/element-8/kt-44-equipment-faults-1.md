@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 44
 weight: 44
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Visual PPI screen fault diagnosis: STC blank center, oval range rings, slow TR recovery, concave pier, fixed bright ring, and missing memory block."
 questions:
   - "8-44F1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
+  - "47 CFR Part 80 (§ 80.169 — Operators required for ship radar maintenance)"
+
 ---
 
 Visual distortions on a Plan Position Indicator (PPI) or raster-scan radar display often identify a misadjusted front-panel control or failing circuit before test instruments are connected. By matching each geometric anomaly on screen to the timing, sweep, duplexer, receiver, or memory stage that builds that portion of the picture, a technician can isolate display faults systematically.
@@ -28,8 +29,8 @@ Visual distortions on a Plan Position Indicator (PPI) or raster-scan radar displ
 Consider a circular blank hole around the center of the PPI screen (for example, from `0` to `1.5 NM`) where both targets and sea return are missing, and notice that switching from the `3-mile` scale to the `12-mile` scale makes that blank circle shrink physically on the screen—showing that the blind interval lasts a *fixed number of microseconds* immediately following each transmit pulse.
 
 Two distinct faults—one operator setting and one failed hardware component—produce this exact fixed-time close-in blind spot:
-* **Misadjusted front-panel control:** Turning [Sensitivity Time Control (STC)]({{< relref "/element-8/kt-25-sea-clutter-stc.md" >}}) up excessively drives close-in IF receiver gain to minimum for the first several microseconds after transmission, erasing all close-range targets. When a center blank spot shrinks as the range scale increases, check the **STC control** {{< q "8-44F1" >}}.
-* **Defective hardware component:** If reducing the STC control still leaves that blank circle at the center, the gas-filled [TR (or TRL limiter) cell]({{< relref "/element-8/kt-16-tr-atr-circulators-directional-couplers-2.md" >}}) has developed excessive de-ionization recovery time, remaining ionized and shorted long after the transmit pulse ends and blinding the receiver for the first few miles—pointing directly to a defective **TR (TRL) cell** {{< q "8-44F3" >}}.
+- **Misadjusted front-panel control:** Turning [Sensitivity Time Control (STC)]({{< relref "/element-8/kt-25-sea-clutter-stc.md" >}}) up excessively drives close-in IF receiver gain to minimum for the first several microseconds after transmission, erasing all close-range targets. When a center blank spot shrinks as the range scale increases, check the **STC control** {{< q "8-44F1" >}}.
+- **Defective hardware component:** If reducing the STC control still leaves that blank circle at the center, the gas-filled [TR (or TRL limiter) cell]({{< relref "/element-8/kt-16-tr-atr-circulators-directional-couplers-2.md" >}}) has developed excessive de-ionization recovery time, remaining ionized and shorted long after the transmit pulse ends and blinding the receiver for the first few miles—pointing directly to a defective **TR (TRL) cell** {{< q "8-44F3" >}}.
 
 ### Oval-Shaped Range Rings
 Fixed range rings are timed at uniform intervals and should appear circular on a calibrated PPI. If range rings stretch vertically or horizontally into ovals, the horizontal ($X$) and vertical ($Y$) deflection amplitudes are unequal, pointing to a fault in the **sweep generation circuit** {{< q "8-44F2" >}} (covered in [Video Amplifiers and Sweep Circuits]({{< relref "/element-8/kt-30-video-amplifiers-and-sweep-circuits.md" >}})).

@@ -5,7 +5,7 @@ subelement: "I"
 subelement_title: "Power Sources"
 key_topic: 61
 weight: 61
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Battery runtime watt-hour budgeting and equivalent circuit calculations with internal series resistance."
 questions:
   - "3-61I1"
@@ -16,7 +16,9 @@ questions:
   - "3-61I6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
+  - "U.S. Navy NEETS Module 1 — Introduction to Matter, Energy, and Direct Current (NAVEDTRA 14173)"
+  - "U.S. Navy NEETS Module 5 — Introduction to Generators and Motors (NAVEDTRA 14177)"
+
 ---
 
 Evaluating a reserve battery bank under real shipboard loads requires moving beyond the resting cell voltages covered in [Batteries-1]({{< relref "/element-3/kt-60-batteries-1.md" >}}). In practice, technicians budget total runtime in watt-hours across combined transmitter, receiver, and radar loads—a core requirement of GMDSS reserve planning in [Power Sources]({{< relref "/element-1/kt-20-power-sources.md" >}})—and account for the battery's **internal series resistance ($R_{\text{int}}$)** using [Ohm's Law]({{< relref "/element-3/kt-09-ohms-law-1.md" >}}) to determine exact circuit current.

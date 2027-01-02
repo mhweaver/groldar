@@ -5,7 +5,7 @@ subelement: "N"
 subelement_title: "Marine"
 key_topic: 85
 weight: 85
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Marine VHF band standards: 25 kHz spacing, ±5 kHz deviation, Ch. 16 distress, Ch. 70 DSC, USA-INT simplex/duplex switch, and GPS verification."
 questions:
   - "3-85N1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "47 CFR Part 80 (Maritime Radio Services — public domain)"
-  - "Original engineering synthesis (public-domain marine VHF FM & DSC operational standards)"
+  - "USCG NAVCEN — Global Maritime Distress and Safety System (GMDSS), EPIRB, SART, and NAVTEX Documentation"
+
 ---
 
 Commercial tugs, ferries, cargo vessels, and coastal craft rely on the **VHF Marine Band** ($156\text{–}162\text{ MHz}$) for harbor traffic control, bridge-to-bridge navigation safety, weather bulletins, and emergency alerting. Unlike land-mobile public safety systems that migrated to narrowband $12.5\text{ kHz}$ channels, international maritime VHF retains standardized wideband FM parameters worldwide so any vessel can communicate reliably with coast stations and passing ships. While [VHF equipment controls]({{< relref "/element-1/kt-13-vhf-equipment-controls.md" >}}) and [VHF channel selection]({{< relref "/element-1/kt-14-vhf-channel-selection.md" >}}) cover watchstanding procedures, technician-level installation and bench alignment center on channel spacing, FM deviation limits, protected distress channels, mode switching, and DSC position verification.

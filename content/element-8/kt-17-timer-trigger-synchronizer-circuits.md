@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 17
 weight: 17
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "RADAR triggering section (synchronizer/timer) origin, single-swing blocking oscillator precision timing, PRR generation, range markers, and CRT blanking/unblanking pulses."
 questions:
   - "8-17B1"
@@ -15,9 +15,10 @@ questions:
   - "8-17B5"
   - "8-17B6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain radar synchronizer, blocking oscillator, and CRT blanking/unblanking)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 For a marine radar to measure range accurately, the modulator, magnetron, range-ring generator, sweep deflection coils, and display must all operate within fractions of a microsecond of one another. As introduced in [Marine RADAR Systems]({{< relref "/element-8/kt-01-marine-radar-systems.md" >}}) and examined from the display perspective in [Timing Circuits]({{< relref "/element-8/kt-31-timing-circuits.md" >}}), this master clock module is called interchangeably the **timer**, **triggering section**, or **synchronizer**.

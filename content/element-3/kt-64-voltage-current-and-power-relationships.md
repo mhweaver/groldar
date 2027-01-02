@@ -5,7 +5,7 @@ subelement: "J"
 subelement_title: "Antennas"
 key_topic: 64
 weight: 64
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Half-wave dipole voltage and current standing waves, SWR and net radiated power, line current math, and harmonic attenuation in dB."
 questions:
   - "3-64J1"
@@ -16,7 +16,8 @@ questions:
   - "3-64J6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
+  - "U.S. Navy NEETS Module 10 — Introduction to Wave Propagation, Transmission Lines, and Antennas (NAVEDTRA 14182)"
+
 ---
 
 Along a resonant half-wave wire antenna, RF voltage and current are not uniform from end to end—they form spatial standing waves that dictate where high-voltage end insulators must be placed to prevent RF arcs or burns. On the [transmission line]({{< relref "/element-3/kt-66-transmission-lines.md" >}}) feeding that antenna, directional wattmeters measure forward and reflected power so technicians can evaluate standing wave ratio (SWR), compute line current from [radiation resistance]({{< relref "/element-3/kt-63-antenna-theory.md" >}}) and characteristic impedance, and verify harmonic suppression in decibels.

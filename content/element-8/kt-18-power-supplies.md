@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 18
 weight: 18
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Modern RADAR switching power supplies, PWM duty-cycle response to load impedance, high efficiency vs. linear regulators, power MOSFET switching and gate punch-through, and resonant charging benefits."
 questions:
   - "8-18B1"
@@ -15,9 +15,10 @@ questions:
   - "8-18B5"
   - "8-18B6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain PWM switching power supplies, power MOSFETs, and resonant charging)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Shipboard radar transmitters depend on two complementary power architectures: **resonant high-voltage charging** for the modulator and **Pulse-Width-Modulated (PWM) switching power supplies** driven by **power MOSFETs** for the supporting rails. Compared with bulky 60 Hz linear supplies, switching supplies deliver high wattage in a compact, cool-running chassis—provided technicians understand how PWM duty cycle responds to changing load impedance and how power MOSFETs operate and fail.

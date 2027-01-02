@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 47
 weight: 47
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Low-pass, high-pass, band-pass, and band-stop curves (Figure 3F16) plus Butterworth, Constant-k, and m-derived filters."
 questions:
   - "3-47F1"
@@ -16,7 +16,9 @@ questions:
   - "3-47F6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain passive & crystal RF filter theory)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 Frequency-selective filters shape the spectrum throughout every radio transceiver. At a transmitter output, a **low-pass filter** passes the fundamental signal while blocking second and third harmonics; inside an SSB transceiver, a narrow **crystal band-pass filter** isolates a single voice sideband; and in a multi-transmitter installation, a **band-stop (notch) filter** attenuates a co-located interfering signal. Drawing on the resonant behavior of [R-L-C Circuits]({{< relref "/element-3/kt-29-r-l-c-circuits.md" >}}), this chapter classifies the fundamental filter response curves (**Figure 3F16**), specifies SSB crystal filter bandwidth, and completes the comparison among **Butterworth**, **constant-k**, and **m-derived** topologies introduced in [Filters and IF Amplifiers]({{< relref "/element-3/kt-46-filters-and-if-amplifiers.md" >}}).

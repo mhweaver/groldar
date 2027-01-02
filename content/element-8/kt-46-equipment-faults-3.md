@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 46
 weight: 46
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Silicon mixer crystal diode ohmmeter checks, crystal/TR pair replacement, zero mixer current causes, weak magnetron magnet overcurrent, and missing small targets."
 questions:
   - "8-46F1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
+  - "47 CFR Part 80 (§ 80.169 — Operators required for ship radar maintenance)"
+
 ---
 
 When buoys and small coastal craft disappear from the display while large landmasses remain visible, overall loop sensitivity—transmitted power, IF gain, and front-end tuning—has degraded. Missing small targets most likely point to the **magnetron**, the **IF amplifier**, or **receiver tuning** {{< q "8-46F4" >}}. Component-level checks then isolate whether the fault sits inside the receiver front end or the transmitter magnetron.

@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 37
 weight: 37
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Switching display PSU chain: raw DC, chopper, 18 kHz inverter, ferrite transformer, +5 V logic, ±12 V analog/sweep, and 17 kV tripler CRT anode."
 questions:
   - "8-37D1"
@@ -17,8 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar display and control systems)"
+
 ---
+
 Inside the bridge console of a shipboard CRT radar, a dedicated **switching power supply** converts the vessel's AC or DC mains into three distinct voltage tiers: **`+5 V DC`** for digital logic and memory, dual-polarity **`±12 V DC`** for analog video and sweep circuits, and **`17 kV DC`** for the CRT final accelerating anode. Tracing this power chain from raw DC input through the **chopper**, **18 kHz inverter**, and **high-voltage tripler** clarifies both normal operation and fault isolation.
 
 ## Display Power Supply Output Rails

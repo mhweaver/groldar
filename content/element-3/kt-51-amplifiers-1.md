@@ -5,7 +5,7 @@ subelement: "G"
 subelement_title: "Transmitters"
 key_topic: 51
 weight: 51
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Amplifier Classes A, AB, B, and C: bias points relative to cutoff, conduction angles, linearity, and efficiency trade-offs."
 questions:
   - "3-51G1"
@@ -16,7 +16,10 @@ questions:
   - "3-51G6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 Inside a commercial marine or aviation transceiver, different amplifier stages require very different biasing strategies. An audio preamplifier or a 150-watt HF single-sideband (SSB) linear amplifier must preserve the exact shape and amplitude envelope of a voice signal without splattering distortion across neighboring channels. By contrast, a 25-watt VHF FM marine transmitter radiates a constant-amplitude carrier, so its final RF power amplifier does not need to reproduce amplitude swings and can be biased to convert DC supply power into RF output with minimal wasted heat. Engineers organize these biasing trade-offs into four standard operating classes—**Class A**, **Class AB**, **Class B**, and **Class C**—building on the semiconductor biasing states covered in [Transistors-2]({{< relref "/element-3/kt-26-transistors-2.md" >}}).

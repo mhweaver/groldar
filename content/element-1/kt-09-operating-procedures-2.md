@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Communications Procedures"
 key_topic: 9
 weight: 9
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Public coast-station protection, 15-minute telephony ID rules, calling-channel timing limits, listening before transmitting, working-frequency calls, and phonetic alphabet."
 questions:
   - "1-9B1"

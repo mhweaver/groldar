@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Principles"
 key_topic: 7
 weight: 7
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Generating a 360-degree sine wave from uniform circular motion, square wave symmetry and odd harmonics, and sawtooth rise/fall times with all harmonics."
 questions:
   - "3-7A1"

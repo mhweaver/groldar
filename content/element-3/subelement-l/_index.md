@@ -4,7 +4,7 @@ element: 3
 subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 weight: 12
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Translating radio theory into bench and field craft—selecting time- and frequency-domain instruments, running standardized compliance tests, executing clean rework and installations, and isolating real faults."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement L: Key Topics 74–81)"

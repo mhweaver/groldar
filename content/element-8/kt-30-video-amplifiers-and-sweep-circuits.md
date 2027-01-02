@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 30
 weight: 30
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Parallel CRT display drive paths: composite video amplifier feeding the cathode versus sweep generator/amplifier driving 2 deflection coils."
 questions:
   - "8-30D1"
@@ -17,7 +17,7 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar display and control systems)"
+
 ---
 
 Painting a target echo at the correct range and bearing on a [CRT display]({{< relref "/element-8/kt-29-displays.md" >}}) requires two separate, parallel signal paths that meet only at the tube itself. The **video amplifier** path—continuing from the receiver's second detector in [Detectors - Video Amplifiers]({{< relref "/element-8/kt-23-detectors-video-amplifiers.md" >}})—controls electron-beam *brightness* at the cathode, while the **sweep generator and sweep amplifier** path controls beam *position* through the magnetic deflection coils around the CRT neck.

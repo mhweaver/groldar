@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Principles"
 key_topic: 8
 weight: 8
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Conductor area vs. resistance (R = ρL/A), descending metal conductivity ranking, RMS heating equivalence, reactive power exchange, true power, and maximum power transfer."
 questions:
   - "3-8A1"

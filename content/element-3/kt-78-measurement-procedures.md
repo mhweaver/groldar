@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 78
 weight: 78
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "12 dB SINAD sensitivity, modulation-acceptance bandwidth, ±5.0 kHz wideband FM deviation, CDMA power pitfalls, P25 monitoring, and IR programming."
 questions:
   - "3-78L1"
@@ -16,7 +16,10 @@ questions:
   - "3-78L6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain TIA-603 FM receiver testing, P25/CDMA metrology, and radio programming)"
+  - "U.S. Navy NEETS Module 3 — Introduction to Circuit Protection, Control, and Measurement (NAVEDTRA 14175)"
+  - "U.S. Navy NEETS Module 4 — Introduction to Electrical Conductors, Wiring Techniques, and Schematic Reading (NAVEDTRA 14176)"
+  - "U.S. Navy NEETS Module 16 — Introduction to Test Equipment (NAVEDTRA 14188)"
+
 ---
 
 Calibrated bench tools from [Test Equipment]({{< relref "/element-3/kt-75-test-equipment.md" >}}) and [Indicating Meters]({{< relref "/element-3/kt-74-indicating-meters.md" >}}) only yield repeatable results when paired with standardized test protocols—such as TIA/EIA-603 land-mobile FM procedures—and an awareness of where legacy analog meters fail on digital waveforms.

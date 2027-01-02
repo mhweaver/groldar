@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 29
 weight: 29
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Classic 10–50 kV CRT with aquadag coating, clocked raster-scan geometry with address bus, and >200 PPI LCD molecular alignment."
 questions:
   - "8-29D1"
@@ -17,7 +17,7 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar display and control systems)"
+
 ---
 
 Marine radar display systems convert microsecond target echoes into a clear navigational picture on the bridge. Over the evolution of shipboard radar, displays have progressed across three generations: vintage analog radial-sweep **Cathode Ray Tubes (CRTs)** requiring a dark viewing hood in daylight, digital-memory **raster-scan CRTs** that refresh continuously like a computer monitor, and modern daylight-viewable **Liquid Crystal Displays (LCDs)**.

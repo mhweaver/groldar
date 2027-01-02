@@ -5,8 +5,8 @@ subelement: "G"
 subelement_title: "Transmitters"
 key_topic: 54
 weight: 54
-status: "fact-checked"
-summary: "L, Pi, and Pi-L RF output impedance-matching networks, resonance (X_C = X_L), and harmonic suppression."
+status: "ai-reviewed"
+summary: "L, Pi, and Pi-L RF output impedance-matching networks, reactive cancellation at resonance, and harmonic suppression."
 questions:
   - "3-54G1"
   - "3-54G2"
@@ -16,7 +16,10 @@ questions:
   - "3-54G6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain radio, modulation & power-source theory)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+  - "U.S. Navy NEETS Module 12 — Modulation Principles (NAVEDTRA 14184)"
+  - "U.S. Navy NEETS Module 17 — Radio-Frequency Communications Principles (NAVEDTRA 14189)"
+
 ---
 
 An RF power transistor or vacuum tube rarely exhibits a $50\ \Omega$ output impedance: a 12 V mobile solid-state amplifier might present $3\text{ to }5\ \Omega$, whereas a high-voltage vacuum-tube HF linear stage may present $2{,}500\ \Omega$. To transform that output impedance to a $50\ \Omega$ [transmission line]({{< relref "/element-3/kt-66-transmission-lines.md" >}}) for maximum power transfer—while attenuating 2nd, 3rd, and higher harmonics to meet FCC spurious-emission limits—transmitters place a resonant reactive matching network between the final amplifier and the feedline.

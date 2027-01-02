@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 15
 weight: 15
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Non-reciprocal ferrite circulator duplexers as phase shifters replacing TR cells, cylindrical cavity E/H-field geometry, and -30 dB directional coupler power sampling."
 questions:
   - "8-15B1"
@@ -15,9 +15,10 @@ questions:
   - "8-15B5"
   - "8-15B6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 11 — Microwave Principles & Module 18 — Radar Principles (public domain)"
-  - "Original engineering synthesis (public-domain microwave ferrite circulators, resonant cavities, and directional couplers)"
+  - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190)"
+
 ---
 
 As introduced in [Marine RADAR Systems]({{< relref "/element-8/kt-01-marine-radar-systems.md" >}}), a single-antenna radar relies on a **duplexer** to route high-power transmit pulses to the scanner while protecting the sensitive receiver front end. Part 1 here covers modern solid-state **ferrite circulators** (along with resonant cavities and **directional couplers** used for RF monitoring); [Part 2]({{< relref "/element-8/kt-16-tr-atr-circulators-directional-couplers-2.md" >}}) follows with the legacy gas-discharge **TR and ATR tubes** they replace.

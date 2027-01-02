@@ -5,7 +5,7 @@ subelement: "P"
 subelement_title: "Satellite"
 key_topic: 96
 weight: 96
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "INMARSAT geostationary ocean regions, coverage limits (~70°N–70°S), INMARSAT-C/B basics, and line-of-sight obstructions."
 questions:
   - "3-96P1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "USCG NAVCEN GMDSS Systems Documentation (public domain)"
-  - "Original engineering synthesis (public-domain geostationary maritime satellite orbital mechanics)"
+  - "U.S. Government GPS.gov — Space Segment and Augmentation Overview"
+
 ---
 
 **INMARSAT** provides the primary geostationary satellite communications backbone for [GMDSS]({{< relref "/element-1/kt-12-gmdss.md" >}}) Sea Area A3, linking vessels across the Atlantic, Pacific, and Indian Oceans to shore telephone networks, data services, and Rescue Coordination Centers. Because geostationary spacecraft orbit in the equatorial plane at the same angular rate as Earth's rotation, each satellite appears fixed over a single longitude, allowing a vessel's Ship Earth Station (SES) to maintain a continuous link across an ocean transit.

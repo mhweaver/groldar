@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 22
 weight: 22
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Zener diodes as stable voltage references, linear series-pass and three-terminal IC regulators, and high-efficiency PWM switching regulators."
 questions:
   - "3-22C1"
@@ -16,7 +16,10 @@ questions:
   - "3-22C6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 22 — 3-22C1 through 3-22C6)"
-  - "Original engineering synthesis (public-domain power-supply regulation & Zener diode engineering)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 7 — Introduction to Solid-State Devices and Power Supplies (NAVEDTRA 14179)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+
 ---
 
 An unregulated rectifier-and-capacitor supply sags whenever a marine HF transmitter hits voice peaks and rises when a vessel's alternator speeds up or shore power fluctuates. Frequency synthesizers, oscillators, microprocessors, and RF bias networks require steady supply rails, because even slight ripple on a VCO rail modulates hum onto the transmitted carrier. **Electronic voltage regulators** hold DC output steady against both **line variations** (input supply changes) and **load variations** (current demand swings), using **Zener diodes** as voltage references inside **linear**, **three-terminal IC**, and **switching** architectures.

@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 27
 weight: 27
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "RADAR noise and interference diagnostics: thermal receiver noise, masking small targets, erratic LCD intensity, isolation mitigation, weather/sea return, and comm-RX tone."
 questions:
   - "8-27C1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar receiving systems)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Receiver sensitivity and target readability depend on controlling both internal electronic noise and external electromagnetic or environmental clutter. Diagnosing radar interference covers the thermal origin of receiver noise, its masking effect on faint echoes, its appearance on an LCD indicator, the role of electrical and physical isolation, dominant maritime clutter sources, and how leaked radar pulses sound in nearby shipboard communications receivers.

@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 1
 weight: 1
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Shipboard pulse radar architecture, the radar range equation, peak vs. average power, recovery time, synchronizer timing, and duplexer operation."
 questions:
   - "8-1A1"
@@ -15,9 +15,10 @@ questions:
   - "8-1A5"
   - "8-1A6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine pulse radar system theory)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Earning the FCC **Ship RADAR Endorsement (Element 8)** builds directly on the introductory pulse-radar concepts in [RADAR Theory]({{< relref "/element-3/kt-90-radar-theory.md" >}}), extending them down to waveguide hardware, display timing, and shipboard fault diagnosis. Every pulse radar operates as a closed timing loop governed by the physical factors that control echo strength, the limits on **maximum range** versus **minimum range**, the distinction between **peak power** and **average power**, and the microsecond coordination of transmitter, receiver, and indicator.

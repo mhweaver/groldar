@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 48
 weight: 48
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Preventive RADAR maintenance covering rusty dishes, echo boxes, clean waveguide interiors, oscilloscope servicing, non-magnetic tools, and water-in-waveguide rings."
 questions:
   - "8-48F1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar antenna, waveguide, maintenance, and safety systems)"
+  - "47 CFR Part 80 (§ 80.169 — Operators required for ship radar maintenance)"
+
 ---
 
 Routine preventive maintenance keeps marine radar sensitivity and ranging accuracy within specification despite salt spray, vibration, and thermal cycling. Effective shipboard servicing relies on time-domain waveform inspection, non-magnetic tooling around magnetrons, resonant echo-box benchmarking, spotless waveguide interiors, corrosion-free dishes, and recognizing water-in-waveguide artifacts on the PPI.

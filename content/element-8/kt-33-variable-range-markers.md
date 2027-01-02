@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 33
 weight: 33
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Single adjustable dashed VRM ring controlled by a panel potentiometer and digital shift register, fed to the video amplifier and calibrated against fixed rings."
 questions:
   - "8-33D1"
@@ -17,7 +17,7 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar display and control systems)"
+
 ---
 
 While [Fixed Range Markers]({{< relref "/element-8/kt-32-fixed-range-markers.md" >}}) provide discrete concentric reference rings, restricted-water navigation often requires a continuous measurement to a specific target. Every commercial marine radar therefore includes a **Variable Range Marker (VRM)**—a single expandable dashed circle that the watch officer adjusts until it touches the inner leading edge of a target echo, providing an immediate distance readout.

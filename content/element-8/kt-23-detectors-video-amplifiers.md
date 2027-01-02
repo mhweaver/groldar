@@ -5,8 +5,8 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 23
 weight: 23
-status: "fact-checked"
-summary: "RADAR second (diode) detector, broadband video amplifier location and inputs (range, brilliance, contrast — not resolver), and inductive peaking compensation."
+status: "ai-reviewed"
+summary: "Radar second (diode) detector, broadband video amplifier signal-chain placement and brightness inputs, and inductive peaking compensation."
 questions:
   - "8-23C1"
   - "8-23C2"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar receiving systems)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 At the output of the 30 MHz or 60 MHz IF strip, each returning echo is still a brief burst of high-frequency IF cycles. Because a bridge CRT or digital display requires baseband DC voltage pulses rather than raw IF carrier, the **second (video) detector** extracts the pulse envelope and hands it off to the **broadband video amplifier** to build the final brightness drive for the indicator.

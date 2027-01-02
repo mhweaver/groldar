@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 28
 weight: 28
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Forward-biased diode impedance, CMOS acronym and ESD handling, electromechanical relays, the piezoelectric effect, and the Pierce crystal oscillator."
 questions:
   - "3-28C1"
@@ -16,7 +16,10 @@ questions:
   - "3-28C6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 28 — 3-28C1 through 3-28C6)"
-  - "Original engineering synthesis (public-domain semiconductor, electromechanical, and crystal oscillator fundamentals)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 7 — Introduction to Solid-State Devices and Power Supplies (NAVEDTRA 14179)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+
 ---
 
 Practical radio maintenance and circuit design draw on a diverse group of foundational components beyond standard amplifiers and rectifiers: the low-impedance behavior of a forward-biased diode junction, **Complementary Metal-Oxide Semiconductor (CMOS)** logic and its static-discharge vulnerabilities, **electromechanical relays**, the **piezoelectric effect** in quartz resonators, and the **Pierce crystal oscillator** that clocks frequency synthesizers and digital controllers.

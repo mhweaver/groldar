@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 24
 weight: 24
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Closed-loop RADAR AFC servo tracker: discriminator comparing magnetron vs. klystron (Fig. 8A1 Block 50) and repeller polarity rule for tracking drift."
 questions:
   - "8-24C1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar receiving systems)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 A high-power cavity magnetron has no electronic fine-tuning electrode, so its operating frequency drifts by several megahertz during warm-up, aging, or antenna SWR changes. Rather than trying to pull the magnetron back on frequency, the receiver steers its [local oscillator]({{< relref "/element-8/kt-21-local-oscillators.md" >}})—typically a reflex klystron or Gunn diode—to track that drift and hold the difference frequency $|f_{\text{LO}} - f_{\text{mag}}|$ centered on the $30\text{ MHz}$ or $60\text{ MHz}$ IF passband. That closed-loop tracking circuit is the **Automatic Frequency Control (AFC)** system.

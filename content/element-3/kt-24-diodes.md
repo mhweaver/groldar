@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 24
 weight: 24
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Junction vs. point-contact diode structures and specialty RF diodes: PIN switches, hot-carrier (Schottky) mixers, varactors, and tunnel diodes."
 questions:
   - "3-24C1"
@@ -16,7 +16,10 @@ questions:
   - "3-24C6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement C, Key Topic 24 — 3-24C1 through 3-24C6)"
-  - "Original engineering synthesis (public-domain RF & microwave diode device physics)"
+  - "U.S. Navy NEETS Module 2 — Introduction to Alternating Current and Transformers (NAVEDTRA 14174)"
+  - "U.S. Navy NEETS Module 7 — Introduction to Solid-State Devices and Power Supplies (NAVEDTRA 14179)"
+  - "U.S. Navy NEETS Module 8 — Introduction to Amplifiers (NAVEDTRA 14180)"
+
 ---
 
 While ordinary [junction diodes]({{< relref "/element-3/kt-05-semi-conductors.md" >}}) rectify AC power and [Zener diodes]({{< relref "/element-3/kt-22-voltage-regulators-zener-diodes.md" >}}) establish stable DC voltage references, RF and microwave stages rely on specialized two-terminal diodes engineered for high-frequency switching, mixing, tuning, and oscillation. By altering semiconductor doping profiles, inserting an undoped intrinsic layer, or replacing one semiconductor region with a metal contact, device designers adapt the P-N barrier into PIN switches, hot-carrier (Schottky) mixers, varactor tuning capacitors, and negative-resistance tunnel diodes.

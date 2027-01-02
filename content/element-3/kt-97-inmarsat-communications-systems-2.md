@@ -5,7 +5,7 @@ subelement: "P"
 subelement_title: "Satellite"
 key_topic: 97
 weight: 97
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "INMARSAT maritime terminal family compared: INMARSAT-C, Mini-M, INMARSAT-M, and high-speed B/M4/Fleet data rates."
 questions:
   - "3-97P1"
@@ -17,7 +17,8 @@ questions:
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
   - "USCG NAVCEN GMDSS Systems Documentation (public domain)"
-  - "Original engineering synthesis (public-domain INMARSAT-B, -C, -M, Mini-M, and Fleet terminal specs)"
+  - "U.S. Government GPS.gov — Space Segment and Augmentation Overview"
+
 ---
 
 Within the geostationary ocean footprints covered in [INMARSAT Communications Systems-1]({{< relref "/element-3/kt-96-inmarsat-communications-systems-1.md" >}}), maritime users choose among several INMARSAT terminal classes based on vessel size, antenna stabilization requirements, and throughput needs. Those shipboard terminals range from compact omnidirectional [GMDSS]({{< relref "/element-1/kt-12-gmdss.md" >}}) distress-messaging units (**INMARSAT-C**) and small-craft spot-beam terminals (**Mini-M** and **INMARSAT-M**) up to stabilized commercial broadband systems (**INMARSAT-B**, **M4**, and **Fleet**).

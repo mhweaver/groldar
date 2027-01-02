@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 16
 weight: 16
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Rectangular complex impedance notation (R ± jX) for series and parallel RL and RC networks."
 questions:
   - "3-16B1"

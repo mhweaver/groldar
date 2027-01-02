@@ -5,7 +5,7 @@ subelement: "K"
 subelement_title: "Aircraft"
 key_topic: 71
 weight: 71
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "LF/MF ADF over-the-horizon groundwave and ionospheric night effect alongside ATCRBS Mode C 1030/1090 MHz PPM transponders and Mode S TCAS."
 questions:
   - "3-71K1"
@@ -16,7 +16,9 @@ questions:
   - "3-71K6"
 sources:
   - "FCC Commercial Element 3 Question Pool (approved 25 June 2009)"
-  - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
+  - "47 CFR Part 87 — Aviation Services (§ 87.73)"
+  - "FAA Instrument Flying Handbook (FAA-H-8083-15B) and Aviation Maintenance Technician Handbook (public domain)"
+
 ---
 
 Beyond the line-of-sight en-route and approach systems covered in [VOR]({{< relref "/element-3/kt-69-vhf-omnidirectional-range-vor.md" >}}) and [Instrument Landing System (ILS)]({{< relref "/element-3/kt-70-instrument-landing-system-ils.md" >}}), commercial aviation relies on two complementary radio links: **Automatic Direction Finding (ADF)** receivers that home on low-frequency Non-Directional Beacons (NDBs) beyond the optical horizon, and **Air Traffic Control Radar Beacon System (ATCRBS) Mode C and Mode S transponders** that report aircraft identity, pressure altitude, and collision-avoidance data to ATC and nearby traffic.

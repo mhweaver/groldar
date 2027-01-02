@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 6
 weight: 6
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Reciprocal PRF/PRI conversions, duty cycle calculations, inverse PW/PRR pairing, and long-pulse energy detection of small targets."
 questions:
   - "8-6A1"
@@ -15,9 +15,10 @@ questions:
   - "8-6A5"
   - "8-6A6"
 sources:
-  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009)"
+  - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain radar PRI/PRF timing & target detection energy)"
+  - "U.S. Navy NEETS Module 11 — Microwave Principles (NAVEDTRA 14183)"
+
 ---
 
 Pulse timing links [duty-cycle power]({{< relref "/element-8/kt-04-power-pulse-width-prr.md" >}}) directly to [range-scale performance]({{< relref "/element-8/kt-05-range-pulse-width-prf.md" >}}). Working fluidly between frequency (**PRF**) and period (**PRI**) sets up the core marine radar trade-off: separating closely spaced targets versus putting enough energy onto small, weak reflectors.

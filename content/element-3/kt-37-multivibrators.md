@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 37
 weight: 37
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "Astable (0 stable states), monostable (1 stable state), and bistable (2 stable states) multivibrator operation and output waveforms."
 questions:
   - "3-37E1"
@@ -16,7 +16,9 @@ questions:
   - "3-37E6"
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (approved 25 June 2009) (Subelement E, Key Topic 37 — 3-37E1 through 3-37E6)"
-  - "Original engineering synthesis (public-domain electronics & digital logic fundamentals)"
+  - "U.S. Navy NEETS Module 13 — Introduction to Number Systems and Logic (NAVEDTRA 14185)"
+  - "U.S. Navy NEETS Module 22 — Introduction to Digital Computers (NAVEDTRA 14194)"
+
 ---
 
 Multivibrators are cross-coupled switching circuits named for the harmonic-rich rectangular waveforms they produce. Built from two cross-coupled transistors or dedicated timer ICs, multivibrators fall into three classes defined by their number of **stable states**: **zero** (*astable*), **one** (*monostable*), or **two** (*bistable*). Those prefixes (*a-* = without, *mono-* = one, *bi-* = two) directly distinguish the operating behavior of each circuit.

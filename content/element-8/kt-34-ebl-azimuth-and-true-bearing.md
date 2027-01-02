@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 34
 weight: 34
-status: "fact-checked"
+status: "ai-reviewed"
 summary: "North-Up (True Bearing) bridge display stabilized by ship's gyrocompass heading, heading flasher, and Electronic Bearing Line (EBL)."
 questions:
   - "8-34D1"
@@ -17,8 +17,9 @@ questions:
 sources:
   - "FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190, public domain)"
-  - "Original engineering synthesis (public-domain marine radar display and control systems)"
+
 ---
+
 While the [Variable Range Marker]({{< relref "/element-8/kt-33-variable-range-markers.md" >}}) measures distance to a contact, the **Electronic Bearing Line (EBL)** measures its compass direction from own ship. Linking the radar console to the ship's **gyrocompass** transforms a relative Head-Up presentation into a chart-aligned **True Bearing (North-Up)** display.
 
 ## Electronic Bearing Line (EBL)
