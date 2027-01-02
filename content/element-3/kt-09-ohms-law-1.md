@@ -29,7 +29,7 @@ In any linear resistive circuit, the current flowing through a conductor is dire
 2. **Solving for Current ($I$):** $I = \frac{E}{R}$
 3. **Solving for Resistance ($R$):** $R = \frac{E}{I}$
 
-A standard algebra check tests whether you can recognize an invalid rearrangement: **$I = R / E$ is incorrect** {{< q "3-9B2" >}} because dividing resistance by voltage gives the reciprocal of current ($1/I$), not current. A quick dimensional check catches this immediately: if resistance $R$ increases while voltage $E$ stays fixed, current $I$ must *shrink*, so $R$ belongs in the denominator ($I = E / R$), never the numerator.
+A useful algebra sanity check is catching a swapped fraction: **$I = R / E$ is invalid** {{< q "3-9B2" >}} because dividing resistance by voltage gives the reciprocal of current ($1/I$), not current. A quick dimensional check catches this right away—if resistance $R$ increases while voltage $E$ stays fixed, current $I$ must *shrink*, so $R$ belongs in the denominator ($I = E / R$), never the numerator.
 
 ### Basic Single-Step Bench Calculations
 
@@ -80,8 +80,13 @@ You can solve this cleanly by either of two equivalent methods:
 
 ## Quick Exam Checkpoints
 
-- **Microamps ($\mu\text{A}$) vs. milliamps ($\text{mA}$):** Forgetting that $50\ \mu\text{A} = 50 \times 10^{-6}\text{ A}$ (rather than $10^{-3}\text{ A}$) shifts the voltmeter multiplier result by a factor of 1,000 ($4\text{ k}\Omega$ instead of **$4\text{ M}\Omega$**). Use the prefix pairings $\text{V} / \mu\text{A} = \text{M}\Omega$ and $\text{V} / \text{mA} = \text{k}\Omega$ {{< q "3-9B1" >}}.
-- **Subtracting relay coil resistance:** Computing $110\text{ V} / 0.125\text{ A} = 880\ \Omega$ gives total loop resistance; subtract the coil's own $500\ \Omega$ to obtain the **$380\ \Omega$** series dropping resistor {{< q "3-9B6" >}}.
-- **Spotting invalid formulas:** When asked which Ohm's Law rearrangement is *incorrect*, verify the dimensional ratio—**$I = R / E$** inverts current and is invalid {{< q "3-9B2" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Voltmeter multiplier resistor | $\text{V} / \mu\text{A} = \text{M}\Omega$ ($200\text{ V} / 50\ \mu\text{A} = \mathbf{4\text{ M}\Omega}$) | {{< q "3-9B1" >}} |
+| Ohm's Law formula check | Current shrinks as $R$ grows; **$I = R/E$** is invalid | {{< q "3-9B2" >}} |
+| Solving for voltage | $E = I \times R$ ($2\text{ A} \times 50\ \Omega = \mathbf{100\text{ V}}$) | {{< q "3-9B3" >}} |
+| Solving for current | $I = E / R$ ($200\text{ V} / 100\ \Omega = \mathbf{2\text{ A}}$) | {{< q "3-9B4" >}} |
+| Solving for resistance | $R = E / I$ ($90\text{ V} / 3\text{ A} = \mathbf{30\ \Omega}$) | {{< q "3-9B5" >}} |
+| Relay series dropping resistor | Total $R$ minus coil $R$ ($880\ \Omega - 500\ \Omega = \mathbf{380\ \Omega}$) | {{< q "3-9B6" >}} |
 
 {{< pool-quiz >}}

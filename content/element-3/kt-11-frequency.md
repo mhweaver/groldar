@@ -50,6 +50,8 @@ Applying this rule to representative commercial benchmark frequencies—includin
 
 **Bench Calibration Insight:** To legally verify a commercial VHF marine transmitter whose FCC tolerance is $\pm 5\text{ ppm}$ or $\pm 10\text{ ppm}$, a service technician uses a frequency counter whose own time base is at least 5 to 10 times more accurate (such as a $\pm 0.1\text{ ppm}$ OCXO or GPS/rubidium-disciplined reference) so measurement uncertainty never masks an out-of-tolerance transmitter.
 
+Keeping the carrier centered inside its assigned channel is only half the spectrum check; technicians must also confirm that the transmitter is not radiating strong multiples of that carrier onto distant services.
+
 ## Harmonics: Exact Integer Multiples of the Fundamental
 
 As introduced in [Waveforms]({{< relref "/element-3/kt-07-waveforms.md" >}}), whenever a signal passes through a nonlinear circuit element (such as a Class C RF amplifier, diode mixer, or saturated transistor), the distorted waveform develops energy at exact integer multiples of the original (fundamental) frequency $f_1$:
@@ -74,7 +76,13 @@ Two marine MF/HF harmonic examples illustrate this rule (harmonic suppression is
 
 ## Quick Exam Checkpoints
 
-- **Decimal and unit shifts in ppm calculations:** Convert the frequency reading to **MHz** first (moving the decimal 6 places left: $462{,}100{,}000\text{ Hz} \rightarrow 462.1\text{ MHz}$), then multiply by ppm to obtain the uncertainty in **Hz**. Check unit labels carefully (`46.21 Hz` vs. `46.21 MHz`) and verify digit order (`156.52 Hz` {{< q "3-11B4" >}} and `1,565.20 Hz` {{< q "3-11B5" >}}).
-- **Second harmonic means $\times 2$, not $\times 3$:** In RF engineering, the fundamental is the 1st harmonic, so the **2nd harmonic** is always **$2 \times f$** {{< q "3-11B2" >}} {{< q "3-11B3" >}}, rather than $3 \times f$ (the 3rd harmonic, or "second overtone" in acoustics).
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| 462.1 MHz at ±0.1 ppm | $\text{MHz} \times \text{ppm} = \text{Hz}$ (**46.21 Hz**) | {{< q "3-11B1" >}} |
+| 2nd harmonic of 380 kHz | $2 \times f_1 = \mathbf{760\text{ kHz}}$ | {{< q "3-11B2" >}} |
+| 2nd harmonic of 4,146 kHz | $2 \times f_1 = \mathbf{8{,}292\text{ kHz}}$ | {{< q "3-11B3" >}} |
+| 156.52 MHz at ±1.0 ppm | $156.52 \times 1.0 = \mathbf{156.52\text{ Hz}}$ | {{< q "3-11B4" >}} |
+| 156.52 MHz at ±10 ppm | $156.52 \times 10 = \mathbf{1{,}565.20\text{ Hz}}$ | {{< q "3-11B5" >}} |
+| 462.1 MHz at ±1.0 ppm | $462.1 \times 1.0 = \mathbf{462.1\text{ Hz}}$ | {{< q "3-11B6" >}} |
 
 {{< pool-quiz >}}

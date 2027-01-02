@@ -54,9 +54,9 @@ Using these three reference values, each instantaneous-voltage calculation evalu
 
 {{< diagram src="diagrams/e3-kt12/instantaneous-sine-angles.svg" caption="One cycle of a 5 V peak sine wave marking instantaneous amplitudes at 60° (π/3 rad, +4.3 V), 150° (+2.5 V), and 240° (−4.3 V) (3-12B1–3-12B3)." >}}
 
-## RMS Meaning and Peak-to-Peak to RMS Conversion
+## Converting Peak-to-Peak Scope Traces to RMS
 
-Root-Mean-Square (RMS) voltage connects AC waveforms directly to DC thermal power. Formally, **the RMS value of an AC voltage is equivalent to the DC voltage causing the same heating in a given resistor as the RMS AC voltage of the same value** {{< q "3-12B4" >}}. Note the exact wording of that equivalence: the reference is to the *RMS* AC voltage of the same value, not the peak AC voltage. A $120\text{ V}_{\text{RMS}}$ AC sine wave heats a resistor identically to $120\text{ V DC}$, even though its peak voltage is approximately $170\text{ V}$.
+As defined in [Electrical Measurements]({{< relref "/element-3/kt-06-electrical-measurements.md" >}}), the **RMS value** of an AC waveform equals the DC voltage that produces identical heating in a given resistor as an RMS AC voltage of that same value {{< q "3-12B4" >}}. A $120\text{ V}_{\text{RMS}}$ AC sine wave heats a resistor identically to $120\text{ V DC}$, even though its peak voltage reaches roughly $170\text{ V}$.
 
 Converting a **$340\text{-volt}$ peak-to-peak** pure sine wave (such as a standard North American $120\text{ V}$ AC line viewed on an oscilloscope) back to RMS takes two steps:
 1. **Peak-to-Peak to Peak (divide by 2):**
@@ -82,8 +82,13 @@ Because Signal B occurs $90^\circ$ *later* in time (to the right of Signal A), *
 
 ## Quick Exam Checkpoints
 
-- **Degree vs. radian calculator mode:** $\pi/3$ is in **radians** ($60^\circ$) {{< q "3-12B1" >}}, whereas $150^\circ$ {{< q "3-12B2" >}} and $240^\circ$ {{< q "3-12B3" >}} are in **degrees**. Verify your calculator's DEG/RAD mode before evaluating $\sin(\theta)$, or convert $\pi/3\text{ rad}$ to $60^\circ$ first.
-- **Peak vs. peak-to-peak conversion:** Multiplying $340\text{ V}_{pp}$ directly by $0.707$ yields $240\text{ V}$—double the true RMS value. Divide peak-to-peak by **2** first to find peak voltage ($170\text{ V}$), then multiply by $0.707$ to obtain **$120\text{ V}$** {{< q "3-12B5" >}}.
-- **Left vs. right on phase diagrams:** On a time-domain trace, further to the right means *later in time*, so the rightmost wave is **lagging** {{< q "3-12B6" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| 5 V peak at $\pi/3$ rad ($60^\circ$) | $5 \times \sin 60^\circ = 5 \times 0.866 \approx \mathbf{+4.3\text{ V}}$ | {{< q "3-12B1" >}} |
+| 5 V peak at $150^\circ$ | Quadrant II: $5 \times \sin 30^\circ = \mathbf{+2.5\text{ V}}$ | {{< q "3-12B2" >}} |
+| 5 V peak at $240^\circ$ | Quadrant III: $5 \times (-\sin 60^\circ) \approx \mathbf{-4.3\text{ V}}$ | {{< q "3-12B3" >}} |
+| RMS-to-DC equivalence | Same resistor heating as an **equal RMS AC** voltage | {{< q "3-12B4" >}} |
+| $340\text{ V}_{pp}$ sine to RMS | Halve to $170\text{ V}_p$, then $\times 0.707 = \mathbf{120\text{ V AC}}$ | {{< q "3-12B5" >}} |
+| Figure 3B3 phase shift | Signal B peaks later (to the right) → **lags A by 90°** | {{< q "3-12B6" >}} |
 
 {{< pool-quiz >}}

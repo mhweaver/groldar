@@ -24,9 +24,9 @@ Every piece of radio-frequency and power equipment a General Radiotelephone Oper
 
 ## Energy Storage in Electrostatic Fields
 
-Before analyzing AC power flow, it helps to separate **energy** (the total capacity to do electrical work) from **power** (the rate at which that work is done or energy is transferred). In the International System of Units (SI), electrical energy—including the **amount of electrical energy stored in an electrostatic field**—is expressed in **Joules** {{< q "3-1A3" >}}. One Joule equals the work performed when one watt of power is expended for one second ($1\text{ J} = 1\text{ W}\cdot\text{s}$), or when one coulomb of electric charge is moved across a potential difference of one volt ($1\text{ J} = 1\text{ C}\cdot\text{V}$).
+Separating **energy** (the total capacity to do electrical work) from **power** (the rate at which that work is done or energy is transferred) keeps every AC power calculation clear. In the International System of Units (SI), electrical energy—including the energy stored in an electrostatic field—is expressed in **Joules** {{< q "3-1A3" >}}. One Joule equals the work performed when one watt of power is expended for one second ($1\text{ J} = 1\text{ W}\cdot\text{s}$), or when one coulomb of electric charge is moved across a potential difference of one volt ($1\text{ J} = 1\text{ C}\cdot\text{V}$).
 
-The circuit component specifically designed to **store electrical energy in an electrostatic field** is the **capacitor** {{< q "3-1A4" >}}. Structurally, a capacitor consists of two conductive plates separated by an insulating material called a dielectric (such as air, ceramic, mica, polyester film, or aluminum oxide). When a voltage source is connected across the plates, electrons are pulled from one plate and forced onto the other. No steady DC current flows *through* the ideal dielectric, yet the separation of opposite charges establishes an intense electric (electrostatic) field across the insulating gap. That electric field physically strains the electron orbits within the dielectric molecules, storing potential energy.
+The component built to store electrical energy in an electrostatic field is the **capacitor** {{< q "3-1A4" >}}. Structurally, a capacitor consists of two conductive plates separated by an insulating material called a dielectric (such as air, ceramic, mica, polyester film, or aluminum oxide). When a voltage source is connected across the plates, electrons are pulled from one plate and forced onto the other. No steady DC current flows *through* the ideal dielectric, yet the separation of opposite charges establishes an intense electric (electrostatic) field across the insulating gap. That electric field physically strains the electron orbits within the dielectric molecules, storing potential energy.
 
 The exact amount of energy stored in a charged capacitor is given by:
 
@@ -40,7 +40,7 @@ By contrast, an **inductor** stores energy in a *magnetic* (electromagnetic) fie
 
 ## Electrical Power and the Watt
 
-While Joules measure accumulated energy, technicians usually measure the *rate* at which circuits consume, transmit, or dissipate energy. The **basic unit of electrical power** is the **Watt** {{< q "3-1A2" >}}, defined as one Joule of energy transferred per second ($1\text{ W} = 1\text{ J/s}$).
+While Joules measure accumulated energy, technicians usually measure the *rate* at which circuits consume, transmit, or dissipate energy. The basic unit of electrical power is the **Watt** {{< q "3-1A2" >}}, defined as one Joule of energy transferred per second ($1\text{ W} = 1\text{ J/s}$).
 
 In a purely resistive circuit—or any DC circuit—electrical power is simply the product of voltage and current:
 
@@ -54,11 +54,13 @@ For example, a 50-ohm dummy load carrying 2 amperes of RF current dissipates $P 
 - **Joule (J):** Electrical energy or work.
 - **Coulomb (C):** Quantity of electrical charge ($6.24 \times 10^{18}$ electrons).
 
+Pure resistance turns every watt directly into heat regardless of frequency. Once a circuit contains an energy-storing coil or capacitor and sees alternating current, however, that storage creates a frequency-dependent opposition known as reactance.
+
 ## Inductive Reactance ($X_L$)
 
 When an alternating current passes through an inductor (a coil of wire, often wound on an air, ferrite, or powdered-iron core), the continually changing current creates an expanding and collapsing magnetic field. By electromagnetic induction, this changing field induces an opposing voltage (counter-EMF) inside the coil that resists any change in current. This frequency-dependent opposition to AC current is called **inductive reactance**, symbolized as $X_L$ and measured in ohms.
 
-If both the signal frequency $f$ (in Hertz) and the coil's inductance $L$ (in Henries) are known, the **formula that determines the inductive reactance of a coil** is {{< q "3-1A5" >}}:
+With frequency $f$ in Hertz and inductance $L$ in Henries, the inductive reactance of a coil is {{< q "3-1A5" >}}:
 
 $$X_L = 2\pi f L$$
 
@@ -72,7 +74,7 @@ Notice how $10^6$ and $10^{-6}$ cancel directly, which makes mental arithmetic w
 
 Contrast $X_L$ with **capacitive reactance** ($X_C$), which opposes AC *inversely* with frequency (further developed alongside component networks in [Resistance, Capacitance & Inductance]({{< relref "/element-3/kt-04-resistance-capacitance-inductance.md" >}})):
 $$X_C = \frac{1}{2\pi f C}$$
-Do not confuse $X_L = 2\pi f L$ with $X_C = \frac{1}{2\pi f C}$ or drop the factor of $2$ (writing $\pi f L$). Remember that one full cycle of a sine wave spans $2\pi$ radians ($360^\circ$), which is where the $2\pi$ comes from in angular frequency $\omega = 2\pi f$.
+Keep $X_L = 2\pi f L$ distinct from $X_C = \frac{1}{2\pi f C}$ and preserve the factor of $2$: one full cycle of a sine wave spans $2\pi$ radians ($360^\circ$), which is where angular frequency $\omega = 2\pi f$ originates.
 
 ## True Power, Reactive Power, and Apparent Power in AC Circuits
 
@@ -80,9 +82,9 @@ In a purely resistive AC circuit, voltage and current rise, peak, and cross zero
 
 Real-world radio circuits, motors, power transformers, and detuned antenna systems, however, contain inductance and capacitance alongside resistance. An ideal inductor causes current to lag voltage by $90^\circ$; an ideal capacitor causes current to lead voltage by $90^\circ$. Whenever voltage and current are out of phase, energy flows from the source into the reactive component's magnetic or electrostatic field during one quarter-cycle and flows right back into the source during the next quarter-cycle.
 
-This **out-of-phase power associated with inductors and capacitors** is called **reactive power** {{< q "3-1A6" >}}. Measured in **Volt-Amperes Reactive (VAR)** rather than watts, reactive power performs no net useful work and dissipates no heat in ideal components—yet it still forces real current to slosh back and forth through generator windings, transmission lines, and power wiring, causing copper ($I^2R$) losses and eating up equipment current ratings.
+This out-of-phase power associated with inductors and capacitors is called **reactive power** {{< q "3-1A6" >}}. Measured in **Volt-Amperes Reactive (VAR)** rather than watts, reactive power performs no net useful work and dissipates no heat in ideal components—yet it still forces real current to slosh back and forth through generator windings, transmission lines, and power wiring, causing copper ($I^2R$) losses and eating up equipment current ratings.
 
-Now imagine connecting a standard AC voltmeter across an inductive load (such as a shipboard power transformer or motor) and placing an AC ammeter in series with the line. Neither basic instrument knows the phase angle $\theta$ between the voltage and current waveforms; each simply reports its RMS magnitude. When you multiply those two meter readings together ($V_{\text{RMS}} \times I_{\text{RMS}}$), **multiplying an AC voltmeter reading by an AC ammeter reading gives apparent power** {{< q "3-1A1" >}}. Apparent power is measured in **Volt-Amperes (VA)** (or kVA for generators and transformers).
+Now imagine connecting a standard AC voltmeter across an inductive load (such as a shipboard power transformer or motor) and placing an AC ammeter in series with the line. Neither basic instrument knows the phase angle $\theta$ between the voltage and current waveforms; each simply reports its RMS magnitude. Multiplying those two readings together ($V_{\text{RMS}} \times I_{\text{RMS}}$) yields **apparent power** {{< q "3-1A1" >}}, measured in **Volt-Amperes (VA)** (or kVA for generators and transformers).
 
 These three AC power quantities form a right triangle called the **AC Power Triangle**:
 - **Horizontal leg (adjacent):** True Power ($P$, in Watts) $= V_{\text{RMS}} \cdot I_{\text{RMS}} \cdot \cos\theta$
@@ -95,9 +97,13 @@ The ratio of True Power to Apparent Power is the **power factor** ($\text{PF} = 
 
 ## Quick Exam Checkpoints
 
-- **Apparent Power vs. True Power vs. Power Factor:** Multiplying an AC voltmeter reading by an AC ammeter reading gives **apparent power** {{< q "3-1A1" >}}, *not* true power, because standard meters ignore phase angle. You only get true power when you multiply apparent power by the power factor ($\cos\theta$).
-- **Joules vs. Coulombs vs. Watts:** **Joules** measure stored *energy* {{< q "3-1A3" >}}; **Coulombs** measure electrical *charge*; **Watts** measure *power* (energy per second {{< q "3-1A2" >}}).
-- **Electrostatic vs. Magnetic Storage:** A **capacitor** stores energy in an *electrostatic* field {{< q "3-1A4" >}}; an **inductor** stores energy in a *magnetic* field.
-- **Inductive vs. Capacitive Reactance Formula:** $X_L = 2\pi f L$ {{< q "3-1A5" >}} has $2\pi f L$ in the numerator (rises with frequency). Do not select $\pi f L$ (missing the 2) or $1 / (2\pi f C)$ (which is capacitive reactance $X_C$).
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Apparent power | Product of AC voltmeter and AC ammeter readings ($V \times I$ in VA) | {{< q "3-1A1" >}} |
+| Unit of electrical power | **Watt** (1 Joule transferred per second) | {{< q "3-1A2" >}} |
+| Unit of electrostatic energy | **Joule** ($E = \frac{1}{2}CV^2$) | {{< q "3-1A3" >}} |
+| Electrostatic storage element | **Capacitor** stores energy in an electric field across its dielectric | {{< q "3-1A4" >}} |
+| Inductive reactance formula | $X_L = 2\pi f L$ (rises linearly with frequency and inductance) | {{< q "3-1A5" >}} |
+| Out-of-phase AC power | **Reactive power** (VAR), exchanged between source and $L$/$C$ fields | {{< q "3-1A6" >}} |
 
 {{< pool-quiz >}}

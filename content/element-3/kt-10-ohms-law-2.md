@@ -48,7 +48,7 @@ Substituting $I = E/R$ and $E = IR$ into $P = E \times I$ produces two essential
      $$E_{\max,1} = \sqrt{2\text{ W} \times 500\ \Omega} = \sqrt{1{,}000} \approx \mathbf{31.6\text{ volts}}$$
    - For the $1{,}500\ \Omega$, $1\text{ W}$ resistor:
      $$E_{\max,2} = \sqrt{1\text{ W} \times 1{,}500\ \Omega} = \sqrt{1{,}500} \approx 38.7\text{ volts}$$
-   If you applied $38.7\text{ V}$, the $1{,}500\ \Omega$ resistor would sit right at $1\text{ W}$, while the $500\ \Omega$ resistor would dissipate $38.7^2 / 500 = 3.0\text{ W}$ (150% of its rating, leading to overheating). Therefore, the parallel network is strictly limited to **31.6 volts** {{< q "3-10B3" >}} *(applying $38.7\text{ V}$ satisfies only the $1{,}500\ \Omega$ branch while overloading the $500\ \Omega$ branch)*.
+   If you applied $38.7\text{ V}$, the $1{,}500\ \Omega$ resistor would sit right at $1\text{ W}$, while the $500\ \Omega$ resistor would dissipate $38.7^2 / 500 = 3.0\text{ W}$ (150% of its rating, leading to overheating). The parallel network is therefore limited to **31.6 volts** {{< q "3-10B3" >}}.
 
 ## Peak-to-Peak RF Voltage on a 50-Ohm Transmitter Output
 
@@ -65,13 +65,12 @@ Follow the three-step chain carefully:
 **Direct Formula for Scopes:** Combining all three steps yields:
 $$V_{pp} = 2\sqrt{2 \cdot P \cdot R} = \sqrt{8 \cdot P \cdot R}$$
 Checking: $\sqrt{8 \times 100 \times 50} = \sqrt{40{,}000} = 200\text{ V}_{pp}$.
-Each intermediate value corresponds to a common stopping-early error: $70.7\text{ V}$ is $V_{\text{RMS}}$, $100\text{ V}$ is $V_{\text{peak}}$, and $141.4\text{ V}$ mistakenly doubles $V_{\text{RMS}}$ without first converting to peak, whereas **$200\text{ V}$** is the true peak-to-peak voltage.
 
 {{< diagram src="diagrams/e3-kt10/power-wheel-limits.svg" caption="Three-step RF power-to-oscilloscope Vpp conversion (100 W into 50 Ω = 200 Vpp) and parallel resistor weakest-link voltage ceiling (3-10B1–3-10B3, 3-10B6)." >}}
 
-## Analyzing Official Exam Schematics: Figure 3B1 and Figure 3B2
+## Voltage Division and Zener Clamping: Figures 3B1 and 3B2
 
-Two questions in Key Topic 10 test your ability to read schematics and apply Kirchhoff's Voltage Law (KVL)—the rule that the sum of all voltage drops around any closed DC loop must equal the applied source voltage.
+Reading schematics reliably often comes down to applying **Kirchhoff's Voltage Law (KVL)**—the sum of all voltage drops around any closed DC loop must equal the applied source voltage.
 
 ### 1. Figure 3B1 — Resistive Series Voltage Divider
 In **Figure 3B1**, a **$10\text{ V DC}$** supply feeds a series resistive string of **$R_1 = 300\ \Omega$**, **$R_2 = 200\ \Omega$**, and **$R_3 = 100\ \Omega$** (total resistance **$R_T = 600\ \Omega$**, so $R_1$ accounts for exactly half of the total circuit resistance). Diode **$D_1$** is connected from the $R_1$–$R_2$ junction to the negative rail with its cathode on top, making it reverse-biased (non-conducting) under positive supply voltage, so it acts as an open circuit and carries no current.
@@ -86,9 +85,7 @@ Equivalently, using Ohm's Law step-by-step: $I = \frac{10\text{ V}}{600\ \Omega}
 ### 2. Figure 3B2 — Series Resistor With a 3 V Zener Diode Clamp
 **Figure 3B2** illustrates a Zener-regulated series circuit (see also [Voltage Regulators / Zener Diodes]({{< relref "/element-3/kt-22-voltage-regulators-zener-diodes.md" >}})). The circuit is powered by a **$12\text{ V DC}$** supply feeding resistor **$R_1$** ($10\text{ k}\Omega$) into a reverse-biased **$3\text{ V}$ Zener diode** in parallel with a series load branch ($R_2 = 10\text{ k}\Omega$ and $R_3 = 5\text{ k}\Omega$, total $15\text{ k}\Omega$). Without the Zener diode, the unloaded divider voltage at that node would be $12\text{ V} \times \frac{15\text{ k}\Omega}{25\text{ k}\Omega} = 7.2\text{ V}$, which exceeds the $3\text{ V}$ breakdown rating, ensuring the Zener conducts in reverse breakdown.
 
-Treating the circuit as a plain resistive voltage divider yields an incorrect voltage across $R_1$. Instead, recognize what an active Zener diode does in reverse breakdown: as long as the supply voltage ($12\text{ V}$) keeps the node above the Zener breakdown rating ($3\text{ V}$), the Zener holds the voltage across itself (and anything wired in parallel with it) steady at **$3\text{ volts}$**.
-
-By Kirchhoff's Voltage Law, whatever voltage the Zener does not take *must* be dropped across the series current-limiting resistor $R_1$:
+Because the node sits well above $3\text{ V}$, the active Zener holds the voltage across itself (and every parallel load) steady at **$3\text{ volts}$** rather than letting the circuit act as an unconstrained resistive divider. By Kirchhoff's Voltage Law, whatever voltage the Zener does not take *must* be dropped across the series current-limiting resistor $R_1$:
 
 $$V_{R1} = E_{\text{supply}} - V_{\text{Zener}} = 12\text{ V} - 3\text{ V} = \mathbf{9\text{ volts}}$$ {{< q "3-10B5" >}}
 
@@ -98,8 +95,13 @@ Recognizing the bent-wing cathode symbol of the Zener diode reduces this calcula
 
 ## Quick Exam Checkpoints
 
-- **RMS vs. peak vs. peak-to-peak:** Confirm whether an RF voltage question asks for **RMS** ($70.7\text{ V}$), **peak** ($100\text{ V}$), or **peak-to-peak** (**$200\text{ V}$**) {{< q "3-10B1" >}}.
-- **Parallel resistor wattage ceiling:** Do not add resistor wattage ratings together and apply $R_{\text{eq}}$. Parallel resistors with unequal resistance and power ratings do not share power in proportion to their ratings—calculate $E_{\max} = \sqrt{PR}$ for each resistor separately and pick the **smallest** voltage {{< q "3-10B3" >}}.
-- **Spotting the Zener in Figure 3B2:** Look closely at the diode symbol's bent-wing cathode. A 3 V Zener across the output clamps the load at 3 V, so $V_{R1} = 12\text{ V} - 3\text{ V} = 9\text{ V}$ {{< q "3-10B5" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| RF scope $V_{pp}$ (100 W into 50 Ω) | $V_{pp} = \sqrt{8PR} = \mathbf{200\text{ V}_{pp}}$ | {{< q "3-10B1" >}} |
+| Resistor max voltage rating | $E_{\max} = \sqrt{PR}$ ($\sqrt{20 \times 2{,}000} = \mathbf{200\text{ V}}$) | {{< q "3-10B2" >}} |
+| Parallel resistor voltage ceiling | Lowest individual $E_{\max} = \sqrt{PR}$ (**31.6 V** weakest link) | {{< q "3-10B3" >}} |
+| Figure 3B1 divider drop | $R_1$ is half of $600\ \Omega$ across $10\text{ V}$ → **5 V** ($D_1$ reverse-biased) | {{< q "3-10B4" >}} |
+| Figure 3B2 Zener clamp drop | KVL: $12\text{ V} - 3\text{ V Zener} = \mathbf{9\text{ V}}$ across $R_1$ | {{< q "3-10B5" >}} |
+| Resistor max current rating | $I_{\max} = \sqrt{P/R}$ ($\sqrt{200 / 2{,}000} \approx \mathbf{0.316\text{ A}}$) | {{< q "3-10B6" >}} |
 
 {{< pool-quiz >}}

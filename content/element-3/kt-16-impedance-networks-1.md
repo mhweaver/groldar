@@ -40,32 +40,32 @@ For a **series** circuit, total impedance is the direct rectangular sum of the r
 - **Series R-L:** $Z = R + jX_L$
 - **Series R-C:** $Z = R - jX_C$
 
-Notice how metric prefixes simplify each of the five series calculations:
+Notice how metric prefixes simplify each series calculation:
 
-### 1. $0.1\ \mu\text{H}$ Inductor in Series With $20\ \Omega$ Resistor at $30\text{ MHz}$
-Notice $\text{MHz} \times \mu\text{H} = 10^6 \times 10^{-6} = 1$:
+### Series RL (VHF): $0.1\ \mu\text{H}$ and $20\ \Omega$ at $30\text{ MHz}$
+Because $\text{MHz} \times \mu\text{H} = 10^6 \times 10^{-6} = 1$:
 $$X_L = 2\pi f L = 2 \times 3.1416 \times 30 \times 0.1 = 18.85\ \Omega \approx 19\ \Omega$$
 Since it is an inductor in series ($+j$):
 $$Z = \mathbf{20 + j19}$$ {{< q "3-16B1" >}}
 
-### 2. $0.1\ \mu\text{H}$ Inductor in Series With $30\ \Omega$ Resistor at $5\text{ MHz}$
+### Series RL (HF): $0.1\ \mu\text{H}$ and $30\ \Omega$ at $5\text{ MHz}$
 $$X_L = 2\pi f L = 6.2832 \times 5 \times 0.1 = 3.14\ \Omega \approx 3\ \Omega$$
 In series with $R = 30\ \Omega$ ($+j$ for inductor):
 $$Z = \mathbf{30 + j3}$$ {{< q "3-16B2" >}}
 
-### 3. $10\ \mu\text{H}$ Inductor in Series With $40\ \Omega$ Resistor at $500\text{ MHz}$
+### Series RL (UHF): $10\ \mu\text{H}$ and $40\ \Omega$ at $500\text{ MHz}$
 $$X_L = 2\pi f L = 6.2832 \times 500 \times 10 = 31{,}416\ \Omega \approx 31{,}400\ \Omega$$
 In series with $R = 40\ \Omega$ ($+j$ for inductor):
 $$Z = \mathbf{40 + j31400}$$ {{< q "3-16B3" >}}
 *(Practical RF note: At 500 MHz UHF, even a modest $10\ \mu\text{H}$ coil presents a $31.4\text{ k}\Omega$ RF choke impedance.)*
 
-### 4. $1.0\text{ mH}$ Inductor in Series With $200\ \Omega$ Resistor at $30\text{ kHz}$
-Notice $\text{kHz} \times \text{mH} = 10^3 \times 10^{-3} = 1$:
+### Series RL (LF): $1.0\text{ mH}$ and $200\ \Omega$ at $30\text{ kHz}$
+Because $\text{kHz} \times \text{mH} = 10^3 \times 10^{-3} = 1$:
 $$X_L = 2\pi f L = 6.2832 \times 30 \times 1.0 = 188.5\ \Omega \approx 188\ \Omega$$
 In series with $R = 200\ \Omega$ ($+j$ for inductor):
 $$Z = \mathbf{200 + j188}$$ {{< q "3-16B4" >}}
 
-### 5. $0.001\ \mu\text{F}$ Capacitor in Series With $400\ \Omega$ Resistor at $500\text{ kHz}$
+### Series RC (MF): $0.001\ \mu\text{F}$ and $400\ \Omega$ at $500\text{ kHz}$
 First compute capacitive reactance $X_C$:
 $$X_C = \frac{1}{2\pi f C} = \frac{1}{2\pi (500 \times 10^3\text{ Hz})(0.001 \times 10^{-6}\text{ F})} = \frac{1}{0.0031416} = 318.3\ \Omega \approx 318\ \Omega$$
 Since it is a capacitor in series (**$-j$**):
@@ -73,7 +73,7 @@ $$Z = \mathbf{400 - j318}$$ {{< q "3-16B6" >}}
 
 ## Parallel R-C Impedance Network in Rectangular Form
 
-A **parallel** R-C network requires one extra algebraic step because you cannot simply write $R - jX_C$. Instead, you combine the two parallel branches using the complex product-over-sum rule:
+A **parallel** R-C network requires one extra algebraic step because you cannot simply write $R - jX_C$. Instead, combine the two parallel branches using the complex product-over-sum rule:
 
 $$Z_{\text{parallel}} = \frac{R \cdot (-jX_C)}{R - jX_C}$$
 
@@ -93,7 +93,7 @@ $$Z_{\text{parallel}} = \underbrace{\frac{R \cdot X_C^2}{R^2 + X_C^2}}_{R_{\text
 5. **Write in rectangular form (capacitor = minus $j$):**
    $$Z = \mathbf{159 - j150}$$ {{< q "3-16B5" >}}
 
-**Sanity Check for Parallel R-C:** Because $X_C \approx 318\ \Omega$ is slightly larger than $R = 300\ \Omega$, the smaller-impedance resistive branch carries more current, making the parallel combination slightly more resistive than capacitive. Thus the real part ($159$) must exceed the imaginary part ($150$), and the capacitive sign must be negative ($-j$), distinguishing $159 - j150$ from swapped or positive-$j$ options.
+**Sanity Check for Parallel R-C:** Because $X_C \approx 318\ \Omega$ is slightly larger than $R = 300\ \Omega$, the smaller-impedance resistive branch carries more current, making the parallel combination slightly more resistive than capacitive. The real part ($159$) stays larger than the imaginary part ($150$), both sit below their individual branch values, and the capacitive sign remains negative ($-j$).
 
 Rectangular notation makes series addition straightforward, whereas multiplying or dividing AC quantities—such as applying AC Ohm's Law ($I = E / Z$)—is simpler in polar coordinates, covered in [Impedance Networks-2]({{< relref "/element-3/kt-17-impedance-networks-2.md" >}}). When both inductive and capacitive reactances are present and cancel at resonance ($+jX_L - jX_C = 0$), the network reduces to pure resistance, as examined in [R-L-C Circuits]({{< relref "/element-3/kt-29-r-l-c-circuits.md" >}}).
 
@@ -101,8 +101,13 @@ Rectangular notation makes series addition straightforward, whereas multiplying 
 
 ## Quick Exam Checkpoints
 
-- **Sign Rule (`+j` vs. `-j`):** Inductors always take **$+j$** {{< q "3-16B1" >}} {{< q "3-16B2" >}} {{< q "3-16B3" >}} {{< q "3-16B4" >}}, and capacitors always take **$-j$** {{< q "3-16B5" >}} {{< q "3-16B6" >}}.
-- **Term Order ($R$ first):** Resistance ($R$) is always the real term listed first, never attached to $j$; avoid swapped forms such as $19 + j20$ or $31400 + j40$.
-- **Parallel vs. Series Values:** In a parallel network {{< q "3-16B5" >}}, both the equivalent series resistance and reactance are strictly smaller than the individual branch values ($159 < 300$ and $150 < 318$).
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Series $0.1\ \mu\text{H}$ + $20\ \Omega$ at 30 MHz | Inductor ($+j$), $R$ first → **$20 + j19$** | {{< q "3-16B1" >}} |
+| Series $0.1\ \mu\text{H}$ + $30\ \Omega$ at 5 MHz | Inductor ($+j$), $X_L \approx 3\ \Omega$ → **$30 + j3$** | {{< q "3-16B2" >}} |
+| Series $10\ \mu\text{H}$ + $40\ \Omega$ at 500 MHz | Inductor ($+j$), $X_L \approx 31.4\text{ k}\Omega$ → **$40 + j31400$** | {{< q "3-16B3" >}} |
+| Series $1.0\text{ mH}$ + $200\ \Omega$ at 30 kHz | Inductor ($+j$), $\text{kHz}\cdot\text{mH} = 1$ → **$200 + j188$** | {{< q "3-16B4" >}} |
+| Parallel $0.01\ \mu\text{F}$ + $300\ \Omega$ at 50 kHz | Capacitor ($-j$), smaller than branches → **$159 - j150$** | {{< q "3-16B5" >}} |
+| Series $0.001\ \mu\text{F}$ + $400\ \Omega$ at 500 kHz | Capacitor ($-j$), $X_C \approx 318\ \Omega$ → **$400 - j318$** | {{< q "3-16B6" >}} |
 
 {{< pool-quiz >}}

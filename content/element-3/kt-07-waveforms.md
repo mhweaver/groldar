@@ -26,22 +26,22 @@ Inside a commercial radio or shipboard radar, periodic signals take three classi
 
 A pure **sine wave** is the cleanest possible periodic signal: it contains energy at *only one* frequency (the fundamental, with zero harmonics). Physically, it is the natural waveform produced when a wire loop rotates at a steady angular speed inside a uniform magnetic field (an ideal AC generator).
 
-Geometrically, **a sine wave is a wave whose amplitude at any given instant can be represented by the projection of a point on a wheel rotating at a uniform speed** {{< q "3-7A1" >}}. Imagine fixing a glowing peg to the rim of a bicycle wheel spinning steadily counterclockwise and shining a light horizontally from the side so the peg casts a shadow up and down on a vertical wall. As the wheel turns:
+Geometrically, a sine wave tracks the vertical projection of a point on a wheel **rotating at a uniform speed** {{< q "3-7A1" >}}. Imagine fixing a glowing peg to the rim of a bicycle wheel spinning steadily counterclockwise and shining a light horizontally from the side so the peg casts a shadow up and down on a vertical wall. As the wheel turns:
 - At **$0^\circ$** (3 o'clock): height $= 0$ (rising).
 - At **$90^\circ$** (12 o'clock): height $= +\text{Peak}$ ($\sin 90^\circ = +1$).
 - At **$180^\circ$** (9 o'clock): height $= 0$ (falling).
 - At **$270^\circ$** (6 o'clock): height $= -\text{Peak}$ ($\sin 270^\circ = -1$).
 - At **$360^\circ$** (back to 3 o'clock): height $= 0$, completing the cycle.
 
-Because one complete revolution of a circle spans 360 degrees (or $2\pi$ radians), **there are 360 degrees in one complete sine wave cycle** {{< q "3-7A2" >}}. Plotting the vertical height of that rotating point against angle $\theta$ produces the equation $v(\theta) = V_{\text{peak}} \sin(\theta)$, which is used quantitatively in [Waveforms (Electrical Math)]({{< relref "/element-3/kt-12-waveforms.md" >}}) to compute instantaneous voltages and phase shifts.
+Because one full revolution of a circle spans **360 degrees** (or $2\pi$ radians), a complete sine wave cycle likewise spans 360 degrees {{< q "3-7A2" >}}. Plotting the vertical height of that rotating point against angle $\theta$ produces the equation $v(\theta) = V_{\text{peak}} \sin(\theta)$, which is used quantitatively in [Waveforms (Electrical Math)]({{< relref "/element-3/kt-12-waveforms.md" >}}) to compute instantaneous voltages and phase shifts.
 
 {{< diagram src="diagrams/e3-kt07/rotating-vector-sine.svg" caption="Figure 1. Uniform circular motion projected horizontally onto a 0°–360° time axis generates a pure sine wave cycle (3-7A1, 3-7A2)." >}}
 
 ## Square Waves and Odd Harmonics
 
-In digital logic and switching circuits, signals do not glide smoothly like sine waves—they snap sharply between two discrete voltage rails (such as $0\text{ V}$ and $+5\text{ V}$, or $-V$ and $+V$). Formally, **a square wave is a wave that abruptly changes back and forth between two voltage levels and stays at these levels for equal amounts of time** {{< q "3-7A4" >}} (a 50% duty cycle).
+In digital logic and switching circuits, signals do not glide smoothly like sine waves—they snap sharply between two discrete voltage rails (such as $0\text{ V}$ and $+5\text{ V}$, or $-V$ and $+V$). A **square wave** switches abruptly between two levels and dwells at each for **equal amounts of time** {{< q "3-7A4" >}} (a 50% duty cycle).
 
-Why do fast digital clock lines generate broadband RF interference (EMI) across VHF and UHF receivers? Fourier analysis provides the answer: sharp vertical transitions require high-frequency energy. Specifically, **a square wave is made up of sine waves of the fundamental frequency and all the odd harmonics** {{< q "3-7A3" >}} ($f, 3f, 5f, 7f, 9f, \dots$; harmonic multiples and frequency calculations are covered in [Frequency]({{< relref "/element-3/kt-11-frequency.md" >}})), with each odd harmonic's amplitude falling off as $\frac{1}{n}$:
+Why do fast digital clock lines generate broadband RF interference (EMI) across VHF and UHF receivers? Fourier analysis provides the answer: sharp vertical transitions require high-frequency energy. A square wave combines the fundamental frequency with all **odd harmonics** {{< q "3-7A3" >}} ($f, 3f, 5f, 7f, 9f, \dots$; harmonic multiples and frequency calculations are covered in [Frequency]({{< relref "/element-3/kt-11-frequency.md" >}})), with each odd harmonic's amplitude falling off as $\frac{1}{n}$:
 
 $$v_{\text{square}}(t) = \frac{4V}{\pi} \left( \sin(\omega t) + \frac{1}{3}\sin(3\omega t) + \frac{1}{5}\sin(5\omega t) + \frac{1}{7}\sin(7\omega t) + \dots \right)$$
 
@@ -51,9 +51,9 @@ Because a symmetric square wave has identical positive and negative half-cycles 
 
 ## Sawtooth Waves and All Harmonics (Even + Odd)
 
-Unlike a symmetric square wave, a **sawtooth wave** is distinctly asymmetric in time: **a sawtooth wave has unequal rise and fall times, where one transition is much faster than the other** {{< q "3-7A6" >}}. For instance, a classic oscilloscope or radar CRT sweep ramp rises slowly and linearly across the screen to move the electron beam at constant velocity from left to right, then snaps abruptly back to zero ("retrace" or "flyback") to start the next sweep—or rises instantaneously and decays linearly in the reverse orientation.
+Unlike a symmetric square wave, a **sawtooth wave** is distinctly asymmetric in time, with **unequal rise and fall times** where one transition is much faster than the other {{< q "3-7A6" >}}. For instance, a classic oscilloscope or radar CRT sweep ramp rises slowly and linearly across the screen to move the electron beam at constant velocity from left to right, then snaps abruptly back to zero ("retrace" or "flyback") to start the next sweep—or rises instantaneously and decays linearly in the reverse orientation.
 
-Because a sawtooth wave lacks the mirror symmetry of a square wave, its even harmonics do *not* cancel out. Consequently, **a sawtooth wave is made up of sine waves at the fundamental frequency and all the harmonics** {{< q "3-7A5" >}}—both **even and odd** ($f, 2f, 3f, 4f, 5f, \dots$), with amplitudes decreasing as $\frac{1}{n}$:
+Because a sawtooth wave lacks the mirror symmetry of a square wave, its even harmonics do *not* cancel out. It contains the fundamental frequency plus **all integer harmonics**—both even and odd {{< q "3-7A5" >}} ($f, 2f, 3f, 4f, 5f, \dots$), with amplitudes decreasing as $\frac{1}{n}$:
 
 $$v_{\text{sawtooth}}(t) \propto \sin(\omega t) - \frac{1}{2}\sin(2\omega t) + \frac{1}{3}\sin(3\omega t) - \frac{1}{4}\sin(4\omega t) + \dots$$
 
@@ -69,8 +69,13 @@ $$v_{\text{sawtooth}}(t) \propto \sin(\omega t) - \frac{1}{2}\sin(2\omega t) + \
 
 ## Quick Exam Checkpoints
 
-- **Square vs. Sawtooth Harmonics:** **Square** = fundamental + **odd** harmonics {{< q "3-7A3" >}}. **Sawtooth** = fundamental + **all** harmonics (both even and odd {{< q "3-7A5" >}}). A symmetric square wave cancels all even harmonics, whereas an asymmetric sawtooth requires both even and odd harmonics.
-- **Sawtooth Rise/Fall Description:** Either ramp polarity—a rapid rise paired with a slow fall, or a slow rise paired with a rapid fall—defines a **sawtooth wave** {{< q "3-7A6" >}}.
-- **Square Wave Symmetry:** A true square wave stays at its two voltage levels for **equal amounts of time** {{< q "3-7A4" >}}. (If the dwell times are unequal, it is called a rectangular or pulse wave, not a square wave.)
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Sine wave geometry | Projection of a point rotating at **uniform speed** | {{< q "3-7A1" >}} |
+| Degrees per sine cycle | **360°** ($2\pi$ radians) | {{< q "3-7A2" >}} |
+| Square wave harmonics | Fundamental + **odd harmonics** ($f, 3f, 5f, \dots$) | {{< q "3-7A3" >}} |
+| Square wave timing | Abrupt switch between two levels with **equal dwell time** | {{< q "3-7A4" >}} |
+| Sawtooth harmonics | Fundamental + **all harmonics** (even and odd) | {{< q "3-7A5" >}} |
+| Sawtooth timing | **Unequal rise and fall times** (fast ramp one way, slow return) | {{< q "3-7A6" >}} |
 
 {{< pool-quiz >}}

@@ -21,15 +21,15 @@ sources:
 
 When a shipboard diesel generator feeds radar drive motors, cooling blowers, and inductive power-supply transformers, voltage and current rarely remain in phase. Meanwhile, mechanical-to-electrical conversions and load-resistance scaling laws appear continually in power-system design and troubleshooting. Building on the AC power triangle introduced in [Electrical Elements]({{< relref "/element-3/kt-01-electrical-elements.md" >}}), this chapter covers numerical calculations for **power factor**, **true power**, **constant-voltage power scaling**, and **horsepower-to-watt conversion**.
 
-## Power Factor ($\text{PF} = \cos\theta$) and True Power
+## From Electrical Power Factor to Real Load Sizing
 
-In any sinusoidal AC circuit where voltage and current are separated by a phase angle $\theta$ (whether inductive lagging or capacitive leading), the **power factor (PF)** is defined as the cosine of that phase angle:
+In any sinusoidal AC circuit where voltage and current are separated by a phase angle $\theta$ (whether inductive lagging or capacitive leading), the **power factor (PF)** equals the cosine of that phase angle:
 
 $$\text{Power Factor (PF)} = \cos(\theta) = \frac{P_{\text{true}}}{P_{\text{apparent}}}$$
 
 Power factor ranges from $0$ (purely reactive circuit, $\theta = 90^\circ$, zero true power dissipated) to $1.0$ (purely resistive or resonant circuit, $\theta = 0^\circ$, 100% of apparent power does real work).
 
-Memorize the three standard cosine values that appear directly in R-L circuit questions:
+Three standard cosine values appear regularly in R-L circuit analysis:
 
 | Phase Angle ($\theta$) | Power Factor ($\cos\theta$) | Practical Meaning |
 | :---: | :---: | :--- |
@@ -41,7 +41,7 @@ Memorize the three standard cosine values that appear directly in R-L circuit qu
 
 Notice the monotonic trend: as the phase angle $\theta$ grows larger (more reactance relative to resistance), the power factor **decreases** ($0.866 \rightarrow 0.707 \rightarrow 0.500$).
 
-And once you know the power factor, **in a circuit where the AC voltage and current are out of phase, true power is determined by multiplying the apparent power times the power factor** {{< q "3-13B4" >}}:
+Once power factor is known, true power in an out-of-phase AC circuit equals **apparent power times the power factor** {{< q "3-13B4" >}}:
 
 $$P_{\text{true}} = P_{\text{apparent}} \times \text{PF} = V_{\text{RMS}} \cdot I_{\text{RMS}} \cdot \cos\theta$$
 
@@ -49,28 +49,27 @@ $$P_{\text{true}} = P_{\text{apparent}} \times \text{PF} = V_{\text{RMS}} \cdot 
 
 {{< diagram src="diagrams/e3-kt13/power-factor-angles.svg" caption="Unit apparent-power quarter-circle comparing power factor (cos θ) horizontal projections at 30° (0.866), 45° (0.707), and 60° (0.500) (3-13B1, 3-13B4–3-13B6)." >}}
 
-## Constant-Voltage Power Scaling ($P = E^2 / R$)
+### Sizing Real Loads: Resistance Scaling & Mechanical Horsepower
 
-How power dissipation changes when resistance varies depends entirely on whether **voltage** or **current** is held constant.
+Once you can read true watts off a power triangle, two everyday scaling rules let you size feeders, heaters, and motor circuits from the same steady supply bus.
 
-* **Constant Voltage ($P = E^2 / R$):** Power is **inversely proportional** to resistance. If you keep voltage $E$ fixed and **halve the resistance**, current doubles ($I = E / (R/2) = 2I$), so power dissipation **doubles** {{< q "3-13B2" >}}:
+- **Halving Resistance at Constant Voltage ($P = E^2 / R$):** On a fixed-voltage rail, power varies inversely with resistance. Halving the resistance doubles current ($I = E / (R/2)$), which **doubles power dissipation** {{< q "3-13B2" >}}:
   $$P_{\text{new}} = \frac{E^2}{R/2} = 2 \left(\frac{E^2}{R}\right) = 2 P_{\text{orig}}$$
-  *(Numerical check: $10\text{ V}$ across $10\ \Omega$ dissipates $100 / 10 = 10\text{ W}$; halving the resistor to $5\ \Omega$ at the same $10\text{ V}$ gives $100 / 5 = 20\text{ W}$, or twice the power.)*
-* *(Contrast — Constant Current, $P = I^2 R$: Only if current were held fixed would halving resistance halve power. Conversely, doubling voltage across a fixed resistor quadruples power because $E$ is squared.)*
+  *(Numerical check: $10\text{ V}$ across $10\ \Omega$ dissipates $10\text{ W}$; halving to $5\ \Omega$ at the same $10\text{ V}$ gives $20\text{ W}$. By contrast, only at constant current $P = I^2 R$ would halving resistance halve power.)*
 
-## Electrical-to-Mechanical Power: Horsepower and Watts
-
-Marine and aviation technicians routinely size electrical feeders and circuit breakers for mechanical loads such as radar antenna drive motors, transmitter cooling blowers, and bilge pumps. James Watt originally defined mechanical **horsepower** as the work rate required to lift $550\text{ pounds}$ vertically at a rate of $1\text{ foot per second}$ ($550\text{ ft}\cdot\text{lb/s}$, or $33{,}000\text{ ft}\cdot\text{lb/min}$).
-
-Converted into SI electrical power units, **$746\text{ watts}$ (corresponding to lifting 550 pounds at the rate of one foot per second) is the equivalent of one horsepower** {{< q "3-13B3" >}}:
-
-$$1\text{ HP} = 746\text{ W}$$
-
-This same conversion constant ($746\text{ W/HP}$) is applied in [Motors & Generators]({{< relref "/element-3/kt-62-motors-generators.md" >}}) when computing line currents for 3-HP and 7-HP motors.
+- **Converting Mechanical Horsepower to Watts:** Feeders and breakers for radar antenna drive motors, cooling blowers, and bilge pumps link mechanical output directly to electrical watts. James Watt defined one **horsepower** as lifting $550\text{ pounds}$ vertically at $1\text{ foot per second}$ ($550\text{ ft}\cdot\text{lb/s}$). In SI electrical units, one horsepower equals **746 watts** {{< q "3-13B3" >}}:
+  $$1\text{ HP} = 746\text{ W}$$
+  This same constant ($746\text{ W/HP}$) underpins motor current calculations in [Motors & Generators]({{< relref "/element-3/kt-62-motors-generators.md" >}}).
 
 ## Quick Exam Checkpoints
 
-- **Cosine values across $30^\circ$, $45^\circ$, and $60^\circ$:** Because $\cos 0^\circ = 1$ and $\cos 90^\circ = 0$, smaller phase angles yield larger power factors: $\cos 30^\circ = \mathbf{0.866}$ {{< q "3-13B6" >}}, $\cos 45^\circ = \mathbf{0.707}$ {{< q "3-13B5" >}}, and $\cos 60^\circ = \mathbf{0.500}$ {{< q "3-13B1" >}} (distinct from tangent values such as `0.577` and `1.73`).
-- **Halved resistance at constant voltage:** Lower resistance across a fixed voltage supply allows more current to flow, so power dissipation **doubles** rather than halving or quadrupling {{< q "3-13B2" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Power factor at $60^\circ$ | $\cos 60^\circ = \mathbf{0.500}$ | {{< q "3-13B1" >}} |
+| Constant voltage, halved $R$ | $P = E^2 / R$ → power **doubles** | {{< q "3-13B2" >}} |
+| One horsepower in watts | **746 W** (550 lb at 1 ft/s) | {{< q "3-13B3" >}} |
+| True power from phase shift | Apparent power **$\times$ power factor** | {{< q "3-13B4" >}} |
+| Power factor at $45^\circ$ | $\cos 45^\circ = \mathbf{0.707}$ | {{< q "3-13B5" >}} |
+| Power factor at $30^\circ$ | $\cos 30^\circ = \mathbf{0.866}$ | {{< q "3-13B6" >}} |
 
 {{< pool-quiz >}}

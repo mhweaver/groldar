@@ -34,7 +34,7 @@ Once electrons are moving, concentric magnetic lines of force wrap around the co
 
 In DC circuits, we care about how easily a material passes electric current (conductance) versus how strongly it opposes it (resistance). Magnetic circuits obey an exact parallel using **permeability** and **reluctance**.
 
-- **Permeability (μ)** describes how effectively a material supports and concentrates magnetic flux when exposed to a magnetizing force. Formally, it is the ratio of magnetic flux density (*B*) inside a substance to the magnetizing force (*H*) producing it {{< q "3-2A6" >}}. Slipping a soft-iron or ferrite core inside a coil drastically increases *B* for the same coil current compared with air or vacuum.
+- **Permeability (μ)** describes how effectively a material supports and concentrates magnetic flux when exposed to a magnetizing force. It is defined as the ratio of magnetic flux density (*B*) inside a substance to the magnetizing force (*H*) producing it {{< q "3-2A6" >}}. Slipping a soft-iron or ferrite core inside a coil drastically increases *B* for the same coil current compared with air or vacuum.
 - **Reluctance (R)** is the magnetic equivalent of electrical resistance—it is the opposition a path offers to establishing magnetic lines of force {{< q "3-2A4" >}}.
 
 {{< formula label="Permeability & Magnetic Reluctance" note="Where *B* is magnetic flux density, *H* is magnetizing force, *L* is magnetic path length, *A* is cross-sectional area, and μ is permeability." >}}

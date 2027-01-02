@@ -85,7 +85,13 @@ Applying this to both all-series configurations:
 
 ## Quick Exam Checkpoints
 
-- **Combining Series vs. Parallel Components:** Capacitors combine opposite to resistors; adding or halving both in the same direction gives $4\times$ ($440\text{ s}$ or $880\text{ s}$) or $\frac{1}{4}\times$ ($55\text{ s}$). Series **doubles $R$ and halves $C$** {{< q "3-15B2" >}} {{< q "3-15B6" >}}; parallel **halves $R$ and doubles $C$** {{< q "3-15B1" >}} {{< q "3-15B5" >}}.
-- **Decimal Errors with $470\text{ k}\Omega$:** Convert $470\text{ k}\Omega$ directly to **$0.47\text{ M}\Omega$** so multiplying by $\mu\text{F}$ yields seconds immediately: $0.47 \times 100 = 47\text{ s}$ {{< q "3-15B3" >}} (not $4.7\text{ s}$ or $470\text{ s}$).
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Parallel pair (220 µF, 1 MΩ) | $R/2 \times 2C$ cancels → **220 s** | {{< q "3-15B1" >}} |
+| Series pair (100 µF, 470 kΩ) | $2R \times C/2$ cancels → **47 s** | {{< q "3-15B2" >}} |
+| Single series (100 µF, 470 kΩ) | $0.47\text{ M}\Omega \times 100\ \mu\text{F} = \mathbf{47\text{ s}}$ | {{< q "3-15B3" >}} |
+| Single parallel (220 µF, 1 MΩ) | $1\text{ M}\Omega \times 220\ \mu\text{F} = \mathbf{220\text{ s}}$ | {{< q "3-15B4" >}} |
+| Parallel pair (100 µF, 470 kΩ) | $R/2 \times 2C$ cancels → **47 s** | {{< q "3-15B5" >}} |
+| Series pair (220 µF, 1 MΩ) | $2R \times C/2$ cancels → **220 s** | {{< q "3-15B6" >}} |
 
 {{< pool-quiz >}}
