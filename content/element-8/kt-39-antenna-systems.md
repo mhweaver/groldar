@@ -33,7 +33,7 @@ Across both standard shipboard installations {{< q "8-39E2" >}} and commercial m
 Commercial vessels mount 6-foot, 8-foot, or 12-foot open-array scanners rather than compact radomes whenever mast space permits because horizontal beamwidth ($\theta_H$) is **inversely proportional** to the antenna's horizontal aperture width ($D$) measured in wavelengths ($\theta_H \approx \frac{70\lambda}{D}$ degrees):
 
 - **Longer antenna aperture:** A longer horizontal bar concentrates energy into a **narrower horizontal beamwidth**—for example, a 6-foot X-band array forms roughly a $1.2^\circ$ horizontal beam, whereas a 2-foot dome spreads energy across roughly $4^\circ$ {{< q "8-39E5" >}}.
-- **Sharper bearing resolution:** A narrower horizontal beam allows two closely spaced buoys or vessels at the same range to appear as separate echoes rather than merging into a single arc, as introduced in [Display & Control Systems]({{< relref "/element-8/kt-38-miscellaneous.md" >}}). Good **bearing resolution** therefore depends primarily on a **narrow antenna beam in the horizontal plane** {{< q "8-39E3" >}}, not the vertical plane.
+- **Sharper bearing resolution:** A narrower horizontal beam allows two closely spaced buoys or vessels at the same range to appear as separate echoes rather than merging into a single arc, as introduced in [Display & Control Systems]({{< relref "/element-8/kt-38-miscellaneous.md" >}}). Good bearing resolution therefore depends primarily on a narrow beam in the **horizontal plane** {{< q "8-39E3" >}}, not the vertical plane.
 - **Wide vertical beamwidth:** Conversely, the antenna's vertical height stays compact so the vertical beam remains wide (roughly $20^\circ\text{–}25^\circ$), keeping surface targets illuminated even as the vessel rolls in heavy seas.
 
 ## End-Fed Slotted Array Physics: Squint Offset and Frequency Scan
@@ -44,15 +44,20 @@ If engineers spaced the radiating slots *exactly* one half-guide-wavelength ($\l
 
 To prevent those reflections from adding in phase, designers space the slots slightly different from $\lambda_g/2$. That offset produces two characteristic behaviors:
 
-1. **Beam squint offset:** Because each successive slot radiates with a small progressive phase shift along the bar, the center of the transmitted lobe points **several degrees offset from a line perpendicular to the antenna** {{< q "8-39E4" >}} (typically $2^\circ\text{–}5^\circ$ off broadside, compensated during heading-flash alignment).
+1. **Beam squint offset:** Because each successive slot radiates with a small progressive phase shift along the bar, the center of the transmitted lobe points several degrees **offset from perpendicular** {{< q "8-39E4" >}} (typically $2^\circ\text{–}5^\circ$ off broadside, compensated during heading-flash alignment).
 2. **Frequency scan:** Because that progressive phase shift depends directly on the electrical guide wavelength ($\lambda_g$) inside the waveguide, any shift in operating frequency slightly steers the beam's squint angle. Consequently, end-fed slotted waveguide arrays exhibit **frequency scan** {{< q "8-39E1" >}}.
 
 {{< diagram src="diagrams/e8-kt39/slotted-waveguide-array-and-beamwidth.svg" caption="End-fed slotted waveguide array with squint offset and frequency scan (8-39E1, E2, E4, E6), plus antenna length vs. horizontal beamwidth and bearing resolution (8-39E3, E5)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Commercial shipboard standard:** Both typical shipboard radars and commercial maritime vessels primarily use a **slotted waveguide array** {{< q "8-39E2" >}} {{< q "8-39E6" >}}.
-- **Horizontal plane and antenna length:** Good bearing resolution depends on a **narrow beam in the horizontal plane** {{< q "8-39E3" >}}, and making the antenna **longer** produces a **narrower horizontal beamwidth** {{< q "8-39E5" >}}.
-- **Squint angle and frequency scan:** A slotted waveguide array radiates its main lobe **several degrees offset from a line perpendicular to the antenna** {{< q "8-39E4" >}}, and end-fed arrays exhibit **frequency scan** {{< q "8-39E1" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Frequency scan | Slot phase shift varies with $\lambda_g$, steering the end-fed beam slightly | {{< q "8-39E1" >}} |
+| Shipboard radar antenna | Slotted waveguide array is standard on shipboard radars | {{< q "8-39E2" >}} |
+| Bearing resolution | Depends on a narrow beam in the horizontal plane | {{< q "8-39E3" >}} |
+| Main-lobe squint angle | Radiates several degrees offset from perpendicular | {{< q "8-39E4" >}} |
+| Aperture length effect | Longer antenna produces narrower horizontal beamwidth | {{< q "8-39E5" >}} |
+| Commercial marine standard | Commercial vessels primarily use slotted waveguide arrays | {{< q "8-39E6" >}} |
 
 {{< pool-quiz >}}

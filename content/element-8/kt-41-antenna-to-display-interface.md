@@ -22,31 +22,27 @@ sources:
 
 Accurate range timing means little on the bridge if the display sweep does not track the rotating masthead scanner degree-for-degree. Working alongside the gyrocompass stabilization introduced in [EBL, Azimuth and True Bearing]({{< relref "/element-8/kt-34-ebl-azimuth-and-true-bearing.md" >}}), commercial marine radars and ARPAs transmit scanner orientation from the antenna pedestal down to the wheelhouse display using three types of angular transducers: **3-phase synchros**, **2-phase resolvers**, and **optical encoders**.
 
-## Sending Antenna Direction to the Display
+## Classic Synchro Systems and Bearing Interfaces
 
-Across ARPA and marine radar installations, antenna direction is transmitted to the display via **3-phase synchros**, **2-phase resolvers**, or **optical encoders**—any of these methods may be used depending on the age and design of the console {{< q "8-41E6" >}}.
+Across ARPA and marine radar installations, antenna direction is transmitted down from the mast to the display via **3-phase synchros**, **2-phase resolvers**, or **optical encoders**, depending on the age and design of the console {{< q "8-41E6" >}}.
 
-## 1. Classic Synchro Systems
+The classic **synchro** operates as a brushless rotary transformer whose rotor shaft is geared directly to the rotating radar scanner. On older analog PPI displays, **synchro systems** keep the rotating sweep locked in synchronization with antenna position {{< q "8-41E1" >}}. A constant AC reference excites the rotating rotor winding (`R1–R2`), inducing three angle-dependent AC voltages across the stationary stator coils (`S1, S2, S3`, spaced $120^\circ$ apart). Those three **stator lines** carry the angular information down the mast to the display's synchro receiver {{< q "8-41E2" >}}. *(Note: Standard single-phase torque synchro transmitters use a single rotor coil with two leads, `R1` and `R2`, and three Y-connected stator windings; legacy marine radar references often describe an antenna synchro transmitter as having **two rotor and three stator windings** {{< q "8-41E5" >}}.)*
 
-A **synchro** operates as a brushless rotary transformer whose rotor shaft is geared directly to the rotating radar scanner:
+## Modern Standard: 2-Phase Resolvers
 
-- **Sweep synchronization:** On older analog PPI displays, the rotating sweep and antenna positions are kept in synchronization through **synchro systems** {{< q "8-41E1" >}}.
-- **Where angular information travels:** A constant AC reference voltage excites the rotating rotor winding (`R1–R2`), inducing three angle-dependent AC voltages across the stationary stator coils (`S1, S2, S3`, spaced $120^\circ$ apart). Those three stator wires carry the bearing signal down the mast to the display's synchro receiver; in a basic synchro system, **angular information is carried on the stator lines** {{< q "8-41E2" >}}.
-- **Synchro transmitter windings:** While standard single-phase torque synchro transmitters use a single rotor coil (with two rotor leads, `R1` and `R2`) and three Y-connected stator windings, older marine electronics references and the 2009 FCC Element 8 question pool specify an antenna synchro transmitter as composed of **two rotor and three stator windings** {{< q "8-41E5" >}}.
-
-## 2. Modern Standard: 2-Phase Resolvers
-
-Because fixed-yoke PPIs and digital raster or LCD displays require orthogonal **X ($\cos\theta$)** and **Y ($\sin\theta$)** coordinate signals rather than three-phase $120^\circ$ voltages, modern marine radars standardized on **resolvers** and optical shaft encoders:
-
-- **Most common modern device:** **Resolvers** are the most common antenna position indicating device used in modern radars {{< q "8-41E3" >}}.
-- **Resolver winding geometry:** Resolving an angle $\theta$ into orthogonal $X = R \cos\theta$ and $Y = R \sin\theta$ components requires two stationary outputs in quadrature. A basic resolver therefore contains **a rotor winding and two stator windings oriented 90 degrees apart** {{< q "8-41E4" >}}.
+Because fixed-yoke PPIs and digital raster or LCD displays require orthogonal **X ($\cos\theta$)** and **Y ($\sin\theta$)** coordinate signals rather than three-phase $120^\circ$ voltages, modern marine radars standardized on **resolvers** and optical shaft encoders. Among these devices, **resolvers** are the most common antenna position indicators in modern radars {{< q "8-41E3" >}}. Resolving an angle $\theta$ into orthogonal $X = R \cos\theta$ and $Y = R \sin\theta$ components requires two stationary outputs in quadrature, so a basic resolver contains one rotor winding and two stator windings **90 degrees apart** {{< q "8-41E4" >}}.
 
 {{< diagram src="diagrams/e8-kt41/synchro-resolver-and-optical-encoder.svg" caption="Antenna-to-display bearing interfaces: 3-phase synchro (8-41E1, E2, E5), modern 2-phase 90° resolver (8-41E3, E4), and optical encoder (8-41E6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Three bearing interfaces:** Radar and ARPA systems can send antenna direction to the display using **3-phase synchros**, **2-phase resolvers**, or **optical encoders** {{< q "8-41E6" >}}, with **synchros** historically keeping the PPI sweep synchronized with antenna rotation {{< q "8-41E1" >}}.
-- **Synchro signal path and windings:** Angular data travels on the **stator lines** {{< q "8-41E2" >}}, and the Element 8 pool keys an antenna synchro transmitter as having **two rotor and three stator windings** {{< q "8-41E5" >}}.
-- **Resolver prevalence and geometry:** **Resolvers** are the most common position device in modern radars {{< q "8-41E3" >}}, built with **one rotor winding and two stator windings 90 degrees apart** {{< q "8-41E4" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Analog sweep synchronization | Synchro systems keep rotating PPI sweeps locked to the antenna | {{< q "8-41E1" >}} |
+| Synchro signal path | Angular position data travels on the stator lines | {{< q "8-41E2" >}} |
+| Modern position device | Resolvers are the most common modern antenna position sensor | {{< q "8-41E3" >}} |
+| Resolver geometry | One rotor winding and two stator windings $90^\circ$ apart | {{< q "8-41E4" >}} |
+| Synchro transmitter windings | Two rotor and three stator windings (legacy marine convention) | {{< q "8-41E5" >}} |
+| Bearing interface options | 3-phase synchros, 2-phase resolvers, or optical encoders | {{< q "8-41E6" >}} |
 
 {{< pool-quiz >}}

@@ -22,21 +22,29 @@ sources:
 
 Routine preventive maintenance keeps marine radar sensitivity and ranging accuracy within specification despite salt spray, vibration, and thermal cycling. Effective shipboard servicing relies on time-domain waveform inspection, non-magnetic tooling around magnetrons, resonant echo-box benchmarking, spotless waveguide interiors, corrosion-free dishes, and recognizing water-in-waveguide artifacts on the PPI.
 
-## Essential RADAR Maintenance Tools and Procedures
+## Bench & Active-Unit Servicing
 
-1. **Most useful servicing instrument:** Because radar synchronizer triggers, PFN modulator pulses, STC bias ramps, sweep sawtooths, video echoes, and switching supplies are defined by microsecond time-domain waveforms, an **oscilloscope** is the most useful instrument for radar servicing {{< q "8-48F4" >}}.
-2. **Non-magnetic tools around magnetrons:** Ferrous steel tools attracted to a magnetron's permanent magnet can shunt and weaken its magnetic field—causing the destructive overcurrent covered in [Equipment Faults-3]({{< relref "/element-8/kt-46-equipment-faults-3.md" >}})—or crack fragile ceramic seals on impact. Always use a **non-magnetic screwdriver** (such as brass, beryllium-copper, or titanium) when replacing a magnetron {{< q "8-48F5" >}}.
-3. **Testing and tuning with an echo box:** Reinforcing Element 3's [radar components]({{< relref "/element-3/kt-91-components.md" >}}), an **echo box** is a high-$Q$ resonant microwave cavity excited by the transmitter that rings back a calibrated decaying signal. Technicians use it to test and tune the radar unit by **providing artificial targets** {{< q "8-48F2" >}}, permitting AFC peaking and loop-sensitivity checks even in open ocean far from land.
-4. **Keeping waveguide interiors clean:** Because skin effect forces 9.4 GHz microwave currents along the microscopic inner skin of the rectangular waveguide walls (see [Waveguides-1]({{< relref "/element-8/kt-42-waveguides-1.md" >}})), internal dirt, salt crust, flux, oil, or paint sharply increases resistive attenuation. To minimize signal loss, **keep the interior surface of a waveguide as clean as possible** {{< q "8-48F3" >}}.
-5. **Effect of thick rust and corrosion on a parabolic dish:** Thick rust and salt corrosion across a metallic parabolic dish increase surface RF resistance and distort the smooth reflective contour, degrading antenna gain and side-lobe control. On the radar itself, the net operational result of heavy rust and corrosion is a **decrease in performance, especially for weak targets** {{< q "8-48F1" >}} *(rather than total signal failure or merely describing the physical scattering mechanism)*.
-6. **PPI symptom of water inside the waveguide:** Standing water pooled inside a waveguide run (often from poor [installation routing]({{< relref "/element-8/kt-49-installation.md" >}}) or failed flange seals) creates severe standing waves and multiple internal ringing reflections immediately after every transmit pulse. On the PPI screen, **water in the waveguide produces large circular rings near the center** {{< q "8-48F6" >}}.
+Because radar synchronizer triggers, PFN modulator pulses, STC bias ramps, sweep sawtooths, video echoes, and switching supplies are all defined by microsecond time-domain waveforms, the **oscilloscope** is the most useful instrument for routine radar servicing {{< q "8-48F4" >}}. When service moves inside the RF deck to swap a magnetron, ferrous steel tools attracted to its permanent magnet can shunt and weaken the magnetic field—inviting the destructive overcurrent covered in [Equipment Faults-3]({{< relref "/element-8/kt-46-equipment-faults-3.md" >}})—or crack fragile ceramic seals on impact. Always use a **non-magnetic screwdriver** (such as brass, beryllium-copper, or titanium) when replacing a magnetron {{< q "8-48F5" >}}.
+
+## Performance Verification
+
+Even far out at sea with no coastline in sight, technicians can benchmark transmitter and receiver loop sensitivity with an **echo box**—a high-$Q$ resonant microwave cavity (also noted in Element 3's [radar components]({{< relref "/element-3/kt-91-components.md" >}})) excited by the transmit pulse that rings back a calibrated decaying echo. By providing **artificial targets** {{< q "8-48F2" >}}, an echo box lets you peak AFC tuning and verify overall system health anywhere on the ocean. Physical inspection complements electrical testing: on older parabolic dishes, heavy rust and salt corrosion increase surface RF resistance and distort the smooth reflector contour, degrading gain and causing a **decrease in performance** that hits weak targets hardest {{< q "8-48F1" >}}.
+
+## Waveguide Care
+
+Because skin effect forces 9.4 GHz microwave currents along the microscopic inner wall surface of a rectangular guide (see [Waveguides-1]({{< relref "/element-8/kt-42-waveguides-1.md" >}})), internal dirt, salt crust, flux, oil, or paint sharply raises resistive attenuation. To minimize signal loss, keep the waveguide interior **as clean as possible** {{< q "8-48F3" >}}. Moisture creates an even more unmistakable visual clue: standing water pooled inside the run (often from poor [installation routing]({{< relref "/element-8/kt-49-installation.md" >}}) or failed flange seals) produces severe standing waves and multiple internal ringing reflections right after every transmit pulse, painting **large circular rings** near the center of the PPI {{< q "8-48F6" >}}.
 
 {{< diagram src="diagrams/e8-kt48/radar-maintenance-toolkit.svg" caption="Preventive RADAR maintenance: rusty parabolic dish loss (8-48F1), echo box testing (8-48F2), clean waveguide interior (8-48F3), oscilloscope servicing (8-48F4), non-magnetic magnetron tools (8-48F5), and water-in-waveguide rings (8-48F6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Servicing tools:** An **oscilloscope** is the most useful instrument for radar servicing {{< q "8-48F4" >}}, and a **non-magnetic screwdriver** should always be used when replacing a magnetron {{< q "8-48F5" >}}.
-- **Echo box and dish condition:** An **echo box** tests and tunes radar units by **providing artificial targets** {{< q "8-48F2" >}}, while thick rust and corrosion on a parabolic dish cause a **decrease in performance, especially for weak targets** {{< q "8-48F1" >}}.
-- **Waveguide care and water symptom:** Keep the waveguide interior **as clean as possible** (never painted or oil-filled) to minimize loss {{< q "8-48F3" >}}; standing **water in the waveguide** appears as **large circular rings near the center** of the PPI, distinct from nearby-ship spoking {{< q "8-48F6" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Rusty parabolic dish | Decreases performance, especially on weak targets | {{< q "8-48F1" >}} |
+| Echo box purpose | Provides artificial targets for testing and tuning at sea | {{< q "8-48F2" >}} |
+| Waveguide interior | Keep as clean as possible to minimize skin-effect loss | {{< q "8-48F3" >}} |
+| Best servicing tool | Oscilloscope displays microsecond radar waveforms | {{< q "8-48F4" >}} |
+| Magnetron replacement tool | Use a non-magnetic screwdriver near permanent magnets | {{< q "8-48F5" >}} |
+| Water in waveguide | Paints large circular rings near the center of the PPI | {{< q "8-48F6" >}} |
 
 {{< pool-quiz >}}

@@ -24,11 +24,9 @@ Building on the waveguide propagation and skin-effect principles in [Waveguides-
 
 ## Waveguide Hardware: Rotary Joints, Bend Radius, and Resistive Loss
 
-1. **The rotary joint:** A marine radar scanner rotates continuously at roughly 24 RPM while the rectangular waveguide along the mast remains fixed. Inside the antenna pedestal, a precision circular choke assembly—converting rectangular $\text{TE}_{10}$ into axially symmetric circular $\text{TM}_{01}$ so rotation does not alter polarization or impedance—couples the two sections. A **rotary joint** is used to **connect a stationary waveguide to the rotating antenna array** {{< q "8-43E1" >}}.
-2. **Minimum X-band bend radius:** Bending a rectangular waveguide too sharply distorts its internal field geometry and reflects energy back toward the magnetron. Microwave practice requires smooth bends with a radius greater than two wavelengths ($R > 2\lambda$); at X-band (~9.4 GHz, $\lambda \approx 1.25\text{ inches}$), a right-angle X-band waveguide bend must have a radius **greater than two inches** {{< q "8-43E3" >}}.
-3. **Why waveguide resistive losses remain small:**
-   - Because skin effect confines microwave currents to the inner metal boundary, coax concentrates its loss along a narrow center wire. In a hollow waveguide, current distributes across the broad interior perimeter of all four walls; waveguide resistive losses are therefore very small because the **inner surface of the waveguide is large** {{< q "8-43E2" >}}. Keeping that wide interior surface clean and free of moisture prevents the signal degradation and ring artifacts addressed in [Maintenance]({{< relref "/element-8/kt-48-maintenance.md" >}}).
-   - Together with eliminating solid dielectric losses, this large conducting surface explains why waveguides are used instead of conventional coaxial transmission lines at microwave frequencies: they have **considerably less loss** {{< q "8-43E6" >}}.
+A marine radar scanner rotates continuously at roughly 24 RPM while the rectangular waveguide climbing the mast stays fixed. Inside the pedestal, a precision circular choke assembly converts rectangular $\text{TE}_{10}$ into axially symmetric circular $\text{TM}_{01}$ so rotation never alters polarization or impedance; this **rotary joint** connects the stationary waveguide to the rotating antenna array {{< q "8-43E1" >}}. Along the run itself, bending rectangular waveguide too sharply distorts its internal field geometry and reflects energy back toward the magnetron. Good practice keeps bend radii larger than two wavelengths ($R > 2\lambda$), so at X-band (~9.4 GHz, $\lambda \approx 1.25\text{ in}$), a right-angle bend needs a radius **greater than two inches** {{< q "8-43E3" >}}.
+
+Resistive losses remain remarkably small because skin-effect current spreads across the broad perimeter of all four walls rather than crowding onto a thin center wire—the **large inner surface** of the guide keeps attenuation low {{< q "8-43E2" >}}, provided that surface stays clean and dry to prevent the artifacts covered in [Maintenance]({{< relref "/element-8/kt-48-maintenance.md" >}}). Combined with the air dielectric noted in [Waveguides-1]({{< relref "/element-8/kt-42-waveguides-1.md" >}}), this geometry gives waveguides **considerably less loss** than conventional coaxial cable at microwave frequencies {{< q "8-43E6" >}}.
 
 ## Coupling RF Energy and TE₁₀ Field Distribution
 
@@ -38,19 +36,24 @@ RF energy is inserted into or extracted from a hollow waveguide using three phys
 - **Current loop:** A small closed wire loop or J-hook oriented to link magnetic ($H$) field lines.
 - **Aperture window:** An opening cut between adjacent waveguides or cavities allowing fields to couple directly across.
 
-**Coupling capacitance** is *not* used for waveguide energy transfer {{< q "8-43E4" >}}, because lumped discrete capacitors are ineffective as waveguide couplers at microwave frequencies.
+**Coupling capacitance** is excluded from waveguide energy transfer {{< q "8-43E4" >}}, because lumped discrete capacitors are ineffective as waveguide couplers at microwave frequencies.
 
 ### Magnetic and Electric Field Distribution in the TE₁₀ Mode
 Inside a rectangular waveguide operating in the dominant **$\text{TE}_{10}$ mode**:
 - The vertical **electric ($E$) field** follows a half-sine profile across the wide wall—peaking at the **center** and dropping to zero at the conductive side walls.
-- The **magnetic ($H$) field** loops horizontally around the $E$-field maximum and crowds along the outer boundaries, so the **magnetic field is strongest at the edges** (side walls) of the waveguide {{< q "8-43E5" >}}.
+- The **magnetic ($H$) field** loops horizontally around the $E$-field maximum and crowds along the outer boundaries, so the magnetic field is strongest **at the edges** (side walls) of the waveguide {{< q "8-43E5" >}}.
 
 {{< diagram src="diagrams/e8-kt43/waveguide-rotary-joint-bend-and-fields.svg" caption="Waveguide installation: rotary joint and >2-inch X-band bend radius (8-43E1, E3), TE₁₀ edge H-field density (8-43E5), low resistive loss (8-43E2, E6), and valid coupling methods (8-43E4)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Mechanical routing and loss:** A **rotary joint** connects a stationary waveguide to the rotating antenna array {{< q "8-43E1" >}}, right-angle X-band bends require a radius **greater than two inches** {{< q "8-43E3" >}}, and resistive losses stay small because the **inner surface is large** {{< q "8-43E2" >}}—giving waveguides **considerably less loss** than coax {{< q "8-43E6" >}}.
-- **Waveguide coupling:** Voltage probes, current loops, and aperture windows are valid coupling methods; **coupling capacitance** is *not* used {{< q "8-43E4" >}}.
-- **TE₁₀ field distribution:** The **magnetic field is strongest at the edges** of the rectangular waveguide (whereas the electric field peaks at the center) {{< q "8-43E5" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Rotary joint role | Connects stationary waveguide to the rotating antenna array | {{< q "8-43E1" >}} |
+| Low resistive loss | Large inner wall surface spreads skin-effect current | {{< q "8-43E2" >}} |
+| X-band bend radius | Right-angle bend requires a radius greater than 2 inches | {{< q "8-43E3" >}} |
+| Excluded coupler | Coupling capacitance is not used in waveguides | {{< q "8-43E4" >}} |
+| $\text{TE}_{10}$ magnetic field | Strongest at the waveguide edges (E-field peaks at center) | {{< q "8-43E5" >}} |
+| Waveguide vs. coax | Considerably less loss at microwave radar frequencies | {{< q "8-43E6" >}} |
 
 {{< pool-quiz >}}
