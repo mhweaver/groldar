@@ -26,24 +26,22 @@ Not every serious situation at sea involves a sinking hull or imminent loss of l
 
 ## Urgency Communications (`PAN-PAN`)
 
-The international **Urgency** signal is the spoken phrase **`"PAN-PAN"` repeated three times** before the call (**47 CFR § 80.327(c)**) {{< q "1-11B2" >}}. *(Its historic radiotelegraph counterpart is `XXX` sent three times.)*
+The international **Urgency** signal is the spoken phrase **`"PAN-PAN"`**, repeated **three times** before the call (**47 CFR § 80.327(c)**) {{< q "1-11B2" >}}. Its historic radiotelegraph counterpart is `XXX` sent three times.
 
-An urgency transmission indicates you have a **very urgent message** concerning the safety of a vessel, aircraft, or person that has **not** escalated to grave and imminent danger. A classic example is a **request for medical assistance that does not rise to the level of a Distress**, or a critical weather bulletin more pressing than a routine safety advisory {{< q "1-11B1" >}}.
+An urgency transmission indicates you have a **very urgent message** concerning the safety of a vessel, aircraft, or person that has *not* escalated to grave and imminent danger. A classic example is a **request for medical assistance** below the level of a Distress, or a critical weather bulletin more pressing than a routine safety advisory {{< q "1-11B1" >}}.
 
 Because `PAN-PAN` clears the frequency and requires listening stations to monitor for at least **3 minutes** (**§ 80.327(f)**), two rules strictly govern it:
 
-- **Authorization:** The Urgency signal may be sent **only on the authority of the master of the ship or the person responsible for the mobile station** (**§ 80.327(a)**) {{< q "1-11B4" >}}—not simply because an operator holds an FCC license.
-- **Priority:** Urgency ranks **above** Safety and all routine calls, and **lower only than Distress (`MAYDAY`)** (**§ 80.327(d)**) {{< q "1-11B5" >}}.
+- **Authorization:** The Urgency signal may be sent only on the authority of the **master of the ship** or the person responsible for the mobile station (**§ 80.327(a)**) {{< q "1-11B4" >}}—not simply because an operator holds an FCC license.
+- **Priority:** Urgency ranks above Safety and all routine calls, and lower only than **Distress (`MAYDAY`)** (**§ 80.327(d)**) {{< q "1-11B5" >}}.
 
-*(If an Urgency broadcast directed "to all stations" calls for action and the situation later resolves, the sending station must cancel it.)*
+If an Urgency broadcast directed "to all stations" calls for action and the situation later resolves, the sending station must cancel it.
 
 ## Safety Communications (`SECURITE`)
 
-One step below Urgency sits the **Safety** tier. A Safety transmission alerts nearby mariners that your station is **about to transmit an important navigational or meteorological warning**—such as a storm warning, dangerous ice, a submerged wreck, a drifting shipping container, or an extinguished lighthouse (**47 CFR § 80.329**) {{< q "1-11B3" >}}.
+One step below Urgency sits the **Safety** tier. A Safety transmission alerts nearby mariners that your station is about to send an important **navigational or meteorological warning**—such as a storm warning, dangerous ice, a submerged wreck, a drifting shipping container, or an extinguished lighthouse (**47 CFR § 80.329**) {{< q "1-11B3" >}}.
 
-The internationally recognized radiotelephony Safety signal is **`"SECURITE"`** (pronounced *say-cure-ih-tay*, as in French), **spoken three times** and followed by the station call sign or vessel identification spoken three times {{< q "1-11B6" >}}. *(Historic Morse radiotelegraphy uses `TTT` sent three times.)* The official FCC and ITU voice call word is **`SECURITE`**, not `"SAFETY"`. Stations hearing `SECURITE` must refrain from interfering with the warning message.
-
-Under the station recordkeeping rules in [Log Entries]({{< relref "/element-1/kt-05-log-entries.md" >}}), urgency communications and non-VHF safety communications affecting the vessel must be logged, whereas routine VHF safety broadcasts are exempt from mandatory logging.
+The internationally recognized radiotelephony Safety signal is **`"SECURITE"`** (pronounced *say-cure-ih-tay*, as in French), spoken **three times** and followed by the station call sign or vessel identification spoken three times {{< q "1-11B6" >}}. Its historic Morse radiotelegraphy equivalent is `TTT` sent three times. Stations hearing `SECURITE` must refrain from interfering with the warning message—and under the station recordkeeping rules in [Log Entries]({{< relref "/element-1/kt-05-log-entries.md" >}}), urgency traffic and non-VHF safety messages affecting your own vessel belong in the station log, whereas routine VHF safety broadcasts are exempt.
 
 ## Quick Comparison: Distress vs. Urgency vs. Safety
 

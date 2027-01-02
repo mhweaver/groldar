@@ -26,17 +26,17 @@ Periodic testing verifies that shipboard transmitters, digital alerting controll
 
 Routine radio checks keep safety gear trustworthy, provided they never clog shared emergency channels. Under **47 CFR § 80.101**, the proper procedure for testing a radiotelephone installation is to **transmit your station's call sign, followed by the word `"test"`, on the frequency being used for the test** {{< q "1-17C1" >}}. Listen first to make sure the channel is clear (following the standard pre-transmission monitoring rule in [Operating Procedures-2]({{< relref "/element-1/kt-09-operating-procedures-2.md" >}})), and if another station objects or asks you to wait, stop immediately.
 
-When may you run an on-air radiotelephone test? **At any time—except during silent periods—as necessary to assure proper operation** {{< q "1-17C6" >}}. *(On 2182 kHz, remember the twice-hourly silent periods at `:00–:03` and `:30–:33` UTC.)*
+When may you run an on-air radiotelephone test? **At any time**—except during **silent periods**—as necessary to assure proper operation {{< q "1-17C6" >}}. On `2182 kHz`, remember the twice-hourly silent periods at `:00–:03` and `:30–:33` UTC.
 
-On the critical calling-and-distress channels (**2182 kHz** and **VHF Channel 16**), FCC rules impose a strict brevity cap: testing **must not continue for more than `10 seconds` in any 5-minute period** {{< q "1-17C2" >}} *(47 CFR § 80.101(a)(3) specifically caps test signals at 10 seconds and requires at least 5 minutes between tests on those two frequencies)*. Keep it short, clear, and decisive.
+On the critical calling-and-distress channels (**2182 kHz** and **VHF Channel 16**), FCC rules impose a strict brevity cap: testing must not continue for more than **`10 seconds`** in any 5-minute period {{< q "1-17C2" >}} (**47 CFR § 80.101(a)(3)** requires at least 5 minutes between tests on those two frequencies). Keep it short, clear, and decisive.
 
 ## GMDSS Daily, NBDP, and Inmarsat-C Testing
 
 Different GMDSS subsystems verify end-to-end readiness in different ways:
 
-- **Compulsory VHF-DSC at sea:** Must be tested at minimum **daily** intervals while at sea (using the radio's built-in internal self-test, *not* sending live DSC distress alerts on Ch 70) {{< q "1-17C3" >}}. Daily equipment checks—alongside monthly [EPIRB]({{< relref "/element-1/kt-21-epirbs.md" >}}) tests and [reserve power]({{< relref "/element-1/kt-20-power-sources.md" >}}) inspections—are recorded in the station log as detailed in [Log Entries]({{< relref "/element-1/kt-05-log-entries.md" >}}).
-- **MF-HF NBDP (SITOR / radiotelex):** The best real-world verification is to **initiate an ARQ call to a Coast Station and wait for the automatic exchange of answerbacks** {{< q "1-17C4" >}}. Unlike one-way FEC, an ARQ handshake proves *both* your transmitter/antenna path *and* your receiver/decoder path work across the ocean link.
-- **Inmarsat-C terminal:** The best test (confirming end-to-end satellite uplink, Land Earth Station routing, and downlink reception) is to **compose and send a brief message to your own Inmarsat-C terminal** {{< q "1-17C5" >}}. Watching a "Send" indicator flash only confirms the terminal initiated a transmission—receiving your own message back proves the whole satellite loop works.
+- **Compulsory VHF-DSC at sea:** Test at minimum **daily** intervals while at sea using the radio's built-in internal self-test, never by sending live DSC distress alerts on Channel 70 {{< q "1-17C3" >}}. Record these daily checks in the station log alongside the routine [EPIRB]({{< relref "/element-1/kt-21-epirbs.md" >}}) and [reserve power]({{< relref "/element-1/kt-20-power-sources.md" >}}) tests covered in [Log Entries]({{< relref "/element-1/kt-05-log-entries.md" >}}).
+- **MF-HF NBDP (SITOR / radiotelex):** The best real-world verification is to initiate an **ARQ call** to a Coast Station and wait for the automatic exchange of answerbacks {{< q "1-17C4" >}}. Unlike one-way FEC, an ARQ handshake proves *both* your transmit path and your receive/decode path work across the ocean link.
+- **Inmarsat-C terminal:** The best test—confirming end-to-end satellite uplink, Land Earth Station routing, and downlink reception—is to compose and send a brief message to **your own Inmarsat-C terminal** {{< q "1-17C5" >}}. Watching a "Send" indicator flash only confirms transmission began; receiving your own message back proves the whole satellite loop works.
 
 ## Quick Exam Checkpoints
 

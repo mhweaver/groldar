@@ -36,29 +36,25 @@ A fire or flooded engine room can kill a ship's main switchboard in seconds—ri
 
 ## Defining the Reserve Source of Energy (RSE)
 
-Several Element 1 pool items test the exact concept of the **Reserve Source of Energy (RSE)** from slightly different angles:
+When both the main ship generators and the emergency generator fail, the **Reserve Source of Energy (RSE)** is the dedicated last-line backup supply—typically a protected battery bank—that keeps the GMDSS console and its **Distress and Safety** radio installations operating {{< q "1-20D3" >}} {{< q "1-20D4" >}} {{< q "1-20D6" >}}.
 
-- **Backup role:** The RSE supplies GMDSS radio installations for **Distress and Safety communications when both the vessel's main and emergency generators cannot** {{< q "1-20D3" >}}.
-- **Console terminology:** It is the specific term for the last-line backup power source powering the GMDSS console when ship generators fail {{< q "1-20D4" >}}—not the emergency diesel generator or a portable standby generator.
-- **Formal meaning:** By definition, RSE refers to the energy source that keeps GMDSS **Distress and Safety radio gear operating if both main and emergency power are lost** {{< q "1-20D6" >}}.
-- **Electrical independence:** Crucially, the RSE **must be independent of the ship's electrical system** (and propelling power) whenever it is needed to supply power to GMDSS equipment {{< q "1-20D2" >}}. *(When normal power is healthy, a charger floats the batteries; the moment ship power dies, the batteries isolate and carry the radio console on their own.)*
+To remain reliable during a total blackout, the RSE must be **independent of the ship's electrical system** (and propelling power) whenever it supplies power to GMDSS equipment {{< q "1-20D2" >}}. During normal operation a charger floats the batteries; the moment ship power drops out, the batteries isolate and carry the radio console on their own.
 
 ## Testing Reserve Batteries on Small Passenger Vessels
 
-Batteries quietly lose capacity with age, heat, and sulfation. Regulations therefore require routine verification:
+Batteries quietly lose capacity with age, heat, and sulfation, so regulations require routine verification. On small passenger vessels, reserve batteries must be tested at intervals not exceeding **12 months**, or during the **vessel inspection** {{< q "1-20D1" >}}.
 
-- **Small passenger vessels:** Reserve batteries must be tested **at intervals not exceeding 12 months—or during the vessel inspection** {{< q "1-20D1" >}} (rather than every 3 months, every 6 months, or before every voyage).
-- **Routine GMDSS checks:** Separately, compulsorily equipped GMDSS ships perform daily equipment tests, monthly (≤ 30-day) battery checks (47 CFR § 80.409(e)(7), § 80.1099(f)(2)), and monthly EPIRB inspections recorded under [Log Entries]({{< relref "/element-1/kt-05-log-entries.md" >}}) and [Equipment Tests]({{< relref "/element-1/kt-17-equipment-tests.md" >}}). For lead-acid cell chemistry, specific-gravity measurement, and charger maintenance, see [Element 3: Batteries (Part 1)]({{< relref "/element-3/kt-60-batteries-1.md" >}}).
+Separately, compulsorily equipped GMDSS ships perform daily equipment tests, monthly (≤ 30-day) battery checks (**47 CFR § 80.409(e)(7)**, **§ 80.1099(f)(2)**), and monthly EPIRB inspections recorded under [Log Entries]({{< relref "/element-1/kt-05-log-entries.md" >}}) and [Equipment Tests]({{< relref "/element-1/kt-17-equipment-tests.md" >}}). For lead-acid cell chemistry, specific-gravity measurement, and charger maintenance, see [Element 3: Batteries (Part 1)]({{< relref "/element-3/kt-60-batteries-1.md" >}}).
 
 ## Quick Exam Checkpoints
 
 | Concept | Mental Anchor | Pool Ref |
 | --- | --- | --- |
-| Small passenger vessel reserve battery test interval | **≤ 12 months, or during the inspection** | {{< q "1-20D1" >}} |
-| Key characteristic of GMDSS RSE | **Independent of ship's electrical system** when supplying GMDSS | {{< q "1-20D2" >}} |
+| Small passenger vessel reserve battery test interval | **≤ 12 months**, or during the inspection | {{< q "1-20D1" >}} |
+| Key characteristic of GMDSS RSE | **Independent of ship's electrical system** | {{< q "1-20D2" >}} |
 | Backup when main & emergency generators fail | **Reserve Source of Energy (RSE)** | {{< q "1-20D3" >}} |
 | Term for last-line GMDSS console power source | **Reserve Source of Energy (RSE)** | {{< q "1-20D4" >}} |
 | Requirement for newly built GMDSS ships | **Both emergency and reserve** power sources | {{< q "1-20D5" >}} |
-| Formal meaning of RSE | Energy to run **Distress & Safety radio** if main + emergency fail | {{< q "1-20D6" >}} |
+| Formal meaning of RSE | Supplies **Distress & Safety radio** if main + emergency fail | {{< q "1-20D6" >}} |
 
 {{< pool-quiz >}}

@@ -24,27 +24,25 @@ Recognizing abnormal transmitter or power-system behavior lets a watch operator 
 
 ## Off-Frequency, Overmodulating, or Distorted Transmitters
 
-Because an MROP authorizes operation rather than internal transmitter repair (see [License Requirements]({{< relref "/element-1/kt-02-license-requirements.md" >}})), your legal responsibility when equipment misbehaves is unambiguous: **stop transmitting** if a shipboard transmitter is operating off-frequency, overmodulating, or distorting {{< q "1-18C1" >}}. Even more simply, whenever audio or RF output turns **distorted**, **cease operations** right away {{< q "1-18C3" >}}. Turning down the microphone audio or dropping to low power does not fix an unstable carrier or splatter—stay off the air until a qualified technician (such as a [GROL]({{< relref "/element-3/_index.md" >}}) holder) corrects the fault.
+Because an MROP authorizes operation rather than internal transmitter repair (see [License Requirements]({{< relref "/element-1/kt-02-license-requirements.md" >}})), your legal responsibility when equipment misbehaves is straightforward: **stop transmitting** whenever a shipboard transmitter is off-frequency, overmodulating, or producing a **distorted** signal {{< q "1-18C1" >}} {{< q "1-18C3" >}}. Turning down the microphone gain or dropping to low power does not fix an unstable carrier or splatter—cease operations until a qualified technician (such as a [GROL]({{< relref "/element-3/_index.md" >}}) holder) corrects the fault.
 
 ## Normal vs. Faulty Meter Readings
 
-Knowing what a healthy radio *looks* like keeps you from chasing phantom problems—and helps you catch real failures early:
+Knowing what a healthy radio looks like keeps you from chasing phantom problems—and helps you catch real failures early:
 
-- **Healthy 60 W PEP SSB transmitter in SITOR mode:** Single-sideband suppressed-carrier (`J3E`) has zero output when silent and peaks proportionally with modulation. During **SITOR** data bursts, the **power meter fluctuates regularly from zero to the 60-watt relative output reading**—that is *normal* {{< q "1-18C2" >}}. *(Steady power without speaking, or RF output when keyed in silence on J3E voice, indicates carrier leak or a fault.)*
-- **Faulty 2182 kHz radiotelephone symptom:** By contrast, **no indication of power output when speaking into the microphone** on `2182 kHz` indicates the transmitter or mic path is dead. Report that malfunction to the **Master** immediately and enter it in the station log {{< q "1-18C6" >}}. *(High daytime noise or failing to reach 600 nm in daytime can simply reflect normal MF propagation.)*
-- **24 VDC GMDSS battery charger fault:** A healthy 24-volt lead-acid bank briefly accepts a higher charge voltage (~28–30 V) right after a discharge test, then settles back to a float voltage near 26–27 V. A **constant 30-volt reading on the GMDSS console voltmeter** signals a malfunction—typically an overcharging regulator that can boil away electrolyte and damage the [reserve batteries]({{< relref "/element-1/kt-20-power-sources.md" >}}) {{< q "1-18C4" >}}.
+- **Healthy 60 W PEP SSB transmitter in SITOR mode:** Single-sideband suppressed-carrier (`J3E`) has zero output when silent and peaks proportionally with modulation. During **SITOR** data bursts, the power meter **fluctuates regularly from zero to the 60-watt** relative output reading—that is normal {{< q "1-18C2" >}}. Steady RF power when keyed in silence indicates carrier leak or a fault.
+- **Faulty 2182 kHz radiotelephone symptom:** By contrast, **no power output indication** when speaking into the microphone on `2182 kHz` indicates the transmitter or mic path is dead. Report that malfunction to the **Master** immediately and enter it in the station log {{< q "1-18C6" >}}. High daytime static or failing to reach 600 nm at midday can simply reflect normal MF propagation.
+- **24 VDC GMDSS battery charger fault:** A healthy 24-volt lead-acid bank briefly accepts a higher charge voltage (~28–30 V) right after a discharge test, then settles back to a float voltage near 26–27 V. A **constant 30-volt reading** on the GMDSS console voltmeter signals a malfunction—typically an overcharging regulator that can boil away electrolyte and damage the [reserve batteries]({{< relref "/element-1/kt-20-power-sources.md" >}}) {{< q "1-18C4" >}}.
 
 ## Emergency Bypass of an Inoperative HF Antenna Tuner
 
-Normally, an automatic [antenna tuner]({{< relref "/element-1/kt-19-antennas.md" >}}) matches a single marine whip across widely spaced HF bands. What if the tuner fails completely during an emergency on both **8 MHz** and **22 MHz**? You can **bypass the antenna tuner and connect a straight whip or wire antenna approximately `30 feet` long** {{< q "1-18C5" >}}.
+Normally, an automatic [antenna tuner]({{< relref "/element-1/kt-19-antennas.md" >}}) matches a single marine whip across widely spaced HF bands. If the tuner fails completely during an emergency on both **8 MHz** and **22 MHz**, **bypass the tuner** and connect a straight whip or wire antenna approximately **`30 feet`** long {{< q "1-18C5" >}}.
 
-Why does 30 feet work naturally on *both* bands without a tuner? Because a vertical monopole against a ship's hull (ground plane) presents a usable low-impedance resonance at **odd multiples of a quarter wavelength** (`λ/4`, `3λ/4`, `5λ/4`):
+Why does 30 feet work on both bands without a tuner? A vertical monopole against a ship's hull resonates naturally at odd multiples of a quarter wavelength (`λ/4`, `3λ/4`, `5λ/4`), putting a ~30 ft whip near quarter-wave resonance at 8 MHz and three-quarter-wave resonance at 22 MHz. As optional practical intuition (Element 1 itself requires no math), the approximate quarter-wave formula confirms the match:
 
-{{< formula label="Resonant Length (Feet) for a Vertical Whip Monopole" note="Using 234 / f(MHz) for a quarter-wavelength (λ/4) whip with typical end-effect correction." >}}
+{{< formula label="Optional Intuition: Resonant Length (Feet) for a Vertical Whip" note="Using 234 / f(MHz) for a quarter-wavelength (λ/4) whip with typical end-effect correction." >}}
 L<sub>λ/4</sub> (8 MHz) ≈ 234 / 8 ≈ 29.3 ft &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; L<sub>3λ/4</sub> (22 MHz) ≈ 3 × (234 / 22) ≈ 31.9 ft
 {{< /formula >}}
-
-A ~30 ft straight whip sits right near **quarter-wave resonance at 8 MHz** and **three-quarter-wave resonance at 22 MHz**, letting the transmitter deliver useful emergency signal on both bands safely.
 
 ## Quick Exam Checkpoints
 

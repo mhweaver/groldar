@@ -41,9 +41,9 @@ Each exam is drawn from a published pool six times larger than the exam itself, 
 
 ## Expectations and Effort
 
-- **Element 1** is a regulations-and-procedures exam: distress, urgency and safety communications, station licensing and logs, and radiotelephone practice. It needs reading and recall, not mathematics.
-- **Element 3** is the heavyweight. It spans electrical principles, components, circuits, digital logic, receivers, transmitters, modulation, antennas, and test equipment, along with rules for maritime and aviation service. Expect to work calculations by hand and to read schematics.
-- **Element 8** concentrates on radar: how pulses measure range and bearing, how the transmitter, antenna, receiver and display are built, and how to locate faults safely.
+- **Element 1** rewards careful reading and recall of operating rules, watches, and emergency procedures—no mathematics required.
+- **Element 3** demands the heaviest time investment. Expect to work circuit calculations by hand, read schematics, and absorb both theory and service rules across maritime and aviation stations.
+- **Element 8** builds on radio fundamentals with system-level radar thinking: tracing pulses from transmitter through antenna and receiver to the display, and isolating faults safely.
 
 A sensible order is Element 1, then Element 3, then Element 8. The Element 3 material on circuits and antennas makes the radar chapters much easier.
 
@@ -57,7 +57,7 @@ The rules below come from 47 CFR Part 13; always confirm current procedures with
 4. **Application.** The application (FCC Form 605) is filed electronically through the FCC Universal Licensing System, often by the COLEM on your behalf.
 5. **Keep an email address on file.** The FCC sends electronic correspondence to the address in your record.
 6. **Term.** MROP, GROL, and the related commercial licenses are issued for the lifetime of the holder. The Ship Radar Endorsement follows the underlying license.
-7. **Interim authority.** Once the FCC receives a qualifying application accompanied by valid proof-of-passing certificates from the previous 365 days, the applicant (provided no commercial operator license is revoked, suspended, or under an ongoing suspension proceeding) may exercise temporary conditional operating authority for up to 90 days from receipt while the application is pending; existing licensees applying for another class hold similar pending-application authority.
+7. **Interim authority.** Once the FCC receives a qualifying application with valid proof-of-passing certificates from the previous 365 days, eligible applicants (with no revoked, suspended, or pending-suspension license) gain temporary conditional authority for up to 90 days while the application is pending.
 
 ## How to Use This Guide
 

@@ -32,23 +32,32 @@ Under GMDSS, ships do not wait for a radio officer to copy Morse code weather bu
 
 ## Frequency, Format, and Filtering Unwanted Messages
 
-The primary frequency reserved **exclusively for international English-language NAVTEX broadcasts** is **`518 kHz`** (**47 CFR § 80.1077**) {{< q "1-24D3" >}}. *(Note: `490 kHz` is authorized for national-language MF NAVTEX under § 80.1135(d), `4209.5 kHz` is for HF NAVTEX in tropical/non-518 areas, and `2187.5 kHz` is MF DSC distress alerting—never NAVTEX.)*
+The primary frequency reserved exclusively for **international English-language NAVTEX** broadcasts is **`518 kHz`** (**47 CFR § 80.1077**) {{< q "1-24D3" >}}. Other frequencies serve distinct roles: `490 kHz` carries national-language MF NAVTEX under **§ 80.1135(d)**, `4209.5 kHz` provides HF NAVTEX in tropical or non-518 areas, and `2187.5 kHz` is reserved for MF DSC distress alerting.
 
-Every NAVTEX message begins with a four-character header that identifies the **transmitting station**, the **message category**, and a **unique serial number**. Broadcasts are organized **in categories of messages indicated by a single letter or identifier** {{< q "1-24D1" >}}—for example:
+Every NAVTEX message begins with a four-character header identifying the transmitting station, the message category, and a unique serial number. Broadcasts are organized in categories indicated by a **single letter or identifier** {{< q "1-24D1" >}}:
 
-- **`A`** — Navigational warnings *(mandatory; cannot be rejected)*
-- **`B`** — Meteorological warnings *(mandatory; cannot be rejected)*
-- **`D`** — Search and rescue information *(mandatory; cannot be rejected)*
-- **`L`** — Additional navigational warnings *(mandatory; cannot be rejected)*
-- **`E`** — Meteorological forecasts, **`F`** — Pilot service messages *(optional)*
+| Letter | Message Category | Receiver Filtering |
+| --- | --- | --- |
+| **`A`** | Navigational warnings | Mandatory (cannot be rejected) |
+| **`B`** | Meteorological warnings | Mandatory (cannot be rejected) |
+| **`D`** | Search and rescue information | Mandatory (cannot be rejected) |
+| **`L`** | Additional navigational warnings | Mandatory (cannot be rejected) |
+| **`E`** | Meteorological forecasts | Optional (can be filtered out) |
+| **`F`** | Pilot service messages | Optional (can be filtered out) |
 
-Because a single ship does not need routine pilotage bulletins from stations 300 miles off its route, operators prevent clutter by **programming the NAVTEX receiver to reject unwanted broadcasts** (by transmitter ID letter and/or optional message category) {{< q "1-24D4" >}}. Mandatory life-safety categories (`A`, `B`, `D`, and `L`) cannot be blocked so critical warnings always print.
+Because a ship does not need routine pilotage bulletins from stations 300 miles off its route, operators prevent clutter by **programming the receiver to reject** unwanted broadcasts by transmitter ID letter or optional category {{< q "1-24D4" >}}. Mandatory life-safety categories (`A`, `B`, `D`, and `L`) cannot be blocked so critical warnings always print.
 
 ## Coverage Range and Why Night Travels Farther
 
-NAVTEX runs on medium frequency (`518 kHz`) using low-angle ground-wave propagation over seawater, giving most coastal stations a **typical transmitting range of `200–400 nautical miles` (360–720 km)** {{< q "1-24D6" >}}.
+NAVTEX runs on medium frequency (`518 kHz`) using low-angle ground-wave propagation over seawater, giving most coastal stations a typical transmitting range of **`200–400 nautical miles`** (360–720 km) {{< q "1-24D6" >}}.
 
-During daylight, the ionosphere's **D-layer** absorbs MF sky waves, confining `518 kHz` neatly to its daytime ground-wave footprint. Once the sun sets, the D-layer dissipates, allowing MF sky waves to bounce off higher ionospheric layers far past the normal horizon. That is why NAVTEX broadcasts typically achieve **maximum transmitting range in the middle of the night** {{< q "1-24D5" >}}. *(Nighttime sky-wave boost is also why coastal stations schedule broadcasts in tight time-division slots—so distant stations do not jam one another after dark. For emission modes, decoding, and receiver specifics alongside marine weather facsimile, see [Element 3: Weather Fax & NAVTEX]({{< relref "/element-3/kt-88-fax-navtex.md" >}}).)*
+During daylight, the ionosphere's **D-layer** absorbs MF sky waves, confining `518 kHz` neatly to its daytime ground-wave footprint. Once the sun sets, the D-layer dissipates, allowing MF sky waves to bounce off higher ionospheric layers far past the normal horizon. That is why NAVTEX broadcasts typically achieve maximum transmitting range in the **middle of the night** {{< q "1-24D5" >}}. To prevent distant stations from jamming one another after dark, coastal transmitters broadcast in tightly scheduled time-division slots.
+
+> **Go deeper:** For emission modes, decoding, and receiver specifics alongside marine weather facsimile, see [Element 3: Weather Fax & NAVTEX]({{< relref "/element-3/kt-88-fax-navtex.md" >}}).
+
+## Onward to Element 3
+
+That completes all 24 Key Topics of **Element 1 (MROP)**—from FCC Part 13 and Part 80 rules and distress priority procedures through front-panel radio operation, antennas, reserve power, and GMDSS survival gear. When you are ready to build the technician-level theory behind those radios and earn the **General Radiotelephone Operator License (GROL)**, continue on to [Element 3]({{< relref "/element-3/_index.md" >}}).
 
 ## Quick Exam Checkpoints
 
@@ -56,9 +65,9 @@ During daylight, the ionosphere's **D-layer** absorbs MF sky waves, confining `5
 | --- | --- | --- |
 | How NAVTEX broadcasts are structured | Categories marked by a **single letter / identifier** | {{< q "1-24D1" >}} |
 | Ways to obtain MSI | **NAVTEX, SafetyNET, and HF NBDP** | {{< q "1-24D2" >}} |
-| Primary international NAVTEX frequency | **`518 kHz`** (`4209.5 kHz` = HF tropical; `2187.5 kHz` = MF DSC) | {{< q "1-24D3" >}} |
+| Primary international NAVTEX frequency | **`518 kHz`** | {{< q "1-24D3" >}} |
 | How unwanted NAVTEX broadcasts are skipped | **Program receiver to reject** unwanted stations/categories | {{< q "1-24D4" >}} |
 | Time of maximum NAVTEX range | **Middle of the night** (D-layer absorption vanishes) | {{< q "1-24D5" >}} |
-| Typical NAVTEX station range | **`200–400 nautical miles` (360–720 km)** | {{< q "1-24D6" >}} |
+| Typical NAVTEX station range | **`200–400 nautical miles`** (360–720 km) | {{< q "1-24D6" >}} |
 
 {{< pool-quiz >}}

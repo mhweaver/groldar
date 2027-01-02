@@ -17,12 +17,12 @@ Subelement C moves from radio law and voice etiquette directly to the front pane
 
 Across the six Key Topics in Subelement C, you will learn how to:
 
-- **[VHF Equipment Controls (KT 13)]({{< relref "/element-1/kt-13-vhf-equipment-controls.md" >}}):** Set INT/USA channel plans, reduce power to 1 watt, use Dual Watch (DW) and Scan properly, adjust squelch without burying weak signals, and operate distress/VTS calls in simplex mode.
-- **[VHF Channel Selection (KT 14)]({{< relref "/element-1/kt-14-vhf-channel-selection.md" >}}):** Pick the right marine VHF channel for distress (Ch 16), DSC (Ch 70), bridge-to-bridge (Ch 13), routine ship-to-ship (Ch 08), and public coast telephone calls (Ch 28), plus the aircraft distress frequency (`121.500 MHz A3E`).
-- **[MF-HF Equipment Controls (KT 15)]({{< relref "/element-1/kt-15-mf-hf-equipment-controls.md" >}}):** Choose voice (`J3E`) versus telex/NBDP (`F1B`/`J2B`) emissions, receive traffic lists (`SSB`/`FEC`), operate with the lowest effective power, use RIT/Clarifier safely on *receive only*, and keep distress comms in simplex.
-- **[MF-HF Frequency & Emission Selection (KT 16)]({{< relref "/element-1/kt-16-mf-hf-frequency-emission-selection.md" >}}):** Use `2182 kHz` (`J3E`), understand simplex versus paired (duplex) channel assignments, and decode ITU HF channel numbers like `1212`.
-- **[Equipment Tests (KT 17)]({{< relref "/element-1/kt-17-equipment-tests.md" >}}):** Run compliant voice tests (`10 seconds` max in 5 minutes on Ch 16 / 2182 kHz, outside silent periods), daily GMDSS VHF-DSC checks, NBDP ARQ answerback checks, and Inmarsat-C self-addressed tests.
-- **[Equipment Faults (KT 18)]({{< relref "/element-1/kt-18-equipment-faults.md" >}}):** Shut down off-frequency or distorted transmitters, read normal SITOR power-meter swings, spot an over-voltage 24 VDC battery fault, bypass a dead HF antenna tuner with a ~30 ft whip/wire, and log missing MF output power.
+- **[VHF Equipment Controls (KT 13)]({{< relref "/element-1/kt-13-vhf-equipment-controls.md" >}}):** How to switch between international and U.S. channel plans, reduce transmit power for short-range calls, use Dual Watch and Scan, set squelch cleanly, and operate safety exchanges in simplex mode.
+- **[VHF Channel Selection (KT 14)]({{< relref "/element-1/kt-14-vhf-channel-selection.md" >}}):** How to choose the appropriate marine VHF channel for distress, DSC, bridge-to-bridge navigation, routine ship-to-ship traffic, and public coast telephone calls, and how aircraft distress modulation differs from marine FM.
+- **[MF-HF Equipment Controls (KT 15)]({{< relref "/element-1/kt-15-mf-hf-equipment-controls.md" >}}):** How to select voice versus telex emission modes, receive high-seas traffic lists, apply minimum-power discipline, use receiver clarifier tuning safely, and keep distress traffic in simplex.
+- **[MF-HF Frequency & Emission Selection (KT 16)]({{< relref "/element-1/kt-16-mf-hf-frequency-emission-selection.md" >}}):** How to hail on the MF distress-and-calling frequency, distinguish simplex from paired duplex channel assignments, and decode ITU HF channel numbering.
+- **[Equipment Tests (KT 17)]({{< relref "/element-1/kt-17-equipment-tests.md" >}}):** How to run compliant on-air voice checks outside silent periods and verify GMDSS VHF-DSC, NBDP radiotelex, and Inmarsat-C terminals.
+- **[Equipment Faults (KT 18)]({{< relref "/element-1/kt-18-equipment-faults.md" >}}):** When to shut down a faulty transmitter, how to tell normal SSB meter movement from real failures, how to bypass a dead HF antenna tuner in an emergency, and which faults must be logged and reported.
 
 ## Practical Discipline
 

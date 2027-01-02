@@ -32,27 +32,25 @@ Federal rules draw a sharp line between **adjusting** a transmitter internally (
 The **Marine Radio Operator Permit (MP)** sits above the entry-level Restricted Radiotelephone Operator Permit (RR) and below the technician-level General Radiotelephone Operator License (PG):
 
 - **Great Lakes vessels:** Under **47 CFR § 80.161** and the Great Lakes Radio Agreement (Subpart T), vessels subject to that treaty must carry at least an operator holding a **Marine Radio Operator Permit** {{< q "1-2A5" >}}.
-- **Cross-service aircraft operations:** The MROP is not limited to ships. Under **47 CFR § 87.89**, an aircraft station needs a **Marine Radio Operator Permit or higher** when communicating on **frequencies below 30 MHz that are *not* allocated exclusively to aeronautical mobile services**—for example, when an aircraft contacts a vessel or coast station on maritime MF/HF frequencies {{< q "1-2A2" >}}. (By contrast, frequencies below 30 MHz reserved *exclusively* for aeronautical mobile require only a Restricted Permit, and domestic VHF aviation voice requires no commercial operator license.)
+- **Cross-service aircraft operations:** The MROP is not limited to ships. Under **47 CFR § 87.89**, an aircraft station needs a **Marine Radio Operator Permit** (or higher) when communicating on frequencies below 30 MHz that are *not* allocated exclusively to aeronautical mobile services—for example, when an aircraft contacts a vessel or coast station on maritime MF/HF frequencies {{< q "1-2A2" >}}. Frequencies below 30 MHz reserved solely for aeronautical mobile require only a Restricted Permit, and domestic VHF aviation voice requires no commercial operator license.
 
-## GMDSS Passenger Ship Staffing
-
-Global Maritime Distress and Safety System (**[GMDSS]({{< relref "/element-1/kt-12-gmdss.md" >}})**) vessels replace the single historic radio-officer model with deck officers trained to operate automated distress and satellite gear. Under **47 CFR § 80.159(d)**, a passenger ship equipped with a GMDSS installation must carry **at least two operators** holding either a **GMDSS Radio Operator License (DO)** or, if operating solely within 20 nautical miles of shore (Sea Area A1), a **Restricted GMDSS Radio Operator License (RG)** {{< q "1-2A4" >}}. Requiring *two* qualified operators ensures continuous watchkeeping redundancy if one operator is incapacitated or busy with ship handling during an emergency.
+On vessels fitted with the Global Maritime Distress and Safety System (**[GMDSS]({{< relref "/element-1/kt-12-gmdss.md" >}})**), the traditional single radio officer gives way to deck officers trained to run automated distress and satellite gear. Under **47 CFR § 80.159(d)**, a passenger ship equipped with GMDSS must carry at least **two operators** holding either a **GMDSS Radio Operator License (DO)** or, if operating solely within 20 nautical miles of shore (Sea Area A1), a **Restricted GMDSS Radio Operator License (RG)** {{< q "1-2A4" >}}. Requiring two qualified operators maintains continuous watchkeeping redundancy if one operator is incapacitated or occupied with ship handling during an emergency.
 
 ## Eligibility and License Availability
 
-Why is the FCC strict about spoken English? International distress traffic is conducted in English as the shared maritime working language, and misheard digits in latitude, longitude, or a distress call cost lives. Accordingly, individuals who **cannot send and receive correctly by telephone spoken messages in English** are ineligible for a commercial radio operator license (**47 CFR § 13.9(a)(4)(iii)**; absent a restrictive waiver endorsement where permitted by rule) {{< q "1-2A3" >}}. Physical disability alone does not automatically disqualify a candidate if duties can still be performed.
+Before any commercial operator license is issued, the applicant must meet baseline communications standards. Because international distress traffic relies on **spoken English** as the shared maritime working language—where a misheard latitude, longitude, or call sign can cost lives—anyone who cannot send and receive spoken English messages correctly by telephone is ineligible for a commercial radio operator license under **47 CFR § 13.9(a)(4)(iii)** (absent a restrictive waiver endorsement where permitted by rule) {{< q "1-2A3" >}}. Physical disability alone does not automatically disqualify a candidate whose duties can still be performed.
 
-Once licensed, every commercial operator on duty and in charge of a transmitting system must keep either the **original license or a photocopy** posted or in personal possession and readily available for inspection (**47 CFR § 13.19(c)**; see also **§ 80.175**) {{< q "1-2A6" >}}. While a Form 605 application is pending, a copy of the submitted application *together with* the Proof-of-Passing Certificate (PPC) confers temporary conditional authority for up to 90 days (**§ 13.19(c), (e)**), but a PPC alone does not replace keeping your issued license available afterward.
+Once licensed, that qualification must be verifiable on the bridge. Every commercial operator on duty and in charge of a transmitting system must keep either the **original license or a photocopy** posted or in personal possession and readily available for inspection (**47 CFR § 13.19(c)**; see also **§ 80.175**) {{< q "1-2A6" >}}. While a Form 605 application is pending, a copy of the submitted application paired with the Proof-of-Passing Certificate (PPC) confers temporary conditional authority for up to 90 days (**§ 13.19(c), (e)**), though a PPC alone never substitutes for the issued license afterward.
 
 ## Quick Exam Checkpoints
 
 | Concept | Mental Anchor | Pool Ref |
 | --- | --- | --- |
-| Operating fixed-tuned ship radar (external controls only) | **No license required** (Ship Radar Endorsement is for maintenance/adjustments) | {{< q "1-2A1" >}} |
-| Aircraft needing MROP or higher | Frequencies **below 30 MHz *not* exclusively aeronautical** | {{< q "1-2A2" >}} |
-| Ineligible for commercial operator license | Unable to send/receive **spoken English** correctly by telephone | {{< q "1-2A3" >}} |
-| GMDSS passenger ship operator requirement | **Two operators** holding DO or RG (based on operating sea area) | {{< q "1-2A4" >}} |
+| Operating fixed-tuned ship radar (external controls only) | **No license required** (endorsement is for maintenance/adjustments) | {{< q "1-2A1" >}} |
+| Aircraft needing MROP or higher | Frequencies **below 30 MHz**, not exclusively aeronautical | {{< q "1-2A2" >}} |
+| Ineligible for commercial operator license | Cannot send/receive **spoken English** correctly by telephone | {{< q "1-2A3" >}} |
+| GMDSS passenger ship operator requirement | **Two operators** holding DO or RG (per sea area) | {{< q "1-2A4" >}} |
 | Great Lakes Radio Agreement minimum license | **Marine Radio Operator Permit (MROP)** | {{< q "1-2A5" >}} |
-| On-duty license availability | **Original or photocopy** posted or on operator's person for inspection | {{< q "1-2A6" >}} |
+| On-duty license availability | **Original or photocopy** posted or in possession | {{< q "1-2A6" >}} |
 
 {{< pool-quiz >}}

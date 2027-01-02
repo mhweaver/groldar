@@ -28,34 +28,33 @@ Busy harbors, narrow channels, and crowded approaches carry high collision and g
 
 ## What a Bridge-to-Bridge Station Is For
 
-Under the Vessel Bridge-to-Bridge Radiotelephone Act (**47 CFR § 80.331**), a **bridge-to-bridge station** is a VHF radio station installed on a ship's **navigational bridge or main control station** and dedicated **exclusively to navigational communications** {{< q "1-7B2" >}}. Its primary purpose is strictly **navigational communications**—passing arrangements, speed, course intentions, and safety-of-navigation exchanges between vessels approaching one another—not routine company business, crew messages, or internal ship intercom traffic {{< q "1-7B6" >}}.
+Under the Vessel Bridge-to-Bridge Radiotelephone Act (**47 CFR § 80.331**), a **bridge-to-bridge station** is a VHF radio installed on a ship's **navigational bridge** or main control station and dedicated exclusively to **navigational communications** {{< q "1-7B2" >}}. Its primary purpose is passing arrangements, speed, course intentions, and safety-of-navigation exchanges between approaching vessels—not routine company business, crew messages, or internal ship intercom traffic {{< q "1-7B6" >}}.
 
-In most U.S. waters, the designated bridge-to-bridge frequency is **VHF Channel 13 (156.650 MHz)** *(note: Channel 67 is used on parts of the lower Mississippi River)*.
+In most U.S. waters, the designated bridge-to-bridge frequency is **VHF Channel 13** (`156.650 MHz`). On parts of the lower Mississippi River, Channel 67 is used instead.
 
 ## Why Channel 13 Defaults to 1 Watt—and When High Power Is Legal
 
 Because bridge-to-bridge traffic only concerns vessels close enough to meet or pass each other, transmitters on Channel 13 are normally limited to **1 watt** low power. Keeping range short prevents a tug ten miles upriver from talking over two ships negotiating a meeting arrangement outside a harbor mouth.
 
-There are, however, specific safety situations where exceeding 1 watt is lawful:
+Exceeding 1 watt (up to 25 watts under **47 CFR § 80.331(c)(2)**) is lawful only in specific safety situations:
 
-- Broadcasting a **distress message** / during an **emergency**, and
-- **Rounding a bend in a river or traveling in a blind spot** where terrain blocks line-of-sight signals {{< q "1-7B3" >}}.
-
-More broadly, high power (up to 25 watts) on Channel 13 is also permitted if a **vessel being called fails to respond** to a second call at low power (**47 CFR § 80.331(c)(2)**), in addition to blind bends and emergencies {{< q "1-7B4" >}}.
+- Broadcasting a **distress message** or operating during an **emergency**,
+- **Rounding a river bend** or traveling in a **blind spot** where terrain blocks line-of-sight signals {{< q "1-7B3" >}}, and
+- Repeating a call after a **vessel fails to respond** to a second call at low power {{< q "1-7B4" >}}.
 
 ## Identifying Yourself on Channel 13
 
-When two ships spot each other on radar around a foggy bend, knowing a vessel's FCC call sign (`WDA4821`) tells the pilot almost nothing compared with knowing its **name** (*"M/V Atlantic Pioneer"*). Accordingly, FCC rules allow a ship station operating on VHF bridge-to-bridge Channel 13 to be identified **by the name of the ship in lieu of its call sign** (**47 CFR § 80.102(c)**) {{< q "1-7B5" >}}.
+When two ships spot each other on radar around a foggy bend, knowing a vessel's FCC call sign (`WDA4821`) tells the pilot almost nothing compared with knowing its **name** (such as "M/V Atlantic Pioneer"). Accordingly, FCC rules allow a ship station operating on VHF bridge-to-bridge Channel 13 to identify by the **name of the ship** in lieu of its call sign (**47 CFR § 80.102(c)**) {{< q "1-7B5" >}}.
 
 ## Quick Exam Checkpoints
 
 | Concept | Mental Anchor | Pool Ref |
 | --- | --- | --- |
 | USCG traffic management service | **Vessel Traffic Service (VTS)** | {{< q "1-7B1" >}} |
-| Definition of bridge-to-bridge station | VHF radio on **navigational bridge/main control** for **navigational comms only** | {{< q "1-7B2" >}} |
-| When > 1 W is allowed on bridge-to-bridge | **Distress message** and **rounding a river bend / blind spot** | {{< q "1-7B3" >}} |
-| When high power is legal on Ch 13 | No response + blind bend + emergency (**All of these**) | {{< q "1-7B4" >}} |
-| Ship ID on Ch 13 | **Name of the ship** in lieu of call sign | {{< q "1-7B5" >}} |
+| Definition of bridge-to-bridge station | VHF radio on **bridge/main control**, navigational comms only | {{< q "1-7B2" >}} |
+| When > 1 W is allowed on bridge-to-bridge | **Distress message** and **river bend / blind spot** | {{< q "1-7B3" >}} |
+| When high power is legal on Ch 13 | **No response** (2nd call), **blind bend**, or **emergency** | {{< q "1-7B4" >}} |
+| Ship ID on Ch 13 | **Name of the ship** instead of call sign | {{< q "1-7B5" >}} |
 | Primary purpose of bridge-to-bridge comms | **Navigational communications** | {{< q "1-7B6" >}} |
 
 {{< pool-quiz >}}

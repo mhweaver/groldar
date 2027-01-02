@@ -18,12 +18,12 @@ Subelement D covers the supporting hardware and dedicated survival beacons that 
 
 Across the final six Key Topics of Element 1, you will study:
 
-- **[Antennas (KT 19)]({{< relref "/element-1/kt-19-antennas.md" >}}):** Vertical polarization requirements for marine VHF and passenger-vessel radiotelephone antennas, omnidirectional whip radiation patterns versus long wires, and what an antenna tuner actually changes (electrical impedance, not physical length).
-- **[Power Sources (KT 20)]({{< relref "/element-1/kt-20-power-sources.md" >}}):** The three-tier GMDSS power hierarchy—main power, emergency generator, and independent **Reserve Source of Energy (RSE)**—plus annual battery testing on small passenger vessels.
-- **[EPIRBs (KT 21)]({{< relref "/element-1/kt-21-epirbs.md" >}}):** How a float-free **406 MHz** satellite beacon alerts the **COSPAS-SARSAT** search-and-rescue network automatically, battery replacement schedules, and how to cancel a false alert immediately.
-- **[SARTs (KT 22)]({{< relref "/element-1/kt-22-sarts.md" >}}):** How a **9 GHz** X-band radar transponder paints **12 equally spaced radial dots** on a rescuer's radar, why its audible alarm matters, and why elevation maximizes range.
-- **[Survival Craft VHF (KT 23)]({{< relref "/element-1/kt-23-survival-craft-vhf.md" >}}):** Requirements for watertight, fixed-antenna portable VHF transceivers operating simplex on **Channel 16** (not Ch 70 or Ch 13) for lifeboat-to-ship and SAR coordination.
-- **[NAVTEX (KT 24)]({{< relref "/element-1/kt-24-navtex.md" >}}):** International **`518 kHz`** Maritime Safety Information broadcasts, single-letter message category filtering, **200–400 nm** typical coverage, and nighttime range extension.
+- **[Antennas (KT 19)]({{< relref "/element-1/kt-19-antennas.md" >}}):** Polarization requirements for marine antennas, why vertical whips outperform long wires for shipboard coverage, and what an antenna tuner actually changes.
+- **[Power Sources (KT 20)]({{< relref "/element-1/kt-20-power-sources.md" >}}):** The layered GMDSS shipboard power hierarchy—main power, emergency power, and an independent **Reserve Source of Energy (RSE)**—along with battery testing intervals.
+- **[EPIRBs (KT 21)]({{< relref "/element-1/kt-21-epirbs.md" >}}):** How float-free satellite beacons alert the **COSPAS-SARSAT** search-and-rescue network, when beacon batteries must be replaced, and how to cancel a false alert.
+- **[SARTs (KT 22)]({{< relref "/element-1/kt-22-sarts.md" >}}):** How a radar transponder interacts with a searching vessel's radar display, why its audible alarm matters, and how placement affects range.
+- **[Survival Craft VHF (KT 23)]({{< relref "/element-1/kt-23-survival-craft-vhf.md" >}}):** Core physical, channel, and power requirements for portable watertight transceivers used in lifeboats and liferafts for on-scene coordination.
+- **[NAVTEX (KT 24)]({{< relref "/element-1/kt-24-navtex.md" >}}):** How automated Maritime Safety Information broadcasts are organized and filtered, how far coastal stations typically reach, and why propagation improves after dark.
 
 ## Defense in Depth at Sea
 

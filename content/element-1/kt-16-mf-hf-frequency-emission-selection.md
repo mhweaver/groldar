@@ -23,26 +23,28 @@ Selecting the right MF or HF channel depends on whether you are placing a distre
 
 ## The MF Voice Distress and Calling Frequency: `2182 kHz`
 
-On the medium-frequency (MF) marine band, **`2182 kHz`** serves the same universal role that Channel 16 plays on VHF: it is the international **MF radiotelephony calling and distress frequency** {{< q "1-16C2" >}}. *(Do not confuse `2182 kHz` with `2670 kHz`, historically the U.S. Coast Guard working frequency for marine safety and weather broadcasts—and still required equipment on certain small passenger vessels under 47 CFR § 80.905(a)(2), although the Coast Guard ended its 2670 kHz weather broadcasts and MF watch on August 1, 2013.)*
+On the medium-frequency (MF) marine band, **`2182 kHz`** serves the same universal role that Channel 16 plays on VHF: it is the international **MF radiotelephony calling and distress frequency** {{< q "1-16C2" >}}. Keep it distinct from `2670 kHz`, historically the U.S. Coast Guard working frequency for marine safety and weather broadcasts.
 
-When operating radiotelephony on `2182 kHz`, the mandatory U.S. emission is **`J3E` — single-sideband, suppressed-carrier telephony** (upper sideband) {{< q "1-16C4" >}}. *(Under 47 CFR § 80.369(a)(1)–(2), `H3E` may be used with foreign stations, and `A3E` by portable survival craft or pre-1972 transmitters.)* Single sideband packs more intelligible talk power into narrow bandwidth with far less wasted carrier energy than old double-sideband AM (`A3E`).
+> **Note:** Although certain small passenger vessels must still carry `2670 kHz` capability under **47 CFR § 80.905(a)(2)**, the Coast Guard discontinued its `2670 kHz` weather broadcasts and MF watch on August 1, 2013.
 
-To hail another ship by voice, normally call on **`2182 kHz` or [VHF Channel 16]({{< relref "/element-1/kt-14-vhf-channel-selection.md" >}})**, *unless* you know the other vessel maintains a simultaneous watch on a specific intership working frequency {{< q "1-16C1" >}}.
+When operating radiotelephony on `2182 kHz`, the mandatory U.S. emission is **`J3E`**—single-sideband, suppressed-carrier telephony (upper sideband) {{< q "1-16C4" >}}. Single sideband packs more intelligible talk power into narrow bandwidth with far less wasted carrier energy than old double-sideband AM (`A3E`). Under **47 CFR § 80.369(a)(1)–(2)**, `H3E` may be used with foreign stations, and `A3E` by portable survival craft or pre-1972 transmitters.
+
+To hail another ship by voice, normally call on **`2182 kHz` or [VHF Channel 16]({{< relref "/element-1/kt-14-vhf-channel-selection.md" >}})**, unless you know the other vessel maintains a simultaneous watch on a specific intership working frequency {{< q "1-16C1" >}}.
 
 ## Simplex vs. Paired (Duplex) Frequencies
 
 MF and HF marine channels split cleanly by who you are calling:
 
-- **Paired (duplex) frequencies** assign one frequency for ship-to-shore transmit and a separate frequency for shore-to-ship receive. For general communications, paired frequencies are **normally used with public coast stations** (allowing telephone-patch connections without transmit/receive collisions) {{< q "1-16C3" >}}.
-- **Simplex frequencies** use the exact same frequency in both directions. For general communications, simplex frequencies are **normally used between ship stations, and between ship stations and private coast stations** {{< q "1-16C6" >}}.
+- **Paired (duplex) frequencies** assign one frequency for ship-to-shore transmit and a separate frequency for shore-to-ship receive. For general communications, paired frequencies are normally used with **public coast stations**, allowing telephone-patch connections without transmit/receive collisions {{< q "1-16C3" >}}.
+- **Simplex frequencies** use the exact same frequency in both directions. For general communications, simplex frequencies are normally used **between ship stations**, and between **ship stations and private coast stations** {{< q "1-16C6" >}}.
 
 ## Decoding ITU HF Channel Numbers
 
-High-frequency marine radiotelephone channels use a compact 3- or 4-digit ITU numbering system where the **leading digits identify the MHz band** and the **last two digits identify the channel number inside that band**. For example:
+Once you move up into the high-frequency bands to work those paired or simplex channels, radio displays show 3- or 4-digit ITU channel numbers instead of raw kilohertz. The **leading digits identify the MHz band** and the **last two digits identify the channel number** inside that band. For example:
 
 - **`ITU Channel 1212`** = `12` (the **12 MHz** band) + `12` (the **12th channel** in that band) {{< q "1-16C5" >}}.
 
-Other bands follow the same rule (`401` = 4 MHz Ch 1, `824` = 8 MHz Ch 24, `1610` = 16 MHz Ch 10), allowing an operator to identify the band directly from the channel number.
+Other bands follow the same pattern (`401` = 4 MHz Ch 1, `824` = 8 MHz Ch 24, `1610` = 16 MHz Ch 10), letting you identify the operating band directly from the channel number.
 
 ## Quick Exam Checkpoints
 

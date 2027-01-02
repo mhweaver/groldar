@@ -23,30 +23,30 @@ Shared maritime frequencies rely on disciplined operating habits so emergency ca
 
 ## Listen Before You Key the Mic
 
-Marine radio channels are shared resources—nobody owns an exclusive frequency (**47 CFR § 80.87**). The single best way to prevent or minimize interference to other stations is simple discipline: **monitor the frequency first to make sure it is not already in use** before you transmit (**47 CFR § 80.92(a)**) {{< q "1-8B1" >}}. Reducing power helps limit footprint once you transmit, and changing frequency fixes interference after the fact, but listening first avoids stepping on an active call altogether.
+Marine radio channels are shared resources—nobody owns an exclusive frequency (**47 CFR § 80.87**). The single best way to prevent or minimize interference to other stations is simple discipline: **monitor the frequency first** to confirm it is clear before transmitting (**47 CFR § 80.92(a)**) {{< q "1-8B1" >}}. Reducing power helps limit footprint once you transmit, and changing frequency fixes interference after the fact, but listening first avoids stepping on an active call altogether.
 
 ## Working With Coast and Government Stations
 
-When a ship station has routine traffic bound for a coast or government station, **the coast or government station controls the exchange**. Ship stations must **comply with instructions given by the coast or government station**—including when and in what order to transmit (**47 CFR § 80.94**) {{< q "1-8B3" >}}.
+When a ship station has routine traffic bound for a coast or government station, the shore station controls the exchange. Ship stations must **comply with instructions** from the coast or government station—including when and in what order to transmit (**47 CFR § 80.94**) {{< q "1-8B3" >}}.
 
-Two related coast-station practices appear on the exam:
+To coordinate traffic across many vessels at once, coast stations rely on two standard broadcast practices:
 
-- **General calls to a group of vessels:** Under **47 CFR § 80.89(d)** and **§ 80.111(a)(1)**, a coast station using telephony may transmit a general call addressed to multiple vessels **when announcing or preceding Distress, Urgency, Safety, or other important messages** {{< q "1-8B2" >}}. *(Routine unaddressed "CQ" broadcasts by telephony are otherwise prohibited.)*
-- **Traffic lists:** Rather than cluttering a distress channel by calling dozens of ships one by one, a coast station may notify ships that it is holding messages by **transmitting periodic lists of call signs in alphabetical order** {{< q "1-8B5" >}}. Ships hearing their call sign then contact the coast station on an appropriate working channel.
+- **General calls to a group of vessels:** Under **47 CFR § 80.89(d)** and **§ 80.111(a)(1)**, a coast station using telephony may transmit a general call addressed to multiple vessels when announcing or preceding **Distress, Urgency, Safety, or other important messages** {{< q "1-8B2" >}}. Routine unaddressed "CQ" broadcasts by telephony are otherwise prohibited.
+- **Traffic lists:** Rather than cluttering a distress channel by calling dozens of ships one by one, a coast station notifies ships that it is holding messages by transmitting periodic **alphabetical lists of call signs** {{< q "1-8B5" >}}. Ships hearing their call sign then contact the coast station on an appropriate working channel.
 
 ## Clear Calling Frequencies Promptly
 
-International calling-and-distress channels—**2182 kHz** (MF) and **VHF Channel 16 (156.8 MHz)**, both continuously monitored under [Watchkeeping]({{< relref "/element-1/kt-03-watchkeeping.md" >}})—exist solely to *establish initial contact* and carry emergency traffic. Once two stations make contact on 2182 kHz or Channel 16, they **must switch to an authorized working frequency** to exchange their actual messages {{< q "1-8B4" >}}, following the timing limits detailed in [Operating Procedures-2]({{< relref "/element-1/kt-09-operating-procedures-2.md" >}}). Leaving two ships chatting about cargo schedules or harbor logistics on Channel 16 blocks distress calls for everyone within range.
+International calling-and-distress channels—**2182 kHz** (MF) and **VHF Channel 16** (`156.8 MHz`), both continuously monitored under [Watchkeeping]({{< relref "/element-1/kt-03-watchkeeping.md" >}})—exist solely to establish initial contact and carry emergency traffic. Once two stations make contact on 2182 kHz or Channel 16, they must switch to an **authorized working frequency** to exchange their actual messages {{< q "1-8B4" >}}, following the timing limits detailed in [Operating Procedures-2]({{< relref "/element-1/kt-09-operating-procedures-2.md" >}}). Leaving two ships chatting about cargo schedules or harbor logistics on Channel 16 blocks distress calls for everyone within range.
 
 ## Order of Priority
 
-Every maritime operator must know the core priority hierarchy (**47 CFR § 80.91**):
+Clearing those shared channels matters most when competing calls arrive at the same time. To settle any conflict immediately, **47 CFR § 80.91** establishes a strict descending **priority hierarchy**:
 
 1. **Distress** (`MAYDAY`) — grave and imminent danger; absolute highest priority.
 2. **Urgency** (`PAN-PAN`) — very urgent message concerning the safety of a vessel, aircraft, or person.
 3. **Safety** (`SECURITE`) — important navigational or meteorological warning.
 
-Remember that exact descending order: **Distress, Urgency, and Safety** {{< q "1-8B6" >}}.
+Remember that exact order from highest to lowest: **Distress, Urgency, and Safety** {{< q "1-8B6" >}}.
 
 ## Quick Exam Checkpoints
 
