@@ -50,8 +50,13 @@ In a true bearing presentation, North is at the top of the display and the ship'
 
 ## Quick Exam Checkpoints
 
-- **EBL vs. VRM vs. Heading Flasher:** The VRM is an adjustable ring that measures target **range**; the **EBL** is a radial line extending from own ship to a target to read its **bearing**; the **heading flasher** indicates own vessel's **course**.
-- **Gyrocompass Input:** Supplies **own vessel's heading** and is the input required to display true **azimuth**.
-- **True Bearing (North-Up) Display:** **North (`000°`)** stays at the top of the screen while the **heading flasher** points to the vessel's course.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| EBL navigational purpose | Radial line rotated onto a target to read its bearing | {{< q "8-34D1" >}} |
+| EBL screen geometry | Extends straight from own ship's center to the chosen target | {{< q "8-34D2" >}} |
+| True azimuth input | Gyrocompass supplies the heading feed required for true azimuth | {{< q "8-34D3" >}} |
+| Gyrocompass data | Represents own vessel's heading (not external target bearings) | {{< q "8-34D4" >}} |
+| North-Up orientation | True North (`000°`) stays fixed at the top of the display | {{< q "8-34D5" >}} |
+| Heading flasher role | Radial line pointing to own vessel's true course | {{< q "8-34D6" >}} |
 
 {{< pool-quiz >}}

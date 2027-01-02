@@ -14,9 +14,9 @@ sources:
 
 Microseconds after the transmitter sends a high-power microwave pulse out to sea, the **receiving system** must detect echoes measuring billionths of a watt returning from buoys, small boats, and distant coastlines—while refusing to saturate on nearby cliffs or drown in breaking ocean waves. Subelement C (**Key Topics 19 through 28**) traces that superheterodyne microwave signal chain from the duplexer port straight to the display video bus.
 
-## How the Pieces Connect
+## Along the Superheterodyne Echo Chain
 
-Walk through the receiver block by block to see how every stage compensates for the harsh realities of microwave radar:
+Each receiver stage solves a specific problem created by pulsed microwave reflections at sea:
 
 ### 1. Immediate Down-Conversion and Frequency Lock (KT 19, KT 20, KT 21, KT 24)
 Unlike HF or VHF communications receivers, classic shipboard marine radars omit a front-end RF amplifier and route weak microwave echoes straight from the duplexer into a low-noise **first-detector mixer** built from silicon crystal or PIN diodes ([Receiving Systems]({{< relref "/element-8/kt-19-receiving-systems.md" >}}), [Mixers]({{< relref "/element-8/kt-20-mixers.md" >}}); Figure 8A1 Block 49 and Figure 8C9). That mixer beats the echo against a microwave **local oscillator**—either a cavity-tuned **reflex klystron** (Figure 8A1 Block 48) or a solid-state **Gunn diode** ([Local Oscillators]({{< relref "/element-8/kt-21-local-oscillators.md" >}})).
@@ -31,6 +31,6 @@ Even with logarithmic gain, wave tops surrounding the ship create a bright patch
 ### 3. Power Integrity, Noise Diagnostics, and Clutter Defenses (KT 26, KT 27, KT 28)
 A high-gain microwave receiver is unforgiving of dirty power or external interference. [Power Supplies]({{< relref "/element-8/kt-26-power-supplies.md" >}}) examines receiver **switching power supplies**—line isolation safety, buck-converter regulation, MOSFET gate drive, and waveform/comparator checks (official **Figures 8C10 and 8C11**). [Interference Issues]({{< relref "/element-8/kt-27-interference-issues.md" >}}) connects internal **thermal noise**, external weather/sea return, erratic LCD intensity, and cross-coupled shipboard radio interference to systematic isolation fixes. [Miscellaneous]({{< relref "/element-8/kt-28-miscellaneous.md" >}}) rounds out the receiver with specialized protections and processing—ion-discharge TR protection, RF attenuator placement, glint faults, and **Moving Target Indication (MTI)** Doppler cancellation that filters out stationary echoes.
 
-## What to Keep in Mind While Studying
+## How Radar Receivers Diverge From Voice Radios
 
-Compare Subelement C directly with the communications receivers in [Element 3 Subelement F]({{< relref "/element-3/subelement-f/_index.md" >}}): the superheterodyne backbone is identical, yet every difference—no RF preamplifier, magnetron-tracking AFC, logarithmic IF strips, and range-ramped STC—exists specifically because radar handles pulsed microwave echoes across extreme dynamic ranges. Clean video leaving Key Topic 23 feeds straight into [Subelement D]({{< relref "/element-8/subelement-d/_index.md" >}}).
+Compared with the communications receivers in [Element 3 Subelement F]({{< relref "/element-3/subelement-f/_index.md" >}}), the superheterodyne topology is familiar—yet omitting an RF preamplifier, locking an LO to a drifting magnetron via AFC, compressing echoes logarithmically, and ramping gain with STC all arise directly from pulsed microwave dynamic range. Once demodulated and peaked in Key Topic 23, clean video passes straight into [Subelement D]({{< relref "/element-8/subelement-d/_index.md" >}}).

@@ -24,31 +24,25 @@ Because a high-power marine magnetron shifts slightly in operating frequency wit
 
 ## Klystron & Gunn Diode Local Oscillators
 
-1. **Classic vacuum-tube RADAR LO:** **In a classic RADAR unit, the local oscillator is a klystron** {{< q "8-21C2" >}}, specifically a low-power, single-cavity *reflex klystron*.
-2. **Classic and solid-state LO devices:** Modern solid-state shipboard radars replaced glass-and-metal klystron tubes with compact, low-voltage **Gunn diode** cavity oscillators. Across marine radar receivers in service, **both a klystron and a Gunn diode** can serve as the local oscillator {{< q "8-21C4" >}}—whereas a thyratron is a high-power modulator switch, not a microwave LO.
-3. **Identifying Block 48 in Fig. 8A1:** As shown in the five-block microwave front-end diagram introduced in [Components - 1]({{< relref "/element-8/kt-07-components-1.md" >}}), the central source feeding LO energy into both the main crystal mixer and the AFC mixer is **block 48 in Fig. 8A1, which represents the Klystron (local oscillator)** {{< q "8-21C3" >}}.
+In a classic tube-based shipboard radar, the local oscillator is a low-power, single-cavity **reflex klystron** {{< q "8-21C2" >}}. Modern solid-state units replace that glass-and-metal tube with a compact **Gunn diode** cavity oscillator, so radars in service rely on **either a klystron or a Gunn diode** as the local oscillator {{< q "8-21C4" >}} (never a thyratron, which is a high-power modulator switch). On the five-block front-end schematic introduced in [Components - 1]({{< relref "/element-8/kt-07-components-1.md" >}}), **Fig. 8A1 block 48** marks that **klystron local oscillator** feeding both the main crystal mixer and the AFC mixer {{< q "8-21C3" >}}.
 
 ## Coarse Cavity Tuning vs. Fine Repeller AFC
 
-A reflex klystron's oscillation frequency is governed by two independent adjustments—one mechanical for wide band-setting and one electronic for fine tracking:
+As introduced at the device-physics level in [Components - 2]({{< relref "/element-8/kt-08-components-2.md" >}}), a reflex klystron separates wide mechanical alignment from narrow electronic tracking: **large frequency changes** adjust the physical **resonant cavity size** (usually via a tuning screw that flexes one wall), whereas **small frequency changes** vary the DC **repeller voltage** to shift electron turnaround time {{< q "8-21C6" >}}.
 
-* **Mechanical coarse tuning and electronic fine tuning:**
-  - **Large changes** in frequency (initial bench or factory alignment) are made mechanically by **adjusting the physical size of the resonant cavity**, typically with a tuning screw that flexes one cavity wall.
-  - **Small changes** in frequency (fine tuning and continuous tracking) are made electronically by **adjusting the negative DC voltage on the repeller (reflector) plate**, which alters the electron turnaround transit time.
-  - Together, **small changes in klystron frequency can be made by adjusting the repeller voltage, and large changes can be made by adjusting the size of the resonant cavity** {{< q "8-21C6" >}}.
-
-* **Continuous Automatic Frequency Control:**
-  Manual fine tuning cannot keep pace with magnetron warm-up drift at sea. Instead:
-  - **The Automatic Frequency Control (AFC) circuit continuously holds the klystron local oscillator on frequency** {{< q "8-21C5" >}}.
-  - Inside that [AFC feedback loop]({{< relref "/element-8/kt-24-automatic-frequency-control-afc.md" >}}), a frequency **discriminator** senses any deviation from the 30 MHz or 60 MHz center IF and feeds a proportional DC correction voltage directly to the **repeller (reflector) of the klystron** {{< q "8-21C1" >}}, returning the beat frequency to the center of the IF passband.
+Because manual fine tuning cannot chase magnetron warm-up drift at sea, the **AFC circuit** continuously holds the klystron on frequency {{< q "8-21C5" >}}. Inside that closed loop (traced step-by-step in [Automatic Frequency Control - AFC]({{< relref "/element-8/kt-24-automatic-frequency-control-afc.md" >}})), the discriminator feeds its DC error voltage directly to the klystron's **repeller (reflector)** {{< q "8-21C1" >}}, keeping the beat difference locked on the 30 MHz or 60 MHz IF center.
 
 {{< diagram src="diagrams/e8-kt21/radar-lo-klystron-gunn-afc.svg" caption="Reflex klystron local oscillator cross-section (Fig. 8A1 Block 48) contrasting coarse resonant cavity tuning with fine AFC repeller voltage control, alongside Gunn diode solid-state option (8-21C1–8-21C6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Valid LO devices:** Both a **klystron and a Gunn diode** are used as radar local oscillators {{< q "8-21C2" >}} {{< q "8-21C4" >}}; a thyratron is a transmitter modulator switch, not an LO.
-- **Fig. 8A1 Block 48:** Block `48` represents the **klystron (local oscillator)** {{< q "8-21C3" >}}.
-- **Two-tier klystron tuning:** **Repeller voltage** makes small frequency changes, while **resonant cavity size** makes large frequency changes {{< q "8-21C6" >}}.
-- **AFC feedback target:** The **AFC circuit** holds the klystron on frequency {{< q "8-21C5" >}} by feeding the discriminator's DC error voltage directly to the **repeller (reflector)** of the klystron {{< q "8-21C1" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| AFC feedback target | Discriminator steers klystron **repeller (reflector)** | {{< q "8-21C1" >}} |
+| Classic radar LO | Single-cavity **reflex klystron** | {{< q "8-21C2" >}} |
+| Fig. 8A1 block 48 | **Klystron** local oscillator | {{< q "8-21C3" >}} |
+| Valid LO device pair | **Klystron** and **Gunn diode** (not thyratron) | {{< q "8-21C4" >}} |
+| Circuit locking LO on freq | **AFC circuit** tracks magnetron drift | {{< q "8-21C5" >}} |
+| Coarse vs. fine tuning | **Cavity size** = large; **repeller voltage** = small | {{< q "8-21C6" >}} |
 
 {{< pool-quiz >}}

@@ -22,21 +22,27 @@ sources:
 
 While [Fixed Range Markers]({{< relref "/element-8/kt-32-fixed-range-markers.md" >}}) provide discrete concentric reference rings, restricted-water navigation often requires a continuous measurement to a specific target. Every commercial marine radar therefore includes a **Variable Range Marker (VRM)**—a single expandable dashed circle that the watch officer adjusts until it touches the inner leading edge of a target echo, providing an immediate distance readout.
 
-## VRM Function, Signal Path, Hardware Controls, and Calibration
+## User Operation & Signal Path
 
-1. **Single adjustable ring:** Unlike fixed range markers, which display multiple evenly spaced concentric rings across the screen, the VRM system develops a **single adjustable range ring** {{< q "8-33D6" >}}.
-2. **Primary navigational purpose:** Expanding or contracting that ring onto the leading edge of an echo allows the operator to accurately **measure the distance to a moving target** {{< q "8-33D2" >}}.
-3. **Video amplifier connection:** Because the VRM ring paints on the display alongside target echoes and fixed range rings, the generated VRM pulse is routed to the **video amplifier** input {{< q "8-33D1" >}}.
-4. **Front-panel control:** Adjusting the VRM varies the timing delay before the ring pulse fires; on conventional radar consoles, the operator sets this delay using a **variable resistor (potentiometer)** {{< q "8-33D4" >}}.
-5. **Digital timing hardware:** Generating the adjustable delay pulse and driving the digital range readout relies on sequential digital clocking, making the **shift register** a key circuit block used in the VRM system {{< q "8-33D5" >}}.
-6. **Calibration against fixed range rings:** Because the [fixed range rings]({{< relref "/element-8/kt-32-fixed-range-markers.md" >}}) are derived from the radar's crystal-controlled timer, technicians use them as the on-screen reference to set both zero offset and full-scale span. Specifically, the VRM is adjusted for accuracy by **aligning the minimum and maximum ranges with the matching fixed range ring** {{< q "8-33D3" >}}. (By the same dependency, drift in the underlying range-ring oscillator causes both fixed-ring calibration and charted landmark distances—such as the lighthouse range error examined in [Equipment Faults-2]({{< relref "/element-8/kt-45-equipment-faults-2.md" >}})—to read inaccurately.)
+Unlike fixed range markers, which paint multiple evenly spaced concentric rings across the screen, the VRM system generates a **single adjustable ring** {{< q "8-33D6" >}}. Expanding or contracting that dashed circle until it touches the leading edge of an echo lets the watch officer measure the distance to a **moving target** {{< q "8-33D2" >}} with far greater precision than estimating between fixed rings. Because the VRM appears directly on the indicator alongside echoes and fixed range rings, its marker pulse feeds the **video amplifier** input {{< q "8-33D1" >}}.
+
+## Delay Generation & Calibration
+
+To move that single ring smoothly in range, conventional radar consoles vary the delay before the ring pulse fires using a front-panel **variable resistor (potentiometer)** {{< q "8-33D4" >}}. Inside the timing electronics, sequential digital clocking—typically built around a **shift register** {{< q "8-33D5" >}}—generates the adjustable delay pulse and updates the numerical range readout.
+
+Because the [fixed range rings]({{< relref "/element-8/kt-32-fixed-range-markers.md" >}}) derive from the radar's crystal-controlled timer, technicians use them as the on-screen yardstick for setting both zero offset and full-scale span. Calibrating the VRM means aligning both its **minimum and maximum ranges** with the matching fixed range ring {{< q "8-33D3" >}}. Drift in that underlying range-ring oscillator skews both fixed rings and charted landmark readings—a fault traced further in [Equipment Faults-2]({{< relref "/element-8/kt-45-equipment-faults-2.md" >}}).
 
 {{< diagram src="diagrams/e8-kt33/variable-range-marker-vrm.svg" caption="Variable Range Marker (VRM) PPI display showing one adjustable dashed ring touching a moving target, calibrated against fixed rings, with potentiometer → shift register → video amplifier chain (8-33D1–D6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **VRM calibration rule:** Adjust the VRM for accuracy by aligning *both* the **minimum and maximum ranges** with the matching **fixed range ring** {{< q "8-33D3" >}}.
-- **Function and signal routing:** The VRM produces a **single adjustable range ring** {{< q "8-33D6" >}}, feeds the **video amplifier** {{< q "8-33D1" >}}, and measures the **distance to a moving target** {{< q "8-33D2" >}}.
-- **Hardware controls:** Operators adjust the VRM with a **variable resistor (potentiometer)** {{< q "8-33D4" >}}, and digital VRM timing circuits use a **shift register** {{< q "8-33D5" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Signal routing | VRM pulse feeds the video amplifier input | {{< q "8-33D1" >}} |
+| Navigational purpose | Measures distance to a moving target | {{< q "8-33D2" >}} |
+| Calibration procedure | Align minimum and maximum ranges with matching fixed range rings | {{< q "8-33D3" >}} |
+| Front-panel control | Variable resistor (potentiometer) sets ring delay | {{< q "8-33D4" >}} |
+| Digital timing block | Shift register generates delay and readout timing | {{< q "8-33D5" >}} |
+| Ring presentation | Produces a single adjustable dashed ring | {{< q "8-33D6" >}} |
 
 {{< pool-quiz >}}
