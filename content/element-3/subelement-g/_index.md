@@ -4,7 +4,7 @@ element: 3
 subelement: "G"
 subelement_title: "Transmitters"
 weight: 7
-status: "draft"
+status: "fact-checked"
 summary: "How commercial transmitters balance efficiency against spectral cleanliness—connecting amplifier conduction classes, modulation stages, resonant output matching, and stability controls."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement G: Key Topics 51–56)"

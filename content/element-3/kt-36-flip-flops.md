@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 36
 weight: 36
-status: "draft"
+status: "fact-checked"
 summary: "Bistable flip-flops, 1-bit storage, shift registers, cascaded divide-by-4 frequency division, and R-S vs. J-K toggle behavior."
 questions:
   - "3-36E1"

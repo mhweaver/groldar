@@ -5,7 +5,7 @@ subelement: "G"
 subelement_title: "Transmitters"
 key_topic: 51
 weight: 51
-status: "draft"
+status: "fact-checked"
 summary: "Amplifier Classes A, AB, B, and C: bias points relative to cutoff, conduction angles, linearity, and efficiency trade-offs."
 questions:
   - "3-51G1"

@@ -61,7 +61,7 @@ def build() -> str:
         text(395, 307, "Desensitizing (3-41F2, 3-41F3)", size=9.5, fill=MUTED, anchor="middle"),
 
         # Right panel: Front-End Noise Figure Dominance (Friis concept)
-        panel(562, 72, 334, 344, "2. Front-End Noise Figure Dominance", "First stage sets the receiver's noise floor (3-41F4/F5)"),
+        panel(562, 72, 334, 344, "2. Front-End Noise Figure Dominance", "First stage sets the receiver's noise figure (3-41F4/F5)"),
 
         # Stage 1 box
         f'<rect x="588" y="136" width="282" height="58" rx="7" fill="{SURFACE}" stroke="{TEAL}" stroke-width="2.2"/>',
@@ -84,8 +84,8 @@ def build() -> str:
 
         # Summary callout
         f'<rect x="588" y="354" width="282" height="46" rx="6" fill="{BG}" stroke="{ACCENT}" stroke-width="1.1"/>',
-        text(729, 373, "NF_total = F1 + (F2−1)/G1 + (F3−1)/(G1·G2)", size=10.5, weight="700", fill=ACCENT, anchor="middle", mono=True),
-        text(729, 390, "Later stages divided by cumulative earlier gain", size=10, fill=MUTED, anchor="middle"),
+        text(729, 373, "F_total = F1 + (F2−1)/G1 + (F3−1)/(G1·G2)", size=10.5, weight="700", fill=ACCENT, anchor="middle", mono=True),
+        text(729, 390, "Linear ratios; later stages ÷ earlier gain", size=10, fill=MUTED, anchor="middle"),
     ]
     return svg_doc(
         w, h,

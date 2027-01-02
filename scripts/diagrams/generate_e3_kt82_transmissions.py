@@ -57,7 +57,8 @@ def build() -> str:
     parts.append(f'  <rect x="492" y="324" width="380" height="62" rx="6" fill="{BG}" stroke="{AMBER}" stroke-width="1.5"/>')
     parts.append(f'  <line x1="650" y1="336" x2="650" y2="378" stroke="{MUTED}" stroke-width="2" stroke-dasharray="4 3"/>')
     parts.append(f'  <polygon points="668,378 684,344 748,344 764,378" fill="{AMBER}" opacity="0.28" stroke="{AMBER}" stroke-width="1.8"/>')
-    parts.append(text(612, 360, "Carrier\n(suppressed)", size=9.5, fill=MUTED, anchor="middle"))
+    parts.append(text(612, 353, "Carrier", size=9.5, fill=MUTED, anchor="middle"))
+    parts.append(text(612, 366, "(suppressed)", size=9.5, fill=MUTED, anchor="middle"))
     parts.append(text(716, 364, "USB Voice", size=10.5, weight="700", fill=AMBER, anchor="middle"))
     parts.append(text(682, 408, "J = SSB supp. carrier  •  3 = 1 analog ch  •  E = telephony", size=10.5, weight="700", fill=INK, anchor="middle"))
 

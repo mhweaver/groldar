@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 24
 weight: 24
-status: "draft"
+status: "fact-checked"
 summary: "Junction vs. point-contact diode structures and specialty RF diodes: PIN switches, hot-carrier (Schottky) mixers, varactors, and tunnel diodes."
 questions:
   - "3-24C1"

@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Communications Procedures"
 key_topic: 11
 weight: 11
-status: "draft"
+status: "fact-checked"
 summary: "PAN-PAN urgency calls vs. SECURITE safety broadcasts, authorization to transmit urgency signals, priority placement, and real-world maritime examples."
 questions:
   - "1-11B1"

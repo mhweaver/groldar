@@ -26,7 +26,7 @@ def build() -> str:
         # Quarter-wave stub indicator on top
         f'  <rect x="176" y="138" width="44" height="30" rx="2" fill="{AMBER}" fill-opacity="0.16" stroke="{AMBER}" stroke-width="1.5"/>',
         text(198, 157, "λ/4", size=10, weight="700", fill=AMBER, anchor="middle", mono=True),
-        text(198, 130, "Shorted Stub (8-42E3)", size=8.8, weight="600", fill=AMBER, anchor="middle"),
+        text(198, 130, "Shorted Stub (8-42E5)", size=8.8, weight="600", fill=AMBER, anchor="middle"),
         # J-Hook probe extracting signal
         f'  <path d="M 380 168 L 380 220 Q 380 232 368 232 Q 356 232 356 218" fill="none" stroke="{AMBER}" stroke-width="2.8" stroke-linecap="round"/>',
         text(392, 148, "J-Hook Probe", size=9.2, weight="700", fill=AMBER),
@@ -35,8 +35,8 @@ def build() -> str:
         f'  <rect x="44" y="274" width="436" height="92" rx="6" fill="{ACCENT}" fill-opacity="0.06" stroke="{GRID}" stroke-width="1"/>',
         text(60, 296, "• Materials (8-42E1): Brass, Aluminum, or Copper", size=9.8, weight="600", fill=INK),
         text(60, 316, "• Advantage (8-42E4): Lower transmission losses than coax/twin-lead", size=9.8, weight="600", fill=TEAL),
-        text(60, 336, "• Propagation (8-42E5): Movement of electromagnetic (EM) field", size=9.8, weight="600", fill=ACCENT),
-        text(60, 356, "• Theory (8-42E3): Skin effect + 1/4-wavelength shorted stubs", size=9.8, weight="600", fill=AMBER),
+        text(60, 336, "• Propagation (8-42E3): Movement of electromagnetic (EM) field", size=9.8, weight="600", fill=ACCENT),
+        text(60, 356, "• Theory (8-42E5): Skin effect + 1/4-wavelength shorted stubs", size=9.8, weight="600", fill=AMBER),
 
         # Right Panel: Stripline vs Microstrip
         panel(516, 72, 360, 314, "2. Stripline vs. Microstrip (8-42E2)", "PCB microwave transmission-line cross-sections"),

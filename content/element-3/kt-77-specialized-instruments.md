@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 77
 weight: 77
-status: "draft"
+status: "fact-checked"
 summary: "Spectrum analyzer axes and spurs, time-domain and frequency-domain reflectometers (TDR/FDR), and communications service monitors."
 questions:
   - "3-77L1"

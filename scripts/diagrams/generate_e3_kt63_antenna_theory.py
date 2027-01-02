@@ -54,7 +54,7 @@ def build() -> str:
         # BW arrow
         f'  <line x1="598" y1="170" x2="774" y2="170" stroke="{TEAL}" stroke-width="1.6" marker-start="url(#e3k63-arr-teal)" marker-end="url(#e3k63-arr-teal)"/>',
         text(686, 165, "Bandwidth", size=10.5, weight="700", fill=TEAL, anchor="middle"),
-        text(686, 231, "Detuned antenna coupler → High SWR (3-63J6)", size=10.5, weight="600", fill=RED, anchor="middle"),
+        text(686, 231, "Detuned antenna coupler → High SWR (3-63J1)", size=10.5, weight="600", fill=RED, anchor="middle"),
 
         # Bottom-Left: Trap Multiband Antenna
         panel(24, 258, 428, 160, "3. Trap Antenna (3-63J4)", "Parallel LC traps enable multiband operation"),

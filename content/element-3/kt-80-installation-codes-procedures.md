@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 80
 weight: 80
-status: "draft"
+status: "fact-checked"
 summary: "100-pair and 25-pair telecom color codes, mobile cable routing, outdoor UV cable ties, rack plumb leveling, and marine SSB GTO-15 wiring."
 questions:
   - "3-80L1"

@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 25
 weight: 25
-status: "draft"
+status: "fact-checked"
 summary: "BJT terminals, alpha and beta current gain ratios, the -3 dB (0.707) beta cutoff frequency, full saturation, and unijunction transistor (UJT) terminals."
 questions:
   - "3-25C1"

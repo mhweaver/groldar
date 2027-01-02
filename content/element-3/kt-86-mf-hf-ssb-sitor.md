@@ -5,7 +5,7 @@ subelement: "N"
 subelement_title: "Marine"
 key_topic: 86
 weight: 86
-status: "draft"
+status: "fact-checked"
 summary: "Marine HF SSB wiring diagnostics (dual fuses and GTO-15 backstay lead) and SITOR operating modes (ARQ, FEC, and SFEC)."
 questions:
   - "3-86N1"
@@ -49,7 +49,7 @@ Building on the 7-bit constant-ratio (`4 zeros, 3 ones`) SITOR code introduced i
 | :--- | :--- | :--- | :--- |
 | **ARQ** (SITOR-A) | Automatic Repeat Request | **Two-way communications** (1-to-1 interactive link) | The Information Sending Station sends **three-character data blocks**, pauses for an acknowledgement (`CS1`/`CS2`) from the receiving station, and automatically repeats any block corrupted by static. |
 | **FEC** (SITOR-B / Collective B-Mode) | Forward Error Correction | **One-way communications to all stations** (broadcasts such as NAVTEX and weather) | Because ships listen passively without transmitting back, two-way communication with the coast station is unnecessary. Every character is transmitted twice with a fixed **time-diversity delay** (280 ms, or 4 character intervals) so brief static bursts do not corrupt both copies. |
-| **SFEC** (Selective B-Mode) | Selective Forward Error Correction | **One-way communications to a single station** | Uses the same one-way time-diversity FEC repetition preceded by an inverted callsign header so *only* the addressed vessel prints the message (useful when a ship must maintain radio silence or cannot transmit). |
+| **SFEC** (Selective B-Mode) | Selective Forward Error Correction | **One-way communications to a single station** | Uses the same one-way time-diversity FEC repetition preceded by the addressed station's inverted selective call number and with subsequent message characters inverted, so *only* the addressed vessel re-inverts and prints the message (useful when a ship must maintain radio silence or cannot transmit). |
 
 Three operational rules follow directly from these protocols:
 1. **ARQ Block Size:** ARQ message transmissions are sent in data groups consisting of **three-character blocks** {{< q "3-86N4" >}}.

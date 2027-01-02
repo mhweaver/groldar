@@ -50,6 +50,6 @@
   <text x="484" y="297" font-size="11.5" fill="var(--svg-muted, #526277)">Worst-case FM system design ratio</text>
   <rect x="488" y="308" width="388" height="74" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
   <text x="682" y="334" font-size="16" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">D = Δf_max / f_m(max)</text>
-  <text x="682" y="357" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5 kHz / 3 kHz = 1.66   (3-57H1, H3)</text>
-  <text x="682" y="374" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">7.5 kHz / 3.5 kHz = 2.14   (3-57H2)</text>
+  <text x="682" y="357" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5 kHz / 3 kHz = 1.66   (3-57H2)</text>
+  <text x="682" y="374" font-size="11.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">7.5 kHz / 3.5 kHz = 2.14   (3-57H3)</text>
 </svg>

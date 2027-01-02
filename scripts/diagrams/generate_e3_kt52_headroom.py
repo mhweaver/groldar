@@ -84,11 +84,11 @@ def build() -> str:
 
         # Bottom conduction angle strip
         f'  <rect x="24" y="378" width="872" height="44" rx="7" fill="{SURFACE}" stroke="{GRID}" stroke-width="1.2"/>',
-        text(175, 405, "Class AB: >180° & <360° (3-52G1, G5)", size=12, weight="700", fill=ACCENT, anchor="middle"),
+        text(175, 405, "Class AB: >180° & <360° (3-52G5)", size=12, weight="700", fill=ACCENT, anchor="middle"),
         f'  <line x1="330" y1="388" x2="330" y2="412" stroke="{GRID}" stroke-width="1.4"/>',
-        text(470, 405, "Class B: Exactly 180° (3-52G3)", size=12, weight="700", fill=AMBER, anchor="middle"),
+        text(470, 405, "Class B: Exactly 180° (3-52G1, G6)", size=12, weight="700", fill=AMBER, anchor="middle"),
         f'  <line x1="610" y1="388" x2="610" y2="412" stroke="{GRID}" stroke-width="1.4"/>',
-        text(750, 405, "Class C: <180° (3-52G6)", size=12, weight="700", fill=RED, anchor="middle"),
+        text(750, 405, "Class C: <180° (3-52G3)", size=12, weight="700", fill=RED, anchor="middle"),
     ])
 
     return svg_doc(

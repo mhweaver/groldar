@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 50
 weight: 50
-status: "draft"
+status: "fact-checked"
 summary: "Low-pass filter placement, cross-modulation, ignition EMI suppression, and AVC signal-strength monitoring (Figure 3F15)."
 questions:
   - "3-50F1"
@@ -34,7 +34,7 @@ Accordingly, you normally find a low-pass filter in **the AVC circuit and the po
 
 Because the filtered DC voltage on a receiver's **AVC / AGC line** rises smoothly in proportion to incoming carrier strength—and typically drives the front-panel S-meter—bench technicians connect a high-impedance **DC voltmeter** to the AVC line while peaking RF front-end coils and IF transformers for maximum indication.
 
-Returning to official FCC **Figure 3F15** (introduced alongside the local oscillator at point `2` in [Oscillators]({{< relref "/element-3/kt-43-oscillators.md" >}})), **point `4`** sits directly on the filtered **AVC / AGC DC feedback line** returning from the detector to the RF and IF amplifier stages. Thus, in Figure 3F15, a DC voltmeter can be used to monitor signal strength at **point `4`** {{< q "3-50F5" >}}.
+Returning to official FCC **Figure 3F15** (introduced alongside the local oscillator at point `2` in [Oscillators]({{< relref "/element-3/kt-43-oscillators.md" >}})), **point `4`** sits directly on the filtered **AVC / AGC DC feedback stage** returning from the detector to the two IF amplifier stages (many receivers extend this line to the RF stage as well). Thus, in Figure 3F15, a DC voltmeter can be used to monitor signal strength at **point `4`** {{< q "3-50F5" >}}.
 
 ## Cross-Modulation Interference
 

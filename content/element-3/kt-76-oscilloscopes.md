@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 76
 weight: 76
-status: "draft"
+status: "fact-checked"
 summary: "Time-domain oscilloscopes vs. frequency-domain spectrum analyzers, 10:1 divider probes, bandwidth limits, and SSB envelope checks."
 questions:
   - "3-76L1"

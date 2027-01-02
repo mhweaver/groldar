@@ -36,14 +36,14 @@ def build() -> str:
         text(240, 322, "Ground Distance", size=10.5, fill=MUTED, anchor="middle"),
         text(258, 214, "Slant Range", size=12, weight="700", fill=ACCENT, anchor="middle"),
         text(258, 230, "(Round-Trip RF Time)", size=9.8, fill=INK, anchor="middle"),
-        text(238, 350, "Directly overhead: DME reads altitude in nautical miles!", size=10.2, weight="600", fill=AMBER, anchor="middle"),
+        text(238, 350, "Directly overhead: DME reads altitude in nautical miles.", size=10.2, weight="600", fill=AMBER, anchor="middle"),
 
         # Right panel: Timing & Channel Pairing
         panel(468, 72, 428, 294, "2. Pulse Timing & Pairing (3-68K1, K3, K6)", "Built-in 50 µs delay lets airborne receiver measure close range"),
 
         f'  <rect x="492" y="132" width="380" height="44" rx="6" fill="{BG}" stroke="{ACCENT}" stroke-width="1.5"/>',
         text(682, 151, "1. Aircraft TX Interrogation Pulse Pair", size=11, weight="700", fill=ACCENT, anchor="middle"),
-        text(682, 167, "UHF Band: 962–1213 MHz  (3-68K1)", size=10, fill=MUTED, anchor="middle", mono=True),
+        text(682, 167, "TX: 1025–1150 MHz | Band: 962–1213 MHz (3-68K1)", size=9.6, fill=MUTED, anchor="middle", mono=True),
 
         f'  <line x1="682" y1="176" x2="682" y2="196" stroke="{AMBER}" stroke-width="2" marker-end="url(#e3k68-arr-amber)"/>',
 

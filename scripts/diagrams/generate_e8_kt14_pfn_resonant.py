@@ -75,18 +75,22 @@ def build() -> str:
         f'  <line x1="399" y1="236" x2="399" y2="246" stroke="{INK}" stroke-width="1.6"/>',
         f'  <line x1="389" y1="246" x2="409" y2="246" stroke="{INK}" stroke-width="1.6"/>',
 
-        # Output from PFN to switch & pulse transformer
-        f'  <line x1="496" y1="179" x2="660" y2="179" stroke="{INK}" stroke-width="1.7"/>',
-        f'  <circle cx="592" cy="179" r="3.4" fill="{INK}"/>',
-        f'  <rect x="556" y="198" width="72" height="44" rx="6" fill="{SURFACE}" stroke="{AMBER}" stroke-width="1.7"/>',
-        text(592, 217, "SCR /", size=9.6, weight="700", fill=AMBER, anchor="middle"),
-        text(592, 231, "Thyratron", size=9.0, fill=INK, anchor="middle"),
-        text(592, 254, "8-14B2", size=8.8, weight="600", fill=AMBER, anchor="middle"),
-        f'  <line x1="592" y1="179" x2="592" y2="198" stroke="{INK}" stroke-width="1.7"/>',
+        # Output from PFN through series switch into pulse transformer primary
+        f'  <line x1="496" y1="179" x2="556" y2="179" stroke="{INK}" stroke-width="1.7"/>',
+        f'  <rect x="556" y="157" width="76" height="44" rx="6" fill="{SURFACE}" stroke="{AMBER}" stroke-width="1.7"/>',
+        text(594, 176, "SCR /", size=9.6, weight="700", fill=AMBER, anchor="middle"),
+        text(594, 190, "Thyratron", size=9.0, fill=INK, anchor="middle"),
+        text(594, 214, "Series Switch", size=8.3, fill=MUTED, anchor="middle"),
+        text(594, 226, "8-14B2", size=8.7, weight="600", fill=AMBER, anchor="middle"),
+        f'  <line x1="632" y1="179" x2="660" y2="179" stroke="{INK}" stroke-width="1.7"/>',
 
         f'  <rect x="660" y="150" width="102" height="58" rx="7" fill="{SURFACE}" stroke="{ACCENT}" stroke-width="1.8"/>',
         text(711, 175, "Pulse XFMR", size=10.5, weight="700", fill=ACCENT, anchor="middle"),
         text(711, 191, "Flat-top pulse", size=9.2, fill=MUTED, anchor="middle"),
+        # Transformer primary ground return
+        f'  <line x1="711" y1="208" x2="711" y2="236" stroke="{INK}" stroke-width="1.6"/>',
+        f'  <line x1="701" y1="236" x2="721" y2="236" stroke="{INK}" stroke-width="1.6"/>',
+        f'  <line x1="705" y1="240" x2="717" y2="240" stroke="{INK}" stroke-width="1.3"/>',
 
         # Mini flat-top output pulse icon
         f'  <path d="M 772 198 L 786 198 L 788 162 L 826 162 L 828 198 L 840 198" fill="none" stroke="{TEAL}" stroke-width="2.2"/>',
@@ -124,7 +128,7 @@ def build() -> str:
         f'  <rect x="646" y="344" width="190" height="66" rx="6" fill="{ACCENT}" fill-opacity="0.08" stroke="{ACCENT}" stroke-width="1.4"/>',
         text(741, 366, "Pulse Amplitude > E_DC", size=10.5, weight="700", fill=ACCENT, anchor="middle"),
         text(741, 383, "Achieved by employing a", size=9.4, fill=INK, anchor="middle"),
-        text(741, 397, "resonant charging choke!", size=9.6, weight="700", fill=TEAL, anchor="middle"),
+        text(741, 397, "resonant charging choke", size=9.6, weight="700", fill=TEAL, anchor="middle"),
     ])
 
     return svg_doc(

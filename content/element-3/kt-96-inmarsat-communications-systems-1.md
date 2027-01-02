@@ -5,7 +5,7 @@ subelement: "P"
 subelement_title: "Satellite"
 key_topic: 96
 weight: 96
-status: "draft"
+status: "fact-checked"
 summary: "INMARSAT geostationary ocean regions, coverage limits (~70°N–70°S), INMARSAT-C/B basics, and line-of-sight obstructions."
 questions:
   - "3-96P1"
@@ -38,7 +38,7 @@ INMARSAT historically organized global maritime coverage into four overlapping e
 Together, those four orbital slots define the classic INMARSAT constellation: **AOR-E at 15.5° W, AOR-W at 54° W, POR at 178° E, and IOR at 64.5° E** {{< q "3-96P2" >}}.
 
 ### Coverage Limits in Navigable Waters
-Because geostationary satellites sit above the equator, elevation angles fall toward the horizon above roughly $70^\circ\text{–}76^\circ$ North and South latitude. As a result, equatorial GEO spacecraft do *not* cover the extreme polar regions (GMDSS Sea Area A4, where [Low Earth Orbit Systems]({{< relref "/element-3/kt-95-low-earth-orbit-systems.md" >}}) take over) and therefore do not provide true pole-to-pole global coverage. Instead, INMARSAT geostationary satellites **provide coverage to vessels in nearly all of the world's navigable waters** {{< q "3-96P5" >}}, defining GMDSS Sea Area A3.
+Because geostationary satellites sit above the equator, usable elevation angles drop below roughly $5^\circ\text{–}10^\circ$ beyond about $70^\circ\text{–}76^\circ$ North and South latitude (the geometric horizon lies at $81.3^\circ$). As a result, equatorial GEO spacecraft do *not* cover the extreme polar regions (GMDSS Sea Area A4, where [Low Earth Orbit Systems]({{< relref "/element-3/kt-95-low-earth-orbit-systems.md" >}}) take over) and therefore do not provide true pole-to-pole global coverage. Instead, INMARSAT geostationary satellites **provide coverage to vessels in nearly all of the world's navigable waters** {{< q "3-96P5" >}}, defining GMDSS Sea Area A3.
 
 ## Ship Earth Station Hardware and Link Obstructions
 

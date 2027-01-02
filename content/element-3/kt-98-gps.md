@@ -5,7 +5,7 @@ subelement: "P"
 subelement_title: "Satellite"
 key_topic: 98
 weight: 98
-status: "draft"
+status: "fact-checked"
 summary: "GPS space segment (24 satellites, 6 planes at 55°, 12,554 mi, L1/L2 frequencies), 4-satellite fix, and DGPS corrections."
 questions:
   - "3-98P1"
@@ -29,7 +29,7 @@ Four baseline parameters define the operational GPS space segment:
 - **Orbital Altitude:** GPS spacecraft operate in Medium Earth Orbit at an altitude of **12,554 miles** {{< q "3-98P1" >}} (approximately 20,200 km above Earth's surface).
 - **Operational Constellation Size:** Although spare satellites are routinely maintained on orbit, the baseline operational GPS constellation consists of **24 satellites** {{< q "3-98P3" >}}.
 - **Orbital Plane Geometry:** Those 24 spacecraft are distributed across **six equally spaced orbital planes inclined about 55 degrees to the equator** {{< q "3-98P4" >}}, providing continuous multi-satellite coverage from the equator to the poles.
-- **L-Band Carrier Frequencies:** Each GPS satellite broadcasts spread-spectrum navigation signals derived from onboard atomic clocks on two L-band carriers—**L1 at 1575.4 MHz** (1575.42 MHz) and **L2 at 1227.6 MHz** (1227.60 MHz)—making the transmitted GPS frequencies **1227.6 MHz and 1575.4 MHz** {{< q "3-98P2" >}}.
+- **L-Band Carrier Frequencies:** Each GPS satellite broadcasts spread-spectrum navigation signals derived from onboard atomic clocks on two L-band carriers—**L1 at 1575.4 MHz** (1575.42 MHz) and **L2 at 1227.6 MHz** (1227.60 MHz)—making the transmitted GPS frequencies **1227.6 MHz and 1575.4 MHz** {{< q "3-98P2" >}} *(modernized GPS satellites also broadcast a third civil carrier, L5, at 1176.45 MHz)*.
 
 ## Four-Satellite Trilateration and Clock Offset
 

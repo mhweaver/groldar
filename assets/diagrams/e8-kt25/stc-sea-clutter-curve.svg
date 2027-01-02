@@ -37,7 +37,7 @@
   <text x="154" y="283" font-size="9.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Low Close-In Gain</text>
   <text x="154" y="297" font-size="8.4" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Suppresses wave clutter</text>
   <text x="312" y="160" font-size="9.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Full Sensitivity Restored</text>
-  <text x="240" y="375" font-size="8.8" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Can&#x27;t reduce sea clutter? Check STC circuit (8-25C5)</text>
+  <text x="240" y="375" font-size="8.8" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Can&#x27;t reduce sea clutter? Check STC circuit (8-25C4)</text>
   <rect x="454" y="72" width="402" height="312" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="470" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Before vs. After STC on PPI (8-25C1–C5)</text>
   <text x="470" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Sea return = reflections from nearby ocean waves (8-25C3)</text>

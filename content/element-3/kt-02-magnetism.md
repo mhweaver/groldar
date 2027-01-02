@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Principles"
 key_topic: 2
 weight: 2
-status: "draft"
+status: "fact-checked"
 summary: "How electric current generates magnetic fields, permeability vs. reluctance, Lenz's law, and self-induced back EMF."
 questions:
   - "3-2A1"
@@ -28,7 +28,7 @@ A voltage sitting quietly across open terminals—like a marine battery with the
 
 Once electrons are moving, concentric magnetic lines of force wrap around the conductor. The intensity of that field scales directly with one quantity: the magnitude of the current {{< q "3-2A1" >}}. Doubling the current doubles the magnetizing force surrounding the wire, regardless of whether the copper is thicker or thinner. That physical fact matters directly in shipboard and aircraft wiring. High-current DC supply leads for radios, alternators, or radar modulators must be routed well clear of magnetic and fluxgate compasses—and twisted as supply/return pairs—so their magnetic fields cancel rather than deflecting navigation headings.
 
-{{< diagram src="diagrams/e3-kt02/conductor-field.svg" caption="Figure 1. Magnetic field intensity around a straight conductor increases with current flow. High-current power wiring must be kept clear of shipboard and aircraft compasses." >}}
+{{< diagram src="diagrams/e3-kt02/conductor-field.svg" caption="Figure 1. Magnetic field intensity around a straight conductor increases with current flow (shown for conventional current out of the page, producing counterclockwise flux by the right-hand rule). High-current power wiring must be kept clear of shipboard and aircraft compasses." >}}
 
 ## Core Materials: Permeability and Reluctance
 

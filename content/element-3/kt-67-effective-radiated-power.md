@@ -5,7 +5,7 @@ subelement: "J"
 subelement_title: "Antennas"
 key_topic: 67
 weight: 67
-status: "draft"
+status: "fact-checked"
 summary: "Commercial repeater ERP link-budget calculations summing duplexer, circulator, and feedline losses with antenna gain."
 questions:
   - "3-67J1"

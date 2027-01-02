@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Antenna Systems"
 key_topic: 41
 weight: 41
-status: "draft"
+status: "fact-checked"
 summary: "Antenna-to-display bearing interfaces comparing 3-phase synchros, modern 2-phase 90-degree resolvers, and optical encoders."
 questions:
   - "8-41E1"

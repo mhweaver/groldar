@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 44
 weight: 44
-status: "draft"
+status: "fact-checked"
 summary: "Visual PPI screen fault diagnosis: STC blank center, oval range rings, slow TR recovery, concave pier, fixed bright ring, and missing memory block."
 questions:
   - "8-44F1"

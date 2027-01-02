@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Equipment Operations"
 key_topic: 14
 weight: 14
-status: "draft"
+status: "fact-checked"
 summary: "Key marine VHF channel roles (Ch 16, 70, 13, 08, 28, 06, 22A), simplex vs. duplex operation, and the 121.5 MHz A3E aircraft distress frequency."
 questions:
   - "1-14C1"
@@ -36,7 +36,7 @@ Each channel in the 156–162 MHz maritime VHF band has a dedicated job so emerg
 
 ## Aircraft vs. Marine Distress Modes
 
-Marine radios use **FM voice (`F3E`)**, whereas civil aviation emergency communications use a different modulation mode. Civil aircraft operate on **121.500 MHz** using **double-sideband AM voice (`A3E`)**, *not* FM {{< q "1-14C2" >}}. *(Military aircraft use `243.000 MHz`, also AM voice `A3E`; and `156.525 MHz F1B` is marine VHF Channel 70 DSC, not aviation voice.)*
+Marine radios use **FM voice (`F3E`/`G3E`)**, whereas civil aviation emergency communications use a different modulation mode. Civil aircraft operate on **121.500 MHz** using **double-sideband AM voice (`A3E`)**, *not* FM {{< q "1-14C2" >}}. *(Military aircraft use `243.000 MHz`, also AM voice `A3E`; and `156.525 MHz` is marine VHF Channel 70 DSC, which uses `G2B` under 47 CFR § 80.207(d) rather than `F1B` or aviation voice.)*
 
 ## Quick Exam Checkpoints
 

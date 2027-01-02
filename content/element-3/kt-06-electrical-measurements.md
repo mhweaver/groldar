@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Principles"
 key_topic: 6
 weight: 6
-status: "draft"
+status: "fact-checked"
 summary: "Effective (RMS) AC voltage and sine wave conversion multipliers for peak, average, and peak-to-peak measurements including the 117 V household example."
 questions:
   - "3-6A1"
@@ -48,7 +48,7 @@ $$V_{\text{peak}} = 1.414 \times V_{\text{RMS}}$$
 Note that over one *complete* $360^\circ$ cycle, the mathematical average of a pure sine wave is zero (the positive half cancels the negative half). In electrical engineering, "average value" of an AC sine wave always means the average of one *half-cycle* (equivalent to the DC average after ideal full-wave rectification): $V_{\text{avg}} = 0.637 \times V_p$.
 
 Substituting $V_p = 1.414 \times V_{\text{RMS}}$ gives:
-$$V_{\text{avg}} = 0.637 \times (1.414 \times V_{\text{RMS}}) = 0.9003 \times V_{\text{RMS}} \approx \mathbf{0.9} \times V_{\text{RMS}}$$
+$$V_{\text{avg}} = \frac{2}{\pi} \times \left(\sqrt{2} \times V_{\text{RMS}}\right) = 0.9003 \times V_{\text{RMS}} \approx \mathbf{0.9} \times V_{\text{RMS}}$$
 
 Therefore, **the voltage measured on an AC voltmeter (RMS) must be multiplied by 0.9 to obtain the average voltage value** {{< q "3-6A5" >}}. (Notice the relationship: $\frac{\text{RMS}}{\text{Average}} = \frac{0.707}{0.637} = 1.11$, known as the **form factor** of a sine wave, and its reciprocal is $\frac{1}{1.11} = 0.9$.)
 

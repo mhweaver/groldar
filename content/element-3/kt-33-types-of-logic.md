@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 33
 weight: 33
-status: "draft"
+status: "fact-checked"
 summary: "Transistor-Transistor Logic (TTL) +5 V supply, valid LOW/HIGH input thresholds, indeterminate band, floating-HIGH behavior, and logic probes."
 questions:
   - "3-33E1"

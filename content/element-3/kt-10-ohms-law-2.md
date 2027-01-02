@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 10
 weight: 10
-status: "draft"
+status: "fact-checked"
 summary: "Power-resistance limits (E_max = √(PR)), RF peak-to-peak oscilloscope voltages, parallel weakest-link voltage ceilings, and KVL series/Zener drops."
 questions:
   - "3-10B1"
@@ -74,7 +74,7 @@ Each intermediate value corresponds to a common stopping-early error: $70.7\text
 Two questions in Key Topic 10 test your ability to read schematics and apply Kirchhoff's Voltage Law (KVL)—the rule that the sum of all voltage drops around any closed DC loop must equal the applied source voltage.
 
 ### 1. Figure 3B1 — Resistive Series Voltage Divider
-In **Figure 3B1**, a **$10\text{ V DC}$** supply feeds a series resistive divider where **$R_1 = 300\ \Omega$** and the total resistance of the series string is **$R_T = 600\ \Omega$** (meaning $R_1$ accounts for exactly half of the total circuit resistance).
+In **Figure 3B1**, a **$10\text{ V DC}$** supply feeds a series resistive string of **$R_1 = 300\ \Omega$**, **$R_2 = 200\ \Omega$**, and **$R_3 = 100\ \Omega$** (total resistance **$R_T = 600\ \Omega$**, so $R_1$ accounts for exactly half of the total circuit resistance). Diode **$D_1$** is connected from the $R_1$–$R_2$ junction to the negative rail with its cathode on top, making it reverse-biased (non-conducting) under positive supply voltage, so it acts as an open circuit and carries no current.
 
 By the voltage divider rule:
 $$V_{R1} = E_{\text{source}} \times \frac{R_1}{R_T} = 10\text{ V} \times \frac{300\ \Omega}{600\ \Omega} = 10\text{ V} \times 0.5 = \mathbf{5\text{ volts}}$$ {{< q "3-10B4" >}}
@@ -84,9 +84,9 @@ Equivalently, using Ohm's Law step-by-step: $I = \frac{10\text{ V}}{600\ \Omega}
 {{< diagram src="figures/element3/fig-3b1.png" caption="Official FCC Figure 3B1: DC series voltage divider. With R1 = 300 Ω representing half of the total 600 Ω series resistance across 10 V DC, the voltage across R1 is 5 V (3-10B4)." >}}
 
 ### 2. Figure 3B2 — Series Resistor With a 3 V Zener Diode Clamp
-**Figure 3B2** illustrates a Zener-regulated series circuit (see also [Voltage Regulators / Zener Diodes]({{< relref "/element-3/kt-22-voltage-regulators-zener-diodes.md" >}})). The circuit is powered by a **$12\text{ V DC}$** supply feeding resistor **$R_1$** in series with a reverse-biased **$3\text{ V}$ Zener diode** (clamping the output node to ground, often shown alongside a parallel load resistor).
+**Figure 3B2** illustrates a Zener-regulated series circuit (see also [Voltage Regulators / Zener Diodes]({{< relref "/element-3/kt-22-voltage-regulators-zener-diodes.md" >}})). The circuit is powered by a **$12\text{ V DC}$** supply feeding resistor **$R_1$** ($10\text{ k}\Omega$) into a reverse-biased **$3\text{ V}$ Zener diode** in parallel with a series load branch ($R_2 = 10\text{ k}\Omega$ and $R_3 = 5\text{ k}\Omega$, total $15\text{ k}\Omega$). Without the Zener diode, the unloaded divider voltage at that node would be $12\text{ V} \times \frac{15\text{ k}\Omega}{25\text{ k}\Omega} = 7.2\text{ V}$, which exceeds the $3\text{ V}$ breakdown rating, ensuring the Zener conducts in reverse breakdown.
 
-Treating the circuit as a plain resistive voltage divider yields an incorrect voltage across $R_1$. Instead, recognize what an active Zener diode does in reverse breakdown: as long as the supply voltage ($12\text{ V}$) exceeds the Zener breakdown rating ($3\text{ V}$), the Zener holds the voltage across itself (and anything wired in parallel with it) steady at **$3\text{ volts}$**.
+Treating the circuit as a plain resistive voltage divider yields an incorrect voltage across $R_1$. Instead, recognize what an active Zener diode does in reverse breakdown: as long as the supply voltage ($12\text{ V}$) keeps the node above the Zener breakdown rating ($3\text{ V}$), the Zener holds the voltage across itself (and anything wired in parallel with it) steady at **$3\text{ volts}$**.
 
 By Kirchhoff's Voltage Law, whatever voltage the Zener does not take *must* be dropped across the series current-limiting resistor $R_1$:
 

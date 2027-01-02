@@ -4,7 +4,7 @@ element: 3
 subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 weight: 12
-status: "draft"
+status: "fact-checked"
 summary: "Translating radio theory into bench and field craft—selecting time- and frequency-domain instruments, running standardized compliance tests, executing clean rework and installations, and isolating real faults."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement L: Key Topics 74–81)"
@@ -27,7 +27,7 @@ Every test instrument shows one slice of reality and hides the rest, so skilled 
 - **Time domain vs. frequency domain ([Oscilloscopes]({{< relref "/element-3/kt-76-oscilloscopes.md" >}}) and [Specialized Instruments]({{< relref "/element-3/kt-77-specialized-instruments.md" >}})):** An **oscilloscope** (paired with a high-impedance 10:1 divider probe to avoid loading the circuit) displays amplitude versus **time**—essential for viewing SSB envelopes, pulses, and timing. A **spectrum analyzer** displays amplitude versus **frequency**—immediately exposing harmonics, spurs, and occupied bandwidth that a scope hides. Rounded out by **TDR/FDR** cable analyzers (which locate buried coax breaks and water ingress) and integrated **communications service monitors**, these tools let you inspect any stage from DC to microwaves.
 
 ### 2. Repeatable Compliance Measurements (KT 78)
-An instrument only produces trustworthy answers when used under consistent procedures. [Measurement Procedures]({{< relref "/element-3/kt-78-measurement-procedures.md" >}}) connects the tools above to industry-standard verification tests: measuring **12 dB SINAD** receiver sensitivity, checking modulation-acceptance bandwidth and FM deviation limits, understanding why peak-sensitive digital power (such as CDMA) fools conventional meters, and handling P25 monitoring and wireless radio programming cleanly.
+An instrument only produces trustworthy answers when used under consistent procedures. [Measurement Procedures]({{< relref "/element-3/kt-78-measurement-procedures.md" >}}) connects the tools above to industry-standard verification tests: measuring **12 dB SINAD** receiver sensitivity, checking modulation-acceptance bandwidth and FM deviation limits, understanding why high-crest-factor digital signals (such as CDMA) fool conventional analog wattmeters, and handling P25 monitoring and wireless radio programming cleanly.
 
 ### 3. Rework, Installation Standards, and Live Troubleshooting (KT 79–81)
 Once a test reveals a defect—or when commissioning a brand-new station—physical execution determines whether the system stays reliable in vibration, heat, and salt air. [Repair Procedures]({{< relref "/element-3/kt-79-repair-procedures.md" >}}) protects both the technician and sensitive boards through safety glasses, CMOS ESD wrist straps, vacuum desoldering, hot-gas reflow, thermal wire strippers, and flush-cut pliers. [Installation Codes & Procedures]({{< relref "/element-3/kt-80-installation-codes-procedures.md" >}}) prevents future faults with standardized 25-pair/100-pair telecom color codes, safe mobile cable routing, UV-stabilized outdoor ties, plumb racks, and high-voltage **GTO-15** marine SSB antenna wiring. Finally, [Troubleshooting]({{< relref "/element-3/kt-81-troubleshooting.md" >}}) ties measurements and circuit intuition together on real service calls—isolating SSB carrier leaks, adding RF bypass capacitors, running SDR built-in self-tests, and confirming live GPS feeds and 9-digit **MMSI** programming on marine DSC radios.

@@ -28,12 +28,15 @@ def build() -> str:
         # Top spectrum ruler
         panel(24, 72, 832, 84, "SHF Spectrum (3–30 GHz) — 8-3A1", "Shipboard marine radars operate in S-Band and X-Band"),
         f'  <rect x="64" y="122" width="752" height="16" rx="4" fill="{GRID}"/>',
-        f'  <rect x="110" y="118" width="170" height="24" rx="5" fill="{TEAL}" fill-opacity="0.24" stroke="{TEAL}" stroke-width="1.6"/>',
-        text(195, 134, "S-Band: 2–4 GHz (8-3A3)", size=10.2, weight="700", fill=TEAL, anchor="middle"),
-        f'  <rect x="420" y="118" width="210" height="24" rx="5" fill="{ACCENT}" fill-opacity="0.24" stroke="{ACCENT}" stroke-width="1.6"/>',
-        text(525, 134, "X-Band: 8–12 GHz (8-3A6)", size=10.2, weight="700", fill=ACCENT, anchor="middle"),
+        f'  <rect x="64" y="118" width="192.5" height="24" rx="5" fill="{TEAL}" fill-opacity="0.24" stroke="{TEAL}" stroke-width="1.6"/>',
+        text(160.2, 134, "S-Band: 2–4 GHz (8-3A3)", size=10.2, weight="700", fill=TEAL, anchor="middle"),
+        f'  <line x1="176.6" y1="115" x2="176.6" y2="144" stroke="{INK}" stroke-width="1.4" stroke-dasharray="3,2"/>',
+        f'  <rect x="449" y="118" width="112.6" height="24" rx="5" fill="{ACCENT}" fill-opacity="0.24" stroke="{ACCENT}" stroke-width="1.6"/>',
+        text(505.3, 134, "X-Band (8-3A6)", size=10.0, weight="700", fill=ACCENT, anchor="middle"),
         text(64, 151, "2 GHz", size=9.5, fill=MUTED),
-        text(330, 151, "3 GHz (SHF start)", size=9.5, fill=MUTED, anchor="middle"),
+        text(176.6, 151, "3 GHz (SHF start)", size=9.5, fill=MUTED, anchor="middle"),
+        text(256.5, 151, "4 GHz", size=9.5, fill=MUTED, anchor="start"),
+        text(505.3, 151, "8–12 GHz", size=9.5, fill=MUTED, anchor="middle"),
         text(816, 151, "30 GHz", size=9.5, fill=MUTED, anchor="end"),
 
         # S-band card

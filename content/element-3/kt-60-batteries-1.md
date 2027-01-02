@@ -5,7 +5,7 @@ subelement: "I"
 subelement_title: "Power Sources"
 key_topic: 60
 weight: 60
-status: "draft"
+status: "fact-checked"
 summary: "Lead-acid and NiCad cell voltages, hydrogen charging safety, series trickle-charge resistors, and reserve battery sizing."
 questions:
   - "3-60I1"
@@ -25,7 +25,7 @@ Commercial marine and fixed radio stations rely on storage batteries to sustain 
 
 ### 1. Lead-Acid Storage Cells (2.06 V Fully Charged) & Hydrogen Gas Hazard
 Flooded **lead-acid storage batteries** remain the workhorse for shipboard 12 V (6 cells in series) and 24 V (12 cells in series) reserve radio banks because they deliver high surge currents reliably at reasonable cost.
-- **Fully Charged Single-Cell Voltage:** Each healthy, fully charged lead-acid storage cell settles at roughly **2.06 V** on average {{< q "3-60I5" >}} (so a 6-cell 12 V lead-acid battery rests around $6 \times 2.06 = 12.36\text{–}12.6\text{ V}$ once off the charger).
+- **Fully Charged Single-Cell Voltage:** Each healthy, fully charged lead-acid storage cell settles at roughly **2.06 V** on average {{< q "3-60I5" >}} (so a 6-cell 12 V lead-acid battery computes to $6 \times 2.06 = 12.36\text{ V}$ at this pool benchmark, and typically rests near $12.6\text{ V}$—about $2.10\text{ V}$ per cell—once surface charge dissipates).
 - **Personnel Safety Hazard During Charging:** As a lead-acid battery approaches full charge or overcharges, electrical current electrolyzes water ($\text{H}_2\text{O}$) in the sulfuric acid electrolyte into oxygen and **explosive hydrogen gas ($\text{H}_2$)**. Hydrogen is colorless, odorless, and lighter than air—collecting near the ceiling of enclosed battery lockers—and can ignite violently from a relay spark, loose clamp, or open flame, spraying sulfuric acid across nearby personnel. For personnel safety, technicians must guard against **hydrogen gas** released during charging {{< q "3-60I1" >}}. Always ventilate battery compartments continuously, turn the charger off before disconnecting clamps, and follow workshop PPE and spark-prevention practices covered in [Safety Steps]({{< relref "/element-3/kt-100-safety-steps.md" >}}).
 
 ### 2. Nickel-Cadmium (NiCad) Cells (1.25 V) & Series Packs

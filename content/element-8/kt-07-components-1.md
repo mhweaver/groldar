@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 7
 weight: 7
-status: "draft"
+status: "fact-checked"
 summary: "Microwave front-end block diagram (Fig. 8A1), sample-and-hold circuits, silicon crystal diode handling, and TTL vs. CMOS active pull-up."
 questions:
   - "8-7A1"
@@ -31,7 +31,7 @@ Inside the marine radar transceiver chassis, the microwave front end bridges hig
 | **46** | **TR Box (Transmit-Receive Tube)** | Protects the main signal receiver mixer from the high-power magnetron transmit burst |
 | **47** | **RF Attenuator** | Steps down a tiny sample of the magnetron transmit pulse so it safely feeds the AFC crystal mixer |
 | **48** | **Klystron (Local Oscillator)** | Generates the microwave LO injection frequency feeding both the main signal mixer and the AFC mixer |
-| **49** | **Crystal Detector (The Mixer)** | Mixes incoming microwave target echoes with the klystron LO to produce the 30/60 MHz IF |
+| **49** | **Crystal Detector (AFC Mixer)** | Mixes the attenuated magnetron sample (from block 47) with the klystron LO to produce the AFC IF |
 | **50** | **Discriminator** | Compares the AFC IF against center IF frequency to produce a DC error voltage steering the klystron repeller |
 
 * **In Fig. 8A1, block 46 represents the TR box** {{< q "8-7A1" >}}.

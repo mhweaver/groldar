@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 16
 weight: 16
-status: "draft"
+status: "fact-checked"
 summary: "Branch waveguide TR and ATR gas-discharge duplexer operation during transmit and receive intervals, plus the DC keep-alive voltage that partially ionizes the TR tube."
 questions:
   - "8-16B1"
@@ -29,12 +29,12 @@ In a branch-type waveguide duplexer, two gas-filled spark-gap resonant cavities 
 ### During the Transmit Pulse
 The instant the magnetron sends kilowatts of microwave energy down the main waveguide, intense electric fields strike arcs across *both* gas-filled tubes simultaneously. Thus, when a pulse RADAR is radiating, **both the TR and ATR tubes are energized** {{< q "8-16B2" >}}:
 - **TR (Transmit-Receive) tube fires:** Short-circuits the entrance to the receiver branch, reflecting the high-power transmit pulse toward the antenna. Specifically, the **TR box** protects the receiver from strong RADAR pulses and mutes the receiver while the transmitter is on {{< q "8-16B3" >}}.
-- **ATR (Anti-Transmit-Receive) tube fires:** Short-circuits its quarter-wave stub so the ATR branch presents a transparent impedance to the main waveguide, allowing full magnetron power to pass unobstructed to the antenna.
+- **ATR (Anti-Transmit-Receive) tube fires:** Short-circuits the entrance of its quarter-wave cavity so the ATR branch presents a transparent low impedance in series with the main waveguide, allowing full magnetron power to pass unobstructed to the antenna.
 
 ### During the Receive Interval
 Once the transmit pulse ends, both gas tubes de-ionize back into open circuits:
 - **TR tube de-ionizes:** Opens the receiver branch cleanly so faint microvolt target echoes enter the silicon crystal mixer with minimal loss.
-- **ATR tube de-ionizes:** Without an ATR tube, a large share of every returning echo would travel down the main waveguide and be absorbed inside the idle magnetron. With the ATR tube extinguished, its quarter-wave stub reflects a **high-impedance block** across the magnetron branch, directing returning echoes into the receiver. Thus, the **ATR box** prevents the received signal from entering the transmitter {{< q "8-16B1" >}}; it is the device located between the magnetron and the mixer that prevents received signals from entering the magnetron {{< q "8-16B4" >}}.
+- **ATR tube de-ionizes:** Without an ATR tube, a large share of every returning echo would travel down the main waveguide and be absorbed inside the idle magnetron. With the ATR tube extinguished, its shorted quarter-wave cavity reflects a **high-impedance block** in series with the magnetron branch, directing returning echoes into the receiver. Thus, the **ATR box** prevents the received signal from entering the transmitter {{< q "8-16B1" >}}; it is the device located between the magnetron and the mixer that prevents received signals from entering the magnetron {{< q "8-16B4" >}}.
 
 ## The DC Keep-Alive Voltage on the TR Tube
 

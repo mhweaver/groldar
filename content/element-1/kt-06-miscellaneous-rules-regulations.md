@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Rules & Regulations"
 key_topic: 6
 weight: 6
-status: "draft"
+status: "fact-checked"
 summary: "International regulations in open waters, supervising unlicensed speakers, ship inspection applications, authority of the master, operating position, and SOLAS thresholds."
 questions:
   - "1-6A1"
@@ -19,7 +19,7 @@ sources:
   - "47 CFR § 80.86 — International regulations applicable (eCFR)"
   - "47 CFR § 80.114 — Authority of the master (eCFR)"
   - "47 CFR § 80.156 — Control by operator (eCFR)"
-  - "47 CFR § 80.59, § 80.907, § 80.1065 — Inspections, principal operating position, and SOLAS/GMDSS applicability (eCFR)"
+  - "47 CFR § 80.59, § 80.871(c), § 80.907, § 80.1065 — Inspections, principal operating position, and SOLAS/GMDSS applicability (eCFR)"
 ---
 
 ## Rules Beyond U.S. Territorial Waters
@@ -40,11 +40,11 @@ On the 2009 FCC Element 1 pool, the question asking where to apply for inspectio
 
 ## Where the Principal Radiotelephone Lives
 
-In a sudden grounding, fire, or collision, the person conning the vessel needs immediate access to VHF and MF/HF radiotelephony without running down two ladders to a separate radio shack. For that reason, the **principal radiotelephone operating position** must be installed **in the room—or an adjoining room—from which the ship is normally steered while at sea** {{< q "1-6A5" >}}—the same operating position where station [logbooks]({{< relref "/element-1/kt-04-logkeeping.md" >}}) are kept during a voyage.
+In a sudden grounding, fire, or collision, the person conning the vessel needs immediate access to VHF and MF/HF radiotelephony without running down two ladders to a separate radio shack. For that reason, the **principal radiotelephone operating position** must be installed **in the room—or an adjoining room—from which the ship is normally steered while at sea** {{< q "1-6A5" >}}—the same operating position where station [logbooks]({{< relref "/element-1/kt-04-logkeeping.md" >}}) are kept during a voyage. *(Current **47 CFR § 80.907** and **§ 80.871(c)** specify the room from which the vessel is normally steered while at sea, omitting the legacy "or an adjoining room" phrase retained in the 2009 pool.)*
 
 ## International Safety-of-Life Carriage Thresholds
 
-International agreement—specifically the International Convention for the Safety of Life at Sea (**SOLAS**)—draws clear vessel-size lines for compulsory radio carriage rather than treating every rowboat like an ocean liner. Under SOLAS and **47 CFR § 80.1065** / Subpart W ([GMDSS]({{< relref "/element-1/kt-12-gmdss.md" >}}) carriage rules), radio equipment for the safety of life at sea is mandatory for **cargo ships of more than 300 gross tons and vessels carrying more than 12 passengers** on international voyages {{< q "1-6A6" >}}.
+International agreement—specifically the International Convention for the Safety of Life at Sea (**SOLAS**)—draws clear vessel-size lines for compulsory radio carriage rather than treating every rowboat like an ocean liner. Under SOLAS and **47 CFR § 80.1065** / Subpart W ([GMDSS]({{< relref "/element-1/kt-12-gmdss.md" >}}) carriage rules), radio equipment for the safety of life at sea is mandatory for **cargo ships of more than 300 gross tons and vessels carrying more than 12 passengers** on international voyages {{< q "1-6A6" >}}. *(Current **47 CFR § 80.1065(a)** phrasing is "all passenger ships regardless of size and cargo ships of 300 tons gross tonnage and upwards," with **§ 80.5** defining a passenger ship as one carrying or certificated to carry more than 12 passengers.)*
 
 Keep that exact pair of international thresholds—**300 gross tons (cargo)** and **more than 12 passengers (passenger)**—distinct from the U.S. domestic Subpart S small-passenger-boat threshold (more than *6* passengers for hire).
 

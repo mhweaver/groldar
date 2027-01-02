@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 15
 weight: 15
-status: "draft"
+status: "fact-checked"
 summary: "Non-reciprocal ferrite circulator duplexers as phase shifters replacing TR cells, cylindrical cavity E/H-field geometry, and -30 dB directional coupler power sampling."
 questions:
   - "8-15B1"
@@ -28,7 +28,7 @@ A **3-port ferrite circulator** is a passive, non-reciprocal microwave junction 
 - Outgoing microwave pulses entering **Port 1** rotate clockwise out **Port 2** to the antenna while isolating Port 3.
 - Returning target echoes entering **Port 2** from the antenna continue clockwise out **Port 3** into the receiver, preventing echoes from wasting into the silent magnetron at Port 1.
 
-The magnetized ferrite cylinder steers microwaves in one direction without moving parts or a power supply through **non-reciprocal differential phase shifting** (Faraday rotation): waves traveling in one direction experience a different phase shift through the magnetized ferrite than waves traveling in the reverse direction, producing constructive interference at the desired exit port and cancellation at the isolated port.
+The magnetized ferrite cylinder steers microwaves in one direction without moving parts or a power supply through **non-reciprocal differential phase shifting** (counter-rotating mode splitting in a 3-port Y-junction, or Faraday rotation in a 4-port waveguide circulator): waves traveling in one direction experience a different phase shift through the magnetized ferrite than waves traveling in the reverse direction, producing constructive interference at the desired exit port and cancellation at the isolated port.
 
 Four core duplexer principles follow from this architecture:
 1. **Role of the ferrite material:** The **ferrite material** in a circulator is used as a **phase shifter** {{< q "8-15B1" >}}.

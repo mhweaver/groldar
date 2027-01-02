@@ -5,7 +5,7 @@ subelement: "I"
 subelement_title: "Power Sources"
 key_topic: 61
 weight: 61
-status: "draft"
+status: "fact-checked"
 summary: "Battery runtime watt-hour budgeting and equivalent circuit calculations with internal series resistance."
 questions:
   - "3-61I1"

@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 9
 weight: 9
-status: "draft"
+status: "fact-checked"
 summary: "Blocking oscillators, phantastron linear ramps, magnetron high-voltage safety, microprocessor architecture (Fig. 8A2), and coax termination (Fig. 8A3)."
 questions:
   - "8-9A1"

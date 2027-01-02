@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Circuits"
 key_topic: 30
 weight: 30
-status: "draft"
+status: "fact-checked"
 summary: "Op-amp negative feedback, closed-loop inverting gain and 180° phase shift, active audio filters, open-loop comparators, and Figure 3D6."
 questions:
   - "3-30D1"

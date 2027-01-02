@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Rules & Regulations"
 key_topic: 2
 weight: 2
-status: "draft"
+status: "fact-checked"
 summary: "When FCC operator licenses are required (or waived), MROP privileges in marine and aircraft service, eligibility rules, GMDSS staffing, and license posting."
 questions:
   - "1-2A1"
@@ -16,7 +16,7 @@ questions:
   - "1-2A6"
 sources:
   - "2009 FCC Commercial Element 1 Question Pool (Subelement A, Key Topic 2 — 1-2A1 through 1-2A6)"
-  - "47 CFR § 13.7, § 13.19 — Commercial operator classifications and operator responsibility (eCFR)"
+  - "47 CFR § 13.7, § 13.9, § 13.19 — Commercial operator classifications, eligibility, and operator responsibility (eCFR)"
   - "47 CFR § 80.159, § 80.161, § 80.175, § 80.177 — Ship station operator requirements (eCFR)"
   - "47 CFR § 87.89 — Minimum aircraft radio operator requirements (eCFR)"
 ---
@@ -40,9 +40,9 @@ Global Maritime Distress and Safety System (**[GMDSS]({{< relref "/element-1/kt-
 
 ## Eligibility and License Availability
 
-Why is the FCC strict about spoken English? International distress traffic is conducted in English as the shared maritime working language, and misheard digits in latitude, longitude, or a distress call cost lives. Accordingly, individuals who **cannot send and receive correctly by telephone spoken messages in English** are ineligible for a commercial radio operator license (absent a restrictive waiver endorsement where permitted by rule) {{< q "1-2A3" >}}. Physical disability alone does not automatically disqualify a candidate if duties can still be performed.
+Why is the FCC strict about spoken English? International distress traffic is conducted in English as the shared maritime working language, and misheard digits in latitude, longitude, or a distress call cost lives. Accordingly, individuals who **cannot send and receive correctly by telephone spoken messages in English** are ineligible for a commercial radio operator license (**47 CFR § 13.9(a)(4)(iii)**; absent a restrictive waiver endorsement where permitted by rule) {{< q "1-2A3" >}}. Physical disability alone does not automatically disqualify a candidate if duties can still be performed.
 
-Once licensed, every commercial operator on duty and in charge of a transmitting system must keep either the **original license or a photocopy** posted or in personal possession and readily available for inspection (**47 CFR § 80.175**) {{< q "1-2A6" >}}. A Proof-of-Passing Certificate (PPC) only proves you passed an exam element while your Form 605 application is pending—it does not replace keeping your issued license available afterward.
+Once licensed, every commercial operator on duty and in charge of a transmitting system must keep either the **original license or a photocopy** posted or in personal possession and readily available for inspection (**47 CFR § 13.19(c)**; see also **§ 80.175**) {{< q "1-2A6" >}}. While a Form 605 application is pending, a copy of the submitted application *together with* the Proof-of-Passing Certificate (PPC) confers temporary conditional authority for up to 90 days (**§ 13.19(c), (e)**), but a PPC alone does not replace keeping your issued license available afterward.
 
 ## Quick Exam Checkpoints
 

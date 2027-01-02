@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 35
 weight: 35
-status: "draft"
+status: "fact-checked"
 summary: "Digitized 360° radar sweep split into 4,096 azimuth segments, DRAM periodic refresh, and dual-memory 2-sweep sea-clutter correlation."
 questions:
   - "8-35D1"

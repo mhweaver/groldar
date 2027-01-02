@@ -5,7 +5,7 @@ subelement: "M"
 subelement_title: "Communications Technology"
 key_topic: 83
 weight: 83
-status: "draft"
+status: "fact-checked"
 summary: "Digital voice CODECs (GSM RPE, P25 Phase 2 AMBE), ASCII text exchange, and ISO 7-layer OSI Physical and Link layers."
 questions:
   - "3-83M1"
@@ -19,7 +19,7 @@ sources:
   - "Original engineering synthesis (public-domain digital voice vocoders, ASCII encoding, and ISO/OSI networking layers)"
 ---
 
-Uncompressed studio-quality digital audio requires roughly 64,000 bits per second, far exceeding the 4,800 to 13,000 bps capacity of a narrow 12.5 kHz VHF/UHF public-safety channel or a cellular TDMA slot. Modern digital radios fit clear, intelligible speech into these narrow allocations using specialized voice **CODECs** (such as **RPE** in GSM and **AMBE** in P25 Phase 2), exchange computer text via **ASCII**, and organize packet-radio networks around the **ISO 7-layer OSI reference model**.
+Uncompressed toll-quality telephony digital audio (8 kHz, 8-bit PCM) requires 64,000 bits per second, far exceeding the 4,800 to 13,000 bps capacity of a narrow 12.5 kHz VHF/UHF public-safety channel or a cellular TDMA slot. Modern digital radios fit clear, intelligible speech into these narrow allocations using specialized voice **CODECs** (such as **RPE** in GSM and **AMBE** in P25 Phase 2), exchange computer text via **ASCII**, and organize packet-radio networks around the **ISO 7-layer OSI reference model**.
 
 ## Digital Voice CODECs: Definition, GSM (RPE), and P25 Phase 2 (AMBE)
 

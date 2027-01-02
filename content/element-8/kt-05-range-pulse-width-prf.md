@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 5
 weight: 5
-status: "draft"
+status: "fact-checked"
 summary: "Maximum unambiguous range PRF ceiling (81,000 ÷ NM), pulse-width minimum range blind zone, and short-range narrow/fast pulse design."
 questions:
   - "8-5A1"

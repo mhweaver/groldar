@@ -5,7 +5,7 @@ subelement: "J"
 subelement_title: "Antennas"
 key_topic: 64
 weight: 64
-status: "draft"
+status: "fact-checked"
 summary: "Half-wave dipole voltage and current standing waves, SWR and net radiated power, line current math, and harmonic attenuation in dB."
 questions:
   - "3-64J1"

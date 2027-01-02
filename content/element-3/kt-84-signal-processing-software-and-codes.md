@@ -5,7 +5,7 @@ subelement: "M"
 subelement_title: "Communications Technology"
 key_topic: 84
 weight: 84
-status: "draft"
+status: "fact-checked"
 summary: "Software Defined Radio (SDR) and DSP boundaries, 10-bit GMDSS-DSC error coding, 7-bit SITOR constant-ratio code, idle signal (a), and GSM TDM."
 questions:
   - "3-84M1"
@@ -45,10 +45,10 @@ In SITOR-B (FEC) mode, the transmitting station sends alternating phasing signal
 
 | SITOR Control Signal | Primary Role |
 | :--- | :--- |
-| **Idle Signal ($\alpha$)** (`0000111`) | **FEC Phasing Signal 1** (and idle fill in ARQ) |
-| **Idle Signal ($\beta$)** | **FEC Phasing Signal 2** (alternated with $\alpha$ during phasing) |
+| **Idle Signal ($\alpha$)** (`0000111`) | **FEC Phasing Signal 1** (and ARQ standby/control-signal idle) |
+| **Idle Signal ($\beta$)** | **FEC Phasing Signal 2** (alternated with $\alpha$ during phasing, and idle fill in ARQ blocks) |
 | **Signal Repetition (`RQ`)** | ARQ repeat request when a block fails the 4:3 constant-ratio check |
-| **Control Signal 1 (`CS1`)** | ARQ acknowledgement requesting the next odd/even block |
+| **Control Signal 1 (`CS1`)** | ARQ acknowledgement requesting **Block 1** (`CS2` requests Block 2) |
 
 ## Sharing One GSM Radio Channel: Time Division Multiplex
 

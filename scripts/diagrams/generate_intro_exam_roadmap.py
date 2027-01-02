@@ -27,7 +27,7 @@ def build_svg() -> str:
     cards = [
         (38, 76, 206, 98, TEAL, "ELEMENT 1", "24 Qs · 18 to pass (75%)", "MROP (MP)", "Maritime radio law & ops", "Operating only — no repairs"),
         (277, 76, 206, 98, ACCENT, "ELEMENTS 1 + 3", "100 Qs · 75 to pass (75%)", "GROL (PG)", "Adds Element 3 electronics", "Repair/adjust radio TX/RX"),
-        (516, 76, 206, 98, AMBER, "GROL (PG) + ELEMENT 8", "50 Qs · 38 to pass (75%)", "Ship Radar Endorsement", "Affixed to PG (or T) license", "Repair/adjust shipboard radar"),
+        (516, 76, 206, 98, AMBER, "GROL (PG) + ELEMENT 8", "50 Qs · 38 to pass (76% / ≥75%)", "Ship Radar Endorsement", "Affixed to PG, T, or DM (DB)", "Repair/adjust shipboard radar"),
     ]
     for i, (cx, cy, cw, ch, color, kicker, meta, cred, line1, line2) in enumerate(cards):
         parts.append(f'  <rect x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="8" fill="{BG}" stroke="{color}" stroke-width="1.8"/>')

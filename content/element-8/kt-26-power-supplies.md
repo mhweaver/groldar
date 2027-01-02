@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 26
 weight: 26
-status: "draft"
+status: "fact-checked"
 summary: "Receiver switching power supplies: line isolation safety, buck converter math (89.1 V DC), MOSFET gate swing (>2 V), Fig. 8C10 pulsating DC, and Fig. 8C11 comparator trip points."
 questions:
   - "8-26C1"
@@ -60,9 +60,9 @@ Probing from the junction of `CR6`, `CR7`, and `L1` to ground in **Fig. 8C10** t
 
 ### Figure 8C11 — Inverting Hysteresis Comparator (Schmitt Trigger)
 **Figure 8C11** shows an operational amplifier configured as an inverting **Schmitt-trigger comparator** (building on comparator principles from [Op-Amps]({{< relref "/element-3/kt-30-op-amps.md" >}})) with a sinusoidal input applied to the inverting (`-`) terminal and symmetric $\pm 4.5\text{ V}$ output saturation levels:
-1. **Upper and lower trip points:** Positive feedback through the resistive divider returns a fraction $\beta \approx \frac{1.285}{4.5} = \frac{2}{7}$ of the $\pm 4.5\text{ V}$ output voltage to the non-inverting (`+`) reference input:
-   $$\text{UTP / LTP} = \pm \left(4.5\text{ V} \times \frac{2}{7}\right) = \mathbf{\pm 1.285\text{ volts}}$$
-   With a nominal high output of $4.5\text{ V}$ in **Fig. 8C11**, **the upper trip point is $+1.285\text{ V}$ and the lower trip point is $-1.285\text{ V}$** {{< q "8-26C6" >}}.
+1. **Upper and lower trip points:** Positive feedback through the $5\text{ k}\Omega$ / $2\text{ k}\Omega$ resistive divider returns a fraction $\beta = \frac{2\text{ k}\Omega}{5\text{ k}\Omega + 2\text{ k}\Omega} = \frac{2}{7} \approx 0.2857$ of the $\pm 4.5\text{ V}$ output voltage to the non-inverting (`+`) reference input:
+   $$\text{UTP / LTP} = \pm \left(4.5\text{ V} \times \frac{2}{7}\right) \approx \mathbf{\pm 1.2857\text{ volts}}$$
+   With a nominal high output of $4.5\text{ V}$ in **Fig. 8C11**, **the upper trip point is $+1.285\text{ V}$ and the lower trip point is $-1.285\text{ V}$** (truncated to three decimal places in the exam pool) {{< q "8-26C6" >}}.
 2. **Input-to-output phase relationship:** Because the sinusoid drives the *inverting* (`-`) input, the output stays low during the positive half-cycle and transitions high—producing the **leading rising edge** of the output waveform—only after the input crosses downward past the negative-going threshold, **$180^\circ$ after the positive-going zero crossing of the input waveform** {{< q "8-26C4" >}}.
 
 {{< diagram src="figures/element8/fig-8c11.png" caption="Official FCC Figure 8C11: Hysteresis comparator (Schmitt trigger) with sinusoidal input and ±4.5 V output. Trip points are ±1.285 V (8-26C6) and the inverted output leading edge occurs 180° after the positive zero crossing (8-26C4)." >}}

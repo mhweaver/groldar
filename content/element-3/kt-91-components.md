@@ -5,7 +5,7 @@ subelement: "O"
 subelement_title: "RADAR"
 key_topic: 91
 weight: 91
-status: "draft"
+status: "fact-checked"
 summary: "Shipboard RADAR subsystems: magnetron, ATR box, duplexer/circulator, echo box testing, synchro bearing link, and DSP."
 questions:
   - "3-91O1"

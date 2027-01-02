@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 6
 weight: 6
-status: "draft"
+status: "fact-checked"
 summary: "Reciprocal PRF/PRI conversions, duty cycle calculations, inverse PW/PRR pairing, and long-pulse energy detection of small targets."
 questions:
   - "8-6A1"

@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 21
 weight: 21
-status: "draft"
+status: "fact-checked"
 summary: "Transformer turns-ratio voltage calculations, multi-secondary DC winding resistance, primary power-factor correction, and full-wave rectifier 2:1 ripple frequency."
 questions:
   - "3-21C1"

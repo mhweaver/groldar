@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Antenna Systems"
 key_topic: 43
 weight: 43
-status: "draft"
+status: "fact-checked"
 summary: "Waveguide rotary joints, X-band >2-inch bend radius, TE10 edge H-field density, low resistive loss, and valid coupling methods."
 questions:
   - "8-43E1"

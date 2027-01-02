@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Equipment Operations"
 key_topic: 15
 weight: 15
-status: "draft"
+status: "fact-checked"
 summary: "Selecting J3E voice vs. F1B/J2B telex modes, receiving traffic lists (SSB/FEC), simplex distress frequencies, power discipline, and RIT/Clarifier tuning."
 questions:
   - "1-15C1"
@@ -26,7 +26,7 @@ Beyond line-of-sight VHF, vessels rely on medium- and high-frequency (MF/HF) tra
 An MF/HF marine transceiver serves two distinct communications modes on the same bands—spoken **radiotelephony** and printed **narrow-band direct-printing (NBDP / SITOR) telex**. Selecting the wrong emission mode prevents intelligible reception at the receiving station.
 
 - **Voice calls to a coast station (or ship):** Select **`J3E`** (single-sideband suppressed-carrier telephony, upper sideband in maritime service) {{< q "1-15C3" >}}.
-- **Telex / NBDP / SITOR calls to a coast station:** Select **`F1B` or `J2B`** (depending on the transceiver manufacturer) {{< q "1-15C5" >}}. Both produce frequency-shift keying (FSK) suited for digital teleprinter text.
+- **Telex / NBDP / SITOR calls to a coast station:** Select **`F1B` or `J2B`** (depending on the transceiver manufacturer) {{< q "1-15C5" >}}. `F1B` uses direct frequency-shift keying (FSK), while `J2B` injects audio FSK into a suppressed-carrier SSB transmitter to achieve digital teleprinter text.
 - **Receiving high-seas traffic lists:** High-seas shore stations broadcast periodic lists of vessels for which they hold messages using either spoken **SSB** voice or **FEC** (Forward Error Correction, broadcast one-way SITOR mode—*not* ARQ, which requires a two-way handshake with a single station). Operators therefore select **SSB and FEC** modes to receive traffic lists {{< q "1-15C1" >}}. *(For the protocol details of ARQ, FEC, and SFEC error correction, see [Element 3 MF-HF, SSB-SITOR]({{< relref "/element-3/kt-86-mf-hf-ssb-sitor.md" >}}).)*
 
 ## Why MF/HF Distress Uses Six Assigned Simplex Frequencies

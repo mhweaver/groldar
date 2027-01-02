@@ -29,9 +29,9 @@ def build() -> str:
         f'  <line x1="528" y1="162" x2="504" y2="176" stroke="{RED}" stroke-width="2.6" stroke-linecap="round"/>',
         text(528, 184, "0 mA", size=9, weight="700", fill=RED, anchor="middle", mono=True),
         text(582, 142, "Check These Causes:", size=9.6, weight="700", fill=INK),
-        text(582, 162, "• Defective local oscillator (LO)", size=9.4, fill=MUTED),
-        text(582, 180, "• Open/bad mixer crystal diode", size=9.4, fill=MUTED),
-        text(582, 198, "• Faulty crystal current meter / path", size=9.4, fill=MUTED),
+        text(582, 162, "• LO frequency misadjustment", size=9.4, fill=MUTED),
+        text(582, 180, "• TR cell failure", size=9.4, fill=MUTED),
+        text(582, 198, "• Mixer diode degradation", size=9.4, fill=MUTED),
 
         # Bottom Left: Weak External Magnet
         panel(24, 240, 416, 154, "3. Weak External Magnet (8-46F3, F5)", "Electrons crash straight into anode instead of spiraling"),

@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 27
 weight: 27
-status: "draft"
+status: "fact-checked"
 summary: "LED forward biasing, semiconductor bandgap color physics, standard 20 mA operating limits, series current-limiting resistors, and optoisolators."
 questions:
   - "3-27C1"

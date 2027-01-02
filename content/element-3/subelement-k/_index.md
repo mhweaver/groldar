@@ -4,7 +4,7 @@ element: 3
 subelement: "K"
 subelement_title: "Aircraft"
 weight: 11
-status: "draft"
+status: "fact-checked"
 summary: "How airborne navigation, instrument landing, surveillance transponders, and specialized airframe antennas and 400 Hz power systems work together in commercial aviation."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement K: Key Topics 68–73)"
@@ -24,7 +24,7 @@ To fix a position on a chart from a ground station, a pilot needs **azimuth** (w
 ### 2. Precision Approach and Traffic Surveillance (KT 70, KT 71)
 En-route navigation gets an aircraft near the airport; landing in zero visibility demands tighter lateral and vertical guidance. The **[Instrument Landing System (ILS)]({{< relref "/element-3/kt-70-instrument-landing-system-ils.md" >}})** (KT 70) layers three separate radio cues onto one approach: overlapping 90 Hz and 150 Hz **localizer** lobes align the nose with the runway centerline, a paired UHF **glideslope** defines the descent angle, and 75 MHz **Outer, Middle, and Inner marker beacons** mark fixed checkpoints down final approach.
 
-At the same time, ATC and surrounding aircraft must know where each airplane sits in three-dimensional airspace. **ATCRBS Mode C** transponders (KT 71) reply on 1090 MHz to 1030 MHz ground interrogations using pulse-position modulation to report squawk code and pressure altitude, while **Mode S** adds discrete aircraft addressing to support airborne **TCAS** collision-avoidance coordination.
+At the same time, ATC and surrounding aircraft must know where each airplane sits in three-dimensional airspace. **ATCRBS Mode A/C** transponders (KT 71) reply on 1090 MHz to 1030 MHz ground interrogations using pulse-position modulation to report squawk code (Mode A) and pressure altitude (Mode C), while **Mode S** adds discrete aircraft addressing to support airborne **TCAS** collision-avoidance coordination.
 
 ### 3. Integrating Radios Into a Flying Airframe (KT 72, KT 73)
 Mounting a dozen radio systems onto an aluminum or composite fuselage brings unique engineering constraints. [Aircraft Antenna Systems and Frequencies]({{< relref "/element-3/kt-72-aircraft-antenna-systems-and-frequencies.md" >}}) (KT 72) maps the commercial avionics spectrum—from 75 MHz marker beacons and VHF voice up through L-band transponders and microwave radio altimeters—to the specialized low-drag antennas required for each band. [Equipment Functions]({{< relref "/element-3/kt-73-equipment-functions.md" >}}) (KT 73) links those radios to airframe-wide design choices: why aircraft AC power runs at **400 Hz** to cut transformer core weight, why VOR/LOC antennas are horizontally polarized, how **SELCAL** lets transoceanic crews silence noisy HF static until called selectively, and why ground technicians enforce strict standoff safety around energized airborne weather radar.

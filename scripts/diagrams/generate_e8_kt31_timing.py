@@ -19,7 +19,7 @@ def build() -> str:
         # Left block: Modulator (TX)
         f'  <rect x="52" y="136" width="212" height="92" rx="8" fill="{TEAL}" fill-opacity="0.10" stroke="{TEAL}" stroke-width="1.8"/>',
         text(158, 160, "Transmitter Modulator", size=12, weight="700", fill=INK, anchor="middle"),
-        text(158, 180, "Develops sync pulses for TX", size=9.6, fill=TEAL, anchor="middle"),
+        text(158, 180, "Triggered by TX sync pulses", size=9.6, fill=TEAL, anchor="middle"),
         text(158, 196, "Primarily affects modulator", size=9.2, fill=MUTED, anchor="middle"),
         text(158, 214, "(8-31D1, D4) · Sets PRF", size=9.2, weight="700", fill=TEAL, anchor="middle", mono=True),
 

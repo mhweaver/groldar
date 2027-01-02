@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 11
 weight: 11
-status: "draft"
+status: "fact-checked"
 summary: "Frequency counter accuracy in parts per million (MHz × ppm = Hz), period/frequency conversion, and harmonic integer multiples."
 questions:
   - "3-11B1"
@@ -33,7 +33,7 @@ Because $1\text{ Megahertz (MHz)} = 1{,}000{,}000\text{ Hz}$ ($10^6\text{ Hz}$),
 
 $$\mathbf{\Delta f\ (\text{in Hz}) = f\ (\text{in MHz}) \times \text{Accuracy (in ppm)}}$$
 
-Applying this rule to standard commercial benchmark frequencies—including $156.520\text{ MHz}$ (VHF Marine Channel 70 DSC) and $462.100\text{ MHz}$ (a UHF commercial/land-mobile frequency)—yields:
+Applying this rule to representative commercial benchmark frequencies—including $156.520\text{ MHz}$ (in the VHF marine band, $5\text{ kHz}$ below Channel 70 DSC at $156.525\text{ MHz}$) and $462.100\text{ MHz}$ (a UHF commercial/land-mobile frequency)—yields:
 
 1. **UHF $462{,}100{,}000\text{ Hz}$ ($462.1\text{ MHz}$) at $\pm 0.1\text{ ppm}$:**
    $$\Delta f = 462.1\text{ MHz} \times 0.1\text{ ppm} = \mathbf{46.21\text{ Hz}}$$ {{< q "3-11B1" >}}
@@ -42,10 +42,10 @@ Applying this rule to standard commercial benchmark frequencies—including $156
 2. **UHF $462{,}100{,}000\text{ Hz}$ ($462.1\text{ MHz}$) at $\pm 1.0\text{ ppm}$:**
    $$\Delta f = 462.1\text{ MHz} \times 1.0\text{ ppm} = \mathbf{462.1\text{ Hz}}$$ {{< q "3-11B6" >}}
 
-3. **VHF Marine Ch. 70 ($156{,}520{,}000\text{ Hz} = 156.52\text{ MHz}$) at $\pm 1.0\text{ ppm}$:**
+3. **VHF marine-band $156{,}520{,}000\text{ Hz}$ ($156.52\text{ MHz}$) at $\pm 1.0\text{ ppm}$:**
    $$\Delta f = 156.52\text{ MHz} \times 1.0\text{ ppm} = \mathbf{156.52\text{ Hz}}$$ {{< q "3-11B4" >}}
 
-4. **VHF Marine Ch. 70 ($156{,}520{,}000\text{ Hz} = 156.52\text{ MHz}$) at $\pm 10\text{ ppm}$:**
+4. **VHF marine-band $156{,}520{,}000\text{ Hz}$ ($156.52\text{ MHz}$) at $\pm 10\text{ ppm}$:**
    $$\Delta f = 156.52\text{ MHz} \times 10\text{ ppm} = \mathbf{1{,}565.20\text{ Hz}}$$ {{< q "3-11B5" >}}
 
 **Bench Calibration Insight:** To legally verify a commercial VHF marine transmitter whose FCC tolerance is $\pm 5\text{ ppm}$ or $\pm 10\text{ ppm}$, a service technician uses a frequency counter whose own time base is at least 5 to 10 times more accurate (such as a $\pm 0.1\text{ ppm}$ OCXO or GPS/rubidium-disciplined reference) so measurement uncertainty never masks an out-of-tolerance transmitter.

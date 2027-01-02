@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Equipment Operations"
 key_topic: 17
 weight: 17
-status: "draft"
+status: "fact-checked"
 summary: "Proper radiotelephone testing procedure, 10-second limit on 2182 kHz/Ch 16, daily GMDSS VHF-DSC tests, NBDP ARQ testing, and Inmarsat-C self-tests."
 questions:
   - "1-17C1"
@@ -26,9 +26,9 @@ Periodic testing verifies that shipboard transmitters, digital alerting controll
 
 Routine radio checks keep safety gear trustworthy, provided they never clog shared emergency channels. Under **47 CFR § 80.101**, the proper procedure for testing a radiotelephone installation is to **transmit your station's call sign, followed by the word `"test"`, on the frequency being used for the test** {{< q "1-17C1" >}}. Listen first to make sure the channel is clear (following the standard pre-transmission monitoring rule in [Operating Procedures-2]({{< relref "/element-1/kt-09-operating-procedures-2.md" >}})), and if another station objects or asks you to wait, stop immediately.
 
-When may you run an on-air radiotelephone test? **At any time—except during silent periods—as necessary to assure proper operation** {{< q "1-17C6" >}}. *(On 2182 kHz, remember the twice-hourly silent periods at `:00–:03` and `:30–:33`.)*
+When may you run an on-air radiotelephone test? **At any time—except during silent periods—as necessary to assure proper operation** {{< q "1-17C6" >}}. *(On 2182 kHz, remember the twice-hourly silent periods at `:00–:03` and `:30–:33` UTC.)*
 
-On the critical calling-and-distress channels (**2182 kHz** and **VHF Channel 16**), FCC rules impose a strict brevity cap: testing **must not continue for more than `10 seconds` in any 5-minute period** {{< q "1-17C2" >}}. Keep it short, clear, and decisive.
+On the critical calling-and-distress channels (**2182 kHz** and **VHF Channel 16**), FCC rules impose a strict brevity cap: testing **must not continue for more than `10 seconds` in any 5-minute period** {{< q "1-17C2" >}} *(47 CFR § 80.101(a)(3) specifically caps test signals at 10 seconds and requires at least 5 minutes between tests on those two frequencies)*. Keep it short, clear, and decisive.
 
 ## GMDSS Daily, NBDP, and Inmarsat-C Testing
 

@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Antenna Systems"
 key_topic: 40
 weight: 40
-status: "draft"
+status: "fact-checked"
 summary: "Characteristic impedance formula and length independence, standing waves, microwave VSWR tools, shielding, and horizontal waveguide elbow drainage."
 questions:
   - "8-40E1"

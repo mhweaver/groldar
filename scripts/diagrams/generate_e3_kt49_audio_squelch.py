@@ -45,13 +45,13 @@ def build() -> str:
         text(683, 144, "CTCSS", size=11, weight="700", fill=TEAL, anchor="middle"),
         text(683, 164, "Sub-audible:", size=9.5, fill=MUTED, anchor="middle"),
         text(683, 180, "Continuous Tone", size=10, weight="600", fill=INK, anchor="middle"),
-        text(683, 195, "(3-49F3)", size=9.5, fill=MUTED, anchor="middle"),
+        text(683, 195, "(3-49F5)", size=9.5, fill=MUTED, anchor="middle"),
 
         f'<rect x="756" y="124" width="122" height="82" rx="6" fill="{BG}" stroke="{AMBER}" stroke-width="1.5"/>',
         text(817, 144, "DCS", size=11, weight="700", fill=AMBER, anchor="middle"),
         text(817, 164, "Sub-audible:", size=9.5, fill=MUTED, anchor="middle"),
         text(817, 180, "Digital Code", size=10, weight="600", fill=INK, anchor="middle"),
-        text(817, 195, "(3-49F5)", size=9.5, fill=MUTED, anchor="middle"),
+        text(817, 195, "(3-49F3)", size=9.5, fill=MUTED, anchor="middle"),
 
         # Bottom panel: DSP Audio Pipeline
         panel(24, 240, 872, 132, "3. Digital Signal Processing (DSP) Audio Pipeline (3-49F1, 3-49F6)", "Adaptive filtering & autocorrelation separate periodic voice/CW signals from random noise"),

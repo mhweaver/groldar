@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 23
 weight: 23
-status: "draft"
+status: "fact-checked"
 summary: "Thyristor fundamentals: SCR terminals and applications, inverse-parallel SCR AC load sharing, and TRIAC bidirectional AC control."
 questions:
   - "3-23C1"

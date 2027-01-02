@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Rules & Regulations"
 key_topic: 1
 weight: 1
-status: "draft"
+status: "fact-checked"
 summary: "FCC Part 80 transmitter certification, offshore small-passenger MF/HF requirements, DSC distress alerting, and MF/VHF power limits."
 questions:
   - "1-1A1"

@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Rules & Regulations"
 key_topic: 3
 weight: 3
-status: "draft"
+status: "fact-checked"
 summary: "Compulsory VHF Ch 16 and 2182 kHz watches, twice-hourly silent periods, VTS Area A1 exceptions, and mandatory GMDSS DSC watchkeeping bands."
 questions:
   - "1-3A1"
@@ -24,7 +24,7 @@ sources:
 
 A distress call only saves lives if someone hears it. Before automated Digital Selective Calling (DSC) became universal, every compulsorily equipped ship relied on human ears monitoring shared international calling-and-distress channels. That is why compulsory radiotelephone stations keep a **continuous watch on VHF Channel 16 (156.8 MHz)** at sea {{< q "1-3A1" >}}.
 
-For **non-GMDSS compulsory cargo ships** navigating outside a harbor or port (and not inside a Vessel Traffic Service area), one short-range channel is not enough: while underway in open water, they must maintain a continuous voice watch on **both 2182 kHz (medium-frequency SSB) and VHF Channel 16** {{< q "1-3A2" >}}. In the open sea, **Channel 16** remains the universal voice [distress]({{< relref "/element-1/kt-10-distress-communications.md" >}}) and calling channel that compulsory non-GMDSS vessels monitor at all times {{< q "1-3A3" >}}. (Channel 6 is intership safety, Channel 8 is commercial intership, and Channel 70 is *exclusively* for automated DSC digital calls—never voice watchkeeping.)
+For **non-GMDSS compulsory cargo ships** navigating outside a harbor or port (and not inside a Vessel Traffic Service area), one short-range channel is not enough: while underway in open water, they must maintain a continuous voice watch on **both 2182 kHz (medium-frequency SSB) and VHF Channel 16** {{< q "1-3A2" >}}. *(Under current **47 CFR § 80.305**, the 2182 kHz watch applies to vessels not carrying MF-DSC while beyond VHF communication range of the nearest VHF coast station.)* In the open sea, **Channel 16** remains the universal voice [distress]({{< relref "/element-1/kt-10-distress-communications.md" >}}) and calling channel that compulsory non-GMDSS vessels monitor at all times {{< q "1-3A3" >}}. (Channel 6 is intership safety, Channel 8 is commercial intership, and Channel 70 is *exclusively* for automated DSC digital calls—never voice watchkeeping.)
 
 ## Twice-Hourly Silent Periods on 2182 kHz
 
@@ -38,7 +38,7 @@ In congested ports served by a **Vessel Traffic Service (VTS)**, pilots and brid
 
 1. A Channel 16 watch is compulsory at sea until further notice **unless** the vessel is operating inside a VTS system.
 2. When a vessel is in **Sea Area A1**, subject to the **Bridge-to-Bridge Act**, and operating inside a **VTS system**, it is relieved from keeping a separate Ch 16 watch *provided* it continuously monitors **both Channel 13** ([bridge-to-bridge]({{< relref "/element-1/kt-07-bridge-to-bridge-operations.md" >}}) navigational safety) **and the designated VTS channel**.
-3. Outside Sea Area A1—in **Sea Areas A2, A3, and A4**—keeping a Ch 16 watch remains **always compulsory**.
+3. Outside Sea Area A1—in **Sea Areas A2, A3, and A4**—keeping a Ch 16 watch remains **always compulsory**. *(In current **47 CFR § 80.148(b)**, the VTS watch exception is worded for vessels subject to the Bridge-to-Bridge Act and participating in a VTS system while maintaining watch on both the bridge-to-bridge frequency and a separately assigned VTS frequency, without referencing sea-area labels.)*
 
 ## Mandatory GMDSS DSC Watchkeeping Bands
 

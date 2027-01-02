@@ -4,7 +4,7 @@ element: 1
 subelement: "B"
 subelement_title: "Communications Procedures"
 weight: 2
-status: "draft"
+status: "fact-checked"
 summary: "Bridge-to-Bridge navigational calls, general operating etiquette, distress/urgency/safety priority procedures, and the architecture of GMDSS."
 sources:
   - "2009 FCC Commercial Element 1 Question Pool (Subelement B: Key Topics 7–12)"

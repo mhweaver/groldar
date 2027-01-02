@@ -5,7 +5,7 @@ subelement: "H"
 subelement_title: "Modulation"
 key_topic: 57
 weight: 57
-status: "draft"
+status: "fact-checked"
 summary: "Direct FM generation, modulation index versus deviation ratio, and worked FM deviation-ratio calculations."
 questions:
   - "3-57H1"

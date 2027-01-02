@@ -34,11 +34,11 @@
   <circle cx="268" cy="190" r="5" fill="var(--svg-teal, #0d7a6f)"/>
   <line x1="273" y1="186" x2="322" y2="156" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4" marker-end="url(#e8d33-arr-teal)"/>
   <text x="328" y="152" font-size="9.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Moving Target</text>
-  <text x="328" y="165" font-size="8.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4.73 NM (8-33D6)</text>
+  <text x="328" y="165" font-size="8.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4.73 NM (8-33D2)</text>
   <line x1="283" y1="236" x2="322" y2="236" stroke="var(--svg-amber, #b45309)" stroke-width="1.4"/>
   <text x="326" y="232" font-size="9.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">VRM: Single</text>
   <text x="326" y="245" font-size="8.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">Adjustable Ring</text>
-  <text x="326" y="258" font-size="8.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(8-33D2)</text>
+  <text x="326" y="258" font-size="8.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(8-33D6)</text>
   <rect x="44" y="346" width="370" height="24" rx="5" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1"/>
   <text x="229" y="362" font-size="9.2" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Calibrate: Align min &amp; max with fixed rings (8-33D3)</text>
   <rect x="450" y="72" width="406" height="306" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>

@@ -4,7 +4,7 @@ element: 3
 subelement: "F"
 subelement_title: "Receivers"
 weight: 6
-status: "draft"
+status: "fact-checked"
 summary: "Walking the complete superheterodyne signal chain from antenna front end to speaker—linking noise figure, mixing, image rejection, IF filtering, demodulation, squelch, and EMI troubleshooting."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement F: Key Topics 41–50)"

@@ -5,7 +5,7 @@ subelement: "O"
 subelement_title: "RADAR"
 key_topic: 94
 weight: 94
-status: "draft"
+status: "fact-checked"
 summary: "TWT magnetic focusing, magnetron care, radar antenna safety (5.0 mW/cm² limit), and ARPA collision-avoidance inputs."
 questions:
   - "3-94O1"

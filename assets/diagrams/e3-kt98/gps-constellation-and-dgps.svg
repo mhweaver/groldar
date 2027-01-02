@@ -34,9 +34,9 @@
   <circle cx="330" cy="212" r="5" fill="var(--svg-teal, #0d7a6f)"/>
   <circle cx="166" cy="300" r="5" fill="var(--svg-amber, #b45309)"/>
   <circle cx="278" cy="300" r="5" fill="var(--svg-amber, #b45309)"/>
-  <text x="222" y="336" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">24 Satellites  •  6 Planes @ 55° (3-98P2, P3)</text>
+  <text x="222" y="336" font-size="11" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">24 Satellites  •  6 Planes @ 55° (3-98P3, P4)</text>
   <text x="222" y="356" font-size="10.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Altitude: 12,554 miles MEO (3-98P1)</text>
-  <text x="222" y="376" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">L1 = 1575.4 MHz  |  L2 = 1227.6 MHz (3-98P4)</text>
+  <text x="222" y="376" font-size="10.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">L1 = 1575.4 MHz  |  L2 = 1227.6 MHz (3-98P2)</text>
   <rect x="440" y="72" width="396" height="322" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="456" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">4-Satellite Fix &amp; DGPS Corrections (3-98P5, P6)</text>
   <text x="456" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">4 satellites solve Lat, Lon, Alt + exact receiver time</text>

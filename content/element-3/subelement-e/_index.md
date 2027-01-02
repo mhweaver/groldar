@@ -4,7 +4,7 @@ element: 3
 subelement: "E"
 subelement_title: "Digital Logic"
 weight: 5
-status: "draft"
+status: "fact-checked"
 summary: "How two-state voltage levels scale through logic gates, flip-flops, multivibrators, counters, memory, microprocessors, and data converters to control modern commercial radio hardware."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement E: Key Topics 33–40)"

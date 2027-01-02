@@ -4,7 +4,7 @@ element: 1
 subelement: "D"
 subelement_title: "Other Equipment"
 weight: 4
-status: "draft"
+status: "fact-checked"
 summary: "Marine antennas and tuners, shipboard emergency and reserve power sources, 406 MHz EPIRBs, 9 GHz SARTs, survival craft VHF radios, and NAVTEX broadcasts."
 sources:
   - "2009 FCC Commercial Element 1 Question Pool (Subelement D: Key Topics 19–24)"

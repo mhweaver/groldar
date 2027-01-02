@@ -5,7 +5,7 @@ subelement: "K"
 subelement_title: "Aircraft"
 key_topic: 73
 weight: 73
-status: "draft"
+status: "fact-checked"
 summary: "400 Hz lightweight aircraft magnetics, dynamic microphones, HF vs. VHF airborne power, ground radar safety, VOR/LOC polarization, and SELCAL."
 questions:
   - "3-73K1"
@@ -23,7 +23,7 @@ Airframe-wide weight reduction, cockpit audio clarity, and ramp radiation safety
 
 ## 1. Why Commercial Aircraft Use 400 Hz AC Power
 
-Ground utility grids operate at $60\text{ Hz}$ (or $50\text{ Hz}$), whereas commercial airliners and military aircraft generate **$115\text{ V / }400\text{ Hz}$** three-phase AC prime power. From Faraday's Law ($E = 4.44 \cdot f \cdot N \cdot \Phi_{\max}$), raising prime line frequency from $60\text{ Hz}$ to $400\text{ Hz}$ lets a transformer, filter choke, or motor stator transfer the same power with far fewer winding turns and substantially smaller iron cores and filter capacitors. Consequently, the principal advantage of a higher $400\text{ Hz}$ prime power line frequency in aircraft and avionics is that **magnetic devices in a 400 Hz power supply—such as transformers, chokes, and filters—are smaller and lighter** than those required at $60\text{ Hz}$ {{< q "3-73K1" >}}.
+Ground utility grids operate at $60\text{ Hz}$ (or $50\text{ Hz}$), whereas commercial airliners and military aircraft generate **$115\text{ V / }400\text{ Hz}$** three-phase AC prime power. From Faraday's Law ($E = 4.44 \cdot f \cdot N \cdot \Phi_{\max}$), raising prime line frequency from $60\text{ Hz}$ to $400\text{ Hz}$ lets a transformer, filter choke, or motor stator transfer the same power with far fewer winding turns and substantially smaller iron cores (and the higher ripple frequency also allows smaller filter capacitors). Consequently, the principal advantage of a higher $400\text{ Hz}$ prime power line frequency in aircraft and avionics is that **magnetic devices in a 400 Hz power supply—such as transformers, chokes, and filters—are smaller and lighter** than those required at $60\text{ Hz}$ {{< q "3-73K1" >}}.
 
 ## 2. Cockpit Microphones & Airborne HF vs. VHF Transmitter Power
 

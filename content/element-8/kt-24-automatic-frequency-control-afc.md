@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 24
 weight: 24
-status: "draft"
+status: "fact-checked"
 summary: "Closed-loop RADAR AFC servo tracker: discriminator comparing magnetron vs. klystron (Fig. 8A1 Block 50) and repeller polarity rule for tracking drift."
 questions:
   - "8-24C1"
@@ -38,7 +38,7 @@ Trace one trip around the AFC servo loop shown in **Fig. 8A1** (introduced in [C
 
 Consider a high-side injection arrangement in which the magnetron transmitter operates at $3.000\text{ GHz}$ and the reflex klystron local oscillator operates at $3.060\text{ GHz}$, producing a $60\text{ MHz}$ IF ($3.060 - 3.000 = 0.060\text{ GHz}$). If the magnetron drifts *higher* in frequency (for instance, toward $3.005\text{ GHz}$), maintaining the $60\text{ MHz}$ IF separation requires the klystron local oscillator to move *higher* in frequency as well (toward $3.065\text{ GHz}$).
 
-Inside a reflex klystron, electrons pass through the resonant cavity and are turned back by the negatively charged **repeller (reflector) plate**. Making the repeller voltage **more negative** exerts a stronger repulsive force on those electrons, returning them toward the cavity in a shorter round-trip transit time $T$. Because oscillation frequency scales inversely with transit time ($f \propto 1/T$), **when a $3.0\text{ GHz}$ magnetron drifts higher against a $3.060\text{ GHz}$ high-side reflex klystron, the AFC system causes the klystron repeller plate to become more negative** {{< q "8-24C5" >}}.
+Inside a reflex klystron, electrons pass through the resonant cavity and are turned back by the negatively charged **repeller (reflector) plate**. Making the repeller voltage **more negative** exerts a stronger repulsive force on those electrons, returning them toward the cavity in a shorter round-trip transit time $T$. Because a shorter transit time shifts the oscillation frequency upward within the klystron's operating mode, **when a $3.0\text{ GHz}$ magnetron drifts higher against a $3.060\text{ GHz}$ high-side reflex klystron, the AFC system causes the klystron repeller plate to become more negative** {{< q "8-24C5" >}}.
 
 {{< diagram src="diagrams/e8-kt24/radar-afc-servo-loop.svg" caption="Closed-loop RADAR AFC servo tracker with discriminator (Fig. 8A1 Block 50) steering the klystron LO repeller plate and worked 3.000/3.060 GHz polarity rule (8-24C1–8-24C6)." >}}
 

@@ -34,7 +34,7 @@
   <rect x="294" y="128" width="150" height="72" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
   <text x="369" y="152" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">150 W HF SSB</text>
   <text x="369" y="169" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Transceiver</text>
-  <text x="369" y="187" font-size="9.8" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Lamps pulse w/ voice</text>
+  <text x="369" y="187" font-size="9.2" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Lamps pulse w/ voice (N1)</text>
   <line x1="444" y1="164" x2="508" y2="164" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#e3k86-arr-accent)"/>
   <text x="476" y="154" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">50 Ω</text>
   <rect x="514" y="132" width="110" height="62" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
@@ -45,11 +45,11 @@
   <rect x="710" y="132" width="106" height="62" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
   <text x="763" y="158" font-size="11.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Insulated</text>
   <text x="763" y="175" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Backstay</text>
-  <text x="220" y="219" font-size="10" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Blown black (−) fuse → low TX voltage (3-86N1)</text>
-  <text x="664" y="219" font-size="10" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">HV feed to backstay (3-86N2)</text>
+  <text x="220" y="219" font-size="10" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Blown black (−) fuse → low TX voltage (3-86N2)</text>
+  <text x="664" y="219" font-size="10" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">HV feed to backstay (3-86N3)</text>
   <rect x="24" y="256" width="812" height="160" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="40" y="280" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">SITOR / NBDP Operating Modes (3-86N4–N6)</text>
-  <text x="40" y="297" font-size="11.5" fill="var(--svg-muted, #526277)">7-bit constant-ratio (4 zeros, 3 ones) marine narrow-band direct-printing telex</text>
+  <text x="40" y="297" font-size="11.5" fill="var(--svg-muted, #526277)">7-bit constant-ratio (4 zeros, 3 ones); ARQ, FEC, SFEC mapping (3-86N5)</text>
   <rect x="44" y="310" width="244" height="90" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
   <text x="58" y="332" font-size="12.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">ARQ (SITOR-A)</text>
   <text x="274" y="332" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-86N4</text>
@@ -58,13 +58,13 @@
   <text x="58" y="386" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Waits for ACK / repeat request</text>
   <rect x="308" y="310" width="244" height="90" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
   <text x="322" y="332" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">FEC (SITOR-B)</text>
-  <text x="538" y="332" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-86N5</text>
+  <text x="538" y="332" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-86N6</text>
   <text x="322" y="353" font-size="11" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="start">One-Way to ALL Stations</text>
   <text x="322" y="370" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">No 2-way link needed to RX</text>
   <text x="322" y="386" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Used for NAVTEX &amp; MSI broadcasts</text>
   <rect x="572" y="310" width="244" height="90" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
   <text x="586" y="332" font-size="12.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">SFEC</text>
-  <text x="802" y="332" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-86N6</text>
+  <text x="802" y="332" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-86N5</text>
   <text x="586" y="353" font-size="11" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="start">One-Way, SINGLE Station</text>
   <text x="586" y="370" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Selective addressed FEC</text>
   <text x="586" y="386" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Targeted broadcast w/o return link</text>

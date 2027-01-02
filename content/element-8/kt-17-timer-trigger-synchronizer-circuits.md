@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 17
 weight: 17
-status: "draft"
+status: "fact-checked"
 summary: "RADAR triggering section (synchronizer/timer) origin, single-swing blocking oscillator precision timing, PRR generation, range markers, and CRT blanking/unblanking pulses."
 questions:
   - "8-17B1"

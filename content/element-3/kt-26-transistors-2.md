@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 26
 weight: 26
-status: "draft"
+status: "fact-checked"
 summary: "Silicon NPN 0.7 V turn-on barrier, junction bias states for cutoff, Class A active, and saturation, and CB vs. CE vs. CC (emitter-follower) amplifier strengths."
 questions:
   - "3-26C1"

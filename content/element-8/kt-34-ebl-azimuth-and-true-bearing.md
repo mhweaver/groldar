@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 34
 weight: 34
-status: "draft"
+status: "fact-checked"
 summary: "North-Up (True Bearing) bridge display stabilized by ship's gyrocompass heading, heading flasher, and Electronic Bearing Line (EBL)."
 questions:
   - "8-34D1"

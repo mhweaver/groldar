@@ -33,13 +33,13 @@ def build() -> str:
         f'  <path d="M 484 150 Q 505 118 526 150 T 568 150 T 610 150 T 652 150" fill="none" stroke="{ACCENT}" stroke-width="2.2"/>',
         f'  <path d="M 484 150 Q 505 170 526 150 T 568 150 T 610 150 T 652 150" fill="none" stroke="{RED}" stroke-width="1.8" stroke-dasharray="4,3"/>',
         text(568, 190, "Standing wave = energy NOT", size=9.2, weight="600", fill=RED, anchor="middle"),
-        text(568, 203, "absorbed by load (8-40E1)", size=9.2, fill=MUTED, anchor="middle"),
+        text(568, 203, "absorbed by load (8-40E5)", size=9.2, fill=MUTED, anchor="middle"),
         # Measurement tool list
         f'  <rect x="668" y="122" width="192" height="90" rx="6" fill="{TEAL}" fill-opacity="0.08" stroke="{TEAL}" stroke-width="1.2"/>',
         text(764, 140, "Microwave VSWR Tools", size=9.8, weight="700", fill=TEAL, anchor="middle"),
         text(682, 160, "✓ Dual directional coupler", size=9.4, fill=INK, weight="600"),
         text(682, 178, "✓ Power meter", size=9.4, fill=INK, weight="600"),
-        text(682, 196, "✓ Network analyzer (8-40E5)", size=9.4, fill=INK, weight="600"),
+        text(682, 196, "✓ Network analyzer (8-40E1)", size=9.4, fill=INK, weight="600"),
 
         # Panel 3: Shielding & Termination
         panel(24, 246, 416, 150, "3. Shielding & Proper Termination (8-40E3)", "Prevents pulsed radar energy radiating into ship comms"),

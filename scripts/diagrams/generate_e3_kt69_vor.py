@@ -61,7 +61,7 @@ def build() -> str:
 
         # Bottom takeaway bar
         f'  <rect x="24" y="374" width="872" height="32" rx="6" fill="{SURFACE}" stroke="{TEAL}" stroke-width="1.6"/>',
-        text(460, 395, "VOR measures phase difference between 2 AC voltages → Aircraft Azimuth Position (NOT distance!) (3-69K6)", size=11.5, weight="700", fill=TEAL, anchor="middle"),
+        text(460, 395, "VOR measures phase difference between 2 AC voltages → Aircraft Azimuth Position (not distance) (3-69K6)", size=11.5, weight="700", fill=TEAL, anchor="middle"),
     ]
     return svg_doc(
         w, h,

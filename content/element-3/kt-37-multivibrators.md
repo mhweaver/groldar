@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 37
 weight: 37
-status: "draft"
+status: "fact-checked"
 summary: "Astable (0 stable states), monostable (1 stable state), and bistable (2 stable states) multivibrator operation and output waveforms."
 questions:
   - "3-37E1"

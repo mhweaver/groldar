@@ -28,9 +28,9 @@ def build() -> str:
         f'  <circle cx="330" cy="212" r="5" fill="{TEAL}"/>',
         f'  <circle cx="166" cy="300" r="5" fill="{AMBER}"/>',
         f'  <circle cx="278" cy="300" r="5" fill="{AMBER}"/>',
-        text(222, 336, "24 Satellites  •  6 Planes @ 55° (3-98P2, P3)", size=11, weight="700", fill=INK, anchor="middle"),
+        text(222, 336, "24 Satellites  •  6 Planes @ 55° (3-98P3, P4)", size=11, weight="700", fill=INK, anchor="middle"),
         text(222, 356, "Altitude: 12,554 miles MEO (3-98P1)", size=10.8, fill=MUTED, anchor="middle"),
-        text(222, 376, "L1 = 1575.4 MHz  |  L2 = 1227.6 MHz (3-98P4)", size=10.5, weight="700", fill=ACCENT, anchor="middle", mono=True),
+        text(222, 376, "L1 = 1575.4 MHz  |  L2 = 1227.6 MHz (3-98P2)", size=10.5, weight="700", fill=ACCENT, anchor="middle", mono=True),
 
         # Right: 4-sat fix + DGPS
         panel(440, 72, 396, 322, "4-Satellite Fix & DGPS Corrections (3-98P5, P6)", "4 satellites solve Lat, Lon, Alt + exact receiver time"),

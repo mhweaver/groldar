@@ -4,7 +4,7 @@ element: 3
 subelement: "Q"
 subelement_title: "SAFETY"
 weight: 17
-status: "draft"
+status: "fact-checked"
 summary: "Protecting technicians, crews, and the public from both invisible RF/optical radiation hazards and direct electrical, lightning, and workshop dangers."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement Q: Key Topics 99–100)"

@@ -43,9 +43,9 @@
   <rect x="708" y="128" width="132" height="58" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
   <text x="774" y="148" font-size="9.8" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Voltage Gain</text>
   <text x="774" y="164" font-size="9.6" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">20 log₁₀(10⁶)</text>
-  <text x="774" y="180" font-size="10.6" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">= 120 dB (C6)</text>
+  <text x="774" y="180" font-size="10.6" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">= 120 dB (C5)</text>
   <path d="M 646 184 L 646 212 L 230 212 L 230 192" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.6" marker-end="url(#e8k22-arr-amber)"/>
-  <text x="420" y="226" font-size="9.6" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">AGC / IAGC Control Range: 20 to 40 dB (8-22C5)</text>
+  <text x="420" y="226" font-size="9.6" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">AGC / IAGC Control Range: 20 to 40 dB (8-22C6)</text>
   <rect x="688" y="200" width="152" height="28" rx="5" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.3"/>
   <text x="764" y="218" font-size="9.0" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Overcoupling → Osc. (C1)</text>
   <rect x="24" y="254" width="408" height="162" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
@@ -70,5 +70,5 @@
   <text x="764" y="315" font-size="9.0" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Linear IF (clips early)</text>
   <path d="M 490 382 Q 550 344 650 330 T 814 304" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.5"/>
   <text x="742" y="352" font-size="9.8" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Logarithmic IF</text>
-  <text x="742" y="366" font-size="9.0" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Greater Dynamic Range!</text>
+  <text x="742" y="366" font-size="9.0" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Greater Dynamic Range</text>
 </svg>

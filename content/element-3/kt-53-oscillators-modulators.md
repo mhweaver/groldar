@@ -5,7 +5,7 @@ subelement: "G"
 subelement_title: "Transmitters"
 key_topic: 53
 weight: 53
-status: "draft"
+status: "fact-checked"
 summary: "FM modulation index, Carson's bandwidth rule, PM independence from carrier frequency, and filter-method SSB generation."
 questions:
   - "3-53G1"

@@ -5,7 +5,7 @@ subelement: "I"
 subelement_title: "Power Sources"
 key_topic: 62
 weight: 62
-status: "draft"
+status: "fact-checked"
 summary: "Series and shunt DC motor runaway physics, AC generator field current control, voltage regulation, and horsepower line current math."
 questions:
   - "3-62I1"
@@ -88,7 +88,7 @@ From input power, solve for line current:
 
 ## Quick Exam Checkpoints
 
-- **Divide by efficiency and power factor:** Because internal losses and lagging power factor force a motor to draw *more* line current to deliver rated shaft horsepower, both $\eta$ and $\text{PF}$ go in the denominator (multiplying instead of dividing gives `20.345 amps` in the 3-HP DC example) {{< q "3-62I4" >}} {{< q "3-62I5" >}}.
+- **Divide by efficiency and power factor:** Because internal losses and lagging power factor force a motor to draw *more* line current to deliver rated shaft horsepower, both $\eta$ and $\text{PF}$ go in the denominator (multiplying instead of dividing by $0.85$ gives `19.023 amps` in the 3-HP DC example) {{< q "3-62I4" >}} {{< q "3-62I5" >}}.
 - **Open shunt field causes overspeed:** Opening a shunt motor's field winding collapses magnetic flux $\Phi$ in the speed denominator, making the motor **speed up** rather than stop {{< q "3-62I2" >}}.
 - **Unloaded series motor runs away:** Removing the load from a series DC motor collapses both armature and field current, causing it to **accelerate until it falls apart** {{< q "3-62I1" >}}.
 - **Shunt generator voltage regulation:** Measures **voltage fluctuations from load to no-load** at constant speed/frequency {{< q "3-62I3" >}}.

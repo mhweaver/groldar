@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 25
 weight: 25
-status: "draft"
+status: "fact-checked"
 summary: "Sensitivity Time Control (STC): gain-vs-range suppression of close-in wave reflections (sea return) while preserving distant targets on the PPI scope."
 questions:
   - "8-25C1"
@@ -32,7 +32,7 @@ Because steel buoys and vessels within 1–3 miles reflect significantly stronge
 
 Instead, the **STC (Sensitivity Time Control)** stage (often labeled `SEA` or `A/C SEA` on the display console) applies a synchronized, time-varying bias to the early [IF amplifier]({{< relref "/element-8/kt-22-amplifiers.md" >}}) stages, working alongside AGC and IAGC:
 1. Immediately following each magnetron transmit pulse ($t = 0$, zero range), STC drives a strong negative bias onto the early IF stages, sharply reducing gain for nearby echoes.
-2. Over the next 20 to 60 microseconds (corresponding to roughly 2 to 5 nautical miles of sweep travel), that bias decays smoothly back to zero along an exponential curve, restoring full receiver sensitivity for medium- and long-range targets.
+2. Over the next 20 to 60 microseconds (corresponding to roughly 1.6 to 4.9 nautical miles of sweep travel at $12.36\ \mu\text{s/NM}$), that bias decays smoothly back to zero along an exponential curve, restoring full receiver sensitivity for medium- and long-range targets.
 
 This single gain-versus-time profile explains all five STC operational and troubleshooting behaviors:
 - **Reducing sea return on receiver and scope:** **The STC circuit is used to decrease sea return on a RADAR receiver** {{< q "8-25C1" >}} and **on the PPI scope** {{< q "8-25C2" >}}.

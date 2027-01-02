@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 35
 weight: 35
-status: "draft"
+status: "fact-checked"
 summary: "Positive vs. negative logic conventions, truth table definitions, and multi-gate tracing for official FCC Figures 3E12–3E14."
 questions:
   - "3-35E1"

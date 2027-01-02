@@ -41,25 +41,25 @@ def linear_vs_switching_regulator() -> str:
     body.append(s.text(670, 193, "Sensing Resistors", size=10.5, weight="700", fill=s.TEAL, anchor="middle"))
     body.append(s.text(670, 209, "& Transistors", size=9.5, fill=s.MUTED, anchor="middle"))
 
-    # Error Amp
-    body.append(f'  <polygon points="486,184 486,230 554,207" fill="{s.SURFACE}" stroke="{s.ACCENT}" stroke-width="1.8"/>')
-    body.append(s.text(514, 211, "Err", size=10, weight="700", fill=s.ACCENT, anchor="middle"))
-    body.append(f'  <line x1="612" y1="202" x2="542" y2="202" stroke="{s.TEAL}" stroke-width="1.8" marker-end="url(#e3kt22-arr-teal)"/>')
+    # Error Amp (pointing left: inputs on right flat side, control output on left tip)
+    body.append(f'  <polygon points="544,180 544,226 476,203" fill="{s.SURFACE}" stroke="{s.ACCENT}" stroke-width="1.8"/>')
+    body.append(s.text(520, 207, "Err", size=10, weight="700", fill=s.ACCENT, anchor="middle"))
+    body.append(f'  <line x1="612" y1="194" x2="546" y2="194" stroke="{s.TEAL}" stroke-width="1.8" marker-end="url(#e3kt22-arr-teal)"/>')
     # Error amp output to Pass element
-    body.append(f'  <polyline points="486,207 365,207 365,176" fill="none" stroke="{s.ACCENT}" stroke-width="1.8" marker-end="url(#e3kt22-arr-accent)"/>')
+    body.append(f'  <polyline points="476,203 365,203 365,176" fill="none" stroke="{s.ACCENT}" stroke-width="1.8" marker-end="url(#e3kt22-arr-accent)"/>')
 
-    # Zener Reference
-    body.append(f'  <rect x="160" y="182" width="160" height="46" rx="6" fill="{s.SURFACE}" stroke="{s.AMBER}" stroke-width="1.6"/>')
-    body.append(s.text(240, 202, "Zener Reference", size=11, weight="700", fill=s.AMBER, anchor="middle"))
-    body.append(s.text(240, 218, "2.4 V – 200 V+", size=10, fill=s.INK, anchor="middle", mono=True))
-    body.append(f'  <polyline points="320,218 460,218 486,218" fill="none" stroke="{s.AMBER}" stroke-width="1.8" marker-end="url(#e3kt22-arr-amber)"/>')
+    # Zener Reference (routed underneath into the right-hand input side of Err amp)
+    body.append(f'  <rect x="160" y="182" width="168" height="46" rx="6" fill="{s.SURFACE}" stroke="{s.AMBER}" stroke-width="1.6"/>')
+    body.append(s.text(244, 201, "Zener Reference", size=11, weight="700", fill=s.AMBER, anchor="middle"))
+    body.append(s.text(244, 217, "Discrete: 2.4–200 V+", size=9.5, fill=s.INK, anchor="middle", mono=True))
+    body.append(f'  <polyline points="328,218 352,218 352,232 568,232 568,214 546,214" fill="none" stroke="{s.AMBER}" stroke-width="1.8" marker-end="url(#e3kt22-arr-amber)"/>')
 
     # GND pin
     body.append(f'  <line x1="440" y1="238" x2="440" y2="250" stroke="{s.INK}" stroke-width="2"/>')
     body.append(s.text(460, 249, "GND / ADJ", size=9.5, fill=s.MUTED, mono=True))
 
     # Bottom Panel: Switching Regulator (Buck)
-    body.append(s.panel(24, 270, 832, 174, "Switching Regulator — Buck Topology (3-22C2)", "Switches control device completely ON or OFF; duty cycle varies with line/load (85–95% eff.)"))
+    body.append(s.panel(24, 270, 832, 174, "Switching Regulator — Buck Topology (3-22C2)", "Switches control device completely ON or OFF; duty cycle varies with line/load (80–95% eff.)"))
 
     body.append(s.text(72, 344, "V_in", size=12, weight="700", fill=s.INK, anchor="middle", mono=True))
     body.append(f'  <line x1="94" y1="340" x2="188" y2="340" stroke="{s.INK}" stroke-width="2.2"/>')
@@ -69,12 +69,13 @@ def linear_vs_switching_regulator() -> str:
     body.append(s.text(261, 353, "Transistor", size=10, fill=s.MUTED, anchor="middle"))
     body.append(f'  <line x1="334" y1="340" x2="424" y2="340" stroke="{s.INK}" stroke-width="2.2"/>')
 
-    # Catch diode to GND
+    # Catch diode to GND (clear of PWM Controller box below)
     body.append(f'  <circle cx="386" cy="340" r="3" fill="{s.INK}"/>')
-    body.append(f'  <line x1="386" y1="340" x2="386" y2="394" stroke="{s.INK}" stroke-width="1.8"/>')
-    body.append(f'  <polygon points="376,376 396,376 386,358" fill="{s.SURFACE}" stroke="{s.ACCENT}" stroke-width="1.8"/>')
-    body.append(f'  <line x1="376" y1="358" x2="396" y2="358" stroke="{s.ACCENT}" stroke-width="1.8"/>')
-    body.append(f'  <line x1="374" y1="394" x2="398" y2="394" stroke="{s.INK}" stroke-width="2"/>')
+    body.append(f'  <line x1="386" y1="340" x2="386" y2="382" stroke="{s.INK}" stroke-width="1.8"/>')
+    body.append(f'  <polygon points="376,370 396,370 386,354" fill="{s.SURFACE}" stroke="{s.ACCENT}" stroke-width="1.8"/>')
+    body.append(f'  <line x1="376" y1="354" x2="396" y2="354" stroke="{s.ACCENT}" stroke-width="1.8"/>')
+    body.append(f'  <line x1="374" y1="382" x2="398" y2="382" stroke="{s.INK}" stroke-width="2"/>')
+    body.append(f'  <line x1="378" y1="386" x2="394" y2="386" stroke="{s.INK}" stroke-width="1.6"/>')
 
     # Inductor L
     body.append(f'  <path d="M 424 340 C 430 322 446 322 452 340 C 458 322 474 322 480 340 C 486 322 502 322 508 340 C 514 322 530 322 536 340" fill="none" stroke="{s.TEAL}" stroke-width="2.6"/>')
@@ -83,20 +84,21 @@ def linear_vs_switching_regulator() -> str:
 
     # Shunt Capacitor C
     body.append(f'  <circle cx="596" cy="340" r="3" fill="{s.INK}"/>')
-    body.append(f'  <line x1="596" y1="340" x2="596" y2="362" stroke="{s.INK}" stroke-width="1.8"/>')
-    body.append(f'  <line x1="580" y1="362" x2="612" y2="362" stroke="{s.TEAL}" stroke-width="2.6"/>')
-    body.append(f'  <line x1="580" y1="372" x2="612" y2="372" stroke="{s.TEAL}" stroke-width="2.6"/>')
-    body.append(f'  <line x1="596" y1="372" x2="596" y2="394" stroke="{s.INK}" stroke-width="1.8"/>')
-    body.append(f'  <line x1="584" y1="394" x2="608" y2="394" stroke="{s.INK}" stroke-width="2"/>')
-    body.append(s.text(622, 372, "C", size=11, weight="700", fill=s.TEAL, mono=True))
+    body.append(f'  <line x1="596" y1="340" x2="596" y2="356" stroke="{s.INK}" stroke-width="1.8"/>')
+    body.append(f'  <line x1="580" y1="356" x2="612" y2="356" stroke="{s.TEAL}" stroke-width="2.6"/>')
+    body.append(f'  <line x1="580" y1="366" x2="612" y2="366" stroke="{s.TEAL}" stroke-width="2.6"/>')
+    body.append(f'  <line x1="596" y1="366" x2="596" y2="382" stroke="{s.INK}" stroke-width="1.8"/>')
+    body.append(f'  <line x1="584" y1="382" x2="608" y2="382" stroke="{s.INK}" stroke-width="2"/>')
+    body.append(f'  <line x1="588" y1="386" x2="604" y2="386" stroke="{s.INK}" stroke-width="1.6"/>')
+    body.append(s.text(622, 366, "C", size=11, weight="700", fill=s.TEAL, mono=True))
 
     body.append(s.text(712, 344, "V_out", size=12, weight="700", fill=s.TEAL, anchor="middle", mono=True))
 
     # PWM Feedback Controller block
-    body.append(f'  <rect x="280" y="388" width="224" height="40" rx="6" fill="{s.SURFACE}" stroke="{s.AMBER}" stroke-width="1.5"/>')
-    body.append(s.text(392, 412, "PWM Controller (Duty Cycle)", size=11, weight="700", fill=s.AMBER, anchor="middle"))
-    body.append(f'  <polyline points="646,340 646,408 504,408" fill="none" stroke="{s.MUTED}" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#e3kt22-arr-amber)"/>')
-    body.append(f'  <polyline points="280,408 261,408 261,362" fill="none" stroke="{s.AMBER}" stroke-width="1.8" marker-end="url(#e3kt22-arr-amber)"/>')
+    body.append(f'  <rect x="280" y="396" width="224" height="36" rx="6" fill="{s.SURFACE}" stroke="{s.AMBER}" stroke-width="1.5"/>')
+    body.append(s.text(392, 418, "PWM Controller (Duty Cycle)", size=11, weight="700", fill=s.AMBER, anchor="middle"))
+    body.append(f'  <polyline points="646,340 646,414 504,414" fill="none" stroke="{s.MUTED}" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#e3kt22-arr-amber)"/>')
+    body.append(f'  <polyline points="280,414 261,414 261,362" fill="none" stroke="{s.AMBER}" stroke-width="1.8" marker-end="url(#e3kt22-arr-amber)"/>')
 
     # Mini PWM square wave on right
     body.append(f'  <path d="M 738 416 L 738 394 L 758 394 L 758 416 L 774 416 L 774 394 L 804 394 L 804 416 L 826 416" fill="none" stroke="{s.AMBER}" stroke-width="2.2"/>')

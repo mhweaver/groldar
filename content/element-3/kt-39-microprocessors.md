@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 39
 weight: 39
-status: "draft"
+status: "fact-checked"
 summary: "Microcontroller/microprocessor subsystems including clock timing, ALU, data bus, DAC output, and watchdog timer auto-reset."
 questions:
   - "3-39E1"

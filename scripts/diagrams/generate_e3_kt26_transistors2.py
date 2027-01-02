@@ -21,7 +21,7 @@ def bjt_bias_regions_and_configs() -> str:
 
     # Top Row: 3 NPN Biasing States
     states = [
-        (24, "1. Cutoff (3-26C2)", s.RED, "Open Switch (OFF)", "V_B = 0 V", "V_E = 0 V", "V_C = 12 V", "B–E: Reverse (< 0.7 V)", "C–B: Reverse", "I_CE = 0 (no E-C current)"),
+        (24, "1. Cutoff (3-26C2)", s.RED, "Open Switch (OFF)", "V_B = 0 V", "V_E = 0 V", "V_C = 12 V", "B–E: Off/Rev (< 0.7 V)", "C–B: Reverse", "I_CE = 0 (no E-C current)"),
         (307, "2. Class A Active (3-26C6)", s.TEAL, "Linear Amplifier", "V_B = 1.7 V", "V_E = 1.0 V", "V_C = 6.5 V", "B–E: Forward (+0.7 V)", "C–B: Reverse", "I_C = β · I_B (proportional)"),
         (590, "3. Saturation (3-26C4)", s.AMBER, "Closed Switch (ON)", "V_B = 0.8 V", "V_E = 0 V", "V_C = 0.2 V", "B–E: Forward", "C–B: Forward", "I_C = Maximum"),
     ]
@@ -32,7 +32,7 @@ def bjt_bias_regions_and_configs() -> str:
         body.append(f'  <line x1="{cx - 40}" y1="{cy}" x2="{cx - 10}" y2="{cy}" stroke="{s.INK}" stroke-width="2"/>')
         body.append(f'  <line x1="{cx - 10}" y1="{cy - 22}" x2="{cx - 10}" y2="{cy + 22}" stroke="{col}" stroke-width="3.2"/>')
         body.append(f'  <line x1="{cx - 10}" y1="{cy - 10}" x2="{cx + 22}" y2="{cy - 30}" stroke="{s.INK}" stroke-width="2"/>')
-        body.append(f'  <line x1="{cx - 10}" y1="{cy + 10}" x2="{cx + 22}" y2="{cy + 30}" stroke="{s.INK}" stroke-width="2"/>')
+        body.append(f'  <line x1="{cx - 10}" y1="{cy + 10}" x2="{cx + 22}" y2="{cy + 30}" stroke="{s.INK}" stroke-width="2" marker-end="url(#e3kt26-arr-accent)"/>')
         body.append(s.text(cx - 56, cy + 4, vb, size=10.5, weight="700", fill=col, anchor="middle", mono=True))
         body.append(s.text(cx + 30, cy - 26, vc, size=10.5, weight="700", fill=s.INK, mono=True))
         body.append(s.text(cx + 30, cy + 34, ve, size=10.5, weight="700", fill=s.INK, mono=True))

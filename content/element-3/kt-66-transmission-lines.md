@@ -5,7 +5,7 @@ subelement: "J"
 subelement_title: "Antennas"
 key_topic: 66
 weight: 66
-status: "draft"
+status: "fact-checked"
 summary: "Coaxial velocity factor, dry nitrogen pressurization to block moisture, quarter-wave shorted harmonic stubs, and feedline attenuation math."
 questions:
   - "3-66J1"

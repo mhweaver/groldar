@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Principles"
 key_topic: 4
 weight: 4
-status: "draft"
+status: "fact-checked"
 summary: "Free electrons in low-resistance conductors, gold/silver/copper ranking, series inductors vs. parallel capacitors, coil turn tuning, and bypass capacitors."
 questions:
   - "3-4A1"

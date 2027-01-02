@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 48
 weight: 48
-status: "draft"
+status: "fact-checked"
 summary: "Demodulators matched by mode: AM diode envelope detector, SSB/CW product detector, and FM discriminator with CTCSS filter."
 questions:
   - "3-48F1"

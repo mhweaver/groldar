@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 23
 weight: 23
-status: "draft"
+status: "fact-checked"
 summary: "RADAR second (diode) detector, broadband video amplifier location and inputs (range, brilliance, contrast — not resolver), and inductive peaking compensation."
 questions:
   - "8-23C1"

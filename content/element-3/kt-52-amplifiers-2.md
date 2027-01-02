@@ -5,7 +5,7 @@ subelement: "G"
 subelement_title: "Transmitters"
 key_topic: 52
 weight: 52
-status: "draft"
+status: "fact-checked"
 summary: "Class A peak-voltage headroom, Class AB 50% efficiency power budgets, and Class AB/B/C conduction intervals."
 questions:
   - "3-52G1"

@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 34
 weight: 34
-status: "draft"
+status: "fact-checked"
 summary: "ANSI/IEEE symbols, inversion bubbles, and complete truth tables for AND, OR, NOT, NAND, NOR, and XOR logic gates."
 questions:
   - "3-34E1"

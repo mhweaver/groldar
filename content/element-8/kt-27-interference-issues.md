@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 27
 weight: 27
-status: "draft"
+status: "fact-checked"
 summary: "RADAR noise and interference diagnostics: thermal receiver noise, masking small targets, erratic LCD intensity, isolation mitigation, weather/sea return, and comm-RX tone."
 questions:
   - "8-27C1"

@@ -88,8 +88,8 @@ def build() -> str:
         }),
         text(794, 308, "ONLY Real Ship (A)", size=9.5, weight="700", fill=TEAL, anchor="middle"),
         text(794, 324, "Fluctuating sea return", size=8.6, fill=MUTED, anchor="middle"),
-        text(794, 337, "eliminated! (8-35D4, D5)", size=8.6, fill=MUTED, anchor="middle"),
-        text(794, 358, "2 cells required (8-35D6)", size=8.5, weight="700", fill=ACCENT, anchor="middle", mono=True),
+        text(794, 337, "eliminated (8-35D4, D6)", size=8.6, fill=MUTED, anchor="middle"),
+        text(794, 358, "2 cells required (8-35D5)", size=8.5, weight="700", fill=ACCENT, anchor="middle", mono=True),
     ]
     return svg_doc(
         w, h,

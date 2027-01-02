@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Antenna Systems"
 key_topic: 39
 weight: 39
-status: "draft"
+status: "fact-checked"
 summary: "End-fed slotted waveguide arrays, squint angle, frequency scan, and how antenna length controls horizontal beamwidth and bearing resolution."
 questions:
   - "8-39E1"

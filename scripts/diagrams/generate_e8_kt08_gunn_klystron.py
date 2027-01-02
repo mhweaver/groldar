@@ -20,9 +20,9 @@ def build() -> str:
         text(120, 166, "GaAs", size=10.5, weight="700", fill=INK, anchor="middle"),
         text(120, 208, "Resonant Cavity", size=9.8, weight="700", fill=ACCENT, anchor="middle"),
         text(210, 146, "• Basic freq-determining element:", size=10.5, fill=INK),
-        text(220, 162, "Resonant Cavity (8-8A5)", size=10.8, weight="700", fill=ACCENT),
+        text(220, 162, "Resonant Cavity (8-8A1)", size=10.8, weight="700", fill=ACCENT),
         text(210, 182, "• Operates via Negative Resistance", size=10.5, fill=INK),
-        text(220, 198, "& Bulk-Effect (8-8A1)", size=10.8, weight="700", fill=TEAL),
+        text(220, 198, "& Bulk-Effect (8-8A5)", size=10.8, weight="700", fill=TEAL),
 
         # Top-Right: Reflex klystron
         panel(452, 72, 404, 152, "Reflex Klystron (8-8A4, 8-8A6)", "Legacy vacuum-tube microwave LO with cavity + repeller"),
@@ -36,9 +36,9 @@ def build() -> str:
         f'  <line x1="518" y1="158" x2="622" y2="158" stroke="{AMBER}" stroke-width="1.8" marker-end="url(#e8k08-arr-amber)"/>',
         f'  <line x1="622" y1="168" x2="573" y2="168" stroke="{AMBER}" stroke-width="1.8" stroke-dasharray="3,2" marker-end="url(#e8k08-arr-amber)"/>',
         text(660, 146, "Primary / Coarse Freq:", size=10.3, fill=MUTED),
-        text(660, 162, "Cavity Dimensions (8-8A6)", size=10.6, weight="700", fill=TEAL),
+        text(660, 162, "Cavity Dimensions (8-8A4)", size=10.6, weight="700", fill=TEAL),
         text(660, 182, "Fine Adj / AFC:", size=10.3, fill=MUTED),
-        text(660, 198, "Repeller Voltage (8-8A4)", size=10.6, weight="700", fill=RED),
+        text(660, 198, "Repeller Voltage (8-8A6)", size=10.6, weight="700", fill=RED),
 
         # Bottom-Left: CMOS vs TTL power vs frequency
         panel(24, 240, 404, 158, "CMOS vs. TTL Power vs. Frequency (8-8A3)", "Dynamic charging losses dominate CMOS at high clock rates"),

@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Communications Procedures"
 key_topic: 8
 weight: 8
-status: "draft"
+status: "fact-checked"
 summary: "Preventing interference by listening first, coast-station authority and traffic lists, leaving calling channels, and core priority order."
 questions:
   - "1-8B1"
@@ -16,7 +16,7 @@ questions:
   - "1-8B6"
 sources:
   - "2009 FCC Commercial Element 1 Question Pool (Subelement B, Key Topic 8 — 1-8B1 through 1-8B6)"
-  - "47 CFR § 80.91, § 80.92, § 80.94, § 80.109, § 80.116 — General maritime operating procedures (eCFR)"
+  - "47 CFR § 80.89(d), § 80.91, § 80.92, § 80.94, § 80.109, § 80.111(a)(1), § 80.116 — General maritime operating procedures (eCFR)"
 ---
 
 Shared maritime frequencies rely on disciplined operating habits so emergency calls and routine ship traffic do not interfere with one another. The procedures below establish listen-first etiquette, coast-station traffic control, prompt clearing of calling channels, and the emergency priority hierarchy.
@@ -31,7 +31,7 @@ When a ship station has routine traffic bound for a coast or government station,
 
 Two related coast-station practices appear on the exam:
 
-- **General calls to a group of vessels:** Under **47 CFR § 80.89(d)** and **§ 80.109**, a coast station using telephony may transmit a general call addressed to multiple vessels **when announcing or preceding Distress, Urgency, Safety, or other important messages** {{< q "1-8B2" >}}. *(Routine unaddressed "CQ" broadcasts by telephony are otherwise prohibited.)*
+- **General calls to a group of vessels:** Under **47 CFR § 80.89(d)** and **§ 80.111(a)(1)**, a coast station using telephony may transmit a general call addressed to multiple vessels **when announcing or preceding Distress, Urgency, Safety, or other important messages** {{< q "1-8B2" >}}. *(Routine unaddressed "CQ" broadcasts by telephony are otherwise prohibited.)*
 - **Traffic lists:** Rather than cluttering a distress channel by calling dozens of ships one by one, a coast station may notify ships that it is holding messages by **transmitting periodic lists of call signs in alphabetical order** {{< q "1-8B5" >}}. Ships hearing their call sign then contact the coast station on an appropriate working channel.
 
 ## Clear Calling Frequencies Promptly

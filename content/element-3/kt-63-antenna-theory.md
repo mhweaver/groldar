@@ -5,7 +5,7 @@ subelement: "J"
 subelement_title: "Antennas"
 key_topic: 63
 weight: 63
-status: "draft"
+status: "fact-checked"
 summary: "Radiation resistance matching, antenna bandwidth and SWR curves, multiband trap operation, and one-way RF isolators."
 questions:
   - "3-63J1"

@@ -28,7 +28,7 @@ def build() -> str:
         f'  <rect x="294" y="128" width="150" height="72" rx="6" fill="{SURFACE}" stroke="{ACCENT}" stroke-width="1.6"/>',
         text(369, 152, "150 W HF SSB", size=12, weight="700", fill=INK, anchor="middle"),
         text(369, 169, "Transceiver", size=11, fill=MUTED, anchor="middle"),
-        text(369, 187, "Lamps pulse w/ voice", size=9.8, weight="600", fill=AMBER, anchor="middle"),
+        text(369, 187, "Lamps pulse w/ voice (N1)", size=9.2, weight="600", fill=AMBER, anchor="middle"),
         # Coax to ATU
         f'  <line x1="444" y1="164" x2="508" y2="164" stroke="{ACCENT}" stroke-width="2" marker-end="url(#e3k86-arr-accent)"/>',
         text(476, 154, "50 Ω", size=9.5, fill=MUTED, anchor="middle"),
@@ -42,16 +42,16 @@ def build() -> str:
         f'  <rect x="710" y="132" width="106" height="62" rx="6" fill="{SURFACE}" stroke="{TEAL}" stroke-width="1.6"/>',
         text(763, 158, "Insulated", size=11.5, weight="700", fill=INK, anchor="middle"),
         text(763, 175, "Backstay", size=11.5, weight="700", fill=TEAL, anchor="middle"),
-        text(220, 219, "Blown black (−) fuse → low TX voltage (3-86N1)", size=10, weight="600", fill=AMBER, anchor="middle"),
-        text(664, 219, "HV feed to backstay (3-86N2)", size=10, weight="600", fill=TEAL, anchor="middle"),
+        text(220, 219, "Blown black (−) fuse → low TX voltage (3-86N2)", size=10, weight="600", fill=AMBER, anchor="middle"),
+        text(664, 219, "HV feed to backstay (3-86N3)", size=10, weight="600", fill=TEAL, anchor="middle"),
 
         # Bottom panel: SITOR modes
-        panel(24, 256, 812, 160, "SITOR / NBDP Operating Modes (3-86N4–N6)", "7-bit constant-ratio (4 zeros, 3 ones) marine narrow-band direct-printing telex"),
+        panel(24, 256, 812, 160, "SITOR / NBDP Operating Modes (3-86N4–N6)", "7-bit constant-ratio (4 zeros, 3 ones); ARQ, FEC, SFEC mapping (3-86N5)"),
     ]
     modes = [
         ("ARQ (SITOR-A)", "3-86N4", ACCENT, "Two-Way (1 ↔ 1)", "Sends 3-character blocks", "Waits for ACK / repeat request"),
-        ("FEC (SITOR-B)", "3-86N5", TEAL, "One-Way to ALL Stations", "No 2-way link needed to RX", "Used for NAVTEX & MSI broadcasts"),
-        ("SFEC", "3-86N6", AMBER, "One-Way, SINGLE Station", "Selective addressed FEC", "Targeted broadcast w/o return link"),
+        ("FEC (SITOR-B)", "3-86N6", TEAL, "One-Way to ALL Stations", "No 2-way link needed to RX", "Used for NAVTEX & MSI broadcasts"),
+        ("SFEC", "3-86N5", AMBER, "One-Way, SINGLE Station", "Selective addressed FEC", "Targeted broadcast w/o return link"),
     ]
     cx = 44
     cw = 244

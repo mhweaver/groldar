@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 43
 weight: 43
-status: "draft"
+status: "fact-checked"
 summary: "Positive feedback oscillation conditions, Colpitts, Hartley, and Pierce oscillators, VCOs, and Figure 3F15."
 questions:
   - "3-43F1"
@@ -56,10 +56,10 @@ In modern synthesized marine VHF and aviation transceivers, as detailed in [PLLs
 **Figure 3F15** is a classic single-conversion **superheterodyne receiver block diagram** with four numbered blocks and test points (`1`, `2`, `3`, `4`), and it appears twice in Subelement F—here for the Local Oscillator and again in [Receiver Performance]({{< relref "/element-3/kt-50-receiver-performance.md" >}}) for signal-strength monitoring.
 
 Tracing the superheterodyne architecture from antenna (left) to speaker (right):
-1. **RF Amplifier (`1`)** receives the antenna signal and feeds the **Mixer**.
+1. **Mixer (`1`):** Receives the signal from the unlabeled front-end **RF Amplifier** triangle on the left and combines it with the Local Oscillator injection from below, passing the difference frequency to the two `I.F. AMP` stages.
 2. **Local Oscillator (Block `2`):** Sits immediately below (and feeds directly into) the Mixer's second input port to supply the mixing injection frequency. Thus, **in Figure 3F15, block diagram symbol `2` is used to represent a local oscillator** {{< q "3-43F6" >}}.
-3. **IF Amplifier & Detector (`3`):** Filters and amplifies the difference frequency, then recovers the audio intelligence.
-4. **AGC / AVC Feedback Line (Point `4`):** Loops a filtered DC control voltage proportional to carrier strength back from the detector to the RF and IF amplifiers—providing the test point where a DC voltmeter monitors signal strength in [Receiver Performance]({{< relref "/element-3/kt-50-receiver-performance.md" >}}).
+3. **Detector (`3`):** Follows the two `I.F. AMP` stages and recovers the audio intelligence sent to the audio amplifier and loudspeaker.
+4. **AGC / AVC Feedback Stage (`4`):** Loops a filtered DC control voltage proportional to carrier strength back from the detector output to the two **IF amplifier** stages—providing the test point where a DC voltmeter monitors signal strength in [Receiver Performance]({{< relref "/element-3/kt-50-receiver-performance.md" >}}).
 
 {{< diagram src="figures/element3/fig-3f15.jpg" caption="Official FCC Figure 3F15: Superheterodyne receiver block diagram — block 2 identifies the Local Oscillator (3-43F6), and point 4 marks the AVC/AGC line used for DC voltmeter signal-strength monitoring (3-50F5)." >}}
 

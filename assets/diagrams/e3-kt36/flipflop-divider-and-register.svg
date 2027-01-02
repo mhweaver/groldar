@@ -50,11 +50,11 @@
   <line x1="785.0" y1="168" x2="785.0" y2="294" stroke="var(--svg-grid, #dce4ef)" stroke-width="1" stroke-dasharray="3 3"/>
   <line x1="870.0" y1="168" x2="870.0" y2="294" stroke="var(--svg-grid, #dce4ef)" stroke-width="1" stroke-dasharray="3 3"/>
   <text x="174" y="190" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">f_in (Clock)</text>
-  <path d="M 190 200 L 190.0 172 L 275.0 172 L 275.0 200 L 360.0 200 L 360.0 172 L 445.0 172 L 445.0 200 L 530.0 200 L 530.0 172 L 615.0 172 L 615.0 200 L 700.0 200 L 700.0 172 L 785.0 172 L 785.0 200 L 870.0 200" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.4"/>
+  <path d="M 190 200 L 190.0 200 L 275.0 200 L 275.0 172 L 360.0 172 L 360.0 200 L 445.0 200 L 445.0 172 L 530.0 172 L 530.0 200 L 615.0 200 L 615.0 172 L 700.0 172 L 700.0 200 L 785.0 200 L 785.0 172 L 870.0 172" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.4"/>
   <text x="174" y="234" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Q₁ (÷2)</text>
-  <path d="M 190 244 L 190.0 216 L 360.0 216 L 360.0 244 L 530.0 244 L 530.0 216 L 700.0 216 L 700.0 244 L 870.0 244" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
+  <path d="M 190 244 L 190.0 244 L 360.0 244 L 360.0 216 L 530.0 216 L 530.0 244 L 700.0 244 L 700.0 216 L 870.0 216" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.4"/>
   <text x="174" y="278" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Q₂ (÷4)</text>
-  <path d="M 190 288 L 190.0 260 L 530.0 260 L 530.0 288 L 870.0 288" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+  <path d="M 190 288 L 190.0 288 L 530.0 288 L 530.0 260 L 870.0 260" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
   <rect x="44" y="376" width="194" height="56" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
   <text x="141" y="397" font-size="12" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">R-S Flip-Flop</text>
   <text x="141" y="414" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">S=1, R=1 is INVALID</text>

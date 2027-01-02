@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 3
 weight: 3
-status: "draft"
+status: "fact-checked"
 summary: "SHF marine radar frequency allocation, S-band weather penetration vs. X-band resolution, and microwave wavelength shortcuts."
 questions:
   - "8-3A1"

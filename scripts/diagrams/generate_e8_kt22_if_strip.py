@@ -42,11 +42,11 @@ def build() -> str:
         f'  <rect x="708" y="128" width="132" height="58" rx="6" fill="{TEAL}" fill-opacity="0.10" stroke="{TEAL}" stroke-width="1.6"/>',
         text(774, 148, "Voltage Gain", size=9.8, weight="700", fill=TEAL, anchor="middle"),
         text(774, 164, "20 log₁₀(10⁶)", size=9.6, fill=INK, anchor="middle", mono=True),
-        text(774, 180, "= 120 dB (C6)", size=10.6, weight="700", fill=TEAL, anchor="middle", mono=True),
+        text(774, 180, "= 120 dB (C5)", size=10.6, weight="700", fill=TEAL, anchor="middle", mono=True),
 
         # AGC/IAGC feedback bar + Overcoupling warning
         f'  <path d="M 646 184 L 646 212 L 230 212 L 230 192" fill="none" stroke="{AMBER}" stroke-width="1.6" marker-end="url(#e8k22-arr-amber)"/>',
-        text(420, 226, "AGC / IAGC Control Range: 20 to 40 dB (8-22C5)", size=9.6, weight="700", fill=AMBER, anchor="middle"),
+        text(420, 226, "AGC / IAGC Control Range: 20 to 40 dB (8-22C6)", size=9.6, weight="700", fill=AMBER, anchor="middle"),
         f'  <rect x="688" y="200" width="152" height="28" rx="5" fill="{RED}" fill-opacity="0.10" stroke="{RED}" stroke-width="1.3"/>',
         text(764, 218, "Overcoupling → Osc. (C1)", size=9.0, weight="700", fill=RED, anchor="middle"),
 
@@ -75,7 +75,7 @@ def build() -> str:
         # Log IF smooth curve
         f'  <path d="M 490 382 Q 550 344 650 330 T 814 304" fill="none" stroke="{TEAL}" stroke-width="2.5"/>',
         text(742, 352, "Logarithmic IF", size=9.8, weight="700", fill=TEAL, anchor="middle"),
-        text(742, 366, "Greater Dynamic Range!", size=9.0, fill=INK, anchor="middle"),
+        text(742, 366, "Greater Dynamic Range", size=9.0, fill=INK, anchor="middle"),
     ]
     return svg_doc(
         w, h,

@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 32
 weight: 32
-status: "draft"
+status: "fact-checked"
 summary: "Timer-gated LC oscillator and blocking oscillator shaping narrow fixed range-ring pulses using f(kHz) ≈ 81 ÷ NM."
 questions:
   - "8-32D1"
@@ -29,7 +29,7 @@ Concentric **fixed range rings** spaced at regular intervals (such as 0.25 NM, 1
 
 ## Range-Ring Frequency Formula
 
-As derived in [Range, Pulse Width, PRF]({{< relref "/element-8/kt-05-range-pulse-width-prf.md" >}}), one radar nautical mile corresponds to $12.346\ \mu\text{s}$ of round-trip travel time, giving an inverse constant of $1 / 12.346\ \mu\text{s} \approx 81\text{ kHz}\cdot\text{NM}$ (or roughly $80.5\text{–}81\text{ kHz}\cdot\text{NM}$ depending on rounding of $12.34\text{–}12.4\ \mu\text{s}$). Because one complete cycle of the range-marker oscillator corresponds to one range-ring spacing interval ($R_{\text{ring}}$ in nautical miles), frequency and ring spacing follow the same inverse relationship:
+Using the international nautical mile ($1{,}852\text{ m}$), one radar nautical mile takes $2 \times 1{,}852 / c = 12.355\ \mu\text{s} \approx 12.36\ \mu\text{s}$ round trip (giving $1 / 12.355\ \mu\text{s} = 80.94\text{ kHz}\cdot\text{NM}$), or $12.346\ \mu\text{s}$ when approximating $c \approx 3 \times 10^8\text{ m/s}$ as in [Range, Pulse Width, PRF]({{< relref "/element-8/kt-05-range-pulse-width-prf.md" >}}), which gives $81\text{ kHz}\cdot\text{NM}$ (using the coarser $12.4\ \mu\text{s/NM}$ rule yields $80.65\text{ kHz}\cdot\text{NM}$). Because one complete cycle of the range-marker oscillator corresponds to one range-ring spacing interval ($R_{\text{ring}}$ in nautical miles), frequency and ring spacing follow the same inverse relationship:
 
 $$f_{\text{ring}}\ (\text{in kHz}) \approx \frac{81}{R_{\text{ring}}\ (\text{in NM})} \qquad \Longleftrightarrow \qquad R_{\text{ring}}\ (\text{in NM}) \approx \frac{81}{f_{\text{ring}}\ (\text{in kHz})}$$
 
@@ -45,14 +45,14 @@ $$f_{\text{ring}}\ (\text{in kHz}) \approx \frac{81}{R_{\text{ring}}\ (\text{in 
    $$R_{\text{ring}} = \frac{81\text{ kHz}}{20\text{ kHz}} = 4.05\text{ NM} \approx \mathbf{4\text{ nautical miles}}$$ {{< q "8-32D5" >}}
 
 4. **Range rings at $0.25\text{ nautical mile}$ intervals — find oscillator frequency:**
-   $$f_{\text{ring}} = \frac{81\text{ kHz}}{0.25\text{ NM}} = 324\text{ kHz} \quad \text{(or using } 12.4\ \mu\text{s/NM: } \frac{1}{0.25 \times 12.4\ \mu\text{s}} = \mathbf{322.6\text{ kHz}})$$
-   Closest standard value: **`322 kHz`** {{< q "8-32D6" >}} (since $1\text{ NM} \approx 80.5\text{ kHz}$ and $80.5\text{ kHz} \times 4 = 322\text{ kHz}$).
+   $$f_{\text{ring}} = \frac{81\text{ kHz}}{0.25\text{ NM}} = 324\text{ kHz} \quad \text{(exact: } \frac{80.94}{0.25} = 323.75\text{ kHz; using } 12.4\ \mu\text{s/NM: } \frac{1}{0.25 \times 12.4\ \mu\text{s}} = \mathbf{322.6\text{ kHz}})$$
+   Closest standard value: **`322 kHz`** {{< q "8-32D6" >}} (compared against the other pool values of 161, 644, and 1,288 kHz).
 
 {{< diagram src="diagrams/e8-kt32/fixed-range-ring-oscillator.svg" caption="Fixed range ring generator chain (Timer, gated LC oscillator, blocking oscillator, video amp) and worked spacing examples using f(kHz) ≈ 81 ÷ NM (8-32D1–D6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Frequency–spacing relationship:** Using $f_{\text{ring}}\ (\text{kHz}) \approx 81 / R_{\text{ring}}\ (\text{NM})$ (or $80.5 / R_{\text{ring}}$): $27\text{ kHz} \leftrightarrow \mathbf{3\text{ NM}}$ {{< q "8-32D3" >}}; $8\text{ kHz} \leftrightarrow \mathbf{10\text{ NM}}$ {{< q "8-32D4" >}}; $20\text{ kHz} \leftrightarrow \mathbf{4\text{ NM}}$ {{< q "8-32D5" >}}; and $322\text{ kHz} \leftrightarrow \mathbf{0.25\text{ NM}}$ {{< q "8-32D6" >}}.
+- **Frequency–spacing relationship:** Using $f_{\text{ring}}\ (\text{kHz}) \approx 81 / R_{\text{ring}}\ (\text{NM})$ (exact $80.94 / R_{\text{ring}}$): $27\text{ kHz} \leftrightarrow \mathbf{3\text{ NM}}$ {{< q "8-32D3" >}}; $8\text{ kHz} \leftrightarrow \mathbf{10\text{ NM}}$ {{< q "8-32D4" >}}; $20\text{ kHz} \leftrightarrow \mathbf{4\text{ NM}}$ {{< q "8-32D5" >}}; and $322\text{ kHz} \leftrightarrow \mathbf{0.25\text{ NM}}$ {{< q "8-32D6" >}}.
 - **Timer and blocking oscillator:** The **timer** determines range-marker spacing {{< q "8-32D2" >}}, while a **blocking oscillator** (not a ringing oscillator) provides the very narrow, high-quality range-marker pulses {{< q "8-32D1" >}}.
 
 {{< pool-quiz >}}

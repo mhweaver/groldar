@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 79
 weight: 79
-status: "draft"
+status: "fact-checked"
 summary: "PCB safety glasses, vacuum desoldering, hot gas bonder reflow, thermal wire strippers, flush-cut pliers, and CMOS ESD wrist straps."
 questions:
   - "3-79L1"
@@ -29,7 +29,7 @@ Clipping component leads sends sharp metal clippings across the bench at eye lev
 ### 2. CMOS Soldering and ESD Wrist Strap Resistance
 As discussed in [Devices]({{< relref "/element-3/kt-28-devices.md" >}}), CMOS integrated circuits are acutely vulnerable to electrostatic discharge from a technician's body. Wearing a grounded anti-static **wrist strap** continuously drains static charges harmlessly to earth ground and works safely alongside anti-static mats on both CMOS and TTL assemblies.
 - **2009 FCC Pool Specification:** In the Element 3 pool, **for CMOS electronics assembly and soldering, the anti-static wrist strap is specified at less than 100,000 ohms of resistance to drain static electricity** {{< q "3-79L1" >}}.
-- *Practical Shop Safety Note:* Modern ANSI/ESD S20.20 wrist straps incorporate a built-in **$1\text{ M}\Omega$ ($1{,}000{,}000\ \Omega$) current-limiting resistor** to protect the wearer from electric shock if they accidentally contact live AC mains—far lower than the gigaohms of dry skin, yet high enough to limit fault current to microamps. Keep that modern shock-safety standard in mind on the bench while noting that *less than 100,000 ohms* is the 2009 FCC pool criterion.
+- *Practical Shop Safety Note:* Modern ANSI/ESD S20.20 wrist straps incorporate a built-in **$1\text{ M}\Omega$ ($1{,}000{,}000\ \Omega$) current-limiting resistor** to protect the wearer from electric shock if they accidentally contact live AC mains—far lower than insulative plastics and synthetic fibers, yet high enough to limit fault current at AC mains voltages to a few hundred microamps. Keep that modern shock-safety standard in mind on the bench while noting that *less than 100,000 ohms* is the 2009 FCC pool criterion.
 
 ## High-Reliability Soldering, Desoldering, Wire Stripping, and Cable Ties
 

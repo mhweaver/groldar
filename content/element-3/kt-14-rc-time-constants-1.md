@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 14
 weight: 14
-status: "draft"
+status: "fact-checked"
 summary: "Universal RC (τ = RC) and RL (τ = L/R) exponential charging and discharging percentages at 1τ (63.2%/36.8%) through 5τ."
 questions:
   - "3-14B1"

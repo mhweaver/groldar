@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 78
 weight: 78
-status: "draft"
+status: "fact-checked"
 summary: "12 dB SINAD sensitivity, modulation-acceptance bandwidth, ±5.0 kHz wideband FM deviation, CDMA power pitfalls, P25 monitoring, and IR programming."
 questions:
   - "3-78L1"
@@ -26,7 +26,7 @@ Calibrated bench tools from [Test Equipment]({{< relref "/element-3/kt-75-test-e
 ### 1. Receiver Sensitivity: 12 dB SINAD
 While older tests sometimes checked "20 dB quieting" (an unmodulated carrier silencing receiver hiss), quieting alone misses audio distortion caused by a misaligned FM discriminator. The commercial two-way FM standard (TIA-603) injects a $1\text{ kHz}$ tone at standard test deviation (typically $\pm 3\text{ kHz}$ for wideband FM) and lowers the RF generator level until the SINAD meter drops to **$12\text{ dB}$** (representing roughly a 25% noise-plus-distortion floor, still intelligible voice).
 
-Accordingly, **the common method for determining the exact sensitivity specification of a receiver is to measure the recovered audio for 12 dB of SINAD** {{< q "3-78L4" >}}—for example, a commercial VHF marine radio typically specifies `$0.25\ \mu\text{V}$ for $12\text{ dB}$ SINAD`.
+Accordingly, **the common method for determining the exact sensitivity specification of a receiver is to measure the recovered audio for 12 dB of SINAD** {{< q "3-78L4" >}}—for example, a commercial VHF marine radio typically specifies $0.25\ \mu\text{V}$ for $12\text{ dB}$ SINAD.
 
 ### 2. Modulation-Acceptance Bandwidth Test
 To verify that a receiver's IF bandpass filter has not drifted off-center or narrowed too tightly to pass full voice deviation peaks, a technician begins with a signal $6\text{ dB}$ above the 12 dB SINAD sensitivity level and increases the RF generator's FM deviation until the recovered audio degrades back to $12\text{ dB}$ SINAD. That maximum accepted deviation directly measures how wide the receiver's IF passband is.
@@ -34,7 +34,7 @@ To verify that a receiver's IF bandpass filter has not drifted off-center or nar
 Therefore, **a communications technician performs a modulation-acceptance bandwidth test to determine the effective bandwidth of a communications receiver** {{< q "3-78L5" >}}.
 
 ### 3. Wideband VHF/UHF FM Maximum Deviation: $\pm 5.0\text{ kHz}$
-Before narrowbanding ($\pm 2.5\text{ kHz}$ on $12.5\text{ kHz}$ land-mobile channels), standard **25 kHz wideband VHF and UHF FM channels**—including all **VHF Marine channels** (156–162 MHz) and amateur VHF/UHF FM—were aligned for **$\pm 5.0\text{ kHz}$** maximum voice deviation.
+Before Part 90 land-mobile narrowbanding ($\pm 2.5\text{ kHz}$ on $12.5\text{ kHz}$ channels), standard **25 kHz wideband VHF and UHF FM channels** used **$\pm 5.0\text{ kHz}$** maximum voice deviation—a limit still used on **VHF Marine channels** (156–162 MHz) and typical amateur VHF/UHF FM repeaters.
 
 For these systems, **the maximum FM deviation for voice operation of a normal wideband channel on VHF and UHF is 5.0 kHz** {{< q "3-78L6" >}}; exceeding that limit causes adjacent-channel splatter and clips audio on the receiver's IF filter skirts.
 

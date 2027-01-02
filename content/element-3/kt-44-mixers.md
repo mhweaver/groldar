@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 44
 weight: 44
-status: "draft"
+status: "fact-checked"
 summary: "Superheterodyne mixing products, image frequency calculations (2 × IF), RF-stage image rejection, and mixer overdrive."
 questions:
   - "3-44F1"

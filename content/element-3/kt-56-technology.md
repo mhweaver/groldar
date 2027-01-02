@@ -5,7 +5,7 @@ subelement: "G"
 subelement_title: "Transmitters"
 key_topic: 56
 weight: 56
-status: "draft"
+status: "fact-checked"
 summary: "Transmitter ferrite isolators blocking IMD, push-pull even-harmonic cancellation, neutralization, and spread spectrum modulation."
 questions:
   - "3-56G1"

@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Communications Procedures"
 key_topic: 7
 weight: 7
-status: "draft"
+status: "fact-checked"
 summary: "Coast Guard Vessel Traffic Service (VTS), Channel 13 navigational purpose, 1-watt default with high-power exceptions, and vessel-name identification."
 questions:
   - "1-7B1"
@@ -17,7 +17,7 @@ questions:
 sources:
   - "2009 FCC Commercial Element 1 Question Pool (Subelement B, Key Topic 7 — 1-7B1 through 1-7B6)"
   - "47 CFR § 80.309, § 80.331 — Bridge-to-Bridge Act watch and communication procedures (eCFR)"
-  - "47 CFR § 80.102(f) — Bridge-to-bridge station identification (eCFR)"
+  - "47 CFR § 80.102(c) — Bridge-to-bridge station identification (eCFR)"
 ---
 
 Bridge-to-bridge radiotelephony gives vessels in close quarters a dedicated, short-range voice channel for passing and maneuvering agreements. It operates alongside the general safety watches covered in [Watchkeeping]({{< relref "/element-1/kt-03-watchkeeping.md" >}}) and the channel-plan details in [VHF Channel Selection]({{< relref "/element-1/kt-14-vhf-channel-selection.md" >}}).
@@ -41,11 +41,11 @@ There are, however, specific safety situations where exceeding 1 watt is lawful:
 - Broadcasting a **distress message** / during an **emergency**, and
 - **Rounding a bend in a river or traveling in a blind spot** where terrain blocks line-of-sight signals {{< q "1-7B3" >}}.
 
-More broadly, high power (up to 25 watts) on Channel 13 is also permitted if a **vessel being called fails to respond** on low power, in addition to blind bends and emergencies {{< q "1-7B4" >}}.
+More broadly, high power (up to 25 watts) on Channel 13 is also permitted if a **vessel being called fails to respond** to a second call at low power (**47 CFR § 80.331(c)(2)**), in addition to blind bends and emergencies {{< q "1-7B4" >}}.
 
 ## Identifying Yourself on Channel 13
 
-When two ships spot each other on radar around a foggy bend, knowing a vessel's FCC call sign (`WDA4821`) tells the pilot almost nothing compared with knowing its **name** (*"M/V Atlantic Pioneer"*). Accordingly, FCC rules allow a ship station operating on VHF bridge-to-bridge Channel 13 to be identified **by the name of the ship in lieu of its call sign** {{< q "1-7B5" >}}.
+When two ships spot each other on radar around a foggy bend, knowing a vessel's FCC call sign (`WDA4821`) tells the pilot almost nothing compared with knowing its **name** (*"M/V Atlantic Pioneer"*). Accordingly, FCC rules allow a ship station operating on VHF bridge-to-bridge Channel 13 to be identified **by the name of the ship in lieu of its call sign** (**47 CFR § 80.102(c)**) {{< q "1-7B5" >}}.
 
 ## Quick Exam Checkpoints
 

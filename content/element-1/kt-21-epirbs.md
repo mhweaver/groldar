@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Other Equipment"
 key_topic: 21
 weight: 21
-status: "draft"
+status: "fact-checked"
 summary: "Float-free 406 MHz EPIRB operation, COSPAS-SARSAT satellite search-and-rescue network, battery replacement dates, and canceling false alerts immediately."
 questions:
   - "1-21D1"

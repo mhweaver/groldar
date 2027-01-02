@@ -39,7 +39,7 @@
   <circle cx="706" cy="168" r="22" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="2"/>
   <text x="706" y="165" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">POR</text>
   <text x="706" y="179" font-size="9.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">178° E</text>
-  <text x="430" y="228" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Classic four INMARSAT satellite longitudes (3-96P5)  •  Altitude = 22,177 mi (3-96P1)</text>
+  <text x="430" y="228" font-size="10.5" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Classic four INMARSAT satellite longitudes (3-96P2)  •  Altitude = 22,177 mi (3-96P1)</text>
   <rect x="24" y="264" width="258" height="132" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
   <text x="40" y="290" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">INMARSAT-C Antenna</text>
   <text x="266" y="290" font-size="10" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3-96P3</text>

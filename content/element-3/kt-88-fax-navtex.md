@@ -5,7 +5,7 @@ subelement: "N"
 subelement_title: "Marine"
 key_topic: 88
 weight: 88
-status: "draft"
+status: "fact-checked"
 summary: "HF weather facsimile (120 LPM, 1 kHz filter, paper charts) and international 518 kHz NAVTEX SITOR-B/FEC broadcast filtering."
 questions:
   - "3-88N1"

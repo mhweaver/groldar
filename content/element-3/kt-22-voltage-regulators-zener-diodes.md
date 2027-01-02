@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 22
 weight: 22
-status: "draft"
+status: "fact-checked"
 summary: "Zener diodes as stable voltage references, linear series-pass and three-terminal IC regulators, and high-efficiency PWM switching regulators."
 questions:
   - "3-22C1"
@@ -29,7 +29,7 @@ Because of this flat reverse-breakdown voltage plateau:
 - **A Zener diode** is usually used as a stable reference voltage in a linear voltage regulator {{< q "3-22C3" >}}.
 - More broadly, in a regulated power supply, a Zener diode is the component most commonly used to establish a reference voltage {{< q "3-22C4" >}}.
 
-Commercial Zener diodes are available across a broad range of voltage ratings from **2.4 volts to 200 volts and above** {{< q "3-22C6" >}}. Below roughly $5.6\text{ V}$, breakdown is dominated by the quantum **Zener effect** (which has a slight negative temperature coefficient); above $5.6\text{ V}$, it is dominated by the **avalanche effect** (which has a slight positive temperature coefficient). Near $5.6\text{ V}$–$6.2\text{ V}$, the two effects nearly cancel, yielding particularly temperature-stable references. *(Sizing the series dropping resistor for a shunt Zener clamp is worked in [Ohm's Law-2]({{< relref "/element-3/kt-10-ohms-law-2.md" >}}) and [Calculations]({{< relref "/element-3/kt-18-calculations.md" >}}).)*
+Commercial Zener diodes are available across a broad range of voltage ratings from **2.4 volts to 200 volts and above** {{< q "3-22C6" >}}. Below roughly $5.6\text{ V}$, breakdown is dominated by the quantum **Zener effect** (which has a slight negative temperature coefficient); above $5.6\text{ V}$, it is dominated by the **avalanche effect** (which has a slight positive temperature coefficient). Near $5.1\text{ V}$–$5.6\text{ V}$, the two effects nearly cancel, yielding particularly temperature-stable references. *(Sizing the series dropping resistor for a shunt Zener clamp is worked in [Ohm's Law-2]({{< relref "/element-3/kt-10-ohms-law-2.md" >}}) and [Calculations]({{< relref "/element-3/kt-18-calculations.md" >}}).)*
 
 ## Linear Regulators and Three-Terminal IC Regulators
 
@@ -54,12 +54,12 @@ Switching regulators routinely achieve 80%–95% efficiency for two reasons:
 - When the transistor switch is **fully off**, current is zero, so $P = V \times 0 = 0\text{ W}$ heat.
 - When the transistor switch is **fully on (saturated)**, the voltage drop across it is near zero, so $P \approx 0 \times I = 0\text{ W}$ heat.
 
-An output **inductor-capacitor (LC) low-pass filter** and catch (flyback) diode average the high-frequency rectangular pulses into smooth DC. When load current rises or input voltage drops, the feedback loop widens the on **duty cycle** to deliver more energy per cycle into the LC filter.
+An output **inductor-capacitor (LC) low-pass filter** and catch (freewheeling) diode average the high-frequency rectangular pulses into smooth DC. When load current rises or input voltage drops, the feedback loop widens the on **duty cycle** to deliver more energy per cycle into the LC filter.
 
 | Feature | Linear Voltage Regulator | Switching Voltage Regulator |
 | :--- | :--- | :--- |
 | **Control Element Behavior** | Conduction varied **continuously in proportion** to line/load | Switched **hard on/off**; **duty cycle** varied with line/load |
-| **Efficiency** | Low to moderate (30%–65%); excess power burned as heat | High (80%–95%); compact, cool, lightweight |
+| **Efficiency** | Low to moderate (scales with $V_{\text{out}}/V_{\text{in}}$; e.g., ~67% at 18 V → 12 V); excess power burned as heat | High (80%–95%); compact, cool, lightweight |
 | **RF Noise / EMI** | Ultra-quiet (ideal for RF oscillators & receiver front ends) | Generates high-frequency switching harmonics (requires RF filtering/shielding) |
 
 {{< diagram src="diagrams/e3-kt22/linear-vs-switching-regulator.svg" caption="Comparison of a three-terminal linear IC regulator with internal Zener reference, error amp, sensing resistors, and pass element (3-22C1, 3-22C3–3-22C6) vs. a PWM buck switching regulator (3-22C2)." >}}

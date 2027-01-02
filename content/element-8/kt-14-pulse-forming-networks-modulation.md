@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 14
 weight: 14
-status: "draft"
+status: "fact-checked"
 summary: "Guillemin pulse-forming networks (artificial delay/transmission lines) using series inductors and shunt capacitors, SCR/thyratron switching, and resonant charging choke voltage doubling."
 questions:
   - "8-14B1"

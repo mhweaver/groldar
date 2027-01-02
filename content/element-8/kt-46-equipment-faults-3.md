@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 46
 weight: 46
-status: "draft"
+status: "fact-checked"
 summary: "Silicon mixer crystal diode ohmmeter checks, crystal/TR pair replacement, zero mixer current causes, weak magnetron magnet overcurrent, and missing small targets."
 questions:
   - "8-46F1"

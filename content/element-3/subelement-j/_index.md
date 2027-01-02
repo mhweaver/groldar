@@ -4,7 +4,7 @@ element: 3
 subelement: "J"
 subelement_title: "Antennas"
 weight: 10
-status: "draft"
+status: "fact-checked"
 summary: "Tracing RF power from the transmitter jack through feedlines, stubs, isolators, and radiating elements—linking standing waves, impedance matching, loading, and commercial ERP budgets."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement J: Key Topics 63–67)"

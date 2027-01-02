@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Equipment Operations"
 key_topic: 18
 weight: 18
-status: "draft"
+status: "fact-checked"
 summary: "Shutting down off-frequency or distorted transmitters, normal SITOR SSB meter swings, 24 VDC battery over-voltage faults, tuner bypass resonance, and logging missing 2182 kHz output."
 questions:
   - "1-18C1"

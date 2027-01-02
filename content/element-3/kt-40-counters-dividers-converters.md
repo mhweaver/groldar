@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 40
 weight: 40
-status: "draft"
+status: "fact-checked"
 summary: "RF prescalers, divide-by-10 decade counters, binary and BCD place values (0010 = 2), and ADC vs. DAC signal conversion."
 questions:
   - "3-40E1"

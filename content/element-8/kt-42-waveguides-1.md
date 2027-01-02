@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Antenna Systems"
 key_topic: 42
 weight: 42
-status: "draft"
+status: "fact-checked"
 summary: "Hollow rectangular waveguide metals, low loss, skin effect, quarter-wave stubs, J-hook probes, and stripline versus microstrip cross-sections."
 questions:
   - "8-42E1"

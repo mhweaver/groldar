@@ -5,7 +5,7 @@ subelement: "N"
 subelement_title: "Marine"
 key_topic: 87
 weight: 87
-status: "draft"
+status: "fact-checked"
 summary: "9 GHz X-band SART radar-interrogated 12-dot return and 406 MHz satellite EPIRB global identification and locating."
 questions:
   - "3-87N1"
@@ -36,7 +36,7 @@ An **EPIRB (Emergency Position-Indicating Radiobeacon)** is a float-free (hydros
 
 * **Primary GMDSS Locating Equipment:** Among shipboard and survival-craft locating devices, an **EPIRB transmitting on 406 MHz** is the required GMDSS equipment that serves as the **primary source of transmitting locating signals** {{< q "3-87N4" >}}.
 * **Vessel Identification and Position Determination:** Once activated, a satellite EPIRB transmits a signal used for **identifying the vessel and determining the position of the beacon** {{< q "3-87N5" >}} via satellite Doppler-shift processing and, on GPS-equipped units, encoded coordinates. Unlike a DSC distress alert, an EPIRB does not transmit a user-selected nature of distress such as fire or flooding.
-* **Unique Hexadecimal ID:** Every 406 MHz EPIRB is factory-coded and registered with NOAA and the Coast Guard with a 15-character identifier tied to the vessel's owner, hull description, and emergency contacts—meaning **a 406 MHz EPIRB transmits a unique hexadecimal identification number** {{< q "3-87N6" >}}. Most units also include a low-power $121.5\text{ MHz}$ homing transmitter for close-in aircraft direction finding, though they remain strictly one-way beacons with no voice link to the Rescue Coordination Center.
+* **Unique Hexadecimal ID:** Every 406 MHz EPIRB is factory-coded and registered with NOAA with a 15-character identifier tied to the vessel's owner, hull description, and emergency contacts—meaning **a 406 MHz EPIRB transmits a unique hexadecimal identification number** {{< q "3-87N6" >}}. Most units also include a low-power $121.5\text{ MHz}$ homing transmitter for close-in aircraft direction finding, though they remain strictly one-way beacons with no voice link to the Rescue Coordination Center.
 
 {{< diagram src="diagrams/e3-kt87/sart-and-epirb-gmdss.svg" caption="GMDSS survival craft locating: 9 GHz X-band SART (12-dot radar display) and 406 MHz satellite EPIRB with unique hexadecimal ID (3-87N1–3-87N6)." >}}
 

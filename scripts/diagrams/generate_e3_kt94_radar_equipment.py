@@ -16,7 +16,7 @@ def build() -> str:
         panel(24, 72, 396, 168, "TWT Magnetic Beam Focusing (3-94O1)", "Permanent magnets squeeze the electron beam straight"),
         f'  <rect x="64" y="134" width="316" height="58" rx="8" fill="{SURFACE}" stroke="{ACCENT}" stroke-width="1.6"/>',
         f'  <line x1="88" y1="163" x2="356" y2="163" stroke="{RED}" stroke-width="3" marker-end="url(#e3k94-arr-red)"/>',
-        text(222, 149, "N → S  Permanent Magnet Field  → N", size=10, weight="700", fill=ACCENT, anchor="middle"),
+        text(222, 149, "N → S  Axial Permanent Magnet Field", size=10, weight="700", fill=ACCENT, anchor="middle"),
         text(222, 182, "Prevents electron beam from spreading", size=10.5, weight="600", fill=INK, anchor="middle"),
         text(222, 222, "RF helix amplifies weak microwave signal along tube", size=10, fill=MUTED, anchor="middle"),
 

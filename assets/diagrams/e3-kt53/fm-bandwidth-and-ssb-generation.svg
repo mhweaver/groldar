@@ -59,7 +59,7 @@
   <polygon points="380,344 404,322 404,344" fill="var(--svg-amber, #b45309)" fill-opacity="0.45" stroke="var(--svg-amber, #b45309)" stroke-width="1.2"/>
   <line x1="411" y1="344" x2="411" y2="320" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4" stroke-dasharray="3,2"/>
   <polygon points="418,344 418,322 442,344" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.45" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.2"/>
-  <text x="411" y="314" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">DSB-SC (3-53G5)</text>
+  <text x="411" y="314" font-size="9.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">DSB-SC (3-53G6)</text>
   <text x="411" y="374" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">LSB + USB</text>
   <rect x="470" y="318" width="150" height="76" rx="7" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
   <text x="545" y="344" font-size="12.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Crystal</text>
@@ -68,7 +68,7 @@
   <line x1="620" y1="356" x2="726" y2="356" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#e3k53-arr-teal)"/>
   <line x1="640" y1="344" x2="706" y2="344" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <polygon points="673,344 673,322 699,344" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.55" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
-  <text x="673" y="314" font-size="9.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">SSB (3-53G6)</text>
+  <text x="673" y="314" font-size="9.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">SSB (3-53G5)</text>
   <text x="673" y="374" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">USB Only</text>
   <rect x="730" y="318" width="144" height="76" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
   <text x="802" y="348" font-size="12.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Mixer &amp;</text>

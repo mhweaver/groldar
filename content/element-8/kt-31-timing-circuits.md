@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 31
 weight: 31
-status: "draft"
+status: "fact-checked"
 summary: "Master timing circuit (synchronizer) outputting pulse or square-wave triggers to the modulator and sweep drive, independent of the antenna resolver."
 questions:
   - "8-31D1"

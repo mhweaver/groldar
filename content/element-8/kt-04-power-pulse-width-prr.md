@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 4
 weight: 4
-status: "draft"
+status: "fact-checked"
 summary: "Duty cycle, peak power, average power, and equal-area pulse geometry linking pulse width and PRF to transmitter ratings."
 questions:
   - "8-4A1"

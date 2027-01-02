@@ -5,7 +5,7 @@ subelement: "K"
 subelement_title: "Aircraft"
 key_topic: 72
 weight: 72
-status: "draft"
+status: "fact-checked"
 summary: "Commercial aircraft avionics frequency bands and antenna types from 75 MHz marker beacons and VHF comms to Mode C transponders and radio altimeters."
 questions:
   - "3-72K1"
@@ -32,12 +32,12 @@ A commercial airliner carries over a dozen specialized low-drag fins, blades, lo
    - **$121.5\text{ MHz}$** (civil VHF guard) and **$243.0\text{ MHz}$** (military UHF guard, the second harmonic of $121.5\text{ MHz}$): Low-power homing beacons used by search-and-rescue aircraft and ground teams for final close-in direction finding.
 
 3. **Radio Altimeter:**
-   Unlike a barometric altimeter (which infers altitude from static air pressure), a **radio altimeter** bounces downward-pointing microwave FMCW or pulsed signals directly off terrain to measure exact height *Above Ground Level (AGL)* during low-visibility instrument landings and autoland flare. Aircraft radio altimeters operate in the C-band range from **4250 MHz to 4350 MHz** {{< q "3-72K5" >}} (centered near $4.3\text{ GHz}$).
+   Unlike a barometric altimeter (which infers altitude from static air pressure), a **radio altimeter** bounces downward-pointing microwave FMCW or pulsed signals directly off terrain to measure exact height *Above Ground Level (AGL)* during low-visibility instrument landings and autoland flare. Aircraft radio altimeters operate in the C-band range from **4250 MHz to 4350 MHz** {{< q "3-72K5" >}} (centered at $4.3\text{ GHz}$ within the broader $4{,}200\text{–}4{,}400\text{ MHz}$ **47 CFR § 87.173** and ITU allocation).
 
 ## Specialized Aviation Antenna Types & Patterns
 
 ### 1. Ground Station Mode S / TCAS Interrogation Pattern
-As established in [ADF & Transponders]({{< relref "/element-3/kt-71-automatic-direction-finding-equipment-adf-transponders.md" >}}), ground interrogations always transmit on $1{,}030\text{ MHz}$ while airborne replies return on $1{,}090\text{ MHz}$. When a ground station uses a **phased-array directional antenna** to transmit Mode S PPM interrogation pulses, it steers its beam selectively toward specific aircraft sectors rather than flooding the entire sky—radiating a **1030 MHz directional pattern** {{< q "3-72K1" >}}.
+As established in [ADF & Transponders]({{< relref "/element-3/kt-71-automatic-direction-finding-equipment-adf-transponders.md" >}}), ground interrogations always transmit on $1{,}030\text{ MHz}$ while airborne replies return on $1{,}090\text{ MHz}$. When a ground station uses a **phased-array directional antenna** to transmit Mode S interrogation pulses, it steers its beam selectively toward specific aircraft sectors rather than flooding the entire sky—radiating a **1030 MHz directional pattern** {{< q "3-72K1" >}}. (In ICAO Annex 10 practice, Mode S $1{,}030\text{ MHz}$ selective interrogations modulate the data block using DPSK while $1{,}090\text{ MHz}$ replies use PPM, and TCAS interrogations originate air-to-air from the aircraft rather than from a ground station.)
 
 ### 2. Aircraft ILS Marker Beacon Antenna
 Mounted flush inside a low-drag fiberglass canoe fairing on the belly of the fuselage to look straight down at $75\text{ MHz}$ [ILS]({{< relref "/element-3/kt-70-instrument-landing-system-ils.md" >}}) marker beacons as the aircraft passes overhead, a **balanced loop reception antenna** is used in an aircraft's ILS marker beacon installation {{< q "3-72K2" >}}.

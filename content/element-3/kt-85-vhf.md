@@ -5,7 +5,7 @@ subelement: "N"
 subelement_title: "Marine"
 key_topic: 85
 weight: 85
-status: "draft"
+status: "fact-checked"
 summary: "Marine VHF band standards: 25 kHz spacing, ±5 kHz deviation, Ch. 16 distress, Ch. 70 DSC, USA-INT simplex/duplex switch, and GPS verification."
 questions:
   - "3-85N1"
@@ -40,7 +40,7 @@ Two specific frequencies inside the VHF marine band are reserved internationally
 
 ### The `USA / INT` (International) Channel-Bank Switch
 
-Outside the United States, many marine VHF channels (such as Channels 01, 05, 07, 18, 19, 20, 21, 22, 23, 63, 65, 66, 78, 79, and 80) operate as **duplex** channels—the ship transmits near $156\text{ MHz}$ and receives on a paired coast-station frequency $4.6\text{ MHz}$ higher (near $161\text{ MHz}$) for public marine telephone operators.
+Outside the United States, many marine VHF channels (such as Channels 01, 05, 07, 18, 19, 20, 21, 22, 23, 63, 65, 66, 78, 79, and 80) operate as **duplex** channels—the ship transmits near $156\text{–}157\text{ MHz}$ and receives on a paired coast-station frequency $4.6\text{ MHz}$ higher (near $161\text{–}162\text{ MHz}$) for port operations, ship movement, or public correspondence. (In U.S. waters, Channel 20 remains available as duplex alongside simplex Channel 20A.)
 
 Because U.S. domestic coastal waters repurpose many of those marine-operator duplex pairs for ship-to-ship, Coast Guard working, and port operations (marked with an **"A"** suffix in U.S. mode, such as **21A** or **22A**), switching a marine VHF radio from International (`INT`) to U.S. (`USA`) mode converts those paired duplex channels into **single-frequency simplex** channels that transmit and receive on the lower ship frequency alone.
 

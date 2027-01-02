@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 28
 weight: 28
-status: "draft"
+status: "fact-checked"
 summary: "Forward-biased diode impedance, CMOS acronym and ESD handling, electromechanical relays, the piezoelectric effect, and the Pierce crystal oscillator."
 questions:
   - "3-28C1"

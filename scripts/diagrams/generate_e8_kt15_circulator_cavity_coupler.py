@@ -39,11 +39,11 @@ def build() -> str:
         text(cx, cy - 3, "Ferrite", size=10.5, weight="700", fill=ACCENT, anchor="middle"),
         text(cx, cy + 10, "Core", size=9.5, weight="600", fill=ACCENT, anchor="middle"),
 
-        # Clockwise circulation arrows
+        # Clockwise circulation arrows (1->2->3->1 forward; reverse 1->3, 2->1, 3->2 isolated)
         f'  <path d="M {cx - 38} {cy - 8} A 39 39 0 0 1 {cx - 8} {cy - 38}" fill="none" stroke="{RED}" stroke-width="2.2" marker-end="url(#e8k15-arr-red)"/>',
         f'  <path d="M {cx + 8} {cy - 38} A 39 39 0 0 1 {cx + 38} {cy - 8}" fill="none" stroke="{TEAL}" stroke-width="2.2" marker-end="url(#e8k15-arr-teal)"/>',
         f'  <path d="M {cx + 22} {cy + 32} A 39 39 0 0 1 {cx - 22} {cy + 32}" fill="none" stroke="{MUTED}" stroke-width="1.5" stroke-dasharray="3,2"/>',
-        text(cx, cy + 54, "Isolated", size=8.6, fill=MUTED, anchor="middle"),
+        text(cx, cy + 54, "3→1 (1→3 isolated)", size=8.4, fill=MUTED, anchor="middle"),
 
         # Summary note inside left panel
         f'  <rect x="44" y="352" width="372" height="50" rx="6" fill="{ACCENT}" fill-opacity="0.07" stroke="{ACCENT}" stroke-width="1.2"/>',
@@ -69,11 +69,12 @@ def build() -> str:
         f'  <ellipse cx="566" cy="180" rx="44" ry="9" fill="none" stroke="{TEAL}" stroke-width="1.7" stroke-dasharray="4,2"/>',
 
         # Right-side legend
-        text(648, 160, "E-Lines (solid red)", size=10.2, weight="700", fill=RED),
-        text(648, 175, "Perpendicular (90°) to", size=9.4, fill=INK),
-        text(648, 188, "flat end walls (8-15B2)", size=9.4, fill=INK),
-        text(648, 210, "H-Lines (dashed teal)", size=10.2, weight="700", fill=TEAL),
-        text(648, 225, "Concentric circles parallel", size=9.4, fill=MUTED),
+        text(648, 158, "E-Lines (solid red)", size=10.2, weight="700", fill=RED),
+        text(648, 172, "Perpendicular (90°) to", size=9.4, fill=INK),
+        text(648, 185, "flat end walls (8-15B2)", size=9.4, fill=INK),
+        text(648, 206, "H-Lines (dashed teal)", size=10.2, weight="700", fill=TEAL),
+        text(648, 220, "Concentric circles parallel", size=9.4, fill=MUTED),
+        text(648, 233, "to the flat end walls", size=9.4, fill=MUTED),
 
         # Bottom-Right Panel: -30 dB Directional Coupler
         panel(452, 260, 404, 156, "−30 dB Directional Coupler Math (8-15B5)", "−30 dB attenuation = exact 1,000 : 1 power ratio"),

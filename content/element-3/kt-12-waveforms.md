@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 12
 weight: 12
-status: "draft"
+status: "fact-checked"
 summary: "Instantaneous sine-wave voltage using e = E_peak sin(θ), radian-to-degree conversion, and reading phase lead/lag on dual-trace waveforms."
 questions:
   - "3-12B1"

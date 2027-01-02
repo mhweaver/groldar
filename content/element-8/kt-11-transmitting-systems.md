@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 11
 weight: 11
-status: "draft"
+status: "fact-checked"
 summary: "Shipboard radar transmitter architecture: synchronizer PRR timing, PFN pulse width, modulator HV pulses, magnetron RF output, split LV/HV DC supplies, and klystron exclusion."
 questions:
   - "8-11B1"

@@ -31,7 +31,7 @@ def build() -> str:
         parts.append(f'  <circle cx="{sx}" cy="168" r="22" fill="{SURFACE}" stroke="{col}" stroke-width="2"/>')
         parts.append(text(sx, 165, name, size=10.5, weight="700", fill=col, anchor="middle"))
         parts.append(text(sx, 179, lon, size=9.5, fill=INK, anchor="middle", mono=True))
-    parts.append(text(430, 228, "Classic four INMARSAT satellite longitudes (3-96P5)  •  Altitude = 22,177 mi (3-96P1)", size=10.5, weight="600", fill=INK, anchor="middle"))
+    parts.append(text(430, 228, "Classic four INMARSAT satellite longitudes (3-96P2)  •  Altitude = 22,177 mi (3-96P1)", size=10.5, weight="600", fill=INK, anchor="middle"))
 
     # Bottom 3 cards
     cards = [

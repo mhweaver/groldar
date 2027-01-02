@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 47
 weight: 47
-status: "draft"
+status: "fact-checked"
 summary: "Field fault isolation for missing magnetron magnets, bearing errors, wet-weather waveguide leaks, array termination VSWR, and dual-radar range checks."
 questions:
   - "8-47F1"

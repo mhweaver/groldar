@@ -5,7 +5,7 @@ subelement: "H"
 subelement_title: "Modulation"
 key_topic: 59
 weight: 59
-status: "draft"
+status: "fact-checked"
 summary: "Pulse-width (PWM), pulse-position (PPM), TDM-PCM clock synchronization, and peak versus average pulse power."
 questions:
   - "3-59H1"

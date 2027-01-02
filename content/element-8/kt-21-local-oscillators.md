@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 21
 weight: 21
-status: "draft"
+status: "fact-checked"
 summary: "RADAR receiver local oscillators: reflex klystron (Fig. 8A1 Block 48) and Gunn diode, coarse cavity tuning, and fine repeller voltage AFC tracking."
 questions:
   - "8-21C1"

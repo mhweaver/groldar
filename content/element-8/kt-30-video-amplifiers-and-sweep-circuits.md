@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 30
 weight: 30
-status: "draft"
+status: "fact-checked"
 summary: "Parallel CRT display drive paths: composite video amplifier feeding the cathode versus sweep generator/amplifier driving 2 deflection coils."
 questions:
   - "8-30D1"

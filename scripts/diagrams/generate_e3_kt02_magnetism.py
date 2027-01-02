@@ -62,12 +62,12 @@ def build_conductor_field_svg() -> str:
         parts.append(
             f'  <circle cx="{cx2}" cy="{cy}" r="{r}" fill="none" stroke="{s.TEAL}" stroke-width="2" stroke-dasharray="6 4"/>'
         )
-    # Direction ticks (counter-clockwise for current out of page)
-    parts.append(f'  <path d="M {cx2 - 36} {cy + 2} L {cx2 - 36} {cy - 4}" stroke="{s.TEAL}" stroke-width="2" marker-end="url(#cf-arr-teal)"/>')
-    parts.append(f'  <path d="M {cx2 + 54} {cy - 2} L {cx2 + 54} {cy + 4}" stroke="{s.TEAL}" stroke-width="2" marker-end="url(#cf-arr-teal)"/>')
+    # Direction ticks (counter-clockwise for conventional current out of page; SVG y increases downward)
+    parts.append(f'  <path d="M {cx2 - 36} {cy - 2} L {cx2 - 36} {cy + 4}" stroke="{s.TEAL}" stroke-width="2" marker-end="url(#cf-arr-teal)"/>')
+    parts.append(f'  <path d="M {cx2 + 54} {cy + 2} L {cx2 + 54} {cy - 4}" stroke="{s.TEAL}" stroke-width="2" marker-end="url(#cf-arr-teal)"/>')
     parts.append(f'  <circle cx="{cx2}" cy="{cy}" r="18" fill="{s.ACCENT}" stroke="{s.INK}" stroke-width="1.5"/>')
     parts.append(f'  <circle cx="{cx2}" cy="{cy}" r="4.5" fill="{s.SURFACE}"/>')
-    parts.append(s.text(cx2, 280, "Current out of page (dot)", size=11.5, fill=s.MUTED, anchor="middle"))
+    parts.append(s.text(cx2, 280, "Current out of page (dot · CCW)", size=11.5, fill=s.MUTED, anchor="middle"))
 
     # Panel 3: Higher current (2I) + nearby compass deflection
     parts.append(s.panel(516, 62, 224, 238, "3. High Current (2I)", "Stronger, denser flux field"))
@@ -76,8 +76,8 @@ def build_conductor_field_svg() -> str:
         parts.append(
             f'  <circle cx="{cx3}" cy="{cy}" r="{r}" fill="none" stroke="{s.ACCENT}" stroke-width="{sw}"/>'
         )
-    parts.append(f'  <path d="M {cx3 - 39} {cy + 2} L {cx3 - 39} {cy - 4}" stroke="{s.ACCENT}" stroke-width="2" marker-end="url(#cf-arr-accent)"/>')
-    parts.append(f'  <path d="M {cx3 + 50} {cy - 2} L {cx3 + 50} {cy + 4}" stroke="{s.ACCENT}" stroke-width="2" marker-end="url(#cf-arr-accent)"/>')
+    parts.append(f'  <path d="M {cx3 - 39} {cy - 2} L {cx3 - 39} {cy + 4}" stroke="{s.ACCENT}" stroke-width="2" marker-end="url(#cf-arr-accent)"/>')
+    parts.append(f'  <path d="M {cx3 + 50} {cy + 2} L {cx3 + 50} {cy - 4}" stroke="{s.ACCENT}" stroke-width="2" marker-end="url(#cf-arr-accent)"/>')
     parts.append(f'  <circle cx="{cx3}" cy="{cy}" r="17" fill="{s.ACCENT}" stroke="{s.INK}" stroke-width="1.5"/>')
     parts.append(f'  <circle cx="{cx3}" cy="{cy}" r="4.5" fill="{s.SURFACE}"/>')
 

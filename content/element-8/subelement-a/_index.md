@@ -4,7 +4,7 @@ element: 8
 subelement: "A"
 subelement_title: "RADAR Principles"
 weight: 1
-status: "draft"
+status: "fact-checked"
 summary: "Establishing the pulse-timing physics, S-band vs. X-band propagation trade-offs, power and duty-cycle geometry, and core microwave and digital circuit primitives that anchor all of Element 8."
 sources:
   - "2009 FCC Commercial Element 8 Question Pool (updated 6 March 2024; Subelement A: Key Topics 1–10)"
@@ -30,7 +30,7 @@ Inside either band, the **radar range equation** and system architecture ([Marin
 ### 2. Core Microwave, Timing, and Digital Building Blocks (KT 7–10)
 Once you know *what* timing and energy a radar demands, Key Topics 7–10 introduce the circuit vocabulary you will encounter across the rest of Element 8:
 
-- **Microwave front-end devices ([Components - 1]({{< relref "/element-8/kt-07-components-1.md" >}}), [Components - 2]({{< relref "/element-8/kt-08-components-2.md" >}})):** Official FCC **Figure 8A1** introduces the complete microwave transceiver front end, contrasting sensitive silicon crystal mixers (and their strict static/handling discipline) alongside **reflex klystron** versus solid-state **Gunn diode** local oscillators.
+- **Microwave front-end devices ([Components - 1]({{< relref "/element-8/kt-07-components-1.md" >}}), [Components - 2]({{< relref "/element-8/kt-08-components-2.md" >}})):** Official FCC **Figure 8A1** introduces the microwave receiver and AFC front end, contrasting sensitive silicon crystal mixers (and their strict static/handling discipline) alongside **reflex klystron** versus solid-state **Gunn diode** local oscillators.
 - **Analog timing and high-voltage awareness ([Circuits - 1]({{< relref "/element-8/kt-09-circuits-1.md" >}})):** **Blocking oscillators** generate crisp trigger pulses, **phantastron** circuits create linear timing ramps, proper coaxial termination prevents reflections (**Figure 8A3**), and magnetron high-voltage safety begins before you ever touch a transmitter chassis.
 - **Digital control and interface circuits ([Circuits - 2]({{< relref "/element-8/kt-10-circuits-2.md" >}})):** Modern radars digitize echoes and manage displays with microprocessors (**Figure 8A2**), sample-and-hold stages, ADCs, TTL and CMOS logic (including CMOS dynamic power growth at high clock speeds), and discrete interface circuits—practiced across official **Figures 8A4 through 8A8** (flip-flops, photodiodes, TTL NAND gates, LED current limiting, and 3-state outputs).
 

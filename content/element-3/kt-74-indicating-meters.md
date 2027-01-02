@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 74
 weight: 74
-status: "draft"
+status: "fact-checked"
 summary: "Analog voltmeter multipliers, ammeter shunts, half-scale D'Arsonval math, 3½-digit DMMs, logic probes, and SWR meters."
 questions:
   - "3-74L1"
@@ -50,7 +50,7 @@ Specifications for a Digital Multimeter (DMM) commonly list display resolution a
 - The right-hand **full digits** can display every numeral from `0` through `9`.
 - The leftmost **1/2 digit** can only display either blank (`0`) or **`1`**, letting a 3½-digit DMM on its "2-volt" range read all the way up to `1.999 V` instead of stepping up to the 20 V range at `0.999 V` and losing a decimal place of resolution.
 
-In standard DMM terminology, **a 1/2 digit provides partial extended accuracy on the lower part of the range** {{< q "3-74L1" >}}—for example, measuring a 12.6 V marine battery as `12.60 V` on a 20 V range, doubling resolution compared to a pure 3-digit meter that tops out at `9.99 V`.
+In standard DMM terminology, **a 1/2 digit provides partial extended accuracy on the lower part of the range** {{< q "3-74L1" >}}—for example, measuring a 12.6 V marine battery as `12.60 V` on a 20 V range, providing one extra decimal place (10× finer resolution) compared to a pure 3-digit meter that tops out at `9.99 V` and must step up to its next range (reading `12.6 V`).
 
 ## Dedicated Bench Instruments: Logic Probe and SWR Meter
 

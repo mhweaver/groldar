@@ -18,11 +18,11 @@ def build() -> str:
         # Left Panel: Cutaway
         panel(24, 72, 412, 344, "Cavity Magnetron Cross-Section", "8-12B1, 8-12B3–8-12B6 • Diode + External Magnetic Field"),
 
-        # External Magnet poles (N top, S bottom)
-        f'  <rect x="{cx - 122}" y="{cy - 118}" width="244" height="24" rx="5" fill="{ACCENT}" fill-opacity="0.16" stroke="{ACCENT}" stroke-width="1.5"/>',
-        text(cx, cy - 102, "External Permanent Magnet — N Pole (8-12B4)", size=9.6, weight="700", fill=ACCENT, anchor="middle"),
-        f'  <rect x="{cx - 122}" y="{cy + 94}" width="244" height="24" rx="5" fill="{RED}" fill-opacity="0.12" stroke="{RED}" stroke-width="1.5"/>',
-        text(cx, cy + 110, "External Permanent Magnet — S Pole (B-Field Axial)", size=9.6, weight="700", fill=RED, anchor="middle"),
+        # External permanent magnet produces axial B-field perpendicular to page (into page, matching clockwise electron drift)
+        f'  <rect x="{cx - 142}" y="{cy - 118}" width="284" height="24" rx="5" fill="{ACCENT}" fill-opacity="0.14" stroke="{ACCENT}" stroke-width="1.5"/>',
+        text(cx, cy - 102, "External Magnet (8-12B4): Axial B-Field ⊗ Into Page", size=9.6, weight="700", fill=ACCENT, anchor="middle"),
+        f'  <rect x="{cx - 142}" y="{cy + 94}" width="284" height="24" rx="5" fill="{ACCENT}" fill-opacity="0.08" stroke="{ACCENT}" stroke-width="1.2" stroke-dasharray="4,3"/>',
+        text(cx, cy + 110, "Poles sit in front of & behind plane (B ⊥ radial E)", size=9.2, weight="600", fill=INK, anchor="middle"),
 
         # Solid copper anode block
         f'  <circle cx="{cx}" cy="{cy}" r="82" fill="{CORE}" stroke="{CORE_STROKE}" stroke-width="2.2"/>',
@@ -106,7 +106,7 @@ def build() -> str:
     return svg_doc(
         w, h,
         "Cavity Magnetron Cutaway and Pulse Rise Time",
-        "Cross-section of a cavity magnetron showing grounded copper anode block with eight cavities, central cathode fed with negative high voltage, external permanent magnet poles, and comparison of fast versus slow pulse rise time.",
+        "Cross-section of a cavity magnetron showing grounded copper anode block with eight cavities, central cathode fed with negative high voltage, axial external magnetic field into the page, and comparison of fast versus slow pulse rise time.",
         "\n".join(parts),
         marker_prefix="e8k12",
     )

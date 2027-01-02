@@ -38,7 +38,7 @@ def build() -> str:
         text(154, 297, "Suppresses wave clutter", size=8.4, fill=INK, anchor="middle"),
 
         text(312, 160, "Full Sensitivity Restored", size=9.2, weight="700", fill=TEAL, anchor="middle"),
-        text(240, 375, "Can't reduce sea clutter? Check STC circuit (8-25C5)", size=8.8, weight="600", fill=ACCENT, anchor="middle"),
+        text(240, 375, "Can't reduce sea clutter? Check STC circuit (8-25C4)", size=8.8, weight="600", fill=ACCENT, anchor="middle"),
 
         # Right panel: Before vs After PPI
         panel(454, 72, 402, 312, "Before vs. After STC on PPI (8-25C1–C5)", "Sea return = reflections from nearby ocean waves (8-25C3)"),

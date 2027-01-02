@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 47
 weight: 47
-status: "draft"
+status: "fact-checked"
 summary: "Low-pass, high-pass, band-pass, and band-stop curves (Figure 3F16) plus Butterworth, Constant-k, and m-derived filters."
 questions:
   - "3-47F1"
@@ -32,7 +32,7 @@ Every frequency-selective filter is classified by which portion of the frequency
 
 Inspecting the four response curves (`A`, `B`, `C`, `D`) plotted on frequency-versus-amplitude axes in official FCC **Figure 3F16** shows that **curve A is a low-pass response and curve D is a band-stop response** {{< q "3-47F2" >}}.
 
-{{< diagram src="figures/element3/fig-3f16.png" caption="Official FCC Figure 3F16: Idealized filter frequency-response curves (A = Low-Pass, B = High-Pass, C = Band-Pass, D = Band-Stop) referenced by 3-47F2." >}}
+{{< diagram src="figures/element3/fig-3f16.png" caption="Official FCC Figure 3F16: Idealized filter frequency-response curves (A = Low-Pass, B = Band-Pass, C = High-Pass, D = Band-Stop) referenced by 3-47F2." >}}
 
 ## Crystal Band-Pass Filters for SSB Phone
 

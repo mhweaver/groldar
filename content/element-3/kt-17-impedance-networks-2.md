@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Electrical Math"
 key_topic: 17
 weight: 17
-status: "draft"
+status: "fact-checked"
 summary: "Polar coordinate impedance (|Z| ∠ θ) for series and parallel RL, RC, and RLC circuits with phase-angle sign rules."
 questions:
   - "3-17B1"
@@ -81,7 +81,7 @@ And for the phase angle, note the **inverted ratio** ($R$ over $X$) compared to 
    $$\theta = -\arctan\left(\frac{4{,}000}{3{,}183.1}\right) = -\arctan(1.2566) = \mathbf{-51.5^\circ}$$
 - Polar result: **2490 ohms, /-51.5 degrees** {{< q "3-17B1" >}}
 
-*(Sanity check: The parallel impedance must be smaller than both $4{,}000\ \Omega$ and $3{,}183\ \Omega$ ($2{,}490\ \Omega$), and because the reactive branch is capacitive, the phase angle must be negative ($-51.5^\circ$).*
+*(Sanity check: The parallel impedance must be smaller than both $4{,}000\ \Omega$ and $3{,}183\ \Omega$ ($2{,}490\ \Omega$), and because the reactive branch is capacitive, the phase angle must be negative ($-51.5^\circ$)).*
 
 {{< diagram src="diagrams/e3-kt17/polar-coordinates-phasors.svg" caption="Polar phasor plot showing magnitude and phase angle for series RLC (500 Ω ∠ +37°), parallel RL (240 Ω ∠ +36.9°), and series RC (500 Ω ∠ −53.1°) alongside series/parallel formulas (3-17B1–3-17B6)." >}}
 

@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 28
 weight: 28
-status: "draft"
+status: "fact-checked"
 summary: "Receiving systems capstone: MTI moving-target Doppler cancellation, glint fault, discriminator LO control, RF attenuator placement, and ion-discharge TR cell protection."
 questions:
   - "8-28C1"

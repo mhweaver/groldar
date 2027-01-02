@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 75
 weight: 75
-status: "draft"
+status: "fact-checked"
 summary: "Frequency counters, rubidium time-base standards, analog wattmeter upper-1/3 accuracy, SINAD notch meters, and portable AM EMI hunting."
 questions:
   - "3-75L1"
@@ -29,13 +29,13 @@ A digital frequency counter combines a precision clock oscillator (time base), a
 ### 2. Frequency Standards and the Field-Portable Rubidium Standard
 Every frequency counter, spectrum analyzer, and RF service monitor drifts slightly over time unless periodically calibrated against a reference **frequency standard**.
 - **Definition:** **A frequency standard produces a highly accurate reference frequency** {{< q "3-75L2" >}} (typically an ultra-stable $10.000000\text{ MHz}$ output).
-- **Field Technician Time Base:** While **Cesium beam** atomic clocks serve as primary laboratory standards (such as at NIST), they are too large, fragile, and costly for field service. Bare quartz crystals, on the other hand, drift with temperature and aging. Compact atomic **Rubidium vapor oscillators** bridge that gap—delivering parts-per-billion ($10^{-10}$) stability in a rugged, portable enclosure. For that reason, **a Rubidium Standard serves as the time base standard used by field technicians** {{< q "3-75L5" >}}.
+- **Field Technician Time Base:** While **Cesium beam** atomic clocks serve as primary laboratory standards (such as at NIST), they are too large, fragile, and costly for field service. Bare quartz crystals, on the other hand, drift with temperature and aging. Compact atomic **Rubidium vapor oscillators** bridge that gap—delivering sub-part-per-billion ($10^{-10}$, or 0.1 ppb) stability in a rugged, portable enclosure. For that reason, **a Rubidium Standard serves as the time base standard used by field technicians** {{< q "3-75L5" >}}.
 
 ## Analog Wattmeter Full-Scale Accuracy Rule
 
 Consider an analog directional RF wattmeter (such as a Bird Model 43 Thruline) rated for `±5% of full scale` accuracy. With a **$100\text{-watt}$ slug** installed:
 - `5% of 100 W full scale` equals an absolute error tolerance of **$\pm 5\text{ watts}$**, and that same $\pm 5\text{ watts}$ tolerance applies across the entire meter face.
-- Measuring a $90\text{ W}$ transmitter in the **upper 1/3** of the scale keeps $\pm 5\text{ W}$ to a tight $\pm 5.5\%$ relative error.
+- Measuring a $90\text{ W}$ transmitter in the **upper 1/3** of the scale keeps $\pm 5\text{ W}$ to a tight $\pm 5.6\%$ relative error.
 - Measuring a $10\text{ W}$ VHF radio on that same $100\text{ W}$ slug (the bottom 10% of the scale) turns that $\pm 5\text{ W}$ absolute tolerance into a **$\pm 50\%$ reading error**.
 
 Because **analog wattmeter accuracy is specified at full scale and that absolute reading error carries through the rest of the range, the upper 1/3 of the meter is the only truly calibrated and accurate part** {{< q "3-75L4" >}}. In practice, always select the lowest-wattage element or range that places the reading cleanly in the upper third of the scale.
@@ -48,7 +48,7 @@ $$\text{SINAD (dB)} = 20 \log_{10}\!\left(\frac{\text{Signal} + \text{Noise} + \
 To evaluate FM receiver sensitivity—detailed in [Measurement Procedures]({{< relref "/element-3/kt-78-measurement-procedures.md" >}})—a technician injects an RF test carrier modulated with a standard **$1{,}000\text{ Hz}$ ($1\text{ kHz}$) audio tone** at the antenna jack and connects a **SINAD meter** across the speaker terminals:
 1. The meter first measures total recovered audio voltage (`Signal + Noise + Distortion`) and sets it as the $0\text{ dB}$ reference.
 2. An internal **$1{,}000\text{ Hz}$ bandstop (notch) filter** then removes *only* the pure $1{,}000\text{ Hz}$ tone, leaving strictly `Noise + Distortion`.
-3. The resulting drop in dB directly indicates the receiver's SINAD ratio (with `$12\text{ dB}$ SINAD` serving as the commercial sensitivity benchmark, where total signal plus noise is 4× larger in voltage—or 16× in power—than noise plus distortion alone).
+3. The resulting drop in dB directly indicates the receiver's SINAD ratio (with $12\text{ dB}$ SINAD serving as the commercial sensitivity benchmark, where total signal plus noise and distortion is nearly 4× larger in voltage—or nearly 16× in power—than noise plus distortion alone).
 
 In construction, **a SINAD meter combines a multirange AF voltmeter calibrated in dB with a sharp, internal 1000 Hz bandstop filter, used together to perform quieting and sensitivity tests** {{< q "3-75L6" >}}.
 

@@ -27,9 +27,9 @@
   <text x="120" y="166" font-size="10.5" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">GaAs</text>
   <text x="120" y="208" font-size="9.8" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Resonant Cavity</text>
   <text x="210" y="146" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• Basic freq-determining element:</text>
-  <text x="220" y="162" font-size="10.8" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Resonant Cavity (8-8A5)</text>
+  <text x="220" y="162" font-size="10.8" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="start">Resonant Cavity (8-8A1)</text>
   <text x="210" y="182" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• Operates via Negative Resistance</text>
-  <text x="220" y="198" font-size="10.8" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">&amp; Bulk-Effect (8-8A1)</text>
+  <text x="220" y="198" font-size="10.8" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">&amp; Bulk-Effect (8-8A5)</text>
   <rect x="452" y="72" width="404" height="152" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="468" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Reflex Klystron (8-8A4, 8-8A6)</text>
   <text x="468" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Legacy vacuum-tube microwave LO with cavity + repeller</text>
@@ -43,9 +43,9 @@
   <line x1="518" y1="158" x2="622" y2="158" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e8k08-arr-amber)"/>
   <line x1="622" y1="168" x2="573" y2="168" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" stroke-dasharray="3,2" marker-end="url(#e8k08-arr-amber)"/>
   <text x="660" y="146" font-size="10.3" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Primary / Coarse Freq:</text>
-  <text x="660" y="162" font-size="10.6" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Cavity Dimensions (8-8A6)</text>
+  <text x="660" y="162" font-size="10.6" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">Cavity Dimensions (8-8A4)</text>
   <text x="660" y="182" font-size="10.3" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Fine Adj / AFC:</text>
-  <text x="660" y="198" font-size="10.6" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Repeller Voltage (8-8A4)</text>
+  <text x="660" y="198" font-size="10.6" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">Repeller Voltage (8-8A6)</text>
   <rect x="24" y="240" width="404" height="158" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="40" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">CMOS vs. TTL Power vs. Frequency (8-8A3)</text>
   <text x="40" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Dynamic charging losses dominate CMOS at high clock rates</text>

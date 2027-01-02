@@ -31,10 +31,11 @@ def build() -> str:
     parts += [
         text(344, 182, "12 Equally", size=11.5, weight="700", fill=TEAL, anchor="middle"),
         text(344, 198, "Spaced Dots", size=11.5, weight="700", fill=TEAL, anchor="middle"),
-        text(344, 218, "Extending", size=10.5, fill=MUTED, anchor="middle"),
-        text(344, 232, "outward from", size=10.5, fill=MUTED, anchor="middle"),
-        text(344, 246, "liferaft target", size=10.5, fill=MUTED, anchor="middle"),
-        text(222, 374, "Responds ONLY to 9 GHz X-band RADAR (3-87N2)", size=10.5, weight="600", fill=INK, anchor="middle"),
+        text(344, 212, "(3-87N2)", size=9.5, fill=TEAL, anchor="middle", mono=True),
+        text(344, 228, "Extending", size=10.5, fill=MUTED, anchor="middle"),
+        text(344, 242, "outward from", size=10.5, fill=MUTED, anchor="middle"),
+        text(344, 256, "liferaft target", size=10.5, fill=MUTED, anchor="middle"),
+        text(222, 374, "Responds ONLY to 9 GHz X-band RADAR (3-87N1, N3)", size=10.5, weight="600", fill=INK, anchor="middle"),
 
         # Right panel: EPIRB
         panel(440, 72, 396, 322, "406 MHz Satellite EPIRB (3-87N4–N6)", "Primary GMDSS locating source with unique Hex ID"),
@@ -50,13 +51,13 @@ def build() -> str:
         # Arrow up to sat
         f'  <line x1="560" y1="274" x2="622" y2="168" stroke="{RED}" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#e3k87-arr-red)"/>',
         text(548, 212, "Unique Hex ID", size=10.5, weight="700", fill=RED, anchor="middle"),
-        text(548, 226, "Digital Burst", size=9.8, fill=MUTED, anchor="middle"),
+        text(548, 226, "Digital Burst (N6)", size=9.5, fill=MUTED, anchor="middle"),
         # Arrow down to RCC
         f'  <line x1="656" y1="168" x2="720" y2="274" stroke="{ACCENT}" stroke-width="2" marker-end="url(#e3k87-arr-accent)"/>',
         f'  <rect x="676" y="276" width="128" height="58" rx="8" fill="{SURFACE}" stroke="{ACCENT}" stroke-width="1.6"/>',
         text(740, 300, "LUT → RCC", size=11.5, weight="700", fill=ACCENT, anchor="middle"),
         text(740, 318, "ID + Position", size=10.5, fill=MUTED, anchor="middle"),
-        text(638, 374, "Identifies vessel & determines beacon position (3-87N6)", size=10.5, weight="600", fill=INK, anchor="middle"),
+        text(638, 374, "Identifies vessel & determines beacon position (3-87N5)", size=10.5, weight="600", fill=INK, anchor="middle"),
     ]
     return svg_doc(
         w, h,

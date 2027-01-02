@@ -62,7 +62,7 @@ def build() -> str:
     cards = [
         ("27 kHz → 3 NM", "81 ÷ 27 = 3.0 NM", "8-32D3", ACCENT),
         ("10 NM → 8 kHz", "80.9 ÷ 10 = 8.09 kHz", "8-32D4", TEAL),
-        ("20 kHz → 4 NM", "80.9 ÷ 20 = 4.04 NM", "8-32D5", AMBER),
+        ("20 kHz → 4 NM", "80.9 ÷ 20 = 4.05 NM", "8-32D5", AMBER),
         ("0.25 NM → 322 kHz", "80.9 ÷ 0.25 ≈ 323.6 kHz", "8-32D6", ACCENT),
     ]
     cw = 196

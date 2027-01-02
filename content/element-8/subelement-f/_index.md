@@ -4,7 +4,7 @@ element: 8
 subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 weight: 6
-status: "draft"
+status: "fact-checked"
 summary: "Bringing all of Element 8 together aboard ship—reading visual PPI fault patterns, isolating microwave and digital failures, executing preventive care and clean installations, and working safely around HV, CRTs, cargo, and ESD."
 sources:
   - "2009 FCC Commercial Element 8 Question Pool (updated 6 March 2024; Subelement F: Key Topics 44–50)"
@@ -21,7 +21,7 @@ These seven Key Topics span the full operational lifecycle of a marine radar ins
 ### 1. Reading the PPI Screen as a Diagnostic Instrument (KT 44, KT 45)
 A radar display exposes internal faults visually before test instruments are connected, with each distortion on the screen mapping to a broken block from Subelements A–E:
 
-- **Screen-pattern forensics ([Equipment Faults-1]({{< relref "/element-8/kt-44-equipment-faults-1.md" >}})):** A blank hole in the center points to excessive STC; oval range rings reveal a sweep-circuit imbalance; missing close-in targets signal slow TR-tube recovery; a concave straight shoreline or missing display sector exposes timing or scan-conversion memory faults; and a fixed bright ring flags a stuck marker or memory-buffer bit.
+- **Screen-pattern forensics ([Equipment Faults-1]({{< relref "/element-8/kt-44-equipment-faults-1.md" >}})):** A blank hole in the center points to excessive STC; oval range rings reveal a sweep-circuit imbalance; missing close-in targets signal slow TR-tube recovery; a concave straight shoreline or missing rectangular display block exposes timing or scan-conversion memory faults; and a fixed bright ring flags a stuck video storage RAM or shift-register bit.
 - **Interference, AFC, and board-level diagnostics ([Equipment Faults-2]({{< relref "/element-8/kt-45-equipment-faults-2.md" >}})):** Bright pie-shaped sectors indicate AFC/crystal tracking loss; radial spoking comes from a nearby radar transmitting unsynchronized pulses; inaccurate range rings implicate the range-ring oscillator; and schematic-level troubleshooting extends down to the **4-bit binary-weighted inverting summing DAC** in official **Figure 8F12**.
 
 ### 2. Isolating Microwave, Magnetron, and Waveguide Failures (KT 46, KT 47)

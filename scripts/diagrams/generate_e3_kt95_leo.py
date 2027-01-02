@@ -23,10 +23,10 @@ def build() -> str:
         f'  <polygon points="222,162 110,276 334,276" fill="{TEAL}" fill-opacity="0.14" stroke="{TEAL}" stroke-width="1.4" stroke-dasharray="4,3"/>',
         # Earth curve
         f'  <path d="M 60 288 Q 222 254 384 288" fill="none" stroke="{ACCENT}" stroke-width="2.5"/>',
-        text(222, 238, "48 Spot Beams (3-95P3)", size=11, weight="700", fill=TEAL, anchor="middle"),
+        text(222, 238, "48 Spot Beams (3-95P4)", size=11, weight="700", fill=TEAL, anchor="middle"),
         text(222, 316, "Altitude: 485 miles (3-95P1)", size=11.5, weight="700", fill=INK, anchor="middle"),
         text(222, 338, "Band: 1616–1626 MHz L-Band (3-95P2)", size=11, fill=ACCENT, anchor="middle", mono=True),
-        text(222, 360, "Digital Voice & Data @ 2.4 kbps (3-95P4)", size=11, fill=MUTED, anchor="middle"),
+        text(222, 360, "Digital Voice & Data @ 2.4 kbps (3-95P3)", size=11, fill=MUTED, anchor="middle"),
 
         # Right: COSPAS-SARSAT
         panel(440, 72, 396, 314, "COSPAS-SARSAT 406 MHz Doppler (3-95P5, P6)", "Determines EPIRB position via Doppler frequency shift"),

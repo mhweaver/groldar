@@ -46,12 +46,12 @@
   <text x="683" y="144" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">CTCSS</text>
   <text x="683" y="164" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Sub-audible:</text>
   <text x="683" y="180" font-size="10" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Continuous Tone</text>
-  <text x="683" y="195" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(3-49F3)</text>
+  <text x="683" y="195" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(3-49F5)</text>
 <rect x="756" y="124" width="122" height="82" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
   <text x="817" y="144" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">DCS</text>
   <text x="817" y="164" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Sub-audible:</text>
   <text x="817" y="180" font-size="10" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Digital Code</text>
-  <text x="817" y="195" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(3-49F5)</text>
+  <text x="817" y="195" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">(3-49F3)</text>
   <rect x="24" y="240" width="872" height="132" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="40" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Digital Signal Processing (DSP) Audio Pipeline (3-49F1, 3-49F6)</text>
   <text x="40" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Adaptive filtering &amp; autocorrelation separate periodic voice/CW signals from random noise</text>

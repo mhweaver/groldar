@@ -31,12 +31,12 @@ def build() -> str:
         f'  <circle cx="268" cy="190" r="5" fill="{TEAL}"/>',
         f'  <line x1="273" y1="186" x2="322" y2="156" stroke="{TEAL}" stroke-width="1.4" marker-end="url(#e8d33-arr-teal)"/>',
         text(328, 152, "Moving Target", size=9.2, weight="700", fill=TEAL),
-        text(328, 165, "4.73 NM (8-33D6)", size=8.8, fill=INK, mono=True),
+        text(328, 165, "4.73 NM (8-33D2)", size=8.8, fill=INK, mono=True),
         # VRM callout
         f'  <line x1="283" y1="236" x2="322" y2="236" stroke="{AMBER}" stroke-width="1.4"/>',
         text(326, 232, "VRM: Single", size=9.2, weight="700", fill=AMBER),
         text(326, 245, "Adjustable Ring", size=8.8, fill=INK),
-        text(326, 258, "(8-33D2)", size=8.4, fill=MUTED, mono=True),
+        text(326, 258, "(8-33D6)", size=8.4, fill=MUTED, mono=True),
         # Calibration note at bottom
         f'  <rect x="44" y="346" width="370" height="24" rx="5" fill="{TEAL}" fill-opacity="0.10" stroke="{TEAL}" stroke-width="1"/>',
         text(229, 362, "Calibrate: Align min & max with fixed rings (8-33D3)", size=9.2, weight="700", fill=TEAL, anchor="middle"),

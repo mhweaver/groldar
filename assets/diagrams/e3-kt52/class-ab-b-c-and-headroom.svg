@@ -59,9 +59,9 @@
   <text x="837" y="289" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">to heatsink</text>
   <text x="685" y="344" font-size="11.5" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">P_RF = η × P_DC = 0.50 × 1,000 W = 500 W PEP</text>
   <rect x="24" y="378" width="872" height="44" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
-  <text x="175" y="405" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Class AB: &gt;180° &amp; &lt;360° (3-52G1, G5)</text>
+  <text x="175" y="405" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Class AB: &gt;180° &amp; &lt;360° (3-52G5)</text>
   <line x1="330" y1="388" x2="330" y2="412" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
-  <text x="470" y="405" font-size="12" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Class B: Exactly 180° (3-52G3)</text>
+  <text x="470" y="405" font-size="12" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Class B: Exactly 180° (3-52G1, G6)</text>
   <line x1="610" y1="388" x2="610" y2="412" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.4"/>
-  <text x="750" y="405" font-size="12" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Class C: &lt;180° (3-52G6)</text>
+  <text x="750" y="405" font-size="12" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Class C: &lt;180° (3-52G3)</text>
 </svg>

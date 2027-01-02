@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 45
 weight: 45
-status: "draft"
+status: "fact-checked"
 summary: "Fig. 8F12 4-bit binary-weighted inverting summing DAC diagnostics plus AFC crystal pie sections, nearby-ship spoking, TR damage, and range-ring oscillator error."
 questions:
   - "8-45F1"

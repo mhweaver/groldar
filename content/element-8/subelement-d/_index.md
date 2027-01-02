@@ -4,7 +4,7 @@ element: 8
 subelement: "D"
 subelement_title: "Display & Control Systems"
 weight: 4
-status: "draft"
+status: "fact-checked"
 summary: "How raw radar video becomes a calibrated, gyro-stabilized navigation map—connecting CRT and LCD display drives, sweep timing, fixed and variable range markers, digital memory, power supplies, and ARPA."
 sources:
   - "2009 FCC Commercial Element 8 Question Pool (updated 6 March 2024; Subelement D: Key Topics 29–38)"

@@ -5,7 +5,7 @@ subelement: "K"
 subelement_title: "Aircraft"
 key_topic: 70
 weight: 70
-status: "draft"
+status: "fact-checked"
 summary: "ILS 90/150 Hz localizer centerline lobes, UHF glideslope folded dipole reception, and 75 MHz Outer, Middle, and Inner marker beacons."
 questions:
   - "3-70K1"
@@ -43,9 +43,9 @@ As an aircraft descends along the localizer and glideslope toward the runway thr
 
 | Marker Beacon | Typical Distance to Threshold | Shared Carrier Freq | AM Tone Modulation (95%) | Cockpit Light & Cadence |
 | :--- | :--- | :---: | :---: | :--- |
-| **Outer Marker (OM)** | ~4–7 miles (glideslope intercept) | **$75\text{ MHz}$** | **$400\text{ Hz}$** (low pitch) | Blue — continuous dashes (`— — —`) |
+| **Outer Marker (OM)** | ~4–7 NM (glideslope intercept) | **$75\text{ MHz}$** | **$400\text{ Hz}$** (low pitch) | Blue — continuous dashes (`— — —`) |
 | **Middle Marker (MM)** | ~3,500 ft (~200 ft decision height) | **$75\text{ MHz}$** | **$1{,}300\text{ Hz}$** (mid pitch) | Amber — alternating dot-dash (`· — · —`) |
-| **Inner Marker (IM)** | ~1,000 ft (Cat II/III threshold) | **$75\text{ MHz}$** | **$3{,}000\text{ Hz}$** (high pitch) | White — rapid dots (`· · · ·`) |
+| **Inner Marker (IM)** | ~1,000 ft (Cat II decision height) | **$75\text{ MHz}$** | **$3{,}000\text{ Hz}$** (high pitch) | White — rapid dots (`· · · ·`) |
 
 In summary, the Outer, Middle, and Inner marker beacons all transmit on a **$75\text{ MHz}$** carrier frequency and are **$95\%$ tone-modulated** at **$400\text{ Hz}$** (outer), **$1{,}300\text{ Hz}$** (middle), and **$3{,}000\text{ Hz}$** (inner) {{< q "3-70K2" >}}. As the aircraft draws closer to the runway threshold, the modulating tone pitch steps progressively higher ($400 \rightarrow 1{,}300 \rightarrow 3{,}000\text{ Hz}$).
 

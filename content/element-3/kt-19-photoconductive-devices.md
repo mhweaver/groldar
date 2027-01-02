@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 19
 weight: 19
-status: "draft"
+status: "fact-checked"
 summary: "How illumination increases conductivity and drops resistance in semiconductors, and how optoisolators (optocouplers) use an LED and photosensitive device for galvanic isolation."
 questions:
   - "3-19C1"

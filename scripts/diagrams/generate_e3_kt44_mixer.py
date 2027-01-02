@@ -16,7 +16,7 @@ def build() -> str:
         text(24, 54, "The image sits 2 × IF away from the desired signal on the opposite side of the Local Oscillator (LO).", size=12, fill=MUTED),
 
         # Top panel: Frequency axis showing 129 / 140 / 151 MHz example
-        panel(24, 72, 872, 206, "1. Symmetric Image Frequency Around the LO (High- vs Low-Side Injection)", "Example (3-44F1): Desired = 151.000 MHz, IF = 11.000 MHz, LO = 140.000 MHz → Image = 129.000 MHz"),
+        panel(24, 72, 872, 206, "1. Symmetric Image Frequency Around the LO (Low-Side Injection Example)", "Example (3-44F1): Desired = 151.000 MHz, IF = 11.000 MHz, LO = 140.000 MHz → Image = 129.000 MHz"),
 
         # Shaded RF Stage bandpass around desired signal
         f'<path d="M 552 238 Q 620 232 642 152 Q 668 118 694 152 Q 716 232 784 238 Z" fill="{TEAL}" fill-opacity="0.14" stroke="{TEAL}" stroke-width="1.8"/>',
@@ -55,7 +55,7 @@ def build() -> str:
         # Bottom panel: Nonlinear Mixer outputs
         panel(24, 294, 872, 98, "2. Nonlinear Mixer Outputs (3-44F2, 3-44F4, 3-44F6)", "Mixing two frequencies produces originals plus sum and difference; overdrive creates spurious signals"),
         f'<rect x="48" y="340" width="150" height="36" rx="6" fill="{SURFACE}" stroke="{TEAL}" stroke-width="1.6"/>',
-        text(123, 362, "f_RF  +  f_LO", size=12, weight="700", fill=TEAL, anchor="middle", mono=True),
+        text(123, 362, "f_RF ,  f_LO", size=12, weight="700", fill=TEAL, anchor="middle", mono=True),
         f'<line x1="198" y1="358" x2="246" y2="358" stroke="{ACCENT}" stroke-width="2.2" marker-end="url(#e3k44-arr-accent)"/>',
 
         f'<circle cx="268" cy="358" r="20" fill="{SURFACE}" stroke="{ACCENT}" stroke-width="2"/>',

@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 48
 weight: 48
-status: "draft"
+status: "fact-checked"
 summary: "Preventive RADAR maintenance covering rusty dishes, echo boxes, clean waveguide interiors, oscilloscope servicing, non-magnetic tools, and water-in-waveguide rings."
 questions:
   - "8-48F1"

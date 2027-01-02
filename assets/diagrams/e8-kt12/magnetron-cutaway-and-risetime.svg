@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" role="img" aria-label="Cavity Magnetron Cutaway and Pulse Rise Time" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
   <title>Cavity Magnetron Cutaway and Pulse Rise Time</title>
-  <desc>Cross-section of a cavity magnetron showing grounded copper anode block with eight cavities, central cathode fed with negative high voltage, external permanent magnet poles, and comparison of fast versus slow pulse rise time.</desc>
+  <desc>Cross-section of a cavity magnetron showing grounded copper anode block with eight cavities, central cathode fed with negative high voltage, axial external magnetic field into the page, and comparison of fast versus slow pulse rise time.</desc>
 
   <defs>
     <marker id="e8k12-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
@@ -22,10 +22,10 @@
   <rect x="24" y="72" width="412" height="344" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Cavity Magnetron Cross-Section</text>
   <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">8-12B1, 8-12B3–8-12B6 • Diode + External Magnetic Field</text>
-  <rect x="106" y="134" width="244" height="24" rx="5" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.16" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
-  <text x="228" y="150" font-size="9.6" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">External Permanent Magnet — N Pole (8-12B4)</text>
-  <rect x="106" y="346" width="244" height="24" rx="5" fill="var(--svg-red, #b91c1c)" fill-opacity="0.12" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
-  <text x="228" y="362" font-size="9.6" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">External Permanent Magnet — S Pole (B-Field Axial)</text>
+  <rect x="86" y="134" width="284" height="24" rx="5" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.14" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
+  <text x="228" y="150" font-size="9.6" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">External Magnet (8-12B4): Axial B-Field ⊗ Into Page</text>
+  <rect x="86" y="346" width="284" height="24" rx="5" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.08" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="228" y="362" font-size="9.2" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Poles sit in front of &amp; behind plane (B ⊥ radial E)</text>
   <circle cx="228" cy="252" r="82" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="2.2"/>
   <circle cx="228" cy="252" r="42" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.6"/>
   <line x1="276.0" y1="252.0" x2="288.0" y2="252.0" stroke="var(--svg-core-stroke, #475569)" stroke-width="6"/>

@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Other Equipment"
 key_topic: 19
 weight: 19
-status: "draft"
+status: "fact-checked"
 summary: "Vertical polarization requirements for VHF and passenger vessels, vertical whip circular radiation patterns vs. long wires, and antenna tuner electrical matching."
 questions:
   - "1-19D1"

@@ -2,7 +2,7 @@
 title: "Introduction & Exam Guide"
 kicker: "Study Guide Introduction"
 weight: 1
-status: "draft"
+status: "fact-checked"
 summary: "What the three FCC commercial exams cover, how they fit together, what to expect on test day, and how to use this guide."
 sources:
   - "47 CFR Part 13 — Commercial Radio Operators (§§ 13.7, 13.8, 13.9, 13.10, 13.13, 13.15, 13.201, 13.207–13.215)"
@@ -19,7 +19,7 @@ Three credentials are reachable with these exams:
 
 - **Marine Radio Operator Permit (MROP, code `MP`)** — earned by passing [Element 1]({{< relref "/element-1/_index.md" >}}). It authorizes operating the radiotelephone equipment of ships and certain aircraft stations and carries the privileges of the restricted radiotelephone permit.
 - **General Radiotelephone Operator License (GROL, code `PG`)** — earned by passing Element 1 and [Element 3]({{< relref "/element-3/_index.md" >}}). It includes everything the MROP allows and adds the authority to adjust, maintain, and repair many licensed radio transmitters in the aviation, maritime, and international fixed public services.
-- **Ship Radar Endorsement** — earned by passing [Element 8]({{< relref "/element-8/_index.md" >}}) and added to a GROL (or a radiotelegraph license). It is the credential that authorizes servicing and maintaining ship radar equipment.
+- **Ship Radar Endorsement** — earned by passing [Element 8]({{< relref "/element-8/_index.md" >}}) and added to a GROL, a Radiotelegraph Operator License, or a GMDSS Radio Maintainer's License (including the combined Operator/Maintainer license). It is the credential that authorizes servicing and maintaining ship radar equipment.
 
 Elements 1 and 3 also count as parts of the GMDSS operator and maintainer licenses, which add exams outside the scope of this guide.
 
@@ -33,7 +33,7 @@ Elements 1 and 3 also count as parts of the GMDSS operator and maintainer licens
 | **Pool size** | 144 questions | 600 questions | 300 questions |
 | **Pool structure** | 4 subelements, 24 key topics | 17 subelements, 100 key topics | 6 subelements, 50 key topics |
 | **Questions on the exam** | 24 | 100 | 50 |
-| **Passing score** | 18 correct (75%) | 75 correct (75%) | 38 correct (75%) |
+| **Passing score** | 18 correct (75%) | 75 correct (75%) | 38 correct (76%; 75% min.) |
 | **Figures in pool** | none | 17 | 12 |
 | **Pool dated** | 2009-06-25 | 2009-06-25 | 2009-06-25, revised 2024-03-06 |
 
@@ -51,13 +51,13 @@ A sensible order is Element 1, then Element 3, then Element 8. The Element 3 mat
 
 The rules below come from 47 CFR Part 13; always confirm current procedures with the FCC before you test.
 
-1. **Eligibility.** Applicants generally must be legally eligible for employment in the United States and able to communicate in spoken English by telephone, and must not hold a suspended license. Physical disability does not bar you from testing.
+1. **Eligibility.** Applicants generally must be legally eligible for employment in the United States, able to transmit and receive spoken English messages by telephone, and must not hold a revoked or suspended commercial operator license or be the subject of an ongoing suspension proceeding. Physical disability does not automatically bar you from testing; restrictive endorsements can address qualifying waivers.
 2. **Take the exam.** Exams are given by FCC-authorized Commercial Operator License Examination Managers (COLEMs). Bring a photo ID, your FCC Registration Number (FRN), and a calculator suitable for the exam rules your COLEM states.
 3. **Receive your results.** The COLEM reports results and issues a proof-of-passing certificate within three business days of the exam. That certificate stays valid for 365 days.
 4. **Application.** The application (FCC Form 605) is filed electronically through the FCC Universal Licensing System, often by the COLEM on your behalf.
 5. **Keep an email address on file.** The FCC sends electronic correspondence to the address in your record.
 6. **Term.** MROP, GROL, and the related commercial licenses are issued for the lifetime of the holder. The Ship Radar Endorsement follows the underlying license.
-7. **Interim authority.** An existing commercial licensee with a valid proof of passing for an additional license may exercise temporary conditional authority for up to 90 days while the application is pending.
+7. **Interim authority.** Once the FCC receives a qualifying application accompanied by valid proof-of-passing certificates from the previous 365 days, the applicant (provided no commercial operator license is revoked, suspended, or under an ongoing suspension proceeding) may exercise temporary conditional operating authority for up to 90 days from receipt while the application is pending; existing licensees applying for another class hold similar pending-application authority.
 
 ## How to Use This Guide
 

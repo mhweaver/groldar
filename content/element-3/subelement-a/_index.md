@@ -4,7 +4,7 @@ element: 3
 subelement: "A"
 subelement_title: "Principles"
 weight: 1
-status: "draft"
+status: "fact-checked"
 summary: "The physical behavior of electric and magnetic fields, real-world conductors and dielectrics, semiconductor junctions, AC waveforms, and power transfer that underpins every circuit in Element 3."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement A: Key Topics 1–8)"

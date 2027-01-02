@@ -5,7 +5,7 @@ subelement: "O"
 subelement_title: "RADAR"
 key_topic: 92
 weight: 92
-status: "draft"
+status: "fact-checked"
 summary: "Marine RADAR range-scale pairing rules relating short, medium, and long range to pulse width and pulse repetition rate."
 questions:
   - "3-92O1"
@@ -34,7 +34,7 @@ Accordingly, at short ranges a radar uses a **narrow pulse width and fast repeti
 ### 2. Long Ranges (Open Ocean Search): Wide Pulse Width & Slow Repetition Rate
 At long range (24 to 48+ miles), returning microwave echoes weaken sharply with the fourth power of distance ($1/R^4$) and require hundreds of microseconds for the round trip ($48\text{ NM} \times 12.346\ \mu\text{s/NM} \approx 593\ \mu\text{s}$):
 - **Wide Pulse Width (e.g., $1.0\ \mu\text{s}$):** Delivers $20\times$ more total RF energy per burst onto distant coastlines and vessels, raising average power without exceeding magnetron peak limits so faint echoes rise above receiver noise.
-- **Slow Pulse Repetition Rate (e.g., $500\text{ pps}$):** Provides a $2{,}000\ \mu\text{s}$ ($2\text{ ms}$) quiet listening window between bursts so distant echoes return before the next pulse fires—preventing confusing second-time-around false echoes while keeping the magnetron's average duty cycle (introduced in [Pulse Modulation]({{< relref "/element-3/kt-59-pulse-modulation.md" >}})) within safe thermal limits.
+- **Slow Pulse Repetition Rate (e.g., $500\text{ pps}$):** Provides a $2{,}000\ \mu\text{s}$ ($2\text{ ms}$) pulse-to-pulse interval ($1{,}999\ \mu\text{s}$ quiet listening window after a $1.0\ \mu\text{s}$ pulse) so distant echoes return before the next pulse fires—preventing confusing second-time-around false echoes while keeping the magnetron's average duty cycle (introduced in [Pulse Modulation]({{< relref "/element-3/kt-59-pulse-modulation.md" >}})) within safe thermal limits.
 
 Accordingly, at long ranges a radar uses a **wide pulse width and slow repetition rates** {{< q "3-92O4" >}}.
 

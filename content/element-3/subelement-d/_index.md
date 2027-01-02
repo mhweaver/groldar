@@ -4,7 +4,7 @@ element: 3
 subelement: "D"
 subelement_title: "Circuits"
 weight: 4
-status: "draft"
+status: "fact-checked"
 summary: "How resonant RLC tanks, negative-feedback op-amps, PLL/VCO/DDS synthesizers, and mixers combine discrete components into reusable radio circuit blocks—and how to trace faults on real schematics."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement D: Key Topics 29–32)"

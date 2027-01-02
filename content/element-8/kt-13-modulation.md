@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 13
 weight: 13
-status: "draft"
+status: "fact-checked"
 summary: "Line-type marine radar pulse modulators: PFN pulse duration and shape, SCR and thyratron switching, step-up pulse transformer cathode drive, and FCC modulation frequency spec."
 questions:
   - "8-13B1"

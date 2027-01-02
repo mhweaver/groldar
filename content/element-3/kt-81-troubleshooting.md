@@ -5,7 +5,7 @@ subelement: "L"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 81
 weight: 81
-status: "draft"
+status: "fact-checked"
 summary: "SSB carrier leak faults, .01 µF RF bypass caps, laptop programming, SDR built-in self-test, DSC GPS verification, and 9-digit MMSI activation."
 questions:
   - "3-81L1"
@@ -32,7 +32,7 @@ If keying a $150\text{-watt}$ marine SSB HF transceiver with no voice modulation
 When a rooftop repeater or high-power dispatch base station operates in an office tower, stray VHF/UHF RF energy can couple into nearby analog building controls—such as an **elevator motor/tachometer speed feedback circuit**—where semiconductor junctions rectify the stray RF into a spurious DC offset that disrupts elevator speed control.
 
 Shunting high-frequency RF energy out of low-frequency tachometer wiring without disturbing normal control signals calls for a small non-polarized ceramic **RF bypass capacitor** across the affected leads:
-- A compact **$0.01\ \mu\text{F}$ ceramic disc capacitor** has low lead inductance and presents a near-zero-ohm RF path ($X_C \approx 0.1\ \Omega$ at 150 MHz) while appearing open to the elevator's low-frequency tachometer signal.
+- A compact **$0.01\ \mu\text{F}$ ceramic disc capacitor** has low lead inductance and presents a low-reactance RF path (ideal $X_C \approx 0.1\ \Omega$ at 150 MHz with short leads) while appearing open to the elevator's low-frequency tachometer signal.
 - By contrast, a bulky $200\ \mu\text{F}$ electrolytic capacitor would load down the tachometer signal itself and exhibits high internal inductance (ESL) that renders it ineffective at VHF.
 
 Therefore, **a common potential fix when a building's elevator tachometer experiences interference from a nearby radio system is to add a .01 µF capacitor across the motor/tachometer leads** {{< q "3-81L2" >}}.

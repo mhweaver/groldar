@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 50
 weight: 50
-status: "draft"
+status: "fact-checked"
 summary: "Shipboard RADAR technician safety: discharging HV capacitors, flammable cargo clearance, CRT implosion PPE, and ESD grounding against latent failures."
 questions:
   - "8-50F1"

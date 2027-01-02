@@ -52,7 +52,7 @@ def build() -> str:
         f'  <rect x="48" y="298" width="240" height="70" rx="7" fill="{TEAL}" fill-opacity="0.08" stroke="{TEAL}" stroke-width="1.5"/>',
         text(168, 320, "How AFC Locks the Klystron", size=10.4, weight="700", fill=TEAL, anchor="middle"),
         text(168, 338, "Keeps LO on frequency constantly", size=9.4, fill=INK, anchor="middle"),
-        text(168, 354, "to track magnetron drift (8-21C1)", size=9.0, fill=MUTED, anchor="middle"),
+        text(168, 354, "to track magnetron drift (8-21C5)", size=9.0, fill=MUTED, anchor="middle"),
 
         # Right Panel: LO Device Options
         panel(554, 72, 302, 314, "RADAR LO Device Options", "Tube vs. solid-state sources (8-21C2–C4)"),
@@ -67,7 +67,7 @@ def build() -> str:
         text(705, 288, "Gunn Diode", size=13, weight="700", fill=TEAL, anchor="middle"),
         text(705, 307, "Modern Solid-State Oscillator", size=10, fill=INK, anchor="middle"),
         text(705, 325, "Compact, low-voltage, reliable", size=9.2, fill=MUTED, anchor="middle"),
-        text(705, 344, "8-21C2, 8-21C4", size=9.2, weight="600", fill=TEAL, anchor="middle"),
+        text(705, 344, "8-21C4", size=9.2, weight="600", fill=TEAL, anchor="middle"),
     ]
     return svg_doc(
         w, h,

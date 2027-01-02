@@ -70,24 +70,26 @@
   <rect x="618" y="194" width="278" height="206" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="634" y="218" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Pierce Oscillator</text>
   <text x="634" y="235" font-size="11.5" fill="var(--svg-muted, #526277)">Quartz crystal reference (3-43F3)</text>
-<line x1="684" y1="264" x2="824" y2="264" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+<line x1="684" y1="274" x2="736" y2="274" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+<line x1="736" y1="258" x2="736" y2="290" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+<rect x="742" y="262" width="24" height="24" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
+<line x1="772" y1="258" x2="772" y2="290" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
+<line x1="772" y1="274" x2="824" y2="274" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <text x="754" y="250" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">XTAL</text>
+<line x1="684" y1="274" x2="684" y2="306" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+<line x1="672" y1="306" x2="696" y2="306" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+<line x1="672" y1="313" x2="696" y2="313" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+<line x1="684" y1="313" x2="684" y2="344" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="664" y="314" font-size="10" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="end">C1</text>
+<line x1="824" y1="274" x2="824" y2="306" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+<line x1="812" y1="306" x2="836" y2="306" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+<line x1="812" y1="313" x2="836" y2="313" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
+<line x1="824" y1="313" x2="824" y2="344" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="844" y="314" font-size="10" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">C2</text>
 <line x1="684" y1="344" x2="824" y2="344" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
-<line x1="754" y1="264" x2="754" y2="288" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
-<line x1="736" y1="288" x2="772" y2="288" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
-<rect x="742" y="294" width="24" height="20" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
-<line x1="736" y1="320" x2="772" y2="320" stroke="var(--svg-amber, #b45309)" stroke-width="2.4"/>
-<line x1="754" y1="320" x2="754" y2="344" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
-  <text x="782" y="308" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="start">XTAL</text>
-<line x1="684" y1="264" x2="684" y2="300" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
-<line x1="672" y1="300" x2="696" y2="300" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
-<line x1="672" y1="307" x2="696" y2="307" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
-<line x1="684" y1="307" x2="684" y2="344" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
-  <text x="662" y="308" font-size="10" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="end">C1</text>
-<line x1="824" y1="264" x2="824" y2="300" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
-<line x1="812" y1="300" x2="836" y2="300" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
-<line x1="812" y1="307" x2="836" y2="307" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2"/>
-<line x1="824" y1="307" x2="824" y2="344" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
-  <text x="842" y="308" font-size="10" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">C2</text>
+<line x1="754" y1="344" x2="754" y2="352" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+<line x1="744" y1="352" x2="764" y2="352" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+<line x1="748" y1="356" x2="760" y2="356" stroke="var(--svg-ink, #1b2430)" stroke-width="1.4"/>
   <text x="757" y="372" font-size="11.5" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Crystal-controlled stability</text>
   <text x="757" y="388" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">No tuned inductor required</text>
 </svg>

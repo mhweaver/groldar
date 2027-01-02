@@ -4,7 +4,7 @@ element: 8
 subelement: "C"
 subelement_title: "Receiving Systems"
 weight: 3
-status: "draft"
+status: "fact-checked"
 summary: "Following faint returning radar echoes from the duplexer to the video output—linking crystal mixers, AFC-locked local oscillators, logarithmic IF strips, Sea Clutter (STC), clean power, and clutter rejection."
 sources:
   - "2009 FCC Commercial Element 8 Question Pool (updated 6 March 2024; Subelement C: Key Topics 19–28)"
@@ -19,7 +19,7 @@ Microseconds after the transmitter sends a high-power microwave pulse out to sea
 Walk through the receiver block by block to see how every stage compensates for the harsh realities of microwave radar:
 
 ### 1. Immediate Down-Conversion and Frequency Lock (KT 19, KT 20, KT 21, KT 24)
-Unlike HF or VHF communications receivers, classic shipboard marine radars omit a high-power RF front-end amplifier and route weak microwave echoes straight from the duplexer into a low-noise **first-detector mixer** built from silicon crystal or PIN diodes ([Receiving Systems]({{< relref "/element-8/kt-19-receiving-systems.md" >}}), [Mixers]({{< relref "/element-8/kt-20-mixers.md" >}}); Figure 8A1 Block 49 and Figure 8C9). That mixer beats the echo against a microwave **local oscillator**—either a cavity-tuned **reflex klystron** (Figure 8A1 Block 48) or a solid-state **Gunn diode** ([Local Oscillators]({{< relref "/element-8/kt-21-local-oscillators.md" >}})).
+Unlike HF or VHF communications receivers, classic shipboard marine radars omit a front-end RF amplifier and route weak microwave echoes straight from the duplexer into a low-noise **first-detector mixer** built from silicon crystal or PIN diodes ([Receiving Systems]({{< relref "/element-8/kt-19-receiving-systems.md" >}}), [Mixers]({{< relref "/element-8/kt-20-mixers.md" >}}); Figure 8A1 Block 49 and Figure 8C9). That mixer beats the echo against a microwave **local oscillator**—either a cavity-tuned **reflex klystron** (Figure 8A1 Block 48) or a solid-state **Gunn diode** ([Local Oscillators]({{< relref "/element-8/kt-21-local-oscillators.md" >}})).
 
 Because a high-power cavity magnetron drifts in frequency as it warms up or ages, a fixed local oscillator would quickly drift outside the IF passband and blind the radar. **Automatic Frequency Control (AFC)** ([Automatic Frequency Control - AFC]({{< relref "/element-8/kt-24-automatic-frequency-control-afc.md" >}}); Block 50) closes that loop: a discriminator compares a tiny sample of the magnetron pulse against the local oscillator and continuously steers the LO's repeller or tuning voltage so the difference stays locked on the exact IF center frequency.
 

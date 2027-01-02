@@ -5,7 +5,7 @@ subelement: "Q"
 subelement_title: "SAFETY"
 key_topic: 100
 weight: 100
-status: "draft"
+status: "fact-checked"
 summary: "Station and workshop safety: lightning grounding, shorted-stub protectors, GFCI shock protection, eye protection, and electrical fires."
 questions:
   - "3-100Q1"

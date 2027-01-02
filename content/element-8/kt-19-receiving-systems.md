@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 19
 weight: 19
-status: "draft"
+status: "fact-checked"
 summary: "Shipboard microwave radar receiver architecture: no front-end RF power amp, logarithmic non-saturating IF, video amp to display, and digital decision thresholds."
 questions:
   - "8-19C1"
@@ -34,7 +34,7 @@ Instead, incoming microwave echoes leave the TR duplexer and enter the passive c
 ## Logarithmic Receivers, Video Amplifiers, and Digital Decision Circuitry
 
 ### Logarithmic Receivers and Dynamic Range
-A nearby steel breakwater or heavy rain squall can reflect an echo $1{,}000{,}000$ times stronger ($60\text{–}100\text{ dB}$) than a small harbor buoy. In an ordinary *linear* amplifier, that strong close-in return drives the stage into saturation and clips the waveform flat, masking weaker targets embedded in rain or sea clutter.
+A nearby steel breakwater or heavy rain squall can reflect an echo $1{,}000{,}000$ times stronger in power ($60\text{ dB}$)—with total scene dynamic ranges often reaching $60\text{–}100\text{ dB}$—than a small harbor buoy. In an ordinary *linear* amplifier, that strong close-in return drives the stage into saturation and clips the waveform flat, masking weaker targets embedded in rain or sea clutter.
 
 A **logarithmic receiver**—built from cascaded log-IF detector/amplifier stages—applies high gain to weak distant echoes while compressing massive close-in returns logarithmically. Across their wide operating range, **logarithmic receivers cannot be saturated** {{< q "8-19C2" >}} (though a direct magnetron blast can still physically damage front-end components if the TR tube fails).
 

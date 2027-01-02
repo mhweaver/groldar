@@ -5,7 +5,7 @@ subelement: "N"
 subelement_title: "Marine"
 key_topic: 89
 weight: 89
-status: "draft"
+status: "fact-checked"
 summary: "NMEA 0183 Talker shield grounding compared with NMEA 2000 bi-directional multi-TX/RX backbone design and power limits."
 questions:
   - "3-89N1"
@@ -33,7 +33,7 @@ Replacing individual point-to-point NMEA 0183 wire pairs, **NMEA 2000** (built o
 
 1. **Bi-Directional Multi-Talker Network:** Unlike single-talker NMEA 0183, **NMEA 2000** is a **bi-directional, multi-transmitter, multi-receiver network** {{< q "3-89N1" >}}, allowing chartplotters, radars, GPS receivers, AIS units, and VHF radios to transmit and receive shared data simultaneously over the same backbone.
 2. **Backbone Fault Tolerance:** Because each instrument connects via a parallel **T-connector drop cable** rather than daisy-chaining the bus through internal electronics, a failed or unplugged depth gauge or GPS receiver leaves the main backbone electrically continuous and properly terminated at both ends. In NMEA 2000 network topology, **if one device in line fails, there is no interruption to all other devices** {{< q "3-89N3" >}}.
-3. **Load Equivalence Number (`LEN`):** Every NMEA 2000 device specifies a **Load Equivalence Number (LEN)** on its label so installers can budget backbone DC current within cable ampacity limits (typically 3 A for Micro/Light cable or 8 A for Mid/Heavy cable). By specification, a **LEN of 1 equals 50 mA** of current consumption {{< q "3-89N4" >}}, rounded up (so a 75 mA sensor carries `LEN = 2`, budgeting 100 mA).
+3. **Load Equivalence Number (`LEN`):** Every NMEA 2000 device specifies a **Load Equivalence Number (LEN)** on its label so installers can budget backbone DC current within cable ampacity limits (typically 3 A for Micro/Light, 4 A for Mid, or 8 A for Mini/Heavy cable). By specification, a **LEN of 1 equals 50 mA** of current consumption {{< q "3-89N4" >}}, rounded up (so a 75 mA sensor carries `LEN = 2`, budgeting 100 mA).
 4. **Powering a Single-Location Network:** On large vessels with instruments spanning bow to stern, installers inject 12 V power near the electrical midpoint of the backbone to halve voltage drop. When **all devices are located in a single area**—such as a compact bridge helm console—an **end-powered network** may be used {{< q "3-89N5" >}}, inserting the 12 V power tee at one end of the short backbone.
 5. **Maximum Backbone Voltage Drop:** NMEA 2000 devices operate nominally from 9 V to 16 V DC, so cabling plans cap total DC voltage drop from the power insertion point to the farthest segment to preserve operating margin when battery voltage sags during engine cranking. Specifically, a maximum voltage drop of **1.5 volts at the end of the last segment** satisfies NMEA 2000 network cabling plans {{< q "3-89N6" >}}.
 

@@ -32,11 +32,11 @@
   <text x="284" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Moderate magnetic field</text>
   <circle cx="380" cy="186" r="36" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" stroke-dasharray="6 4"/>
   <circle cx="380" cy="186" r="54" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" stroke-dasharray="6 4"/>
-  <path d="M 344 188 L 344 182" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#cf-arr-teal)"/>
-  <path d="M 434 184 L 434 190" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#cf-arr-teal)"/>
+  <path d="M 344 184 L 344 190" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#cf-arr-teal)"/>
+  <path d="M 434 188 L 434 182" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2" marker-end="url(#cf-arr-teal)"/>
   <circle cx="380" cy="186" r="18" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
   <circle cx="380" cy="186" r="4.5" fill="var(--svg-surface, #ffffff)"/>
-  <text x="380" y="280" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Current out of page (dot)</text>
+  <text x="380" y="280" font-size="11.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Current out of page (dot · CCW)</text>
   <rect x="516" y="62" width="224" height="238" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="532" y="86" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. High Current (2I)</text>
   <text x="532" y="103" font-size="11.5" fill="var(--svg-muted, #526277)">Stronger, denser flux field</text>
@@ -44,8 +44,8 @@
   <circle cx="586" cy="186" r="39" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.2"/>
   <circle cx="586" cy="186" r="50" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.9"/>
   <circle cx="586" cy="186" r="60" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
-  <path d="M 547 188 L 547 182" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#cf-arr-accent)"/>
-  <path d="M 636 184 L 636 190" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#cf-arr-accent)"/>
+  <path d="M 547 184 L 547 190" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#cf-arr-accent)"/>
+  <path d="M 636 188 L 636 182" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" marker-end="url(#cf-arr-accent)"/>
   <circle cx="586" cy="186" r="17" fill="var(--svg-accent, #0f4c81)" stroke="var(--svg-ink, #1b2430)" stroke-width="1.5"/>
   <circle cx="586" cy="186" r="4.5" fill="var(--svg-surface, #ffffff)"/>
   <circle cx="692" cy="186" r="20" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>

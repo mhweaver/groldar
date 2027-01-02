@@ -5,7 +5,7 @@ subelement: "E"
 subelement_title: "Digital Logic"
 key_topic: 38
 weight: 38
-status: "draft"
+status: "fact-checked"
 summary: "Semiconductor memory types (RAM, DRAM refresh, non-volatile ROM), program/I/O terminology, and calculating memory cells from address and data pins."
 questions:
   - "3-38E1"
@@ -29,7 +29,7 @@ A processor needs temporary working memory where it can rapidly read and write v
 ### 2. DRAM (Dynamic Random-Access Memory) — Periodic Refresh Required
 RAM is built in two primary physical technologies:
 - **SRAM (Static RAM):** Uses multi-transistor [flip-flop]({{< relref "/element-3/kt-36-flip-flops.md" >}}) latches for each bit. It is fast and holds data automatically while power remains applied, though it is larger and more expensive per megabyte.
-- **DRAM (Dynamic RAM):** Stores each bit as an electric charge on a microscopic **capacitor** paired with a single MOSFET switch. Because microscopic capacitors leak charge within milliseconds, support circuitry must read and rewrite every row hundreds of times per second. Thus, **DRAM (Dynamic Random-Access Memory) is the random-accessed semiconductor memory IC that must be refreshed periodically to maintain reliable data storage in its memory matrix** {{< q "3-38E6" >}}.
+- **DRAM (Dynamic RAM):** Stores each bit as an electric charge on a microscopic **capacitor** paired with a single MOSFET switch. Because microscopic capacitors leak charge within milliseconds, support circuitry must read and rewrite every row dozens to hundreds of times per second. Thus, **DRAM (Dynamic Random-Access Memory) is the random-accessed semiconductor memory IC that must be refreshed periodically to maintain reliable data storage in its memory matrix** {{< q "3-38E6" >}}.
 
 ### 3. ROM (Read-Only Memory) — Fixed Permanent Firmware
 When a marine VHF radio or aircraft NAV/COMM unit powers on, its processor must immediately initialize the synthesizer, scan the keypad, and enforce legal frequency bands—even after sitting unpowered for years. That permanent firmware resides in **non-volatile** read-only memory: **ROM (Read-Only Memory) is the semiconductor IC that has a fixed pattern of digital data stored in its memory matrix** {{< q "3-38E2" >}} (either mask-programmed during manufacture or stored in field-programmable variants such as PROM, EPROM, EEPROM, and Flash).

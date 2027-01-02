@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 29
 weight: 29
-status: "draft"
+status: "fact-checked"
 summary: "Classic 10–50 kV CRT with aquadag coating, clocked raster-scan geometry with address bus, and >200 PPI LCD molecular alignment."
 questions:
   - "8-29D1"

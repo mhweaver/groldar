@@ -73,26 +73,29 @@ def build() -> str:
 
         # Card 3: Pierce
         panel(618, 194, 278, 206, "3. Pierce Oscillator", "Quartz crystal reference (3-43F3)"),
-        f'<line x1="684" y1="264" x2="824" y2="264" stroke="{INK}" stroke-width="1.8"/>',
+        # Horizontal crystal bridging C1 (left) and C2 (right)
+        f'<line x1="684" y1="274" x2="736" y2="274" stroke="{INK}" stroke-width="1.8"/>',
+        f'<line x1="736" y1="258" x2="736" y2="290" stroke="{AMBER}" stroke-width="2.4"/>',
+        f'<rect x="742" y="262" width="24" height="24" fill="{SURFACE}" stroke="{AMBER}" stroke-width="2"/>',
+        f'<line x1="772" y1="258" x2="772" y2="290" stroke="{AMBER}" stroke-width="2.4"/>',
+        f'<line x1="772" y1="274" x2="824" y2="274" stroke="{INK}" stroke-width="1.8"/>',
+        text(754, 250, "XTAL", size=11, weight="700", fill=AMBER, anchor="middle"),
+        # Load capacitors to common ground
+        f'<line x1="684" y1="274" x2="684" y2="306" stroke="{INK}" stroke-width="1.6"/>',
+        f'<line x1="672" y1="306" x2="696" y2="306" stroke="{TEAL}" stroke-width="2.2"/>',
+        f'<line x1="672" y1="313" x2="696" y2="313" stroke="{TEAL}" stroke-width="2.2"/>',
+        f'<line x1="684" y1="313" x2="684" y2="344" stroke="{INK}" stroke-width="1.6"/>',
+        text(664, 314, "C1", size=10, fill=TEAL, anchor="end"),
+        f'<line x1="824" y1="274" x2="824" y2="306" stroke="{INK}" stroke-width="1.6"/>',
+        f'<line x1="812" y1="306" x2="836" y2="306" stroke="{TEAL}" stroke-width="2.2"/>',
+        f'<line x1="812" y1="313" x2="836" y2="313" stroke="{TEAL}" stroke-width="2.2"/>',
+        f'<line x1="824" y1="313" x2="824" y2="344" stroke="{INK}" stroke-width="1.6"/>',
+        text(844, 314, "C2", size=10, fill=TEAL),
+        # Ground rail and symbol
         f'<line x1="684" y1="344" x2="824" y2="344" stroke="{INK}" stroke-width="1.8"/>',
-        # Crystal symbol
-        f'<line x1="754" y1="264" x2="754" y2="288" stroke="{INK}" stroke-width="1.8"/>',
-        f'<line x1="736" y1="288" x2="772" y2="288" stroke="{AMBER}" stroke-width="2.4"/>',
-        f'<rect x="742" y="294" width="24" height="20" fill="{SURFACE}" stroke="{AMBER}" stroke-width="2"/>',
-        f'<line x1="736" y1="320" x2="772" y2="320" stroke="{AMBER}" stroke-width="2.4"/>',
-        f'<line x1="754" y1="320" x2="754" y2="344" stroke="{INK}" stroke-width="1.8"/>',
-        text(782, 308, "XTAL", size=11, weight="700", fill=AMBER),
-        # Load capacitors
-        f'<line x1="684" y1="264" x2="684" y2="300" stroke="{INK}" stroke-width="1.6"/>',
-        f'<line x1="672" y1="300" x2="696" y2="300" stroke="{TEAL}" stroke-width="2"/>',
-        f'<line x1="672" y1="307" x2="696" y2="307" stroke="{TEAL}" stroke-width="2"/>',
-        f'<line x1="684" y1="307" x2="684" y2="344" stroke="{INK}" stroke-width="1.6"/>',
-        text(662, 308, "C1", size=10, fill=TEAL, anchor="end"),
-        f'<line x1="824" y1="264" x2="824" y2="300" stroke="{INK}" stroke-width="1.6"/>',
-        f'<line x1="812" y1="300" x2="836" y2="300" stroke="{TEAL}" stroke-width="2"/>',
-        f'<line x1="812" y1="307" x2="836" y2="307" stroke="{TEAL}" stroke-width="2"/>',
-        f'<line x1="824" y1="307" x2="824" y2="344" stroke="{INK}" stroke-width="1.6"/>',
-        text(842, 308, "C2", size=10, fill=TEAL),
+        f'<line x1="754" y1="344" x2="754" y2="352" stroke="{INK}" stroke-width="1.6"/>',
+        f'<line x1="744" y1="352" x2="764" y2="352" stroke="{INK}" stroke-width="1.6"/>',
+        f'<line x1="748" y1="356" x2="760" y2="356" stroke="{INK}" stroke-width="1.4"/>',
         text(757, 372, "Crystal-controlled stability", size=11.5, weight="600", fill=AMBER, anchor="middle"),
         text(757, 388, "No tuned inductor required", size=10.5, fill=MUTED, anchor="middle"),
     ]

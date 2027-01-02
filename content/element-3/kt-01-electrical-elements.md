@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Principles"
 key_topic: 1
 weight: 1
-status: "draft"
+status: "fact-checked"
 summary: "Energy storage in Joules across capacitors and inductors, electrical power in watts, inductive reactance (XL = 2πfL), and the AC power triangle."
 questions:
   - "3-1A1"

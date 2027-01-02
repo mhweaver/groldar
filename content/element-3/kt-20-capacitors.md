@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Components"
 key_topic: 20
 weight: 20
-status: "draft"
+status: "fact-checked"
 summary: "Physical factors controlling capacitance, coupling vs. bypass capacitor roles, and schematic analysis of official FCC Figures 3C4 and 3C5."
 questions:
   - "3-20C1"
@@ -55,15 +55,15 @@ Engineers prevent this with **neutralization**: installing a small adjustable **
 
 In that same RF amplifier schematic, the DC supply feed connects to the cold RF side of the tuned tank coil, where a direct wire to chassis ground would short the power supply. Component `2` in **Figure 3C4** is a shunt capacitor wired from that supply node to chassis ground, providing a **signal ground** {{< q "3-20C3" >}} (an RF return path) while keeping the DC supply voltage intact.
 
-{{< diagram src="figures/element3/fig-3c4.png" caption="Official FCC Figure 3C4: Three-stage tuned RF amplifier. The **dashed line** bridging the base (node `1`) and the cold end of the collector tank coil marks where a small variable **neutralizing capacitor** is installed to decrease parasitic oscillations (3-20C2). Shunt capacitor **`2`** from the `Vcc` feed to chassis ground provides the RF **signal ground** (3-20C3)." >}}
+{{< diagram src="figures/element3/fig-3c4.png" caption="Official FCC Figure 3C4: Three-stage tuned RF amplifier. The **dashed line** bridging the base (node `1`) and the opposite (180° out-of-phase) end of the center-tapped collector tank coil marks where a small variable **neutralizing capacitor** is installed to decrease parasitic oscillations (3-20C2). Shunt capacitor **`2`** from the `Vcc` center-tap feed to chassis ground provides the RF **signal ground** (3-20C3)." >}}
 
 ### 2. Figure 3C5 — Audio Amplifier Bypass Capacitor & Tone Control
-**Figure 3C5** shows a multi-stage audio amplifier containing four numbered capacitors (`1`, `2`, `3`, `4`) plus a **$1\ \mu\text{F}$ capacitor wired in series with a variable potentiometer** shunting the audio signal path to ground:
+**Figure 3C5** shows a multi-stage audio amplifier with four numbered reference points (`1` at the input terminal below the `47 µF` coupling capacitor, `2` at the interstage potentiometer wiper feeding a `47 µF` coupling capacitor, `3` at the `0.1 µF` emitter bypass capacitor, and `4` at the second stage's collector node) plus a **$1\ \mu\text{F}$ capacitor** connected between collector node `4` and the wiper of the bias potentiometer wired between the `+12 V` supply rail and the second `2N3904` base:
 
 1. **Identifying the Bypass Capacitor (Component `3`):** Coupling capacitors sit in series along the horizontal signal path between input, transistor stages, and output. By contrast, **capacitor `3` in Figure 3C5** sits in **parallel across the emitter biasing resistor** to ground, functioning as a **bypass capacitor** {{< q "3-20C4" >}} that provides a low-impedance AC return around the bias resistor so audio gain stays high while DC bias stability is preserved.
-2. **Identifying the RC Tone Control ($1\ \mu\text{F}$ Capacitor + Potentiometer):** Because $X_C = \frac{1}{2\pi f C}$, the $1\ \mu\text{F}$ capacitor wired in series with the potentiometer presents much lower reactance to high-pitched (treble) audio frequencies than to low-pitched (bass) frequencies. Turning the potentiometer toward minimum resistance bleeds treble frequencies to ground through this [RC network]({{< relref "/element-3/kt-15-rc-time-constants-2.md" >}}) for a warmer sound; turning it toward maximum resistance keeps the highs in the signal path. In **Figure 3C5**, the $1\ \mu\text{F}$ capacitor is connected to a potentiometer used to adjust tone {{< q "3-20C5" >}}.
+2. **Identifying the RC Tone Control ($1\ \mu\text{F}$ Capacitor + Potentiometer):** Because $X_C = \frac{1}{2\pi f C}$, the $1\ \mu\text{F}$ capacitor presents much lower reactance to high-pitched (treble) audio frequencies than to low-pitched (bass) frequencies. Moving the potentiometer wiper toward the base feeds inverted collector signal back as **negative feedback**, attenuating treble frequencies for a warmer sound; moving it toward the `+12 V` rail shifts the capacitive path away from the base, altering the high-frequency response of this [RC network]({{< relref "/element-3/kt-15-rc-time-constants-2.md" >}}). In **Figure 3C5**, the $1\ \mu\text{F}$ capacitor is connected to a potentiometer used to adjust tone {{< q "3-20C5" >}}.
 
-{{< diagram src="figures/element3/fig-3c5.png" caption="Official FCC Figure 3C5: Multi-stage audio amplifier. Capacitor **`3`** (`0.1 µF`) wired in parallel across the `100 Ω` emitter resistor of the second `2N3904` is a **bypass capacitor** (3-20C4). The **`1 µF` capacitor** connected from node `4` to the potentiometer wiper forms a variable high-frequency shunt used to **adjust tone** (3-20C5)." >}}
+{{< diagram src="figures/element3/fig-3c5.png" caption="Official FCC Figure 3C5: Multi-stage audio amplifier. Capacitor **`3`** (`0.1 µF`) wired in parallel across the `100 Ω` emitter resistor of the second `2N3904` is a **bypass capacitor** (3-20C4). The **`1 µF` capacitor** connected from collector node `4` to the bias potentiometer wiper forms a frequency-dependent feedback and tone-control path used to **adjust tone** (3-20C5)." >}}
 
 ## Quick Exam Checkpoints
 

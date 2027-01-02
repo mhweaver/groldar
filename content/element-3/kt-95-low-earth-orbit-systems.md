@@ -5,7 +5,7 @@ subelement: "P"
 subelement_title: "Satellite"
 key_topic: 95
 weight: 95
-status: "draft"
+status: "fact-checked"
 summary: "Low Earth Orbit satellite systems: Iridium voice/data specifications and COSPAS-SARSAT 406 MHz Doppler positioning."
 questions:
   - "3-95P1"
@@ -29,7 +29,7 @@ Unlike geostationary maritime satellites covered in [INMARSAT Communications Sys
 Four baseline Iridium specifications define the system in the Element 3 pool:
 
 1. **Orbital Altitude:** Iridium satellites orbit at an altitude of **485 miles** {{< q "3-95P1" >}} (approximately 780 km—much closer to Earth than [GPS]({{< relref "/element-3/kt-98-gps.md" >}}) in Medium Earth Orbit at 12,554 miles or INMARSAT in geostationary orbit at 22,177 miles).
-2. **Telephone and Messaging Frequency Band:** For subscriber voice and messaging links, the Iridium system operates in the L-band segment from **1616 to 1626 MHz** {{< q "3-95P2" >}}.
+2. **Telephone and Messaging Frequency Band:** For subscriber voice and messaging links, the Iridium system operates in the L-band segment from **1616 to 1626 MHz** {{< q "3-95P2" >}} *(1616–1626.5 MHz in current ITU/FCC allocations)*.
 3. **Baseline Services and Data Rate:** Within the classic architecture tested on Element 3, Iridium provides **digital voice and data at 2.4 kbps** {{< q "3-95P3" >}}.
 4. **Spot-Beam Footprint Architecture:** To reuse spectrum efficiently and maintain strong link margins for small handheld antennas, each Iridium spacecraft projects a honeycomb pattern of **48 spot beams per satellite, each with a footprint 30 miles in diameter** {{< q "3-95P4" >}}.
 

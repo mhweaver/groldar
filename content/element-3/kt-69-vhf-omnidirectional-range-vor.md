@@ -5,7 +5,7 @@ subelement: "K"
 subelement_title: "Aircraft"
 key_topic: 69
 weight: 69
-status: "draft"
+status: "fact-checked"
 summary: "VOR azimuth navigation using phase difference between a 30 Hz FM reference and a rotating AM variable signal referenced to Magnetic North."
 questions:
   - "3-69K1"

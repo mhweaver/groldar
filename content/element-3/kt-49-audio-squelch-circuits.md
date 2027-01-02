@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 49
 weight: 49
-status: "draft"
+status: "fact-checked"
 summary: "FM pre-emphasis and de-emphasis, noise/CTCSS/DCS squelch mechanisms, and DSP adaptive filtering and autocorrelation."
 questions:
   - "3-49F1"

@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 2
 weight: 2
-status: "draft"
+status: "fact-checked"
 summary: "One-way (6.17 µs/NM) vs. round-trip RADAR mile (12.34 µs/NM) propagation constants, metric 150 m/µs ranging, and echo-delay calculations."
 questions:
   - "8-2A1"

@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Circuits"
 key_topic: 31
 weight: 31
-status: "draft"
+status: "fact-checked"
 summary: "Phase-locked loops (PLLs), varactor-tuned VCOs, direct digital synthesizers (DDS), broadband phase noise vs. spurs, and unfiltered mixer products."
 questions:
   - "3-31D1"

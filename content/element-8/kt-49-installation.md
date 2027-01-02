@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Installation, Maintenance & Repair"
 key_topic: 49
 weight: 49
-status: "draft"
+status: "fact-checked"
 summary: "Shipboard RADAR installation standards: unshadowed mast location, straight non-horizontal waveguide runs, S-band coax balance, and EMI grounding/bonding/shielding."
 questions:
   - "8-49F1"

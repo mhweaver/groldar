@@ -5,7 +5,7 @@ subelement: "K"
 subelement_title: "Aircraft"
 key_topic: 68
 weight: 68
-status: "draft"
+status: "fact-checked"
 summary: "Aviation DME slant-range geometry, 962–1213 MHz pulse round-trip timing, built-in 50 µs reply delay, and VOR/LOC channel pairing."
 questions:
   - "3-68K1"
@@ -19,7 +19,7 @@ sources:
   - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
 ---
 
-**Distance Measuring Equipment (DME)** is a UHF pulse-ranging navigation aid used aboard commercial aircraft under **47 CFR Part 87** to measure continuous nautical-mile distance to a ground VORTAC, VOR/DME, or runway localizer station. Whereas passive navigation receivers only listen to ground broadcasts, DME operates as an active two-way transponder link whose round-trip pulse timing resembles secondary [RADAR]({{< relref "/element-3/kt-90-radar-theory.md" >}}).
+**Distance Measuring Equipment (DME)** is a UHF pulse-ranging navigation aid used aboard commercial aircraft under **47 CFR Part 87** to measure continuous nautical-mile distance to a ground VORTAC, VOR/DME, or ILS/DME station. Whereas passive navigation receivers only listen to ground broadcasts, DME operates as an active two-way transponder link whose round-trip pulse timing resembles secondary [RADAR]({{< relref "/element-3/kt-90-radar-theory.md" >}}).
 
 ## How DME Measures Distance: Round-Trip Time and Slant Range
 
@@ -45,7 +45,7 @@ Pilots do not need to tune 1,000 MHz DME channels manually, because every civil 
 ### 3. Why the Ground Station Has a Built-In 50-Microsecond Reply Delay
 When an aircraft passes within a few hundred feet of a DME ground station, round-trip RF travel time drops below $1\ \mu\text{s}$. Without a delay, the ground reply pulse would arrive back at the aircraft before its own transmitter finished ringing and switched from transmit back to receive.
 
-To guarantee clean separation between interrogation and reply even directly overhead the station, every ground DME transponder inserts a standardized **$50\text{-microsecond}$ fixed turnaround delay** (which the airborne receiver subtracts before displaying nautical miles). The DME ground station includes this built-in delay between receiving an interrogation and transmitting the reply specifically to allow **operation at close range** {{< q "3-68K3" >}}.
+To guarantee clean separation between interrogation and reply even directly overhead the station, every ground DME transponder inserts a standardized **$50\text{-microsecond}$ fixed turnaround delay** (on standard X-mode channels; Y-mode channels delay the first pulse by $56\ \mu\text{s}$ and the second by $50\ \mu\text{s}$, shortening pulse spacing from $36\ \mu\text{s}$ to $30\ \mu\text{s}$), which the airborne receiver subtracts before displaying nautical miles. The DME ground station includes this built-in delay between receiving an interrogation and transmitting the reply specifically to allow **operation at close range** {{< q "3-68K3" >}}.
 
 {{< diagram src="diagrams/e3-kt68/dme-slant-range-and-delay.svg" caption="Aviation DME slant-range right triangle and 962–1213 MHz pulse timing with the built-in 50 µs ground reply delay (3-68K1–3-68K6)." >}}
 

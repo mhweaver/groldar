@@ -5,7 +5,7 @@ subelement: "G"
 subelement_title: "Transmitters"
 key_topic: 54
 weight: 54
-status: "draft"
+status: "fact-checked"
 summary: "L, Pi, and Pi-L RF output impedance-matching networks, resonance (X_C = X_L), and harmonic suppression."
 questions:
   - "3-54G1"

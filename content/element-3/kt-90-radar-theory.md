@@ -5,7 +5,7 @@ subelement: "O"
 subelement_title: "RADAR"
 key_topic: 90
 weight: 90
-status: "draft"
+status: "fact-checked"
 summary: "SHF marine pulse RADAR fundamentals: the 12.346 µs RADAR mile, pulse width, magnetron PRR, and echo-delay ranging."
 questions:
   - "3-90O1"
@@ -36,7 +36,7 @@ Consequently, shipboard RADAR is most commonly operated in the **SHF** band {{< 
 
 ## The "RADAR Mile" Constant (12.346 µs) & Range Calculation
 
-Electromagnetic waves travel at the speed of light: approximately $161{,}875$ nautical miles per second ($299{,}792{,}458\text{ m/s}$, where $1\text{ NM} = 1{,}852\text{ m}$). A radar pulse therefore takes roughly $6.173\ \mu\text{s}$ to travel *one way* to a target 1 nautical mile away. Because the pulse must travel out to the target *and* return to the ship's antenna (a 2-nautical-mile round trip), one RADAR mile requires twice that interval:
+Electromagnetic waves travel at the speed of light: $299{,}792{,}458\text{ m/s}$, or about $161{,}875$ nautical miles per second ($1\text{ NM} = 1{,}852\text{ m}$), which gives $6.178\ \mu\text{s}$ one-way and $12.355\ \mu\text{s/NM}$ round-trip (often rounded to $12.36\ \mu\text{s/NM}$ in radar references). Using the classic rounded approximation of $162{,}000\text{ NM/s}$ yields $6.173\ \mu\text{s}$ *one way* and twice that for the 2-nautical-mile round trip—the constant used in the FCC pool:
 
 $$1\text{ RADAR Mile (Round-Trip)} = 2 \times 6.173\ \mu\text{s} = \mathbf{12.346\ \mu\text{s/NM}}$$
 

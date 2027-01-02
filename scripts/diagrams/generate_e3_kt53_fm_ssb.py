@@ -64,7 +64,7 @@ def build() -> str:
         f'  <polygon points="380,344 404,322 404,344" fill="{AMBER}" fill-opacity="0.45" stroke="{AMBER}" stroke-width="1.2"/>',
         f'  <line x1="411" y1="344" x2="411" y2="320" stroke="{RED}" stroke-width="1.4" stroke-dasharray="3,2"/>',
         f'  <polygon points="418,344 418,322 442,344" fill="{TEAL}" fill-opacity="0.45" stroke="{TEAL}" stroke-width="1.2"/>',
-        text(411, 314, "DSB-SC (3-53G5)", size=9.5, weight="700", fill=INK, anchor="middle"),
+        text(411, 314, "DSB-SC (3-53G6)", size=9.5, weight="700", fill=INK, anchor="middle"),
         text(411, 374, "LSB + USB", size=9.5, fill=MUTED, anchor="middle"),
 
         # Crystal Sideband Filter
@@ -77,7 +77,7 @@ def build() -> str:
         f'  <line x1="620" y1="356" x2="726" y2="356" stroke="{TEAL}" stroke-width="2" marker-end="url(#e3k53-arr-teal)"/>',
         f'  <line x1="640" y1="344" x2="706" y2="344" stroke="{GRID}" stroke-width="1.2"/>',
         f'  <polygon points="673,344 673,322 699,344" fill="{TEAL}" fill-opacity="0.55" stroke="{TEAL}" stroke-width="1.4"/>',
-        text(673, 314, "SSB (3-53G6)", size=9.5, weight="700", fill=TEAL, anchor="middle"),
+        text(673, 314, "SSB (3-53G5)", size=9.5, weight="700", fill=TEAL, anchor="middle"),
         text(673, 374, "USB Only", size=9.5, fill=MUTED, anchor="middle"),
 
         # Mixer & Linear PA

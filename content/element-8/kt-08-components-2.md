@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 8
 weight: 8
-status: "draft"
+status: "fact-checked"
 summary: "Gunn diode vs. reflex klystron microwave local oscillators, valid ADC topologies, and CMOS vs. TTL power consumption at high frequency."
 questions:
   - "8-8A1"

@@ -5,7 +5,7 @@ subelement: "O"
 subelement_title: "RADAR"
 key_topic: 93
 weight: 93
-status: "draft"
+status: "fact-checked"
 summary: "Rectangular waveguides, probe and J-hook coupling, slotted waveguide array scanners, gain vs. beamwidth, and dish frequency doubling."
 questions:
   - "3-93O1"

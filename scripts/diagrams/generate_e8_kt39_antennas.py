@@ -45,13 +45,13 @@ def build() -> str:
 
         # Bottom Left: Short Antenna (Wide Beam)
         panel(24, 266, 416, 150, "2a. Short Antenna → Wide Beamwidth", "Poor bearing resolution — merges nearby targets"),
-        f'  <rect x="66" y="346" width="60" height="14" rx="2" fill="{CORE_STROKE}"/>',
-        f'  <path d="M 126 353 L 340 296 L 340 408 Z" fill="{RED}" fill-opacity="0.14" stroke="{RED}" stroke-width="1.5"/>',
-        f'  <circle cx="322" cy="336" r="8" fill="{AMBER}"/>',
-        f'  <circle cx="322" cy="368" r="8" fill="{AMBER}"/>',
-        f'  <ellipse cx="322" cy="352" rx="16" ry="26" fill="none" stroke="{RED}" stroke-width="1.8" stroke-dasharray="4,2"/>',
-        text(350, 348, "1 blurry", size=9.2, weight="700", fill=RED),
-        text(350, 360, "merged blip", size=9.2, fill=RED),
+        f'  <rect x="112" y="334" width="14" height="28" rx="2" fill="{CORE_STROKE}"/>',
+        f'  <path d="M 126 348 L 340 312 L 340 384 Z" fill="{RED}" fill-opacity="0.14" stroke="{RED}" stroke-width="1.5"/>',
+        f'  <circle cx="322" cy="332" r="8" fill="{AMBER}"/>',
+        f'  <circle cx="322" cy="364" r="8" fill="{AMBER}"/>',
+        f'  <ellipse cx="322" cy="348" rx="16" ry="26" fill="none" stroke="{RED}" stroke-width="1.8" stroke-dasharray="4,2"/>',
+        text(350, 344, "1 blurry", size=9.2, weight="700", fill=RED),
+        text(350, 356, "merged blip", size=9.2, fill=RED),
         text(232, 396, "Wide horizontal beam = poor bearing resolution", size=9.2, weight="600", fill=MUTED, anchor="middle"),
 
         # Bottom Right: Long Antenna (Narrow Beam)

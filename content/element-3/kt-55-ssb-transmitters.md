@@ -5,7 +5,7 @@ subelement: "G"
 subelement_title: "Transmitters"
 key_topic: 55
 weight: 55
-status: "draft"
+status: "fact-checked"
 summary: "SSB transmitter carrier cancellation and sideband filtering, linear PA requirements, 2.5:1 voice PEP-to-average ratio, and 50 Ω power math."
 questions:
   - "3-55G1"

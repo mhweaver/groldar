@@ -2,8 +2,8 @@
 title: "Element 8: Ship Radar Endorsement"
 element: 8
 weight: 8
-status: "draft"
-exam_meta: "Written exam · 50 questions · 38 correct (75%) to pass"
+status: "fact-checked"
+exam_meta: "Written exam · 50 questions · 38 correct (76%) to pass"
 summary: "Specialized theory, pulse timing, microwave transmitters and receivers, stabilized displays and ARPA, waveguides and slotted arrays, and fault diagnosis for the FCC Ship Radar Endorsement."
 sources:
   - "2009 FCC Commercial Element 8 Question Pool (approved 25 June 2009, updated 6 March 2024)"
@@ -13,7 +13,7 @@ sources:
   - "U.S. Navy NEETS Module 18 — Radar Principles (NAVEDTRA 14190)"
 ---
 
-The **Ship Radar Endorsement** authorizes a holder of a General Radiotelephone Operator License (GROL) or commercial radiotelegraph license to install, adjust, maintain, and internally repair shipboard navigation radar systems under **47 CFR § 80.169** and **47 CFR Part 13**. Earning the endorsement requires passing **Element 8**—a 50-question written examination drawn from the 300-question official FCC pool (one question per Key Topic), with **38 correct (75%)** required to pass.
+The **Ship Radar Endorsement** authorizes a holder of a General Radiotelephone Operator License (GROL), GMDSS Radio Maintainer's License, or commercial radiotelegraph license to install, adjust, maintain, and internally repair shipboard navigation radar systems under **47 CFR § 80.169** and **47 CFR Part 13**. Earning the endorsement requires passing **Element 8**—a 50-question written examination drawn from the 300-question official FCC pool (one question per Key Topic), with **38 correct (76%)** required to pass.
 
 Unlike a voice transceiver that simply moves speech from microphone to speaker, a marine radar is a **closed-loop microwave timing instrument**. Thousands of times per second, it compresses stored electrical energy into multi-kilovolt pulses, blasts kilowatts of SHF microwaves out a rotating slotted array, shields its own fragile crystal mixer during the burst, listens for billionths of a watt returning from buoys and vessels miles away, and turns microsecond echo delays and antenna bearing angles into a stabilized collision-avoidance map on the bridge. Element 8 exists separately from [Element 3]({{< relref "/element-3/_index.md" >}}) (which introduces radar basics in [Subelement O]({{< relref "/element-3/subelement-o/_index.md" >}})) because every one of those subsystems interacts tightly—and a subtle drift in timing, waveguide moisture, AFC tracking, or azimuth encoding can silently endanger a ship navigating in fog.
 

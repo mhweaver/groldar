@@ -35,19 +35,19 @@
   <rect x="612" y="174" width="116" height="44" rx="5" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
   <text x="670" y="193" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Sensing Resistors</text>
   <text x="670" y="209" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">&amp; Transistors</text>
-  <polygon points="486,184 486,230 554,207" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
-  <text x="514" y="211" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Err</text>
-  <line x1="612" y1="202" x2="542" y2="202" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#e3kt22-arr-teal)"/>
-  <polyline points="486,207 365,207 365,176" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#e3kt22-arr-accent)"/>
-  <rect x="160" y="182" width="160" height="46" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
-  <text x="240" y="202" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Zener Reference</text>
-  <text x="240" y="218" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2.4 V – 200 V+</text>
-  <polyline points="320,218 460,218 486,218" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e3kt22-arr-amber)"/>
+  <polygon points="544,180 544,226 476,203" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <text x="520" y="207" font-size="10" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Err</text>
+  <line x1="612" y1="194" x2="546" y2="194" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#e3kt22-arr-teal)"/>
+  <polyline points="476,203 365,203 365,176" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#e3kt22-arr-accent)"/>
+  <rect x="160" y="182" width="168" height="46" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="244" y="201" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Zener Reference</text>
+  <text x="244" y="217" font-size="9.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Discrete: 2.4–200 V+</text>
+  <polyline points="328,218 352,218 352,232 568,232 568,214 546,214" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e3kt22-arr-amber)"/>
   <line x1="440" y1="238" x2="440" y2="250" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
   <text x="460" y="249" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">GND / ADJ</text>
   <rect x="24" y="270" width="832" height="174" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="40" y="294" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Switching Regulator — Buck Topology (3-22C2)</text>
-  <text x="40" y="311" font-size="11.5" fill="var(--svg-muted, #526277)">Switches control device completely ON or OFF; duty cycle varies with line/load (85–95% eff.)</text>
+  <text x="40" y="311" font-size="11.5" fill="var(--svg-muted, #526277)">Switches control device completely ON or OFF; duty cycle varies with line/load (80–95% eff.)</text>
   <text x="72" y="344" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">V_in</text>
   <line x1="94" y1="340" x2="188" y2="340" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
   <rect x="188" y="318" width="146" height="44" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="2"/>
@@ -55,25 +55,27 @@
   <text x="261" y="353" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Transistor</text>
   <line x1="334" y1="340" x2="424" y2="340" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
   <circle cx="386" cy="340" r="3" fill="var(--svg-ink, #1b2430)"/>
-  <line x1="386" y1="340" x2="386" y2="394" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
-  <polygon points="376,376 396,376 386,358" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
-  <line x1="376" y1="358" x2="396" y2="358" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
-  <line x1="374" y1="394" x2="398" y2="394" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="386" y1="340" x2="386" y2="382" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <polygon points="376,370 396,370 386,354" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <line x1="376" y1="354" x2="396" y2="354" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
+  <line x1="374" y1="382" x2="398" y2="382" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="378" y1="386" x2="394" y2="386" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
   <path d="M 424 340 C 430 322 446 322 452 340 C 458 322 474 322 480 340 C 486 322 502 322 508 340 C 514 322 530 322 536 340" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
   <text x="480" y="318" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Inductor (L)</text>
   <line x1="536" y1="340" x2="680" y2="340" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
   <circle cx="596" cy="340" r="3" fill="var(--svg-ink, #1b2430)"/>
-  <line x1="596" y1="340" x2="596" y2="362" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
-  <line x1="580" y1="362" x2="612" y2="362" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
-  <line x1="580" y1="372" x2="612" y2="372" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
-  <line x1="596" y1="372" x2="596" y2="394" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
-  <line x1="584" y1="394" x2="608" y2="394" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
-  <text x="622" y="372" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C</text>
+  <line x1="596" y1="340" x2="596" y2="356" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="580" y1="356" x2="612" y2="356" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
+  <line x1="580" y1="366" x2="612" y2="366" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.6"/>
+  <line x1="596" y1="366" x2="596" y2="382" stroke="var(--svg-ink, #1b2430)" stroke-width="1.8"/>
+  <line x1="584" y1="382" x2="608" y2="382" stroke="var(--svg-ink, #1b2430)" stroke-width="2"/>
+  <line x1="588" y1="386" x2="604" y2="386" stroke="var(--svg-ink, #1b2430)" stroke-width="1.6"/>
+  <text x="622" y="366" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C</text>
   <text x="712" y="344" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">V_out</text>
-  <rect x="280" y="388" width="224" height="40" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
-  <text x="392" y="412" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">PWM Controller (Duty Cycle)</text>
-  <polyline points="646,340 646,408 504,408" fill="none" stroke="var(--svg-muted, #526277)" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#e3kt22-arr-amber)"/>
-  <polyline points="280,408 261,408 261,362" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e3kt22-arr-amber)"/>
+  <rect x="280" y="396" width="224" height="36" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.5"/>
+  <text x="392" y="418" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">PWM Controller (Duty Cycle)</text>
+  <polyline points="646,340 646,414 504,414" fill="none" stroke="var(--svg-muted, #526277)" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#e3kt22-arr-amber)"/>
+  <polyline points="280,414 261,414 261,362" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e3kt22-arr-amber)"/>
   <path d="M 738 416 L 738 394 L 758 394 L 758 416 L 774 416 L 774 394 L 804 394 L 804 416 L 826 416" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="2.2"/>
   <text x="782" y="384" font-size="10" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Variable Duty Cycle</text>
 </svg>

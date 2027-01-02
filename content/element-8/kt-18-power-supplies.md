@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 18
 weight: 18
-status: "draft"
+status: "fact-checked"
 summary: "Modern RADAR switching power supplies, PWM duty-cycle response to load impedance, high efficiency vs. linear regulators, power MOSFET switching and gate punch-through, and resonant charging benefits."
 questions:
   - "8-18B1"

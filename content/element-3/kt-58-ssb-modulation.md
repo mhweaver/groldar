@@ -5,7 +5,7 @@ subelement: "H"
 subelement_title: "Modulation"
 key_topic: 58
 weight: 58
-status: "draft"
+status: "fact-checked"
 summary: "Official FCC Figure 3H17 SSB transmitter block diagram and two-tone amplitude linearity oscilloscope testing."
 questions:
   - "3-58H1"

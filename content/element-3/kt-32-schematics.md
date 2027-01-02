@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Circuits"
 key_topic: 32
 weight: 32
-status: "draft"
+status: "fact-checked"
 summary: "Schematic analysis and troubleshooting across coupling capacitors and official FCC Figures 3D7 through 3D11."
 questions:
   - "3-32D1"

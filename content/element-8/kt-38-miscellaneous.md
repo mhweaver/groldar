@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 38
 weight: 38
-status: "draft"
+status: "fact-checked"
 summary: "Display and processing essentials: heading flash, bearing resolution, DSP weak-target enhancement, Nyquist >2× sampling, RC integrator, and Doppler discriminator."
 questions:
   - "8-38D1"

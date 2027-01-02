@@ -63,8 +63,8 @@ def build() -> str:
         panel(468, 256, 428, 146, "3. Deviation Ratio (3-57H1, H2, H3, H6)", "Worst-case FM system design ratio"),
         f'  <rect x="488" y="308" width="388" height="74" rx="7" fill="{BG}" stroke="{TEAL}" stroke-width="1.4"/>',
         text(682, 334, "D = Δf_max / f_m(max)", size=16, weight="700", fill=TEAL, anchor="middle", mono=True),
-        text(682, 357, "5 kHz / 3 kHz = 1.66   (3-57H1, H3)", size=11.5, weight="600", fill=INK, anchor="middle", mono=True),
-        text(682, 374, "7.5 kHz / 3.5 kHz = 2.14   (3-57H2)", size=11.5, weight="600", fill=INK, anchor="middle", mono=True),
+        text(682, 357, "5 kHz / 3 kHz = 1.66   (3-57H2)", size=11.5, weight="600", fill=INK, anchor="middle", mono=True),
+        text(682, 374, "7.5 kHz / 3.5 kHz = 2.14   (3-57H3)", size=11.5, weight="600", fill=INK, anchor="middle", mono=True),
     ])
 
     return svg_doc(

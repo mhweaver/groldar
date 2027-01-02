@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Equipment Operations"
 key_topic: 16
 weight: 16
-status: "draft"
+status: "fact-checked"
 summary: "Calling other ships on 2182 kHz or Ch 16, J3E SSB emission on 2182 kHz, simplex vs. paired (duplex) frequencies, and decoding ITU HF channel numbers."
 questions:
   - "1-16C1"
@@ -23,9 +23,9 @@ Selecting the right MF or HF channel depends on whether you are placing a distre
 
 ## The MF Voice Distress and Calling Frequency: `2182 kHz`
 
-On the medium-frequency (MF) marine band, **`2182 kHz`** serves the same universal role that Channel 16 plays on VHF: it is the international **MF radiotelephony calling and distress frequency** {{< q "1-16C2" >}}. *(Do not confuse `2182 kHz` with `2670 kHz`, which is the U.S. Coast Guard working frequency for marine safety and weather broadcasts rather than the international calling and distress frequency.)*
+On the medium-frequency (MF) marine band, **`2182 kHz`** serves the same universal role that Channel 16 plays on VHF: it is the international **MF radiotelephony calling and distress frequency** {{< q "1-16C2" >}}. *(Do not confuse `2182 kHz` with `2670 kHz`, historically the U.S. Coast Guard working frequency for marine safety and weather broadcasts—and still required equipment on certain small passenger vessels under 47 CFR § 80.905(a)(2), although the Coast Guard ended its 2670 kHz weather broadcasts and MF watch on August 1, 2013.)*
 
-When operating radiotelephony on `2182 kHz`, the mandatory emission is **`J3E` — single-sideband, suppressed-carrier telephony** (upper sideband) {{< q "1-16C4" >}}. Single sideband packs more intelligible talk power into narrow bandwidth with far less wasted carrier energy than old double-sideband AM (`A3E`).
+When operating radiotelephony on `2182 kHz`, the mandatory U.S. emission is **`J3E` — single-sideband, suppressed-carrier telephony** (upper sideband) {{< q "1-16C4" >}}. *(Under 47 CFR § 80.369(a)(1)–(2), `H3E` may be used with foreign stations, and `A3E` by portable survival craft or pre-1972 transmitters.)* Single sideband packs more intelligible talk power into narrow bandwidth with far less wasted carrier energy than old double-sideband AM (`A3E`).
 
 To hail another ship by voice, normally call on **`2182 kHz` or [VHF Channel 16]({{< relref "/element-1/kt-14-vhf-channel-selection.md" >}})**, *unless* you know the other vessel maintains a simultaneous watch on a specific intership working frequency {{< q "1-16C1" >}}.
 

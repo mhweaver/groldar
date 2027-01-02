@@ -50,7 +50,7 @@
   <text x="686" y="215" font-size="10" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">f_r (Resonant)</text>
   <line x1="598" y1="170" x2="774" y2="170" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6" marker-start="url(#e3k63-arr-teal)" marker-end="url(#e3k63-arr-teal)"/>
   <text x="686" y="165" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Bandwidth</text>
-  <text x="686" y="231" font-size="10.5" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Detuned antenna coupler → High SWR (3-63J6)</text>
+  <text x="686" y="231" font-size="10.5" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Detuned antenna coupler → High SWR (3-63J1)</text>
   <rect x="24" y="258" width="428" height="160" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="40" y="282" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">3. Trap Antenna (3-63J4)</text>
   <text x="40" y="299" font-size="11.5" fill="var(--svg-muted, #526277)">Parallel LC traps enable multiband operation</text>

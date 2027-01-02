@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 46
 weight: 46
-status: "draft"
+status: "fact-checked"
 summary: "IF stage roles (1st IF selectivity vs. final IF gain), IF trade-offs, Chebyshev passband ripple, and m-derived notches."
 questions:
   - "3-46F1"

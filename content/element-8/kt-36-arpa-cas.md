@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 36
 weight: 36
-status: "draft"
+status: "fact-checked"
 summary: "Automatic Radar Plotting Aid (ARPA/CAS) target vectors, CPA, Trial Maneuver mode, GPS/gyro/speed-log inputs, LOG OUT alarm, and excluded anemometer."
 questions:
   - "8-36D1"

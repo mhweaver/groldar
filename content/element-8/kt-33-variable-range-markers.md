@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 33
 weight: 33
-status: "draft"
+status: "fact-checked"
 summary: "Single adjustable dashed VRM ring controlled by a panel potentiometer and digital shift register, fed to the video amplifier and calibrated against fixed rings."
 questions:
   - "8-33D1"

@@ -5,7 +5,7 @@ subelement: "M"
 subelement_title: "Communications Technology"
 key_topic: 82
 weight: 82
-status: "draft"
+status: "fact-checked"
 summary: "Frequency-hopping and direct-sequence spread spectrum, TDMA time slots, PCS CDMA/GSM techniques, and J3E SSB voice emission."
 questions:
   - "3-82M1"
@@ -44,7 +44,7 @@ Because radio spectrum is scarce, commercial two-way radio networks and cellular
 Under international ITU and FCC radio regulations, every transmission carries a standardized 3-character **emission designator** (`Modulation Type` + `Nature of Modulating Signal` + `Type of Information`):
 - **`A3E`:** Double-sideband full-carrier AM (`A`), single analog channel (`3`), telephony/voice (`E`) — e.g., aviation VHF voice.
 - **`F3E`:** Frequency modulation (`F`), single analog channel (`3`), telephony/voice (`E`) — e.g., marine VHF FM (see [Frequency Modulation]({{< relref "/element-3/kt-57-frequency-modulation.md" >}})).
-- **`A1A`:** Unmodulated on-off keyed AM (`A`), single digital channel without subcarrier (`1`), aural telegraphy/CW Morse (`A`).
+- **`A1A`:** On-off keyed double-sideband AM (`A`), single digital channel without modulating subcarrier (`1`), aural telegraphy/CW Morse (`A`).
 - **`J3E`:** Single-sideband **suppressed-carrier** (`J`), single analog channel (`3`), telephony/voice (`E`).
 
 In commercial and maritime HF service—as operated on shipboard transceivers in [MF-HF Equipment Controls]({{< relref "/element-1/kt-15-mf-hf-equipment-controls.md" >}}) and analyzed in [SSB Modulation]({{< relref "/element-3/kt-58-ssb-modulation.md" >}})—SSB voice transmissions normally use **J3E** emissions, which consist of one sideband and a suppressed carrier {{< q "3-82M5" >}}.

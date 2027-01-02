@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 10
 weight: 10
-status: "draft"
+status: "fact-checked"
 summary: "Schematic and truth-table analysis of official FCC Figures 8A4 through 8A8: dual D flip-flop, photodiode, TTL NAND gate, LED dropping resistor, and 3-state flip-flop."
 questions:
   - "8-10A1"
@@ -68,9 +68,9 @@ $$R_S = \frac{V_{\text{supply}} - V_{\text{LED}}}{I_{f(\max)}} = \frac{5.0\text{
 
 * **Microprocessor Address Pointers in Fig. 8A2:** Returning to the microprocessor diagram **Fig. 8A2** from [Circuits-1]({{< relref "/element-8/kt-09-circuits-1.md" >}}), while the ALU executes arithmetic and the Control Unit sequences instructions, **address pointers are contained in the general registers** {{< q "8-10A5" >}} (such as stack, index, and data pointer registers holding memory addresses).
 * **Decoding the IC Truth Table in Fig. 8A8:** An integrated-circuit truth table identifies the device through three structural features:
-  1. Inputs labeled `D` (Data) and `CLK` (clock transition) indicate a **D-type Flip-Flop**.
-  2. An output column labeled $\bar{Q}$ (mapping a high input to a low output and a low input to a high output) indicates an **Inverting** output.
-  3. An Output Enable row displaying **`Z`** (high-impedance bus disconnect state alongside `H` and `L`) indicates a **3-State** output stage.
+  1. Inputs labeled `Dn` (Data) and `CP` (clock pulse low-to-high transition) indicate a **D-type Flip-Flop**.
+  2. An output column labeled $\overline{Q_n}$ (mapping a high `Dn` input to a low output and a low `Dn` input to a high output) indicates an **Inverting** output.
+  3. An active-low Output Enable column ($\overline{\text{OE}}$) that produces **`Z`** (high-impedance bus disconnect state alongside `H` and `L`) when held high indicates a **3-State** output stage.
 
   Together, these characteristics identify **the component in Fig. 8A8 as a D-type Flip-Flop, 3-State, Inverting** {{< q "8-10A6" >}} ("Q-type Flip-Flop" and "D to Q Convertor" are fabricated terms).
 
@@ -83,6 +83,6 @@ $$R_S = \frac{V_{\text{supply}} - V_{\text{LED}}}{I_{f(\max)}} = \frac{5.0\text{
 - **Fig. 8A6 TTL NAND Switching:** When either input `A` or `B` is low, input transistor **`Q1` saturates** and phase-splitter **`Q2` turns off** {{< q "8-10A3" >}}.
 - **Fig. 8A7 LED Resistor Math:** Subtract the $1.9\text{ V}$ LED drop before dividing by $0.040\text{ A}$: $(5.0 - 1.9) / 0.040 = 77.5\ \Omega \approx \mathbf{77\text{ ohms}}$ {{< q "8-10A4" >}}.
 - **Fig. 8A2 General Registers:** **Address pointers are contained in the general registers** {{< q "8-10A5" >}}.
-- **Fig. 8A8 Truth Table:** Inputs `D` and clock, inverted output $\bar{Q}$, and `Z` state identify a **D-type Flip-Flop, 3-State, Inverting** {{< q "8-10A6" >}}.
+- **Fig. 8A8 Truth Table:** Inputs `Dn` and `CP`, inverted output $\overline{Q_n}$, and `Z` state (when $\overline{\text{OE}} = H$) identify a **D-type Flip-Flop, 3-State, Inverting** {{< q "8-10A6" >}}.
 
 {{< pool-quiz >}}

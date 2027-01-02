@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Principles"
 key_topic: 3
 weight: 3
-status: "draft"
+status: "fact-checked"
 summary: "Marine galvanic series and zinc sacrificial anodes, dielectric constant of air, RF skin effect at high frequencies, and UHF insulating materials."
 questions:
   - "3-3A1"

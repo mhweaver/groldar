@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 45
 weight: 45
-status: "draft"
+status: "fact-checked"
 summary: "Mode-specific IF filter bandwidths (SSB 2.4 kHz, AM 10 kHz, FM 15 kHz) and surface acoustic wave (SAW) filters."
 questions:
   - "3-45F1"

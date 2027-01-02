@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Display & Control Systems"
 key_topic: 37
 weight: 37
-status: "draft"
+status: "fact-checked"
 summary: "Switching display PSU chain: raw DC, chopper, 18 kHz inverter, ferrite transformer, +5 V logic, ±12 V analog/sweep, and 17 kV tripler CRT anode."
 questions:
   - "8-37D1"

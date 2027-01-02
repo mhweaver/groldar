@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "RADAR Principles"
 key_topic: 1
 weight: 1
-status: "draft"
+status: "fact-checked"
 summary: "Shipboard pulse radar architecture, the radar range equation, peak vs. average power, recovery time, synchronizer timing, and duplexer operation."
 questions:
   - "8-1A1"

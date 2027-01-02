@@ -5,7 +5,7 @@ subelement: "B"
 subelement_title: "Transmitting Systems"
 key_topic: 12
 weight: 12
-status: "draft"
+status: "fact-checked"
 summary: "Cavity magnetron diode structure with external magnetic field, grounded anode safety with negative HV cathode pulsing, and pulse rise time for accurate range measurement."
 questions:
   - "8-12B1"

@@ -5,7 +5,7 @@ subelement: "Q"
 subelement_title: "SAFETY"
 key_topic: 99
 weight: 99
-status: "draft"
+status: "fact-checked"
 summary: "FCC OET Bulletin 65 RF MPE limits, multi-antenna 5% rule, 1,000 W ERP threshold, yearly training, and RF/fiber-optic eye safety."
 questions:
   - "3-99Q1"
@@ -33,8 +33,8 @@ Four FCC OET Bulletin 65 parameters govern routine station compliance:
 
 1. **Time-Averaging Windows:** Because RF biological effects are primarily thermal (governed by accumulated heating over time), MPE measurements are averaged over fixed intervals. Controlled environments are averaged over **6 minutes**, whereas uncontrolled RF environments are averaged over **30 minutes** {{< q "3-99Q1" >}}.
 2. **Multi-Transmitter Antenna Site 5% Rule:** On a shared rooftop or mountain tower hosting repeaters, cellular panels, and broadcast antennas, every transmitter adds to ambient field strength. When evaluating RF exposure at a site with multiple transmitting antennas, FCC rules require including all antennas contributing **more than 5%** of the maximum permissible power-density limit {{< q "3-99Q2" >}}.
-3. **Aggregate Site ERP Threshold for an MPE Study:** For commercial stations evaluated under FCC power thresholds, an MPE study is required at an aggregate power level of **1,000 watts ERP** {{< q "3-99Q4" >}}.
-4. **Annual Training and Certification for MPE Areas:** Entering an active controlled area where MPE-level RF fields are present requires current safety awareness so technicians recognize warning signage, monitor exposure, and coordinate power-downs. Accordingly, personnel accessing affected areas where MPE power is present must be **trained and certified yearly** {{< q "3-99Q6" >}}.
+3. **Aggregate Site ERP Threshold for an MPE Study:** For commercial stations evaluated under FCC power thresholds, an MPE study is required at an aggregate power level of **1,000 watts ERP** {{< q "3-99Q4" >}} *(referencing the historic OET Bulletin 65 Edition 97-01 categorical-exclusion benchmark for certain low-height/rooftop emitters under 10 m; current 47 CFR § 1.1307(b) uses frequency- and distance-dependent exemption formulas)*.
+4. **Annual Training and Certification for MPE Areas:** Entering an active controlled area where MPE-level RF fields are present requires current safety awareness so technicians recognize warning signage, monitor exposure, and coordinate power-downs. Accordingly, under the 2009 pool standard, personnel accessing affected areas where MPE power is present must be **trained and certified yearly** {{< q "3-99Q6" >}}. *(Note: 47 CFR Part 1 itself requires RF safety awareness/training for occupational controlled exposure without codifying a universal annual certification interval.)*
 
 ## Protecting the Eyes: Portable RF Heating and Fiber-Optic Lasers
 

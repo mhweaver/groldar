@@ -5,7 +5,7 @@ subelement: "F"
 subelement_title: "Receivers"
 key_topic: 42
 weight: 42
-status: "draft"
+status: "fact-checked"
 summary: "Preselector front-end selectivity, low-noise GaAsFET RF amplifiers, and balancing RF gain against mixer IMD."
 questions:
   - "3-42F1"
@@ -23,9 +23,9 @@ After leaving the antenna feedline, an incoming radio wave first encounters the 
 
 ## Primary Purpose of the Front-End RF Amplifier and LNA Placement
 
-First mixers (such as diode-ring mixers or bipolar mixers) are inherently lossy and noisy—often introducing $6\text{ dB}$ to $10\text{ dB}$ of conversion loss and noise. If a weak microvolt VHF marine or aviation signal went straight from the antenna into a noisy first mixer, it could fall below the mixer's noise floor.
+First mixers (such as passive diode-ring mixers or active bipolar mixers) are inherently noisy, with passive diode rings typically introducing $6\text{ dB}$ to $10\text{ dB}$ of conversion loss and comparable noise figure. If a weak microvolt VHF marine or aviation signal went straight from the antenna into a noisy first mixer, it could fall below the mixer's noise floor.
 
-Placing a quiet RF amplifier ahead of the first mixer boosts the weak signal cleanly before it reaches that lossy stage. Therefore:
+Placing a quiet RF amplifier ahead of the first mixer boosts the weak signal cleanly before it reaches that noisier stage. Therefore:
 - **The primary purpose of an RF amplifier in a receiver is to improve the receiver's noise figure** {{< q "3-42F2" >}} (rather than providing most of the receiver's total gain, which belongs to the [IF amplifier stages]({{< relref "/element-3/kt-46-filters-and-if-amplifiers.md" >}})).
 - Likewise, **in a VHF receiver, a Low-Noise Amplifier (LNA) is most advantageous in the front-end RF stage** {{< q "3-42F6" >}}, right where the signal is weakest and where Friis's formula makes low internal noise count most.
 

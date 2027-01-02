@@ -5,7 +5,7 @@ subelement: "J"
 subelement_title: "Antennas"
 key_topic: 65
 weight: 65
-status: "draft"
+status: "fact-checked"
 summary: "Quarter-wave vertical omnidirectional reception, orthogonal E and H radiation fields, and series coil versus capacitor antenna loading."
 questions:
   - "3-65J1"

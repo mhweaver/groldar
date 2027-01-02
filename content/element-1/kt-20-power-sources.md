@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Other Equipment"
 key_topic: 20
 weight: 20
-status: "draft"
+status: "fact-checked"
 summary: "Small passenger vessel battery inspection intervals, GMDSS emergency vs. Reserve Source of Energy (RSE) requirements, and RSE independence."
 questions:
   - "1-20D1"
@@ -48,7 +48,7 @@ Several Element 1 pool items test the exact concept of the **Reserve Source of E
 Batteries quietly lose capacity with age, heat, and sulfation. Regulations therefore require routine verification:
 
 - **Small passenger vessels:** Reserve batteries must be tested **at intervals not exceeding 12 months—or during the vessel inspection** {{< q "1-20D1" >}} (rather than every 3 months, every 6 months, or before every voyage).
-- **Routine GMDSS checks:** Separately, compulsorily equipped GMDSS ships perform daily battery/equipment checks and monthly EPIRB checks recorded under [Log Entries]({{< relref "/element-1/kt-05-log-entries.md" >}}) and [Equipment Tests]({{< relref "/element-1/kt-17-equipment-tests.md" >}}). For lead-acid cell chemistry, specific-gravity measurement, and charger maintenance, see [Element 3: Batteries (Part 1)]({{< relref "/element-3/kt-60-batteries-1.md" >}}).
+- **Routine GMDSS checks:** Separately, compulsorily equipped GMDSS ships perform daily equipment tests, monthly (≤ 30-day) battery checks (47 CFR § 80.409(e)(7), § 80.1099(f)(2)), and monthly EPIRB inspections recorded under [Log Entries]({{< relref "/element-1/kt-05-log-entries.md" >}}) and [Equipment Tests]({{< relref "/element-1/kt-17-equipment-tests.md" >}}). For lead-acid cell chemistry, specific-gravity measurement, and charger maintenance, see [Element 3: Batteries (Part 1)]({{< relref "/element-3/kt-60-batteries-1.md" >}}).
 
 ## Quick Exam Checkpoints
 

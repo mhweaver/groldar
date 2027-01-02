@@ -28,44 +28,46 @@ def build() -> str:
         # Diode symbol
         f'  <polygon points="254,172 254,190 268,181" fill="{ACCENT}"/>',
         f'  <line x1="268" y1="172" x2="268" y2="190" stroke="{ACCENT}" stroke-width="2"/>',
-        f'  <line x1="268" y1="181" x2="294" y2="181" stroke="{INK}" stroke-width="1.8"/>',
+        f'  <line x1="268" y1="181" x2="284" y2="181" stroke="{INK}" stroke-width="1.8"/>',
 
-        # PFN box
-        f'  <rect x="294" y="142" width="154" height="78" rx="7" fill="{TEAL}" fill-opacity="0.08" stroke="{TEAL}" stroke-width="2"/>',
-        text(371, 165, "PFN", size=12.5, weight="700", fill=TEAL, anchor="middle"),
-        text(371, 182, "Pulse Forming Network", size=9.6, weight="600", fill=INK, anchor="middle"),
-        text(371, 197, "Sets shape & duration", size=9.1, fill=MUTED, anchor="middle"),
-        text(371, 211, "(8-13B1, 8-13B4)", size=9.0, weight="600", fill=TEAL, anchor="middle"),
+        # PFN box (shifted left slightly to give room for inline series switch)
+        f'  <rect x="284" y="142" width="140" height="78" rx="7" fill="{TEAL}" fill-opacity="0.08" stroke="{TEAL}" stroke-width="2"/>',
+        text(354, 165, "PFN", size=12.5, weight="700", fill=TEAL, anchor="middle"),
+        text(354, 182, "Pulse Forming Network", size=9.4, weight="600", fill=INK, anchor="middle"),
+        text(354, 197, "Sets shape & duration", size=9.0, fill=MUTED, anchor="middle"),
+        text(354, 211, "(8-13B1, 8-13B4)", size=8.9, weight="600", fill=TEAL, anchor="middle"),
+        # PFN ground return
+        f'  <line x1="354" y1="220" x2="354" y2="236" stroke="{INK}" stroke-width="1.6"/>',
+        f'  <line x1="344" y1="236" x2="364" y2="236" stroke="{INK}" stroke-width="1.6"/>',
+        f'  <line x1="348" y1="240" x2="360" y2="240" stroke="{INK}" stroke-width="1.3"/>',
 
-        # Connection to switch node and transformer
-        f'  <line x1="448" y1="181" x2="554" y2="181" stroke="{INK}" stroke-width="1.8"/>',
-        f'  <circle cx="496" cy="181" r="3.8" fill="{INK}"/>',
+        # Series connection: PFN -> Switch -> Step-Up Pulse XFMR
+        f'  <line x1="424" y1="181" x2="452" y2="181" stroke="{INK}" stroke-width="1.8"/>',
 
-        # Switch box to ground
-        f'  <line x1="496" y1="181" x2="496" y2="206" stroke="{INK}" stroke-width="1.8"/>',
-        f'  <rect x="454" y="206" width="84" height="58" rx="6" fill="{SURFACE}" stroke="{AMBER}" stroke-width="1.8"/>',
-        text(496, 226, "Switch", size=10.8, weight="700", fill=AMBER, anchor="middle"),
-        text(496, 241, "Thyratron / SCR", size=8.8, weight="600", fill=INK, anchor="middle"),
-        text(496, 255, "(8-13B5)", size=8.7, fill=AMBER, anchor="middle"),
-        f'  <line x1="496" y1="264" x2="496" y2="281" stroke="{INK}" stroke-width="1.8"/>',
-        f'  <line x1="484" y1="281" x2="508" y2="281" stroke="{INK}" stroke-width="1.8"/>',
-        f'  <line x1="488" y1="286" x2="504" y2="286" stroke="{INK}" stroke-width="1.5"/>',
-        f'  <line x1="492" y1="291" x2="500" y2="291" stroke="{INK}" stroke-width="1.2"/>',
+        # Series Switch box (inline, never shorts XFMR primary)
+        f'  <rect x="452" y="152" width="84" height="58" rx="6" fill="{SURFACE}" stroke="{AMBER}" stroke-width="1.8"/>',
+        text(494, 172, "Switch", size=10.8, weight="700", fill=AMBER, anchor="middle"),
+        text(494, 187, "Thyratron / SCR", size=8.8, weight="600", fill=INK, anchor="middle"),
+        text(494, 201, "(8-13B5)", size=8.7, fill=AMBER, anchor="middle"),
 
-        # Trigger from Synchronizer into Switch
-        f'  <line x1="406" y1="242" x2="452" y2="242" stroke="{AMBER}" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#e8k13-arr-amber)"/>',
-        text(404, 238, "Sync Trig", size=9.2, weight="700", fill=AMBER, anchor="end"),
-        text(404, 251, "(PRR)", size=8.8, fill=MUTED, anchor="end"),
+        # Trigger from Synchronizer into bottom of Switch
+        f'  <line x1="494" y1="248" x2="494" y2="212" stroke="{AMBER}" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#e8k13-arr-amber)"/>',
+        text(494, 263, "Sync Trig (PRR)", size=9.2, weight="700", fill=AMBER, anchor="middle"),
 
-        # Step-up Pulse Transformer
-        f'  <rect x="554" y="142" width="108" height="78" rx="7" fill="{SURFACE}" stroke="{ACCENT}" stroke-width="1.8"/>',
-        text(608, 165, "Step-Up", size=11, weight="700", fill=ACCENT, anchor="middle"),
-        text(608, 180, "Pulse XFMR", size=10.5, weight="700", fill=INK, anchor="middle"),
-        text(608, 197, "Inverts & steps", size=9.0, fill=MUTED, anchor="middle"),
-        text(608, 210, "up to −10 kV", size=9.0, weight="600", fill=RED, anchor="middle"),
+        f'  <line x1="536" y1="181" x2="562" y2="181" stroke="{INK}" stroke-width="1.8"/>',
+
+        # Step-up Pulse Transformer (with primary ground return)
+        f'  <rect x="562" y="142" width="102" height="78" rx="7" fill="{SURFACE}" stroke="{ACCENT}" stroke-width="1.8"/>',
+        text(613, 165, "Step-Up", size=11, weight="700", fill=ACCENT, anchor="middle"),
+        text(613, 180, "Pulse XFMR", size=10.5, weight="700", fill=INK, anchor="middle"),
+        text(613, 197, "Inverts & steps", size=9.0, fill=MUTED, anchor="middle"),
+        text(613, 210, "up to −10 kV", size=9.0, weight="600", fill=RED, anchor="middle"),
+        f'  <line x1="613" y1="220" x2="613" y2="236" stroke="{INK}" stroke-width="1.6"/>',
+        f'  <line x1="603" y1="236" x2="623" y2="236" stroke="{INK}" stroke-width="1.6"/>',
+        f'  <line x1="607" y1="240" x2="619" y2="240" stroke="{INK}" stroke-width="1.3"/>',
 
         # Arrow to Magnetron
-        f'  <line x1="662" y1="181" x2="700" y2="181" stroke="{RED}" stroke-width="2" marker-end="url(#e8k13-arr-red)"/>',
+        f'  <line x1="664" y1="181" x2="700" y2="181" stroke="{RED}" stroke-width="2" marker-end="url(#e8k13-arr-red)"/>',
         text(681, 171, "−HV", size=9.0, weight="700", fill=RED, anchor="middle"),
 
         # Magnetron

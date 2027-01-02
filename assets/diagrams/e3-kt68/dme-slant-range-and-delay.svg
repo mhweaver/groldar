@@ -34,13 +34,13 @@
   <text x="240" y="322" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Ground Distance</text>
   <text x="258" y="214" font-size="12" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Slant Range</text>
   <text x="258" y="230" font-size="9.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">(Round-Trip RF Time)</text>
-  <text x="238" y="350" font-size="10.2" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Directly overhead: DME reads altitude in nautical miles!</text>
+  <text x="238" y="350" font-size="10.2" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Directly overhead: DME reads altitude in nautical miles.</text>
   <rect x="468" y="72" width="428" height="294" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="484" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Pulse Timing &amp; Pairing (3-68K1, K3, K6)</text>
   <text x="484" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Built-in 50 µs delay lets airborne receiver measure close range</text>
   <rect x="492" y="132" width="380" height="44" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
   <text x="682" y="151" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">1. Aircraft TX Interrogation Pulse Pair</text>
-  <text x="682" y="167" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">UHF Band: 962–1213 MHz  (3-68K1)</text>
+  <text x="682" y="167" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">TX: 1025–1150 MHz | Band: 962–1213 MHz (3-68K1)</text>
   <line x1="682" y1="176" x2="682" y2="196" stroke="var(--svg-amber, #b45309)" stroke-width="2" marker-end="url(#e3k68-arr-amber)"/>
   <rect x="492" y="200" width="380" height="48" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
   <text x="682" y="220" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">2. Ground Station Built-In 50 µs Reply Delay</text>

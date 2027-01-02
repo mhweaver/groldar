@@ -29,7 +29,7 @@ def square_wave(x0: float, y_mid: float, amp: float, cycles: int, total_w: float
     for i in range(cycles * 2):
         x1 = x0 + i * step
         x2 = x0 + (i + 1) * step
-        y = y_mid - amp if i % 2 == 0 else y_mid + amp
+        y = y_mid + amp if i % 2 == 0 else y_mid - amp
         d.append(f"L {x1} {y} L {x2} {y}")
     return f'  <path d="{" ".join(d)}" fill="none" stroke="{stroke}" stroke-width="2.4"/>'
 

@@ -5,7 +5,7 @@ subelement: "C"
 subelement_title: "Receiving Systems"
 key_topic: 22
 weight: 22
-status: "draft"
+status: "fact-checked"
 summary: "Marine radar 30/60 MHz IF amplifier strip: adaptive short/long range bandwidth, 120 dB voltage gain math, logarithmic dynamic range, AGC/IAGC span, and overcoupling."
 questions:
   - "8-22C1"
@@ -28,8 +28,8 @@ Because a classic marine radar omits RF amplification ahead of the crystal mixer
 Voice AM and FM communications receivers commonly use IFs of $455\text{ kHz}$ or $10.7\text{ MHz}$ ([IF Amplifiers]({{< relref "/element-3/kt-45-if-amplifiers.md" >}})). Passing a $0.05\ \mu\text{s}$ harbor radar pulse without rounding its leading edge, however, requires a passband up to $10\text{–}20\text{ MHz}$ wide—far too broad to fit around $455\text{ kHz}$ or $10.7\text{ MHz}$. Therefore, **shipboard radar IF strips typically operate at 30 or 60 MHz** {{< q "8-22C2" >}}, with $60\text{ MHz}$ serving as the standard in most modern marine units.
 
 ### Automatic IF Bandwidth vs. Range Scale
-By Fourier's pulse-bandwidth relationship ($\text{BW}_{\text{opt}} \approx 1.2 / \text{PW}$), narrower pulses demand wider passbands:
-- On **short ranges** (such as a 1.5 NM harbor scale), the transmitter emits narrow $0.05\ \mu\text{s}$ pulses, requiring a *wide* IF bandwidth (15–20 MHz) to preserve steep pulse edges and fine close-range resolution.
+By Fourier's pulse-bandwidth relationship ($\text{BW} \approx 1 / \text{PW}$ to $1.2 / \text{PW}$), narrower pulses demand wider passbands:
+- On **short ranges** (such as a 1.5 NM harbor scale), the transmitter emits narrow $0.05\ \mu\text{s}$ pulses, requiring a *wide* IF bandwidth (20–24 MHz, or roughly 15–20 MHz in practical marine units) to preserve steep pulse edges and fine close-range resolution.
 - On **long ranges** (such as 24–48 NM ocean scales), the transmitter switches to wider $1.0\ \mu\text{s}$ pulses, allowing the receiver to switch to a *narrow* IF bandwidth (1–3 MHz) that reduces thermal noise and improves detection of weak, distant targets.
 
 Accordingly, **the IF amplifier bandwidth in a RADAR receiver is wide for short ranges and narrow for long ranges** {{< q "8-22C3" >}}.

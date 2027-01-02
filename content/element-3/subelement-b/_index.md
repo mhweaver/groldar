@@ -4,7 +4,7 @@ element: 3
 subelement: "B"
 subelement_title: "Electrical Math"
 weight: 2
-status: "draft"
+status: "fact-checked"
 summary: "Quantitative tools for commercial radio servicing—Ohm's Law limits, frequency and phase geometry, AC power triangles, exponential time constants, complex impedance, and bench design calculations."
 sources:
   - "2009 FCC Commercial Element 3 Question Pool (Subelement B: Key Topics 9–18)"

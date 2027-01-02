@@ -5,7 +5,7 @@ subelement: "K"
 subelement_title: "Aircraft"
 key_topic: 71
 weight: 71
-status: "draft"
+status: "fact-checked"
 summary: "LF/MF ADF over-the-horizon groundwave and ionospheric night effect alongside ATCRBS Mode C 1030/1090 MHz PPM transponders and Mode S TCAS."
 questions:
   - "3-71K1"
@@ -43,7 +43,7 @@ From the aircraft's perspective, interrogation and reply frequencies are offset 
 An aircraft's Mode C transponder operating in the ATCRBS therefore **transmits at 1090 MHz and receives at 1030 MHz** {{< q "3-71K3" >}}.
 
 ### 2. Mode C Encoding: Pulse-Position Modulation (PPM)
-A Mode A/C reply consists of two framing pulses spaced $20.3\ \mu\text{s}$ apart enclosing 12 precisely timed internal pulse positions that encode either the 4-digit octal squawk code or barometric pressure altitude in 100-foot increments. Applying the [pulse-modulation]({{< relref "/element-3/kt-59-pulse-modulation.md" >}}) timing principles covered in Subelement H, **Pulse Position Modulation (PPM)** is the encoding method used in a Mode C transponder transmission to an ATCRBS ground station {{< q "3-71K5" >}}.
+A Mode A/C reply consists of two framing pulses spaced $20.3\ \mu\text{s}$ apart enclosing 12 precisely timed internal pulse positions that encode either the 4-digit octal squawk code (Mode A) or barometric pressure altitude in 100-foot increments (Mode C). Applying the [pulse-modulation]({{< relref "/element-3/kt-59-pulse-modulation.md" >}}) timing principles covered in Subelement H, **Pulse Position Modulation (PPM)** is the encoding method used in a Mode C transponder transmission to an ATCRBS ground station {{< q "3-71K5" >}}.
 
 ### 3. Mode S Transponders: Selective Addressing & TCAS Mid-Air Collision Avoidance
 **Mode S** ("Mode Select") extends Mode C by assigning every airframe a unique 24-bit ICAO digital address—letting ground radar interrogate individual aircraft without garbling dense traffic—and enabling direct air-to-air coordination with **TCAS (Traffic alert and Collision Avoidance System)**. Beyond standard Mode C altitude and identity reporting, Mode S therefore provides **mid-air collision avoidance** {{< q "3-71K4" >}}.

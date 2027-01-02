@@ -5,7 +5,7 @@ subelement: "D"
 subelement_title: "Circuits"
 key_topic: 29
 weight: 29
-status: "draft"
+status: "fact-checked"
 summary: "Series vs. parallel R-L-C resonance, impedance curves, circulating current, resonance voltage rise, and in-phase voltage/current at f_r."
 questions:
   - "3-29D1"

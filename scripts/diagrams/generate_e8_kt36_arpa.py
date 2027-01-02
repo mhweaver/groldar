@@ -43,12 +43,12 @@ def build() -> str:
         f'  <line x1="{cx}" y1="{cy}" x2="278" y2="282" stroke="{AMBER}" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#e8d36-arr-amber)"/>',
         text(370, 208, "Vector Length = Speed", size=9.0, weight="700", fill=TEAL),
         text(370, 222, "Vector Direction = Course", size=9.0, fill=INK),
-        text(370, 236, "(8-36D6)", size=8.4, fill=MUTED, mono=True),
+        text(370, 236, "(8-36D4)", size=8.4, fill=MUTED, mono=True),
         text(370, 272, "CPA = Closest Point", size=9.0, weight="700", fill=RED),
-        text(370, 286, "of Approach (8-36D4)", size=8.8, fill=INK),
+        text(370, 286, "of Approach (8-36D6)", size=8.8, fill=INK),
         text(370, 318, "Trial Mode = Assess", size=9.0, weight="700", fill=AMBER),
         text(370, 332, "proposed maneuvers", size=8.8, fill=INK),
-        text(370, 345, "(8-36D2)", size=8.4, fill=MUTED, mono=True),
+        text(370, 345, "(8-36D5)", size=8.4, fill=MUTED, mono=True),
 
         # Right panel: Sensor inputs & alarms
         panel(506, 72, 370, 314, "ARPA Sensor Inputs & Alarms (8-36D1, D3)", "Required navigation feeds vs. excluded weather sensors"),
@@ -68,7 +68,7 @@ def build() -> str:
         # Crossed-out non-input
         f'  <rect x="526" y="304" width="330" height="58" rx="6" fill="{RED}" fill-opacity="0.09" stroke="{RED}" stroke-width="1.6" stroke-dasharray="5,3"/>',
         text(542, 328, "✗  Wind Velocity From Anemometer", size=10.4, weight="700", fill=RED),
-        text(542, 347, "NOT an ARPA input! (8-36D3)", size=9.2, weight="700", fill=RED),
+        text(542, 347, "NOT an ARPA input (8-36D3)", size=9.2, weight="700", fill=RED),
     ]
     return svg_doc(
         w, h,

@@ -53,13 +53,13 @@
   <rect x="24" y="266" width="416" height="150" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="40" y="290" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2a. Short Antenna → Wide Beamwidth</text>
   <text x="40" y="307" font-size="11.5" fill="var(--svg-muted, #526277)">Poor bearing resolution — merges nearby targets</text>
-  <rect x="66" y="346" width="60" height="14" rx="2" fill="var(--svg-core-stroke, #475569)"/>
-  <path d="M 126 353 L 340 296 L 340 408 Z" fill="var(--svg-red, #b91c1c)" fill-opacity="0.14" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
-  <circle cx="322" cy="336" r="8" fill="var(--svg-amber, #b45309)"/>
-  <circle cx="322" cy="368" r="8" fill="var(--svg-amber, #b45309)"/>
-  <ellipse cx="322" cy="352" rx="16" ry="26" fill="none" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8" stroke-dasharray="4,2"/>
-  <text x="350" y="348" font-size="9.2" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">1 blurry</text>
-  <text x="350" y="360" font-size="9.2" font-weight="400" fill="var(--svg-red, #b91c1c)" text-anchor="start">merged blip</text>
+  <rect x="112" y="334" width="14" height="28" rx="2" fill="var(--svg-core-stroke, #475569)"/>
+  <path d="M 126 348 L 340 312 L 340 384 Z" fill="var(--svg-red, #b91c1c)" fill-opacity="0.14" stroke="var(--svg-red, #b91c1c)" stroke-width="1.5"/>
+  <circle cx="322" cy="332" r="8" fill="var(--svg-amber, #b45309)"/>
+  <circle cx="322" cy="364" r="8" fill="var(--svg-amber, #b45309)"/>
+  <ellipse cx="322" cy="348" rx="16" ry="26" fill="none" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8" stroke-dasharray="4,2"/>
+  <text x="350" y="344" font-size="9.2" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="start">1 blurry</text>
+  <text x="350" y="356" font-size="9.2" font-weight="400" fill="var(--svg-red, #b91c1c)" text-anchor="start">merged blip</text>
   <text x="232" y="396" font-size="9.2" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Wide horizontal beam = poor bearing resolution</text>
   <rect x="460" y="266" width="416" height="150" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="476" y="290" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2b. Long Antenna → Narrow Beamwidth (8-39E3, E5)</text>

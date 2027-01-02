@@ -5,7 +5,7 @@ subelement: "A"
 subelement_title: "Rules & Regulations"
 key_topic: 4
 weight: 4
-status: "draft"
+status: "fact-checked"
 summary: "Responsibility for station logs, onboard storage location, non-destructive correction rules, and 2-year vs. 3-year log retention requirements."
 questions:
   - "1-4A1"
