@@ -23,54 +23,47 @@ Single-Sideband Suppressed-Carrier (SSB, emission `J3E`) is the standard voice m
 
 ## Generating & Linearly Amplifying SSB
 
-### 1. Cancel the Carrier, Filter the Unwanted Sideband
-In the two-stage filter method introduced in [Oscillators & Modulators]({{< relref "/element-3/kt-53-oscillators-modulators.md" >}}):
-1. The **balanced modulator** balances opposing RF currents to **cancel** the carrier, leaving double-sideband suppressed-carrier (DSB-SC).
-2. A steep **crystal or mechanical bandpass filter** passes one sideband and **filters** out the unwanted opposite sideband.
+### Cancel the Carrier, Filter the Unwanted Sideband
+As walked through in [Oscillators & Modulators]({{< relref "/element-3/kt-53-oscillators-modulators.md" >}}), the filter method builds an SSB suppressed-carrier signal in two distinct operations: first **canceling** the carrier inside the balanced modulator, then **filtering** away the unwanted opposite sideband {{< q "3-55G2" >}}. (On the receiving end, a [product detector]({{< relref "/element-3/kt-48-detectors.md" >}}) reinserts the missing carrier so the sideband translates back into intelligible audio.)
 
-Thus, producing a single-sideband suppressed-carrier transmission requires **canceling** the carrier and **filtering** the unwanted sideband {{< q "3-55G2" >}}. (On the receiving end, a [product detector]({{< relref "/element-3/kt-48-detectors.md" >}}) reinserts the missing carrier so the sideband translates back into intelligible audio.)
-
-### 2. Why SSB Demands a Linear Amplifier
+### Why SSB Demands a Linear Amplifier
 Because an SSB signal's RF amplitude fluctuates continuously from zero (between spoken words) up to full peak power (on loud vocal syllables), every amplifier stage *after* the balanced modulator and sideband filter must be **linear** (Class A or push-pull Class AB/B).
 
-Feeding an SSB voice signal into a **non-linear amplifier** (such as a Class C FM amplifier, or an overdriven Class AB amplifier whose peaks clip flat) flattens the envelope and generates intermodulation splatter across adjacent channels. Therefore, when a non-linear amplifier is used with a single-sideband phone transmitter, **distortion** occurs {{< q "3-55G1" >}}.
+Feeding an SSB voice signal into a non-linear stage (such as a Class C FM amplifier, or an overdriven Class AB amplifier whose peaks clip flat) flattens the envelope and generates intermodulation splatter across adjacent channels—resulting in **distortion** {{< q "3-55G1" >}}.
 
 ## Peak Envelope Power (PEP) vs. Average Power in Human Speech
 
-Unlike FM or unmodulated CW—where transmitter power stays steady at 100% while keyed—an SSB transmitter outputs *zero* RF during silence, low power during soft consonants, and brief crests of maximum power on loud vowel peaks.
+Unlike FM or unmodulated CW—where transmitter power stays steady at 100% while keyed—an SSB transmitter outputs *zero* RF during silence, low power during soft consonants, and brief crests of maximum power on loud vowel peaks. **Peak Envelope Power (PEP)** is the average RF power supplied to the antenna during one single RF cycle at the highest crest of the modulation envelope.
 
-* **Peak Envelope Power (PEP):** The average RF power supplied to the antenna during *one single RF cycle at the highest crest* of the modulation envelope.
-* **What Governs the PEP-to-Average Power Ratio:** Because individual voices and speech-processing characteristics vary in syllable cadence, vowel-to-consonant balance, and pauses, **the speech characteristics** determine the PEP-to-average power ratio in a single-sideband phone signal {{< q "3-55G3" >}}.
-* **Standard Benchmark Ratio:** During normal, unprocessed human voice modulation peaks, average RF power sits well below peak power—specifically, the approximate ratio of peak envelope power to average power during a normal voice modulation peak in an SSB signal is **2.5 to 1** {{< q "3-55G4" >}} (meaning a 100 W PEP SSB transmitter averages roughly 40 W during normal talking peaks, and less over longer pauses).
+Because individual voices and speech-processing characteristics vary in syllable cadence, vowel-to-consonant balance, and pauses, **speech characteristics** determine the PEP-to-average power ratio in an SSB phone signal {{< q "3-55G3" >}}. During normal, unprocessed voice modulation peaks, average RF power sits well below peak power, yielding an approximate PEP-to-average ratio of 2.5 to 1 {{< q "3-55G4" >}} (meaning a 100 W PEP SSB transmitter averages roughly 40 W during normal talking peaks, and less over longer pauses).
 
 ## Measuring RF Power & Dummy-Load Voltage on the Bench
 
-Two bench calculations connect oscilloscope peak-to-peak readings, RMS voltage, and dummy-load wattage directly:
+On the test bench, two complementary $50\ \Omega$ dummy-load calculations convert between oscilloscope peak-to-peak readings, RMS voltage, and RF output wattage.
 
-### 1. Computing PEP From an Oscilloscope Display
-Suppose an oscilloscope connected across a **$50\text{-ohm}$ resistive dummy load** shows a clean **$200\text{ volts peak-to-peak}$** RF envelope at the modulation crest. Following the three-step peak-to-RMS conversion:
-1. **Peak-to-Peak $\rightarrow$ Peak:** $V_{\text{peak}} = \frac{200\text{ V}_{pp}}{2} = 100\text{ V}_{\text{peak}}$
-2. **Peak $\rightarrow$ RMS:** $V_{\text{RMS}} = 100\text{ V} \times 0.7071 = 70.71\text{ V}_{\text{RMS}}$
-3. **Power ($P = V_{\text{RMS}}^2 / R$):**
-   $$\text{PEP} = \frac{(70.71\text{ V})^2}{50\ \Omega} = \frac{5{,}000}{50} = \mathbf{100\text{ watts}}$$ {{< q "3-55G5" >}}
+Suppose an oscilloscope connected across a $50\ \Omega$ resistive dummy load shows a clean $200\text{ V}_{pp}$ RF envelope at the modulation crest. Converting peak-to-peak to peak ($V_{\text{peak}} = 200 / 2 = 100\text{ V}_{\text{peak}}$) and then to RMS ($V_{\text{RMS}} = 100 \times 0.7071 = 70.71\text{ V}_{\text{RMS}}$) yields:
 
-**Combined Oscilloscope PEP Formula:** Combining all three steps gives:
-$$\text{PEP} = \frac{V_{pp}^2}{8 \times R} = \frac{200^2}{8 \times 50} = \frac{40{,}000}{400} = \mathbf{100\text{ W}}$$
+$$\text{PEP} = \frac{(70.71\text{ V})^2}{50\ \Omega} = \frac{5{,}000}{50} = \mathbf{100\text{ watts}}$$ {{< q "3-55G5" >}}
 
-### 2. Computing RMS RF Voltage Across a High-Power Dummy Load
-For a **$50\text{-ohm}$ dummy load** dissipating **$1{,}200\text{ watts}$** (such as a shipboard or base-station linear amplifier under full-power bench test), the RMS voltage across the load is:
+In one combined step, the same relationship simplifies to $\text{PEP} = V_{pp}^2 / (8R) = 200^2 / (8 \times 50) = 100\text{ W}$.
+
+Working in the opposite direction—finding RMS voltage from known power—a $50\ \Omega$ dummy load dissipating $1{,}200\text{ watts}$ (such as a shipboard or base-station linear amplifier at full bench test) develops:
 
 $$E_{\text{RMS}} = \sqrt{P \times R} = \sqrt{1{,}200\text{ W} \times 50\ \Omega} = \sqrt{60{,}000} = 244.95\text{ V} \approx \mathbf{245\text{ volts}}$$ {{< q "3-55G6" >}}
 
-*(Note the voltage conventions: $346\text{ V}$ is the **peak** voltage, $245 \times 1.414$, and $692\text{ V}$ is the **peak-to-peak** voltage, $2 \times 346$. Whenever a specification asks for the voltage without stating peak or peak-to-peak, it means **RMS voltage**: **$245\text{ volts}$**.)*
+*(Note: Unqualified RF voltage specifications always mean RMS voltage—here $245\text{ V}$, rather than $346\text{ V}$ peak or $692\text{ V}$ peak-to-peak.)*
 
 {{< diagram src="diagrams/e3-kt55/ssb-pep-and-scope-measurement.svg" caption="SSB carrier-cancel and sideband-filter flow, 2.5:1 voice PEP-to-average ratio, and 50 Ω dummy load power math (3-55G1–3-55G6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **SSB Generation Sequence:** First **cancel** the carrier in the balanced modulator, then **filter** the unwanted sideband in the crystal or mechanical filter (never the reverse order).
-- **Linearity and Voice Power Ratio:** Non-linear amplification of SSB produces **distortion**; **speech characteristics** govern the PEP-to-average ratio, which is approximately **2.5 to 1** during normal voice modulation peaks.
-- **Oscilloscope PEP Formula:** Divide $V_{pp}^2$ by **$8 R$** rather than $R$ or $2R$ so the peak-to-peak-to-RMS conversion is included: $200^2 / (8 \times 50) = \mathbf{100\text{ W}}$.
-- **Dummy-Load Voltage:** Solve $E_{\text{RMS}} = \sqrt{1{,}200 \times 50} \approx \mathbf{245\text{ V}}$ directly without multiplying by $\sqrt{2}$ to convert to peak.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Non-linear SSB stage | Clipping creates distortion and adjacent-channel splatter | {{< q "3-55G1" >}} |
+| SSB creation steps | Cancel the carrier, then filter the unwanted sideband | {{< q "3-55G2" >}} |
+| PEP-to-average driver | Speech characteristics set the crest-to-average ratio | {{< q "3-55G3" >}} |
+| Typical voice PEP ratio | Roughly 2.5 to 1 on normal modulation peaks | {{< q "3-55G4" >}} |
+| Scope PEP formula | $V_{pp}^2 / (8R)$ gives $100\text{ W}$ for $200\text{ V}_{pp}$ across $50\ \Omega$ | {{< q "3-55G5" >}} |
+| Dummy-load RMS voltage | $E_{\text{RMS}} = \sqrt{P \times R} \approx 245\text{ V}$ at $1{,}200\text{ W}$, $50\ \Omega$ | {{< q "3-55G6" >}} |
 
 {{< pool-quiz >}}
