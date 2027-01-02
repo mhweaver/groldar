@@ -14,9 +14,9 @@ sources:
 
 Building on the introductory pulse-radar concepts in [Element 3 Subelement O]({{< relref "/element-3/subelement-o/_index.md" >}}), Subelement A (**Key Topics 1 through 10**) establishes the two foundations behind every fault diagnosis, range-scale switch, and circuit analysis in Element 8: the **time-and-energy geometry of pulsed microwaves** (KT 1–6) and the **mixed-signal hardware primitives** (KT 7–10) that implement a modern marine radar from waveguide flange to digital logic board.
 
-## How the Pieces Connect
+## From Pulse Physics to Circuit Primitives
 
-Before studying individual formulas and schematics below, see how the ten Key Topics split into two halves that lock together:
+Across these ten Key Topics, two complementary threads lock together:
 
 ### 1. The Pulse-Timing Tug-of-War (KT 1–6)
 A shipboard radar measures distance by timing how long a microwave pulse takes to hit a target and bounce back—**12.34 µs per nautical mile** round trip (6.17 µs one way, or 150 meters per microsecond, in [Distance and Time]({{< relref "/element-8/kt-02-distance-and-time.md" >}})). Operating in the SHF microwave spectrum immediately presents a physical choice ([Frequency and Wavelength]({{< relref "/element-8/kt-03-frequency-and-wavelength.md" >}})): **X-band (~9.4 GHz)** yields shorter wavelengths, narrower beams, and crisper harbor detail, while **S-band (~3.0 GHz)** sacrifices some fine resolution to punch through heavy rain and sea clutter.
@@ -34,6 +34,6 @@ Once you know *what* timing and energy a radar demands, Key Topics 7–10 introd
 - **Analog timing and high-voltage awareness ([Circuits - 1]({{< relref "/element-8/kt-09-circuits-1.md" >}})):** **Blocking oscillators** generate crisp trigger pulses, **phantastron** circuits create linear timing ramps, proper coaxial termination prevents reflections (**Figure 8A3**), and magnetron high-voltage safety begins before you ever touch a transmitter chassis.
 - **Digital control and interface circuits ([Circuits - 2]({{< relref "/element-8/kt-10-circuits-2.md" >}})):** Modern radars digitize echoes and manage displays with microprocessors (**Figure 8A2**), sample-and-hold stages, ADCs, TTL and CMOS logic (including CMOS dynamic power growth at high clock speeds), and discrete interface circuits—practiced across official **Figures 8A4 through 8A8** (flip-flops, photodiodes, TTL NAND gates, LED current limiting, and 3-state outputs).
 
-## What to Keep in Mind While Studying
+## Carrying Timing Theory Forward
 
-Master the pulse-timing relationships in KT 1–6 until they feel instinctive, because **Subelement B** builds the hardware that generates those exact pulses, **Subelement C** adapts receiver bandwidth to match them, and **Subelement F** diagnoses faults by spotting what happens on the screen when those timing rules break.
+The pulse-timing relationships in KT 1–6 reappear directly inside the hardware: **Subelement B** constructs the modulator and PFN that physically stamp out those pulse widths and PRRs, **Subelement C** switches IF bandwidth to match them, and **Subelement F** traces display artifacts back to broken timing rules.

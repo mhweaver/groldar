@@ -14,9 +14,9 @@ sources:
 
 A shipboard radar transmitter performs an extreme feat of energy compression hundreds to thousands of times every second: it draws modest continuous DC power, packs that energy into a crisp, multi-kilovolt microsecond pulse, converts it into kilowatts of microwave RF, launches it toward the antenna, and immediately seals off the receiver path so the fragile crystal mixer sitting inches away survives. Subelement B (**Key Topics 11 through 18**) walks through that exact energy chain from trigger to waveguide.
 
-## How the Pieces Connect
+## Tracing One Transmit Cycle
 
-Follow one transmit cycle from start to finish to see why every block in Subelement B is indispensable:
+Each stage along the transmit path turns slow DC storage into a clean microwave burst:
 
 ### 1. The Master Heartbeat and Energy Replenishment (KT 11, KT 17, KT 18)
 Everything begins at the **timer/synchronizer** ([Transmitting Systems]({{< relref "/element-8/kt-11-transmitting-systems.md" >}}), [Timer - Trigger - Synchronizer Circuits]({{< relref "/element-8/kt-17-timer-trigger-synchronizer-circuits.md" >}}))—built around precision single-swing blocking oscillators—which establishes the **Pulse Repetition Rate (PRR)** and dispatches simultaneous trigger pulses to the modulator, range-marker generators, and CRT blanking/unblanking circuits so transmit and display never drift out of step. Between those triggers, high-efficiency **PWM switching power supplies** (driven by power MOSFETs whose gate oxides must be protected from punch-through, covered in [Power Supplies]({{< relref "/element-8/kt-18-power-supplies.md" >}})) feed split low- and high-voltage DC rails, while a **resonant charging choke** doubles the charging voltage into the pulse network ([Pulse Forming Networks Modulation]({{< relref "/element-8/kt-14-pulse-forming-networks-modulation.md" >}})).
@@ -33,6 +33,6 @@ Sending kilowatts of transmit RF down the same waveguide that feeds a milliwatt 
 - **Gas-discharge TR and ATR tubes ([TR - ATR - Circulators - Directional Couplers-2]({{< relref "/element-8/kt-16-tr-atr-circulators-directional-couplers-2.md" >}})):** Mounted in branch waveguides, the Transmit-Receive (TR) tube arcs into a short circuit during transmit—primed by a steady DC **keep-alive voltage** that partially ionizes the gas for instant firing—while the Anti-TR (ATR) tube blocks returning echoes from leaking back into the idle magnetron.
 - **Non-reciprocal ferrite circulators ([TR - ATR - Circulators - Directional Couplers-1]({{< relref "/element-8/kt-15-tr-atr-circulators-directional-couplers-1.md" >}})):** Modern solid-state duplexers replace aging gas tubes with magnetized ferrite phase shifters that steer transmit power straight to the antenna and returning echoes straight to the receiver—paired with **directional couplers** (such as −30 dB taps) that sample RF power safely for AFC and power monitoring.
 
-## What to Keep in Mind While Studying
+## Two-Speed Energy Delivery
 
-Picture the transmitter as a two-speed machine: slow, steady charging during the long listening interval, followed by a brief microsecond discharge through the PFN, pulse transformer, magnetron, and duplexer. Notice how every timing parameter calculated in [Subelement A]({{< relref "/element-8/subelement-a/_index.md" >}}) (PRR from the synchronizer, PW from the PFN, peak power from the magnetron) is tied to a specific physical component—and hands the returning echo directly off to [Subelement C]({{< relref "/element-8/subelement-c/_index.md" >}}).
+Every transmitter circuit serves one of two timescales: patient energy accumulation during the quiet listening interval, or sub-microsecond switching when the pulse fires. That division maps each number from [Subelement A]({{< relref "/element-8/subelement-a/_index.md" >}})—PRR in the synchronizer, PW in the PFN, peak power in the magnetron—to a concrete piece of shipboard hardware, ready to hand returning echoes off to [Subelement C]({{< relref "/element-8/subelement-c/_index.md" >}}).

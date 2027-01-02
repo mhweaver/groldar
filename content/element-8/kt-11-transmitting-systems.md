@@ -49,14 +49,19 @@ Modern commercial shipboard radar transmitters partition their power architectur
 - **Low-voltage switching supplies:** High-efficiency switching regulators generate multiple regulated DC rails (+5 V logic, ±12 V or ±15 V analog/sweep, and 24 V or 28 V scanner drive) and may also supply AC voltages (such as heater or synchro excitation).
 - **High-voltage DC supply:** To charge the Pulse Forming Network cleanly to a known polarity before applying a negative high-voltage pulse to the magnetron cathode, a radar's high-voltage supply rectifies and filters its output into **high-voltage DC** (often 1,000 V to 5,000+ V DC, rather than raw AC).
 
-Accordingly, the false statement about most modern RADAR transmitter power supplies is that high-voltage supplies may produce voltages in excess of 5,000 volts AC {{< q "8-11B3" >}}, because the high-voltage supply produces DC rather than AC.
+Thus, unlike low-voltage rails that may include AC heater or synchro windings, high-voltage radar transmitter supplies do *not* output **5,000+ volts AC**—they deliver rectified, filtered **high-voltage DC** {{< q "8-11B3" >}}.
 
 {{< diagram src="diagrams/e8-kt11/radar-tx-chain.svg" caption="Shipboard pulse RADAR transmitter chain showing synchronizer timing (8-11B5), pulse forming network width control (8-11B4), modulator shaped HV pulses (8-11B2), magnetron RF generation (8-11B1), split LV/HV DC power supplies (8-11B3), and receiver klystron exclusion (8-11B6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Four transmitter subsystems:** The **synchronizer** sets PRR; the **PFN** produces a pulse of the correct width; the **modulator** delivers shaped high-voltage pulses to the magnetron; and the **magnetron** generates the output signal at the proper operating frequency.
-- **Klystron exclusion:** A **klystron** belongs in the receiver local oscillator, not the transmitting system.
-- **High-voltage supply output:** Modern radar high-voltage supplies produce high-voltage **DC**, making any statement claiming they produce over 5,000 volts **AC** false.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Magnetron role | Generates microwave RF output at operating frequency | {{< q "8-11B1" >}} |
+| Modulator role | Delivers shaped high-voltage pulses to the magnetron | {{< q "8-11B2" >}} |
+| HV supply output | Produces high-voltage **DC**, not 5,000+ V AC | {{< q "8-11B3" >}} |
+| PFN role | Determines transmitted pulse width | {{< q "8-11B4" >}} |
+| Synchronizer role | Generates master timing signal setting PRR | {{< q "8-11B5" >}} |
+| Receiver tube exclusion | Reflex klystron belongs in the receiver LO, not TX | {{< q "8-11B6" >}} |
 
 {{< pool-quiz >}}

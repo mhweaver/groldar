@@ -37,7 +37,7 @@ where:
 - **$\sigma$ (sigma):** **RADAR Cross Section (RCS)** of the target—a single physical measure combining the target's size, shape, aspect angle, and material reflectivity.
 - **$R$:** Range to the target (appearing to the fourth power in the denominator).
 
-Receiver gain and magnetron "gain" do not appear in this relationship because they do not alter the physical RF power arriving at the antenna (and a magnetron is an oscillator, not an amplifier). Instead, returning target echo strength is determined by **transmitted power, antenna effective area, transmit and receive losses, RADAR cross section of the target, and range to the target** {{< q "8-1A1" >}}.
+Receiver gain and magnetron "gain" do not appear in this relationship because they do not alter the physical RF power arriving at the antenna (and a magnetron is an oscillator, not an amplifier). Instead, returning target echo strength depends on transmitted power, antenna effective area, transmit and receive losses, the target's **RADAR cross section**, and range to the target {{< q "8-1A1" >}}.
 
 ## Maximum Range Capability vs. Minimum Range (Recovery Time)
 
@@ -46,28 +46,33 @@ Three primary system parameters determine how far out to sea a marine radar can 
 2. **Receiver Sensitivity:** Sets the weakest echo power the receiver can extract above its thermal noise floor.
 3. **Carrier Frequency:** Affects atmospheric and rain attenuation, antenna effective gain for a given aperture size, and target cross-section reflections.
 
-**Recovery time**—the brief microsecond interval required for the TR duplexer tube to de-ionize after a transmit pulse ends so the receiver can hear again—delays reception immediately *after* transmission. That delay degrades **minimum (close-in) range**, blinding the radar to buoys directly off the bow, yet has *no* bearing on listening for faint echoes hundreds of microseconds later. Consequently, **recovery time has no effect on maximum range capability** {{< q "8-1A2" >}}.
+**Recovery time**—the brief microsecond interval required for the TR duplexer tube to de-ionize after a transmit pulse ends so the receiver can hear again—delays reception immediately *after* transmission. That delay degrades **minimum (close-in) range**, blinding the radar to buoys directly off the bow, yet has *no* bearing on listening for faint echoes hundreds of microseconds later. Consequently, recovery time has no effect on **maximum range capability** {{< q "8-1A2" >}}.
 
-## Average Power, the Synchronizer, the Duplexer, and Indicator Sweep Timing
+## Average Power vs. Peak Power
 
-### Average Power vs. Peak Power
 A shipboard magnetron delivers $10\text{–}50\text{ kilowatts}$ of instantaneous **peak power** during a brief $0.5\ \mu\text{s}$ burst, then remains idle for the remainder of the cycle (for example, $999.5\ \mu\text{s}$). When transmitter output is measured or integrated continuously over an extended period of time rather than at the pulse peak, the quantity being measured is **average power** {{< q "8-1A3" >}} (typically 5 to 100 watts).
+
+## System Timing and Single-Antenna Switching
 
 ### The Synchronizer and Indicator Sweep Frequency
 Every subsection of a pulse radar must operate in microsecond lockstep: the modulator must trigger the magnetron, the receiver must mute during transmission, the range-ring generator must begin counting nautical miles from zero, and the display indicator's sweep must launch outward from screen center at the instant the microwave pulse leaves the antenna.
-- **Master Timing Component:** The **synchronizer** (also called the *timer* or *trigger generator*, examined at the circuit level in [Timer, Trigger & Synchronizer Circuits]({{< relref "/element-8/kt-17-timer-trigger-synchronizer-circuits.md" >}})) controls timing throughout the radar system {{< q "8-1A4" >}}.
-- **Indicator Sweep Rate:** Because the indicator starts one radial sweep outward from the center of the PPI screen for every transmitted pulse, the sweep frequency of a radar indicator is determined by the **pulse repetition frequency (PRF)** {{< q "8-1A6" >}}.
+- **Master timing:** The **synchronizer** (also called the *timer* or *trigger generator*, examined at the circuit level in [Timer, Trigger & Synchronizer Circuits]({{< relref "/element-8/kt-17-timer-trigger-synchronizer-circuits.md" >}})) controls timing throughout the radar system {{< q "8-1A4" >}}.
+- **Indicator sweep rate:** Because the indicator starts one radial sweep outward from the center of the PPI screen for every transmitted pulse, the sweep frequency is determined by the **pulse repetition frequency** (PRF) {{< q "8-1A6" >}}.
 
 ### The Duplexer: Sharing a Single Antenna
-Rather than mounting separate transmitting and receiving scanners on the mast, marine radars route both the multi-kilowatt transmit burst and the faint microvolt echo through one rotating antenna via an automatic microwave switch—either a TR/ATR gas-discharge cavity assembly or a ferrite circulator paired with a receiver limiter (covered in [TR, ATR, Circulators & Directional Couplers, Part 1]({{< relref "/element-8/kt-15-tr-atr-circulators-directional-couplers-1.md" >}})). The **duplexer** is the component that enables a single antenna to handle both transmitting and receiving {{< q "8-1A5" >}}.
+Rather than mounting separate transmitting and receiving scanners on the mast, marine radars route both the multi-kilowatt transmit burst and the faint microvolt echo through one rotating antenna via an automatic microwave switch—either a TR/ATR gas-discharge cavity assembly or a ferrite circulator paired with a receiver limiter (covered in [TR, ATR, Circulators & Directional Couplers, Part 1]({{< relref "/element-8/kt-15-tr-atr-circulators-directional-couplers-1.md" >}})). That **duplexer** enables a single antenna to handle both transmitting and receiving {{< q "8-1A5" >}}.
 
 {{< diagram src="diagrams/e8-kt01/marine-radar-system-overview.svg" caption="Shipboard pulse RADAR architecture showing synchronizer timing (8-1A4), indicator sweep frequency equal to PRF (8-1A6), duplexer antenna sharing (8-1A5), peak vs. average power (8-1A3), radar range equation factors (8-1A1), and recovery time vs. max range (8-1A2)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Recovery Time vs. Maximum Range:** Carrier frequency, PRF, and receiver sensitivity all impact maximum range; **recovery time** affects *minimum* close-in range and has *no* effect on maximum range {{< q "8-1A2" >}}.
-- **Radar Range Equation Parameters:** Target echo size depends on transmitted power, antenna effective area, transmit and receive losses, **RADAR cross section** of the target, and range ($1/R^4$)—not magnetron gain or antenna height {{< q "8-1A1" >}}.
-- **Peak vs. Average Power:** Transmitter output measured over an extended period of time is **average power**, whereas instantaneous burst power is **peak power** {{< q "8-1A3" >}}.
-- **System Timing and Antenna Sharing:** The **synchronizer** governs system-wide timing {{< q "8-1A4" >}}, indicator sweep frequency equals the **PRF** {{< q "8-1A6" >}}, and the **duplexer** allows one antenna to both transmit and receive {{< q "8-1A5" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Radar range equation factors | Power, antenna effective area, TX/RX losses, target RCS, and range ($1/R^4$) — not magnetron gain or antenna height | {{< q "8-1A1" >}} |
+| Recovery time vs. max range | Carrier frequency, PRF, and sensitivity set max range; recovery time limits *minimum* range only | {{< q "8-1A2" >}} |
+| Peak vs. average power | Output averaged over an extended period is average power; burst output is peak power | {{< q "8-1A3" >}} |
+| Master timing block | The synchronizer governs system-wide timing | {{< q "8-1A4" >}} |
+| Single-antenna sharing | The duplexer switches one antenna between TX and RX | {{< q "8-1A5" >}} |
+| Indicator sweep rate | One radial sweep per pulse means sweep frequency equals PRF | {{< q "8-1A6" >}} |
 
 {{< pool-quiz >}}

@@ -24,9 +24,9 @@ If a radar transmitter fires its *second* microwave burst before the returning e
 
 ## Maximum Unambiguous PRF Ceiling: The 81,000 ÷ NM Rule
 
-To allow an echo from a target at maximum range $R_{\text{NM}}$ to return cleanly *before* the next transmit pulse fires, the Pulse Repetition Interval ($\text{PRI} = 1 / \text{PRF}$) must be **at least as long** as the round-trip travel time ($R_{\text{NM}} \times 12.346\ \mu\text{s/NM}$):
+To allow an echo from a target at maximum range $R_{\text{NM}}$ to return cleanly *before* the next transmit pulse fires, the Pulse Repetition Interval ($\text{PRI} = 1 / \text{PRF}$) must be **at least as long** as the round-trip travel time—our standard **12.34 µs/NM** RADAR mile *(note: using $1{,}852\text{ m} / 150\text{ m/}\mu\text{s} = 12.346\ \mu\text{s/NM}$, close to the exact vacuum SI value of $12.355\ \mu\text{s/NM}$, yields the exact $81\text{ kHz}$ numerator below)*:
 
-$$\text{PRI} \ge R_{\text{NM}} \times 12.346\ \mu\text{s} \implies \text{PRF} \le \frac{1}{R_{\text{NM}} \times 12.346 \times 10^{-6}\text{ s}}$$
+$$\text{PRI} \ge R_{\text{NM}} \times 12.34\ \mu\text{s} \implies \text{PRF} \le \frac{1}{R_{\text{NM}} \times 12.346 \times 10^{-6}\text{ s}}$$
 
 Evaluating the constant numerator once gives $\frac{1}{12.346 \times 10^{-6}} = \mathbf{81{,}000\text{ Hz}\cdot\text{NM}}$ (or **$81\text{ kHz}\cdot\text{NM}$**), providing a single formula for every unambiguous-range PRF calculation in Element 8:
 
@@ -56,14 +56,19 @@ While the magnetron is actively transmitting a pulse of duration $\text{PW}$, th
 Mathematically, minimum detectable range equals half the physical length of the pulse in space ($R_{\min} = 150\text{ m}/\mu\text{s} \times \text{PW}_{\mu\text{s}}$, or $75\text{ meters}$ for a $0.5\ \mu\text{s}$ pulse and $7.5\text{ meters}$ for a $0.05\ \mu\text{s}$ pulse). Thus, **transmitted pulse width** determines a radar's minimum range {{< q "8-5A3" >}}.
 
 ### Short-Range Radar Pulse Strategy
-To keep minimum range close to the bow, separate closely spaced harbor buoys cleanly, and paint frequent target hits at close range, short-range radars typically transmit **narrow pulses at a fast rate** {{< q "8-5A4" >}}—an inverse pairing between pulse width and repetition rate examined alongside PRI conversions in [Pulse Width - Pulse Repetition Rates]({{< relref "/element-8/kt-06-pulse-width-pulse-repetition-rates.md" >}}).
+To keep minimum range close to the bow, separate closely spaced harbor buoys cleanly, and paint frequent target hits at close range, short-range radars typically transmit **narrow pulses** at a **fast rate** {{< q "8-5A4" >}}—an inverse pairing between pulse width and repetition rate examined alongside PRI conversions in [Pulse Width - Pulse Repetition Rates]({{< relref "/element-8/kt-06-pulse-width-pulse-repetition-rates.md" >}}).
 
 {{< diagram src="diagrams/e8-kt05/max-unambiguous-prf-and-min-range.svg" caption="Maximum unambiguous PRF ceiling (81,000 ÷ NM, or less) for 5, 10, 30, and 100 NM (8-5A1, A2, A5, A6) paired with pulse-width minimum range blind-zone geometry (8-5A3, A4)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Maximum Unambiguous PRF Ceiling ("or less"):** For any given range, $\text{PRF}_{\max} = 81{,}000 / R_{\text{NM}}$ defines an *upper limit*—a slower rate allows extra listening time, whereas a faster rate creates range ambiguity ($5\text{ NM} \le \mathbf{16.2\text{ kHz}}$ {{< q "8-5A1" >}}; $10\text{ NM} \le \mathbf{8.1\text{ kHz}}$ {{< q "8-5A6" >}}; $30\text{ NM} \le \mathbf{2.7\text{ kHz}}$ {{< q "8-5A5" >}}; $100\text{ NM} \le \mathbf{810\text{ Hz}}$ {{< q "8-5A2" >}}). Check `Hz` versus `kHz` units carefully.
-- **Minimum Range vs. Maximum Range:** **Transmitted pulse width** determines *minimum* range {{< q "8-5A3" >}}, whereas **PRF** limits *maximum* unambiguous range.
-- **Short-Range Pulse Pairing:** Short-range radars transmit **narrow pulses at a fast rate** for close-in resolution {{< q "8-5A4" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Max PRF for 5 NM | $81\text{ kHz} / 5 = 16.2\text{ kHz}$ or less | {{< q "8-5A1" >}} |
+| Max PRF for 100 NM | $81{,}000\text{ Hz} / 100 = 810\text{ Hz}$ or less | {{< q "8-5A2" >}} |
+| Minimum range limit | Set by transmitted pulse width (not PRF) | {{< q "8-5A3" >}} |
+| Short-range pulse strategy | Narrow pulses at a fast rate | {{< q "8-5A4" >}} |
+| Max PRF for 30 NM | $81\text{ kHz} / 30 = 2.7\text{ kHz}$ or less | {{< q "8-5A5" >}} |
+| Max PRF for 10 NM | $81\text{ kHz} / 10 = 8.1\text{ kHz}$ or less | {{< q "8-5A6" >}} |
 
 {{< pool-quiz >}}

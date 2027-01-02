@@ -19,7 +19,7 @@ Unlike a voice transceiver that simply moves speech from microphone to speaker, 
 
 ## How the Six Subelements Form One Closed Loop
 
-Read Element 8 not as six isolated exam topics, but as a single repeating radar cycle traced from physics around the complete hardware loop and out onto the ship:
+Read Element 8 not as six isolated topics, but as a single repeating radar cycle traced from physics around the complete hardware loop and out onto the ship:
 
 1. **[The Physics and Circuit Vocabulary — RADAR Principles]({{< relref "/element-8/subelement-a/_index.md" >}}) (Subelement A, KT 1–10):** Every design choice and fault symptom in radar comes down to pulse geometry—the 12.34 µs nautical-mile round trip, S-band versus X-band propagation, and the tight triangle linking pulse width, PRF, duty cycle, minimum range, and unambiguous range. Subelement A pairs that timing physics with the core microwave front end (Figure 8A1) and digital/timing circuit primitives (Figures 8A2–8A8) used across every later subsystem.
 2. **[Creating the Pulse — Transmitting Systems]({{< relref "/element-8/subelement-b/_index.md" >}}) (Subelement B, KT 11–18):** Here the master synchronizer sets the heartbeat, switching power supplies and resonant chokes charge a Guillemin Pulse Forming Network (PFN), a modulator switch fires a negative high-voltage pulse into a cavity magnetron, and a ferrite circulator or gas-discharge TR/ATR duplexer routes kilowatts to the antenna without destroying the receiver.
