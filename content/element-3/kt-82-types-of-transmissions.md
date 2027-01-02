@@ -39,9 +39,10 @@ Because radio spectrum is scarce, commercial two-way radio networks and cellular
   - **CDMA (Code Division Multiple Access):** Uses Direct-Sequence spread spectrum with unique orthogonal spreading codes so multiple callers transmit simultaneously across the same wide frequency band.
   - **GSM (Global System for Mobile Communications):** Pairs **TDMA** (8 time slots per 200 kHz channel) with FDMA frequency channels.
 
-## ITU Emission Designator for SSB Voice: `J3E`
+## Enduring Analog Emission: `J3E` SSB Voice
 
-Under international ITU and FCC radio regulations, every transmission carries a standardized 3-character **emission designator** (`Modulation Type` + `Nature of Modulating Signal` + `Type of Information`):
+Alongside those digital multiple-access and spread-spectrum links, commercial maritime and aviation HF circuits still rely on analog voice—identified under international ITU and FCC rules by a standardized 3-character **emission designator** (`Modulation Type` + `Nature of Modulating Signal` + `Type of Information`):
+
 - **`A3E`:** Double-sideband full-carrier AM (`A`), single analog channel (`3`), telephony/voice (`E`) — e.g., aviation VHF voice.
 - **`F3E`:** Frequency modulation (`F`), single analog channel (`3`), telephony/voice (`E`) — e.g., marine VHF FM (see [Frequency Modulation]({{< relref "/element-3/kt-57-frequency-modulation.md" >}})).
 - **`A1A`:** On-off keyed double-sideband AM (`A`), single digital channel without modulating subcarrier (`1`), aural telegraphy/CW Morse (`A`).
@@ -53,8 +54,14 @@ In commercial and maritime HF service—as operated on shipboard transceivers in
 
 ## Quick Exam Checkpoints
 
-- **Emission Designators:** **`J3E`** = SSB suppressed-carrier voice; `A3E` = AM voice; `F3E` = FM voice; `A1A` = CW Morse.
-- **Spread-Spectrum Types:** **Direct Sequence** and **Frequency Hopping** (not QPSK or QAM, which are digital modulation constellations).
-- **PCS Call-Separation Techniques:** **CDMA** and **GSM**.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Spread spectrum | Carrier shifts frequencies on a **predetermined sequence** | {{< q "3-82M1" >}} |
+| Main spread-spectrum types | **Direct Sequence** (DSSS) and **Frequency Hopping** (FHSS) | {{< q "3-82M2" >}} |
+| Frequency-hopping link | Synchronized transmitter & receiver hop together across channels | {{< q "3-82M3" >}} |
+| TDMA | Multiple conversations share one RF channel via **time slots** | {{< q "3-82M4" >}} |
+| SSB voice emission | **`J3E`** (single sideband, suppressed carrier, voice) | {{< q "3-82M5" >}} |
+| PCS call separation | **CDMA** and **GSM** | {{< q "3-82M6" >}} |
 
 {{< pool-quiz >}}
+

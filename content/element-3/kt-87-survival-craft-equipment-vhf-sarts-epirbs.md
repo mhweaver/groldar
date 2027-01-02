@@ -26,24 +26,30 @@ Under the **Global Maritime Distress and Safety System (GMDSS)**, survival craft
 
 A **SART (Search and Rescue Radar Transponder)** is a buoyant, waterproof battery-powered microwave transponder carried for liferaft deployment and mounted on a pole at least 1 meter above sea level.
 
-* **Operating Frequency Band:** A **Search and Rescue Radar Transponder (SART)** operates in the **9 GHz band** {{< q "3-87N3" >}}—specifically $9.2\text{–}9.5\text{ GHz}$ within the [X-band]({{< relref "/element-8/kt-03-frequency-and-wavelength.md" >}}) marine navigation radar spectrum. It does *not* trigger on 3 GHz S-band radar.
-* **Triggering Mechanism:** To preserve its 96-hour standby battery life, turning a SART on places it in a silent receive-standby state rather than transmitting continuously. Once activated, **the SART responds to RADAR interrogation** {{< q "3-87N1" >}} whenever a rescue vessel's or aircraft's 9 GHz X-band radar pulse sweeps across it.
-* **Radar Display Pattern:** Each X-band radar interrogation triggers a swept-frequency reply train stretching radially outward from the liferaft's true position. On a rescue radar display, **the signal from a SART appears as a series of 12 equally spaced dots** {{< q "3-87N2" >}} pointing outward along the target bearing, with the dot closest to the rescue ship marking the liferaft itself (widening into concentric arcs and then full circles within roughly 1 NM).
+* **Operating Frequency Band:** A SART operates in the **9 GHz** band {{< q "3-87N3" >}}—specifically $9.2\text{–}9.5\text{ GHz}$ within the [X-band]({{< relref "/element-8/kt-03-frequency-and-wavelength.md" >}}) marine navigation radar spectrum. It does *not* trigger on 3 GHz S-band radar.
+* **Triggering Mechanism:** To preserve its 96-hour standby battery life, turning a SART on places it in silent receive-standby rather than transmitting continuously. It replies only to **RADAR interrogation** {{< q "3-87N1" >}} whenever a rescue vessel's or aircraft's 9 GHz X-band pulse sweeps across it.
+* **Radar Display Pattern:** Each X-band interrogation triggers a swept-frequency reply train stretching radially outward from the liferaft's true position. On a rescue radar display, the return forms **12 equally spaced dots** {{< q "3-87N2" >}} along the target bearing, with the closest dot marking the liferaft itself (widening into concentric arcs and then full circles within roughly 1 NM).
 
 ## 406 MHz Satellite EPIRB: Primary Global Locating Beacon
 
 An **EPIRB (Emergency Position-Indicating Radiobeacon)** is a float-free (hydrostatically released) or manually activated distress beacon monitored continuously worldwide by the **COSPAS-SARSAT** polar-orbiting and geostationary satellite network.
 
-* **Primary GMDSS Locating Equipment:** Among shipboard and survival-craft locating devices, an **EPIRB transmitting on 406 MHz** is the required GMDSS equipment that serves as the **primary source of transmitting locating signals** {{< q "3-87N4" >}}.
-* **Vessel Identification and Position Determination:** Once activated, a satellite EPIRB transmits a signal used for **identifying the vessel and determining the position of the beacon** {{< q "3-87N5" >}} via satellite Doppler-shift processing and, on GPS-equipped units, encoded coordinates. Unlike a DSC distress alert, an EPIRB does not transmit a user-selected nature of distress such as fire or flooding.
-* **Unique Hexadecimal ID:** Every 406 MHz EPIRB is factory-coded and registered with NOAA with a 15-character identifier tied to the vessel's owner, hull description, and emergency contacts—meaning **a 406 MHz EPIRB transmits a unique hexadecimal identification number** {{< q "3-87N6" >}}. Most units also include a low-power $121.5\text{ MHz}$ homing transmitter for close-in aircraft direction finding, though they remain strictly one-way beacons with no voice link to the Rescue Coordination Center.
+* **Primary GMDSS Locating Equipment:** Among shipboard and survival-craft locating devices, an **EPIRB on 406 MHz** serves as the **primary locating transmitter** {{< q "3-87N4" >}} required under GMDSS.
+* **Vessel Identification and Position Determination:** Once activated, a satellite EPIRB signal both **identifies the vessel** and **determines beacon position** {{< q "3-87N5" >}} via satellite Doppler-shift processing and, on GPS-equipped units, encoded coordinates.
+* **Unique Hexadecimal ID:** Every 406 MHz EPIRB is factory-coded and registered with NOAA with a 15-character identifier tied to the vessel's owner, hull description, and emergency contacts—transmitting a **unique hexadecimal ID** {{< q "3-87N6" >}}. Most units also include a low-power $121.5\text{ MHz}$ homing transmitter for close-in aircraft direction finding, though they remain strictly one-way beacons with no voice link to the Rescue Coordination Center.
 
 {{< diagram src="diagrams/e3-kt87/sart-and-epirb-gmdss.svg" caption="GMDSS survival craft locating: 9 GHz X-band SART (12-dot radar display) and 406 MHz satellite EPIRB with unique hexadecimal ID (3-87N1–3-87N6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **SART vs. EPIRB Frequency:** A **SART** operates in the **9 GHz** X-band {{< q "3-87N3" >}} (not 3 GHz S-band) and transmits only in response to **RADAR interrogation** {{< q "3-87N1" >}}; an **EPIRB** operates on **406 MHz** and is the **primary GMDSS locating source** {{< q "3-87N4" >}}.
-- **SART Radar Return:** A SART appears on a radar screen as **12 equally spaced dots** extending radially outward {{< q "3-87N2" >}}.
-- **EPIRB Payload:** A 406 MHz EPIRB transmits a **unique hexadecimal identification number** {{< q "3-87N6" >}} to **identify the vessel and determine beacon position** {{< q "3-87N5" >}}, without encoding the nature of distress.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| SART triggering | Silent standby until **RADAR interrogation** | {{< q "3-87N1" >}} |
+| SART display pattern | **12 equally spaced dots** pointing outward | {{< q "3-87N2" >}} |
+| SART frequency | **9 GHz** X-band (9.2–9.5 GHz, not 3 GHz) | {{< q "3-87N3" >}} |
+| Primary locating beacon | **406 MHz EPIRB** | {{< q "3-87N4" >}} |
+| EPIRB purpose | **Identifies vessel** and **determines position** | {{< q "3-87N5" >}} |
+| EPIRB ID payload | **Unique hexadecimal ID** registered with NOAA | {{< q "3-87N6" >}} |
 
 {{< pool-quiz >}}
+

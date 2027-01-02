@@ -14,9 +14,9 @@ sources:
 
 VHF radio stops at the horizon, and HF skywaves rise and fall with ionospheric storms and day-night cycles. **Satellite systems** overcome both limits by placing repeaters and precision atomic clocks in space—delivering dependable worldwide communications, automated distress locating, and meter-level navigation. Subelement P (**Key Topics 95 through 98**) ties commercial satellite communications and navigation together around one organizing principle: **how orbital altitude dictates what a system can and cannot do**.
 
-## How the Pieces Connect
+## Orbital Regimes at a Glance
 
-Compare the three orbital regimes across these four Key Topics to see why no single satellite architecture handles every maritime and aviation job:
+Compare the three orbital altitudes across these four Key Topics to see why no single satellite architecture handles every maritime and aviation job:
 
 ### 1. Low Earth Orbit (LEO) — Low Latency, Polar Reach, and Doppler Locating
 In [Low Earth Orbit Systems]({{< relref "/element-3/kt-95-low-earth-orbit-systems.md" >}}), satellites orbiting only a few hundred miles up require much less transmitter power and introduce minimal signal delay—making compact **Iridium** voice and data handsets practical anywhere on Earth, including the polar regions. Because LEO spacecraft sweep rapidly across the sky, their radio carriers exhibit strong **Doppler shift** relative to a transmitter on the ground. **COSPAS-SARSAT** turns that orbital physics into a lifesaving tool, computing the geographic position of a 406 MHz EPIRB from Doppler curves even if the beacon carries no GPS receiver.
@@ -27,6 +27,7 @@ At roughly 22,236 miles above the equator, a satellite orbits once every 24 hour
 ### 3. Medium Earth Orbit (MEO) — Precision Timing and Positioning
 Sitting between LEO and GEO at roughly **12,554 miles** across six orbital planes inclined at 55°, the 24-satellite [GPS]({{< relref "/element-3/kt-98-gps.md" >}}) constellation provides continuous multi-satellite geometry everywhere on Earth. By measuring exact signal arrival times on the L1 and L2 frequencies from at least **four satellites**, a receiver solves simultaneously for latitude, longitude, altitude, and its own clock offset—and ground-referenced **Differential GPS (DGPS)** broadcasts tighten that fix even further for harbor navigation.
 
-## What to Keep in Mind While Studying
+## Links Back to the Bridge
 
-Notice how orbital physics connects straight back to earlier chapters: LEO Doppler links back to [COSPAS-SARSAT EPIRBs]({{< relref "/element-1/kt-21-epirbs.md" >}}) in Element 1 and Subelement N, GEO line-of-sight shadowing mirrors the mast-siting concerns of radar and VHF antennas, and GPS timing feeds the exact [NMEA]({{< relref "/element-3/kt-89-nmea-data.md" >}}) position streams required by marine DSC radios and ARPA displays.
+Every orbital layer feeds equipment already sitting in the ship's wheelhouse: LEO Doppler links straight back to [COSPAS-SARSAT EPIRBs]({{< relref "/element-1/kt-21-epirbs.md" >}}) in Element 1 and Subelement N, GEO line-of-sight shadowing mirrors the mast-siting concerns of radar and VHF antennas, and GPS timing supplies the [NMEA]({{< relref "/element-3/kt-89-nmea-data.md" >}}) position streams required by marine DSC radios and ARPA displays.
+

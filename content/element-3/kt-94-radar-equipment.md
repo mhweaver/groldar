@@ -20,46 +20,40 @@ sources:
   - "Original engineering synthesis (public-domain ARPA marine collision avoidance & microwave safety standards)"
 ---
 
-Practical radar maintenance and bridge integration bring together microwave tube handling, RF safety clearances, and collision-avoidance data processing. This chapter covers **Traveling-Wave Tube (TWT)** magnetic beam focusing, precautions against **magnetron** demagnetization, the **5.0 mW/cm²** microwave exposure ceiling, and the bridge navigation sensors required by **ARPA** (*Automatic RADAR Plotting Aid*) systems.
+Servicing a commercial vessel's radar follows a natural deck-to-bridge progression: inspecting microwave tubes in the transceiver cabinet, verifying RF safety clearances before energizing the scanner aloft, and confirming the navigation-sensor feeds entering the wheelhouse **ARPA** collision-avoidance computer.
 
-## Microwave Tube Care: TWT Focusing Magnets & Magnetron Precautions
+## 1. Inside the Cabinet: TWT Focusing & Magnetron Care
 
-### 1. Traveling-Wave Tube (TWT) Focusing Magnet
-A **Traveling-Wave Tube (TWT)** is a wideband, high-gain microwave amplifier tube used in specialized radars and satellite uplinks. Inside the evacuated glass or metal envelope, a narrow beam of negatively charged electrons races down the center of a coiled wire helix, amplifying a traveling microwave signal along the way. Because like electrical charges repel each other, that tight electron beam would spread outward and strike the fragile helix wall without external confinement.
+Begin with the power-generating tubes before applying high voltage. In specialized radars and satellite uplinks using a **Traveling-Wave Tube (TWT)** amplifier, a narrow stream of negatively charged electrons races down the center of a coiled wire helix to amplify a traveling microwave wave. Because like charges repel, an axial magnetic structure (permanent magnets or a solenoid) wraps around the envelope to keep the **electron beam** from **spreading** outward into the fragile helix wall {{< q "3-94O1" >}}.
 
-Wrapping an axial magnetic structure (permanent magnets or a solenoid) around the outside of the tube **prevents the electron beam from spreading** {{< q "3-94O1" >}}.
+On a conventional shipboard magnetron radar, the tube relies on a strong permanent magnet to bend electrons into cycloidal orbits inside its copper anode cavities. Protecting that magnet from losing field strength requires three physical habits: keep **steel or iron tools** away from the magnet (ferrous wrenches shunt and permanently weaken flux), shield it from **excessive heat**, and avoid **physical shocks or blows**. By contrast, **TR box tuning** belongs to receiver front-end protection rather than preserving the magnetron's permanent magnet {{< q "3-94O4" >}}.
 
-### 2. Protecting a Radar Magnetron From Weakening
-A radar **magnetron** relies on a strong, calibrated permanent magnet to bend electrons into cycloidal orbits inside its copper anode cavities. If that permanent magnet loses strength, the magnetron shifts frequency, draws excessive cathode current, or stops oscillating altogether. Three mechanical and thermal precautions protect the magnet:
-- **Keep steel or iron tools away from the magnet:** Ferrous wrenches touching or bridging the magnet poles shunt and permanently weaken its magnetic flux.
-- **Do not subject it to excessive heat:** Elevated temperatures demagnetize permanent magnets.
-- **Do not subject it to physical shocks and blows:** Mechanical jarring disrupts magnetic domain alignment.
+## 2. Before Energizing Aloft: Scanner Clearance & Radiation Limits
 
-By contrast, **keeping the TR (Transmit-Receive) box properly tuned** is *not* a precaution taken to ensure the magnetron is not weakened {{< q "3-94O4" >}}—tuning the TR box protects the receiver front end rather than the magnetron's permanent magnet.
+Once the cabinet checks out and the radar is ready to radiate, move attention topside. Concentrated microwave energy from an active scanner can cause severe thermal injury to eyes and skin, complementing the broader RF exposure standards in [Radiation Exposure]({{< relref "/element-3/kt-99-radiation-exposure.md" >}}). Before energizing any radar unit for testing, always verify the area ahead of the **scanner is clear** of personnel {{< q "3-94O2" >}}.
 
-## Microwave Radiation Safety Limits & Pre-Test Clearance
+Where personnel work near active radar emitters, U.S. health guidelines cap microwave exposure power density at **5.0 mW/cm²** {{< q "3-94O5" >}}.
 
-1. **Pre-Test Safety Check:** Concentrated microwave power from a shipboard radar antenna can cause severe thermal injury to eyes and tissue, just as with aircraft weather radar and other high-power emitters discussed in [RF Radiation Exposure]({{< relref "/element-3/kt-99-radiation-exposure.md" >}}). Before energizing any radar unit for testing, always **confirm the area ahead of the scanner is clear of personnel** {{< q "3-94O2" >}}.
-2. **U.S. Microwave Exposure Limit:** Under U.S. Health Department guidelines reflected in the Element 3 pool, **exposure to microwave energy from RADAR or other electronics devices is limited to 5.0 mW/cm² (milliwatts per square centimeter)** {{< q "3-94O5" >}} *(abbreviated in the exam wording as "5.0 mW/centimeter", referring to $5.0\text{ mW/cm}^2$ power density)*.
+*(Note: Classic health-guideline text occasionally abbreviates this power-density limit as "5.0 mW/centimeter," referring to $5.0\text{ mW/cm}^2$.)*
 
-## Bridge Collision Avoidance: ARPA RADAR & Required Sensor Inputs
+## 3. On the Bridge: ARPA Collision-Avoidance Integration
 
-Modern commercial vessels carry computer-assisted **ARPA** radar displays (explored in detail in [ARPA & CAS]({{< relref "/element-8/kt-36-arpa-cas.md" >}})) that acquire surrounding vessel echoes automatically, compute each ship's true course, speed, Closest Point of Approach (CPA), and Time to CPA (TCPA), and sound collision alarms.
+With the transmitter running cleanly and decks clear, finish the service visit at the wheelhouse display. Modern vessels pair raw radar returns with **ARPA**—short for **Automatic RADAR Plotting Aid** {{< q "3-94O3" >}} (expanded in [ARPA & CAS]({{< relref "/element-8/kt-36-arpa-cas.md" >}})). ARPA tracks surrounding vessels automatically and computes true course, speed, Closest Point of Approach (CPA), and Time to CPA (TCPA).
 
-* **ARPA Acronym:** In the term "ARPA RADAR," **ARPA** stands for **Automatic RADAR Plotting Aid** {{< q "3-94O3" >}}.
-* **Required Bridge Sensor Inputs:** To calculate true-motion vectors and collision geometry—typically supplied over bridge [NMEA]({{< relref "/element-3/kt-89-nmea-data.md" >}}) networks—an ARPA collision-avoidance computer requires three core navigation inputs:
-  1. **Gyrocompass** (own ship's true heading).
-  2. **Speed indicator / speed log** (own ship's speed through water or over ground).
-  3. **Navigation position receiver (GPS)** (own ship's geographic position and course over ground).
-  - A ship's **anemometer** (wind-speed gauge) is *not* part of that navigation-sensor set: RADAR collision-avoidance systems utilize inputs from the gyrocompass, navigation position receiver, and speed indicator, **except the ship's anemometer** {{< q "3-94O6" >}}.
+To compute those true-motion vectors over bridge [NMEA]({{< relref "/element-3/kt-89-nmea-data.md" >}}) links, ARPA draws on three vessel-motion sensors: the **gyrocompass** (true heading), **speed indicator** (speed through water or over ground), and **navigation position receiver** (GPS position and course over ground) {{< q "3-94O6" >}}. Wind-speed data from the ship's anemometer plays no part in those radar collision-avoidance equations.
 
 {{< diagram src="diagrams/e3-kt94/twt-arpa-and-radar-safety.svg" caption="TWT magnetic beam focusing, magnetron handling precautions, 5.0 mW/cm² microwave safety limit, and ARPA sensor inputs (3-94O1–3-94O6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **TWT Magnetic Field:** The axial focusing magnet on a Traveling-Wave Tube **prevents the electron beam from spreading**.
-- **Magnetron Precautions:** Keep ferrous tools away from the magnet and avoid excessive heat or physical shocks; **keeping the TR box properly tuned** is *not* a precaution against magnetron weakening.
-- **Microwave Safety:** Confirm the area ahead of the scanner is clear of personnel before energizing the radar; the U.S. microwave exposure limit is **5.0 mW/cm²** (not 0.5 or 0.05).
-- **ARPA and Sensor Inputs:** **ARPA** stands for **Automatic RADAR Plotting Aid** and uses gyrocompass, navigation position receiver, and speed indicator inputs—*not* the ship's **anemometer**.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| TWT focusing magnet | Keeps **electron beam** from **spreading** | {{< q "3-94O1" >}} |
+| Pre-test radar safety | Confirm **scanner area clear** of personnel | {{< q "3-94O2" >}} |
+| ARPA acronym | **Automatic RADAR Plotting Aid** | {{< q "3-94O3" >}} |
+| Magnetron care | No ferrous tools, heat, or shocks *(TR tuning is receiver-side)* | {{< q "3-94O4" >}} |
+| Microwave exposure limit | **5.0 mW/cm²** power density | {{< q "3-94O5" >}} |
+| ARPA sensor inputs | **Gyrocompass**, **GPS**, **speed indicator** *(excludes anemometer)* | {{< q "3-94O6" >}} |
 
 {{< pool-quiz >}}
+

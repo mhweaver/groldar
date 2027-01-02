@@ -28,18 +28,18 @@ Once a vessel sails more than 20 to 30 nautical miles offshore beyond VHF line-o
 
 A 150-watt marine HF SSB transceiver draws only 1–2 amperes on standby, yet surges to **25–30 amperes** on loud speech peaks—reflecting the voice-driven envelope behavior of [SSB modulation]({{< relref "/element-3/kt-58-ssb-modulation.md" >}}). Because boat DC wiring runs through battery switches and distribution panels, those heavy current swings create brief voltage transients plus a strong local RF field near the navigation station:
 
-- **Normal indicator behavior:** **Voltage panel indicator lamps glowing or flickering with each syllable** is a common occurrence when voice-testing an SSB aboard a vessel {{< q "3-86N1" >}}, caused by DC bus voltage sag and/or local RF pickup.
-- **Why other symptoms are wrong:** The 25–30 A speech peaks cause a *noticeable* DC bus drop rather than minimal voltage drop; the DC ammeter deflects *upward* rather than downward on speech peaks; and an automatic antenna tuner holds its stored match instead of re-cycling on every word.
+- **Normal indicator behavior:** **Panel lamps flickering** with each spoken syllable is a normal occurrence during shipboard SSB voice tests {{< q "3-86N1" >}}, caused by DC bus voltage sag or local RF pickup.
+- **DC bus and tuner behavior:** The 25–30 A speech peaks produce a noticeable DC voltage drop rather than minimal sag; the DC ammeter deflects *upward* on speech peaks; and an automatic antenna tuner holds its stored match instead of re-cycling on every word.
 
 ### Apparent Low Voltage on Transmit: The Blown Black Negative Fuse
 
 Most commercial marine HF SSB power harnesses include heavy inline fuses on both the red positive (`+12 V`) wire and the **black negative (`-`) return** wire to protect against ground-fault currents if a vessel's starter return opens.
 
-If the **black negative fuse** blows while the transceiver chassis remains bonded to the vessel's RF ground strap or connected through coaxial shielding to grounded accessories, the radio still powers up normally on receive because the small 1–2 A standby current returns through the RF ground or coax braid. As soon as the operator keys transmit and demands 25–30 A, that higher-resistance sneak ground path drops several volts, causing the transceiver to display **apparent low voltage** and reset or fold back power. A **blown black negative fuse** can therefore contribute to apparent low voltage specifically during marine SSB transmission {{< q "3-86N2" >}}, whereas a blown red positive fuse removes all DC power even on receive.
+If the **black negative fuse** blows while the transceiver chassis remains bonded to the vessel's RF ground strap or connected through coaxial shielding to grounded accessories, the radio still powers up normally on receive because the small 1–2 A standby current returns through the RF ground or coax braid. As soon as the operator keys transmit and demands 25–30 A, that higher-resistance sneak ground path drops several volts, causing **apparent low voltage** and power foldback {{< q "3-86N2" >}}, whereas a blown red positive fuse removes all DC power even on receive.
 
 ### Connecting the SSB Automatic Tuner to an Insulated Backstay
 
-As noted in [Installation Codes & Procedures]({{< relref "/element-3/kt-80-installation-codes-procedures.md" >}}), the output stud of a marine HF automatic antenna tuner develops thousands of volts of high-impedance RF energy. Rather than shielded coax (`RG-8U` or `RG-213`) or ordinary hookup wire, **GTO-15 high-voltage cable** (rated to 15,000 V) connects an SSB automatic tuner to an insulated backstay antenna {{< q "3-86N3" >}}.
+As introduced in [Installation Codes & Procedures]({{< relref "/element-3/kt-80-installation-codes-procedures.md" >}}), the output stud of a marine HF automatic antenna tuner develops thousands of volts of high-impedance RF energy. Rather than shielded coax (`RG-8U` or `RG-213`) or ordinary hookup wire, **GTO-15** high-voltage cable (rated to 15,000 V) connects the automatic tuner to an insulated backstay antenna {{< q "3-86N3" >}}.
 
 ## SITOR (NBDP) Maritime Telex Modes: ARQ, FEC, and SFEC
 
@@ -52,16 +52,23 @@ Building on the 7-bit constant-ratio (`4 zeros, 3 ones`) SITOR code introduced i
 | **SFEC** (Selective B-Mode) | Selective Forward Error Correction | **One-way communications to a single station** | Uses the same one-way time-diversity FEC repetition preceded by the addressed station's inverted selective call number and with subsequent message characters inverted, so *only* the addressed vessel re-inverts and prints the message (useful when a ship must maintain radio silence or cannot transmit). |
 
 Three operational rules follow directly from these protocols:
-1. **ARQ Block Size:** ARQ message transmissions are sent in data groups consisting of **three-character blocks** {{< q "3-86N4" >}}.
-2. **Sequence Mapping (`ARQ, FEC, SFEC`):** The sequence **ARQ, FEC, SFEC** corresponds to **two-way communications**, **one-way communications to all stations**, and **one-way communications to a single station** {{< q "3-86N5" >}}.
-3. **One-Way Nature of FEC Broadcasts:** **Two-way communication with the coast radio station is not necessary** to receive FEC broadcasts {{< q "3-86N6" >}}.
+
+1. **ARQ Block Size:** ARQ message transmissions are grouped into **three-character blocks** {{< q "3-86N4" >}}.
+2. **Mode Mapping (`ARQ, FEC, SFEC`):** In order, **ARQ** handles **two-way**, **FEC** handles **one-way to all**, and **SFEC** handles **one-way to one** {{< q "3-86N5" >}}.
+3. **One-Way FEC Broadcasts:** **Two-way communication** with the coast radio station is unnecessary when receiving FEC broadcasts {{< q "3-86N6" >}}.
 
 {{< diagram src="diagrams/e3-kt86/marine-ssb-wiring-and-sitor-modes.svg" caption="Marine HF SSB 12 V dual-fuse installation, GTO-15 insulated backstay lead, and SITOR ARQ/FEC/SFEC operating modes (3-86N1–3-86N6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Blown Black Negative Fuse vs. Red Fuse:** A blown red positive fuse kills the radio completely, whereas a **blown black negative fuse** lets the transceiver turn on via its RF chassis ground yet causes **apparent low voltage when transmitting** {{< q "3-86N2" >}}.
-- **Voice-Test Flicker and Backstay Feed:** Voltage panel indicator lamps flickering with each syllable is normal during SSB voice tests {{< q "3-86N1" >}}, and **GTO-15** high-voltage lead connects the automatic tuner to an insulated backstay {{< q "3-86N3" >}}.
-- **ARQ vs. FEC vs. SFEC:** **ARQ** uses two-way **three-character blocks** {{< q "3-86N4" >}}; **FEC** is one-way to **all stations** with no two-way coast link required {{< q "3-86N6" >}}; and **SFEC** is one-way to a **single station** {{< q "3-86N5" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| SSB voice-test symptom | **Panel lamps flickering** with speech is normal | {{< q "3-86N1" >}} |
+| Apparent low V on TX | Blown **black negative fuse** (sneak RF ground carries RX) | {{< q "3-86N2" >}} |
+| Backstay tuner feed | **GTO-15** high-voltage cable (cross-ref KT 80) | {{< q "3-86N3" >}} |
+| ARQ block size | **Three-character blocks** with repeat requests | {{< q "3-86N4" >}} |
+| ARQ / FEC / SFEC order | **Two-way** / **one-way all** / **one-way single** | {{< q "3-86N5" >}} |
+| Receiving FEC broadcasts | **No two-way link** with coast station required | {{< q "3-86N6" >}} |
 
 {{< pool-quiz >}}
+
