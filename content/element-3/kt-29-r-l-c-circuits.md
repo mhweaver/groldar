@@ -29,7 +29,7 @@ $$X_L = X_C \implies f_r = \frac{1}{2\pi \sqrt{LC}}$$
 
 As developed in [Impedance Networks-1]({{< relref "/element-3/kt-16-impedance-networks-1.md" >}}), inductive and capacitive reactances carry opposite phase signs ($+jX_L$ versus $-jX_C$, $180^\circ$ apart), so at resonance their reactive effects cancel completely. With zero net reactance remaining, the resonant network behaves purely resistively at $f_r$, with a unity power factor ($\text{PF} = 1.0$, $\theta = 0^\circ$).
 
-In *any* resonant circuit (whether series or parallel), **at resonance the voltage across the circuit and the current through the circuit are in phase** {{< q "3-29D6" >}}.
+In *any* resonant circuit (whether series or parallel), voltage across the circuit and current through it sit strictly **in phase** at resonance {{< q "3-29D6" >}}.
 
 ## Series R-L-C Resonance: Minimum Impedance, Maximum Current, and Voltage Magnification
 
@@ -39,7 +39,7 @@ $$Z_{\text{series}} = \sqrt{R^2 + (X_L - X_C)^2}$$
 
 At resonance, $X_L = X_C$, so $(X_L - X_C) = 0$ and the expression reduces to $Z_{\text{series}} = R$:
 
-1. **Impedance at Resonance:** The magnitude of the impedance of a series R-L-C circuit at resonance is **approximately equal to the circuit resistance** {{< q "3-29D2" >}}—its minimum value across all frequencies.
+1. **Impedance at Resonance:** The magnitude of the impedance of a series R-L-C circuit at resonance drops to its minimum across all frequencies, approximately equal to the **circuit resistance** {{< q "3-29D2" >}}.
 2. **Current Flow at Resonance:** Because total opposition drops to its minimum ($R$), the current flow in a series R-L-C circuit at resonance is **maximum** {{< q "3-29D4" >}} ($I_{\max} = E_{\text{applied}} / R$).
 3. **Voltage Magnification Across Reactances:** This reactive cancellation produces a striking effect across the individual reactive elements. Suppose a $10\text{ V}$ RF source drives a high-$Q$ series resonant circuit with $R = 10\ \Omega$, $X_L = 500\ \Omega$, and $X_C = 500\ \Omega$. At resonance, $X_L$ and $X_C$ cancel out of the *total* impedance, so $Z = 10\ \Omega$ and $I = 10\text{ V} / 10\ \Omega = 1\text{ A}$ flows around the loop. Across each individual reactive part, however, the voltage is:
    - $V_L = I \times X_L = 1\text{ A} \times 500\ \Omega = \mathbf{500\text{ V}}$ ($50\times$ the source voltage)
@@ -54,9 +54,9 @@ At resonance ($X_L = X_C$), the inductive branch current ($I_L$, lagging voltage
 
 Distinguish carefully between the two currents in a parallel resonant tank:
 - **External *Line* Current (from the source):** Drops to a **minimum** at resonance, because the source only needs to supply small resistive losses—meaning the external tank presents its **maximum** impedance.
-- **Internal *Circulating* Current (within the parallel L and C elements):** Swings back and forth at $Q$ times the small line current. Thus, the current flow *within the parallel elements* in a parallel R-L-C circuit at resonance is **maximum** {{< q "3-29D5" >}}.
+- **Internal *Circulating* Current (within the parallel L and C elements):** Swings back and forth at $Q$ times the small line current, so current inside the parallel elements peaks at its **maximum** {{< q "3-29D5" >}}.
 
-At the terminals of a parallel R-L-C circuit, the equal-and-opposite susceptances of $L$ and $C$ cancel out in parallel (leaving an ideal open circuit for the pure LC pair), so only the parallel resistive branch $R$ remains across the terminals. Consequently, the magnitude of the impedance of a parallel R-L-C circuit at resonance is **approximately equal to the circuit resistance** {{< q "3-29D1" >}}. *(In an ideal parallel R-L-C circuit with a parallel resistor $R$, $Z_{\text{res}} = R$—which is high compared to the individual reactances $X_L$ and $X_C$, whereas a series R-L-C circuit's resonant impedance equals its low series resistance $R$.)*
+At the terminals of a parallel R-L-C circuit, the equal-and-opposite susceptances of $L$ and $C$ cancel out in parallel (leaving an ideal open circuit for the pure LC pair), so only the parallel resistive branch $R$ remains across the terminals. The magnitude of a parallel R-L-C circuit's resonant impedance is approximately equal to the **circuit resistance** {{< q "3-29D1" >}}. *(In an ideal parallel R-L-C circuit with a parallel resistor $R$, $Z_{\text{res}} = R$—high compared to the individual reactances $X_L$ and $X_C$, whereas a series R-L-C circuit's resonant impedance equals its low series resistance $R$.)*
 
 ### Series vs. Parallel R-L-C Resonance Comparison
 
@@ -72,8 +72,13 @@ At the terminals of a parallel R-L-C circuit, the equal-and-opposite susceptance
 
 ## Quick Exam Checkpoints
 
-- **Parallel Circulating vs. Line Current:** External *line* current in a parallel tank is minimum at resonance, whereas circulating current *within the parallel elements* is **maximum**.
-- **Resonant Impedance Magnitude:** Both parallel and series R-L-C circuits exhibit an impedance at resonance **approximately equal to the circuit resistance**, because $+jX_L$ and $-jX_C$ cancel in both topologies.
-- **Phase at Resonance:** Voltage across and current through any resonant circuit are strictly **in phase**.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Phase at resonance | Voltage and current are strictly in phase ($\theta = 0^\circ$) | {{< q "3-29D6" >}} |
+| Series resonant impedance | Minimum, approximately equal to circuit resistance | {{< q "3-29D2" >}} |
+| Series resonant current | Maximum ($I = E / R$) | {{< q "3-29D4" >}} |
+| Voltage magnification | Resonance lets $V_L$ or $V_C$ exceed applied voltage | {{< q "3-29D3" >}} |
+| Parallel circulating current | Maximum inside L and C (even while line current is minimum) | {{< q "3-29D5" >}} |
+| Parallel resonant impedance | Maximum, approximately equal to parallel circuit resistance | {{< q "3-29D1" >}} |
 
 {{< pool-quiz >}}

@@ -31,7 +31,7 @@ An **SCR** is a four-layer (`P-N-P-N`), three-junction solid-state latch that be
 ### Latching Behavior and Common Applications
 Even when the anode is positive relative to the cathode (forward-biased), an SCR blocks current until a brief positive trigger pulse is applied to the **gate**. Once triggered, internal regenerative feedback latches the SCR on with a low forward drop (~1 V). Removing the gate signal does *not* turn the SCR off; it remains latched on until anode-to-cathode current falls below its holding current (which occurs naturally each time an AC waveform crosses zero).
 
-Because the gate trigger pulse can be delayed inside each AC half-cycle ("phase-angle control"), a **light-dimming circuit** is a common circuit that uses an SCR {{< q "3-23C6" >}}, alongside DC motor speed controls, battery chargers, and **crowbar** overvoltage protectors on 13.8 V transceiver supplies (which deliberately short the rail and blow the fuse before an overvoltage damages the radio).
+Because the gate trigger pulse can be delayed inside each AC half-cycle ("phase-angle control"), classic SCR applications include **light-dimming circuits** {{< q "3-23C6" >}}, DC motor speed controls, battery chargers, and **crowbar** overvoltage protectors on 13.8 V transceiver supplies (which deliberately short the rail and blow the fuse before an overvoltage damages the radio).
 
 ### Connecting Two SCRs to Share AC Power Load
 Because a single SCR conducts in only *one* direction (rectifying half of an AC sine wave), wiring two SCRs in parallel with the *same* polarity leaves whichever device triggers microseconds earlier carrying the entire current once the voltage across the pair collapses.
@@ -43,12 +43,9 @@ Each SCR handles half of the power cycle, providing full-wave bidirectional AC c
 
 ## The TRIAC: Bidirectional AC Power Control in One Package
 
-Wiring two discrete inverse-parallel SCRs works well for heavy industrial loads, but requires two isolated gate trigger circuits. For everyday AC control, manufacturers integrate both opposing SCRs onto a single silicon die controlled by one shared gate, forming a **TRIAC** (*Triode for Alternating Current*):
+Wiring two discrete inverse-parallel SCRs works well for heavy industrial loads, but requires two isolated gate trigger circuits. For everyday AC control, manufacturers integrate both opposing SCRs onto a single silicon die controlled by one shared gate, forming a **TRIAC** (*Triode for Alternating Current*): **two complementary back-to-back SCRs** wired in parallel facing opposite directions and sharing a **common gate** {{< q "3-23C3" >}} {{< q "3-23C4" >}}.
 
-- A **TRIAC** acts like **two SCRs connected back to back, facing in opposite directions and sharing a common gate** {{< q "3-23C3" >}}.
-- Equivalently, a TRIAC is fabricated as **two complementary SCRs in parallel with a common gate terminal** {{< q "3-23C4" >}}.
-
-Because a TRIAC conducts symmetrically in *both* directions during positive and negative AC half-cycles, neither main power terminal is exclusively an anode or a cathode. Consequently, the **three terminals of a TRIAC** are **Gate, Anode 1, and Anode 2** {{< q "3-23C5" >}} (datasheets also label Anode 1 and Anode 2 as **MT1** and **MT2**, for Main Terminal 1 and Main Terminal 2).
+Because a TRIAC conducts symmetrically in *both* directions during positive and negative AC half-cycles, neither main power terminal is exclusively an anode or a cathode. Its three terminals are **Gate, Anode 1, and Anode 2** {{< q "3-23C5" >}} (datasheets also label Anode 1 and Anode 2 as **MT1** and **MT2**, for Main Terminal 1 and Main Terminal 2).
 
 ### SCR vs. TRIAC Quick Comparison
 
@@ -63,9 +60,12 @@ Because a TRIAC conducts symmetrically in *both* directions during positive and 
 
 ## Quick Exam Checkpoints
 
-- **SCR vs. TRIAC terminal names:** An **SCR** has **Anode, Cathode, and Gate** (unidirectional, with a distinct cathode) {{< q "3-23C2" >}}, whereas a **TRIAC** has **Gate, Anode 1, and Anode 2** (bidirectional, with no single cathode) {{< q "3-23C5" >}}. Contrast both with [transistor terminals]({{< relref "/element-3/kt-25-transistors-1.md" >}}) (*Base, Collector, Emitter* for BJTs; *Base 1, Base 2, Emitter* for UJTs).
-- **Sharing an AC load with two SCRs:** Two SCRs share AC power safely only when wired in **parallel, reverse polarity**—not parallel same polarity or series {{< q "3-23C1" >}}.
-- **TRIAC internal structure:** A TRIAC combines **two back-to-back (complementary) SCRs in parallel with a common gate** {{< q "3-23C3" >}} {{< q "3-23C4" >}}—unlike a *DIAC*, which is a two-terminal trigger diode with no gate.
-- **Classic SCR application:** Phase-angle **light-dimming circuits** are a classic SCR application {{< q "3-23C6" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Sharing an AC load (2 SCRs) | Wired in **parallel, reverse polarity** | {{< q "3-23C1" >}} |
+| SCR terminals | **Anode, Cathode, and Gate** (unidirectional) | {{< q "3-23C2" >}} |
+| TRIAC equivalent structure | Two back-to-back complementary SCRs, **common gate** | {{< q "3-23C3" >}} {{< q "3-23C4" >}} |
+| TRIAC terminals | **Gate, Anode 1, and Anode 2** (bidirectional) | {{< q "3-23C5" >}} |
+| Classic SCR application | Phase-angle **light-dimming circuit** | {{< q "3-23C6" >}} |
 
 {{< pool-quiz >}}

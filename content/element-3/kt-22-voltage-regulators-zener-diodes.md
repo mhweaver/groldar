@@ -25,9 +25,7 @@ An unregulated rectifier-and-capacitor supply sags whenever a marine HF transmit
 
 A standard rectifier [diode]({{< relref "/element-3/kt-24-diodes.md" >}}) fails if forced far past its reverse breakdown voltage. A **Zener diode**, by contrast, is specially doped to break down sharply and nondestructively in reverse bias at a tightly controlled **Zener voltage ($V_Z$)**—maintaining a nearly constant voltage across its terminals even as reverse current varies over a wide operating range.
 
-Because of this flat reverse-breakdown voltage plateau:
-- **A Zener diode** is usually used as a stable reference voltage in a linear voltage regulator {{< q "3-22C3" >}}.
-- More broadly, in a regulated power supply, a Zener diode is the component most commonly used to establish a reference voltage {{< q "3-22C4" >}}.
+Because of this flat reverse-breakdown voltage plateau, a **Zener diode** serves as the standard **stable reference voltage** in regulated power supplies and linear voltage regulators {{< q "3-22C3" >}} {{< q "3-22C4" >}}.
 
 Commercial Zener diodes are available across a broad range of voltage ratings from **2.4 volts to 200 volts and above** {{< q "3-22C6" >}}. Below roughly $5.6\text{ V}$, breakdown is dominated by the quantum **Zener effect** (which has a slight negative temperature coefficient); above $5.6\text{ V}$, it is dominated by the **avalanche effect** (which has a slight positive temperature coefficient). Near $5.1\text{ V}$–$5.6\text{ V}$, the two effects nearly cancel, yielding particularly temperature-stable references. *(Sizing the series dropping resistor for a shunt Zener clamp is worked in [Ohm's Law-2]({{< relref "/element-3/kt-10-ohms-law-2.md" >}}) and [Calculations]({{< relref "/element-3/kt-18-calculations.md" >}}).)*
 
@@ -66,8 +64,12 @@ An output **inductor-capacitor (LC) low-pass filter** and catch (freewheeling) d
 
 ## Quick Exam Checkpoints
 
-- **Linear vs. switching control:** A **linear** regulator varies control-element conduction continuously in proportion to line or load {{< q "3-22C1" >}}; a **switching** regulator switches the control device on or off with duty cycle proportional to line or load {{< q "3-22C2" >}}.
-- **Zener reference role and range:** A Zener diode provides the stable reference voltage in regulated supplies and linear regulators {{< q "3-22C3" >}} {{< q "3-22C4" >}}, and is manufactured in ratings from **2.4 volts to 200 volts and above** {{< q "3-22C6" >}}.
-- **Three-terminal regulator internals:** Three pins (`IN`, `GND`, `OUT`) do *not* mean three output voltages; the IC houses a complete **voltage reference, error amplifier, sensing resistors and transistors, and a pass element** {{< q "3-22C5" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Linear regulator control | Varies conduction **continuously** with line/load | {{< q "3-22C1" >}} |
+| Switching regulator control | Switches **on/off**; varies **duty cycle** with line/load | {{< q "3-22C2" >}} |
+| Zener diode role | Stable **voltage reference** in regulated supplies | {{< q "3-22C3" >}} {{< q "3-22C4" >}} |
+| Three-terminal IC internals | Reference, error amp, sensing network, and pass element | {{< q "3-22C5" >}} |
+| Zener voltage range | **2.4 V to 200 V and above** | {{< q "3-22C6" >}} |
 
 {{< pool-quiz >}}

@@ -21,49 +21,41 @@ sources:
 
 Practical radio maintenance and circuit design draw on a diverse group of foundational components beyond standard amplifiers and rectifiers: the low-impedance behavior of a forward-biased diode junction, **Complementary Metal-Oxide Semiconductor (CMOS)** logic and its static-discharge vulnerabilities, **electromechanical relays**, the **piezoelectric effect** in quartz resonators, and the **Pierce crystal oscillator** that clocks frequency synthesizers and digital controllers.
 
-## Forward-Biased Diode Impedance & ESD Sensitivity of FET/CMOS
+## Semiconductor Junction & Gate Care
 
-### Forward-Biased Diode = Low Impedance
-When a P-N diode junction is **reverse-biased**, the depletion layer widens into an insulator, presenting a very *high* impedance (virtually an open circuit). Flip the polarity to **forward bias** (anode positive relative to cathode above the ~0.7 V silicon barrier), and the depletion barrier collapses, letting current flow freely. Therefore, **a diode junction that is forward biased is described as a low impedance** {{< q "3-28C1" >}}. *(This contrast between low impedance in forward bias and high or open impedance in reverse bias is the basis for bench diode testing and tracing current through diode steering networks in [Schematics]({{< relref "/element-3/kt-32-schematics.md" >}}).)*
+### Forward-Biased Diode Impedance
+When a P-N diode junction is **reverse-biased**, the depletion layer widens into an insulator, presenting a very *high* impedance (virtually an open circuit). Flip the polarity to **forward bias** (anode positive relative to cathode above the ~0.7 V silicon barrier), and the depletion barrier collapses so current flows freely. A forward-biased diode junction behaves as a **low impedance** {{< q "3-28C1" >}}. *(This contrast between low impedance in forward bias and high or open impedance in reverse bias is the basis for bench diode testing and tracing current through diode steering networks in [Schematics]({{< relref "/element-3/kt-32-schematics.md" >}}).)*
 
-### CMOS Acronym and Electrostatic Discharge (ESD) Handling
-Digital logic, microcontrollers, and low-power memory ICs inside modern marine and aviation transceivers are built largely in **CMOS** technology. **The initials CMOS stand for Complementary Metal-Oxide Semiconductor** {{< q "3-28C3" >}}—*"complementary"* because each logic gate pairs an N-channel MOSFET with a complementary P-channel MOSFET so practically zero steady-state DC current flows except during the nanosecond of switching, substantially reducing battery drain.
+### CMOS Logic and Electrostatic Discharge (ESD) Handling
+Digital logic, microcontrollers, and low-power memory ICs inside modern marine and aviation transceivers are built largely in **CMOS** technology—**Complementary Metal-Oxide Semiconductor** {{< q "3-28C3" >}}. The name reflects the internal structure: each logic gate pairs an N-channel MOSFET with a complementary P-channel MOSFET so practically zero steady-state DC current flows except during the nanosecond of switching, substantially reducing battery drain.
 
-As with the discrete MOSFETs and Zener gate protection introduced in [Semi-conductors]({{< relref "/element-3/kt-05-semi-conductors.md" >}}), the insulating silicon-dioxide gate layer in FET and CMOS devices is only nanometers thick and has ultra-high input resistance. Walking across a synthetic carpet or sliding out of an upholstered bench chair can charge a technician's body to several thousand volts—below the ~3,000 V threshold a human fingertip can feel, yet more than enough to puncture a microscopic hole through a gate oxide. Therefore, **special precautions are necessary in handling FET and CMOS devices because they are susceptible to damage from static charges** {{< q "3-28C2" >}}. Standard shop practice includes wearing a grounded ESD wrist strap (with a built-in current-limiting resistor for shock safety), working on a static-dissipative mat, storing ICs in conductive foam or anti-static bags, and using grounded-tip soldering irons.
+As with the discrete MOSFETs and Zener gate protection introduced in [Semi-conductors]({{< relref "/element-3/kt-05-semi-conductors.md" >}}), the insulating silicon-dioxide gate layer in FET and CMOS devices is only nanometers thick and has ultra-high input resistance. Walking across a synthetic carpet or sliding out of an upholstered bench chair can charge a technician's body to several thousand volts—below the ~3,000 V threshold a human fingertip can feel, yet more than enough to puncture a microscopic hole through a gate oxide. Special bench handling is essential because FET and CMOS parts are vulnerable to **static charges** {{< q "3-28C2" >}}. Standard shop practice includes wearing a grounded ESD wrist strap (with a built-in current-limiting resistor for shock safety), working on a static-dissipative mat, storing ICs in conductive foam or anti-static bags, and using grounded-tip soldering irons.
 
-## Electromechanical Relays
+## Electromechanical Isolation
 
-Often a low-power microprocessor pin (5 V at 10 mA) or a cockpit/helm push-to-talk (PTT) switch needs to control a heavy 12 V / 30 A power rail or switch a 150-watt RF antenna line located inside a remote trunk-mounted transceiver chassis. **An electrical relay is a remotely controlled switching device** {{< q "3-28C5" >}}.
+Often a low-power microprocessor pin (5 V at 10 mA) or a cockpit/helm push-to-talk (PTT) switch needs to control a heavy 12 V / 30 A power rail or switch a 150-watt RF antenna line located inside a remote trunk-mounted transceiver chassis. An electrical **relay** solves that mismatch by acting as a **remotely controlled switch** {{< q "3-28C5" >}}.
 
 Inside an electromechanical relay, energizing a small electromagnet coil pulls a spring-loaded ferromagnetic armature, mechanically opening or closing heavy isolated switch contacts (NO = Normally Open, NC = Normally Closed, COM = Common). Because the coil circuit and the switched contact circuit are electrically isolated from each other, a low-current control wire run from the ship's helm or aircraft cockpit can safely command high-current DC or high-voltage RF circuits mounted near the antenna or battery bank.
 
-## The Piezoelectric Effect and the Pierce Crystal Oscillator
+## Piezoelectric Frequency Control
 
 To keep a commercial VHF marine radio or aviation transceiver locked within $\pm 5\text{ ppm}$ of its assigned channel across wide temperature swings, an ordinary inductor-capacitor (LC) oscillator drifts too easily with temperature and vibration. Instead, radios rely on **quartz crystal resonators** governed by the **piezoelectric effect**.
 
-### The Piezoelectric Effect
-Certain asymmetric crystalline solids—most famously precisely cut **quartz ($\text{SiO}_2$)** wafers—couple mechanical stress directly to electric charge:
-- Squeezing or flexing the crystal generates a measurable voltage across its faces (used in crystal microphones, ultrasonic transducers, and sonar elements).
-- Conversely, applying an AC voltage across electrodes plated onto the crystal faces causes the crystal lattice to physically flex and vibrate at an extraordinarily sharp mechanical resonant frequency ($Q$ factors of 10,000 to 100,000+, compared to ~100 for a typical LC coil).
+Certain asymmetric crystalline solids—most famously precisely cut **quartz ($\text{SiO}_2$)** wafers—couple mechanical stress directly to electric charge. Squeezing or flexing the crystal generates a measurable voltage across its faces (used in crystal microphones, ultrasonic transducers, and sonar elements). Conversely, applying an AC voltage across electrodes plated onto the crystal faces causes the lattice to vibrate mechanically at an extraordinarily sharp resonant frequency ($Q$ factors of 10,000 to 100,000+, compared to ~100 for a typical LC coil). That **mechanical crystal vibration** driven by an applied **voltage** defines the **piezoelectric effect** {{< q "3-28C4" >}}.
 
-Formally, **the piezoelectric effect is the mechanical vibration of a crystal by the application of a voltage** {{< q "3-28C4" >}}.
-
-### The Pierce Crystal Oscillator
-Among the three classic radio [oscillator]({{< relref "/element-3/kt-43-oscillators.md" >}}) families:
-- **Hartley oscillator:** LC feedback oscillator using a *tapped inductor*.
-- **Colpitts oscillator:** LC feedback oscillator using a *tapped capacitive divider* (commonly used for tunable VFOs).
-- **Pierce oscillator:** A crystal-controlled derivative of the Colpitts topology in which a **quartz crystal** directly replaces the tank inductor (connected between the active device's input and output alongside two small load capacitors to ground).
-
-Therefore, when asked **in which oscillator circuit you would find a quartz crystal, the answer is the Pierce oscillator** {{< q "3-28C6" >}}. Because it requires no hand-wound inductors, starts reliably, and pairs directly with a single CMOS inverter gate inside a microcontroller or PLL synthesizer IC, the Pierce circuit is one of the most widely deployed crystal oscillators in modern electronics.
+Among the oscillator families compared in full in [Oscillators]({{< relref "/element-3/kt-43-oscillators.md" >}}), the **Pierce oscillator** {{< q "3-28C6" >}} places a quartz crystal directly across the active stage in place of a tank inductor (with two small load capacitors to ground). Because it requires no hand-wound coils, starts reliably, and pairs easily with a single CMOS inverter gate inside a microcontroller or PLL synthesizer IC, the Pierce circuit is one of the most widely deployed crystal oscillators in modern radio hardware.
 
 {{< diagram src="diagrams/e3-kt28/piezo-relay-pierce.svg" caption="Four-panel summary of Key Topic 28 devices: forward-biased low-impedance diode and CMOS ESD protection (3-28C1–3-28C3), electromechanical relay (3-28C5), piezoelectric crystal vibration (3-28C4), and Pierce quartz crystal oscillator (3-28C6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Forward-Biased Diode Impedance:** A forward-biased diode junction is described as a **low impedance** {{< q "3-28C1" >}}.
-- **CMOS Acronym & ESD Sensitivity:** **CMOS** stands for **Complementary Metal-Oxide Semiconductor** (not substrate or mica) {{< q "3-28C3" >}}, and FET/CMOS devices require special handling because they are susceptible to **static charges** {{< q "3-28C2" >}}.
-- **Electromechanical Relay:** An electrical relay is a **remotely controlled switching device** {{< q "3-28C5" >}}.
-- **Piezoelectric Effect:** Mechanical vibration of a crystal is produced by an applied **voltage** {{< q "3-28C4" >}} (magnetic deformation is *magnetostriction*, not piezoelectricity).
-- **Crystal Oscillator:** Although Colpitts and Hartley circuits can be adapted with crystals in some designs, the **Pierce** oscillator is the quartz-crystal oscillator circuit tested here {{< q "3-28C6" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Forward-biased diode | Collapsed depletion region = low impedance | {{< q "3-28C1" >}} |
+| CMOS acronym | Complementary Metal-Oxide Semiconductor | {{< q "3-28C3" >}} |
+| FET/CMOS handling | Thin gate oxide damaged by static charges (ESD) | {{< q "3-28C2" >}} |
+| Electrical relay | Remotely controlled switching device | {{< q "3-28C5" >}} |
+| Piezoelectric effect | Voltage produces mechanical crystal vibration | {{< q "3-28C4" >}} |
+| Crystal oscillator | Pierce oscillator uses a quartz crystal | {{< q "3-28C6" >}} |
 
 {{< pool-quiz >}}

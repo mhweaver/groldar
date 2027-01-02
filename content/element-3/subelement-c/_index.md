@@ -15,7 +15,7 @@ sources:
 
 Principles and equations describe ideal circuit behavior, but a radio chassis is populated with real physical parts—each chosen because its internal construction solves a specific electrical, thermal, optical, or frequency problem. Subelement C (**Key Topics 19 through 28**) bridges raw physics and full circuit schematics by explaining *what* each commercial component family does, *why* engineers choose one part over another, and *how* to recognize its role on a schematic.
 
-## How the Pieces Connect
+## Four Functional Component Families
 
 Think of the ten Key Topics in Subelement C as four functional toolkits that appear inside nearly every transmitter, receiver, and power supply:
 
@@ -35,6 +35,6 @@ Bipolar junction transistors are the workhorses of analog amplification and swit
 ### 4. Practical Chassis Hardware and Frequency References (KT 28)
 The closing Key Topic ([KT 28]({{< relref "/element-3/kt-28-devices.md" >}})) ties together everyday parts that sit alongside diodes and transistors on real boards: low-impedance forward-biased junctions, static-sensitive **CMOS** logic requiring disciplined ESD handling, electromechanical **relays** for heavy switching, and **piezoelectric quartz crystals**—such as in the Pierce oscillator—that lock radio transmitters to tight legal frequencies.
 
-## What to Carry Forward
+## Reading Parts by Circuit Role
 
 As you read Key Topics 19–28, keep asking *what job this part does in a signal chain*. A varactor in KT 24 becomes the heart of a VCO in [Subelement D]({{< relref "/element-3/subelement-d/_index.md" >}}); a BJT's bias states in KT 26 become amplifier Classes A, AB, B, and C in [Subelement G]({{< relref "/element-3/subelement-g/_index.md" >}}); and a Zener reference in KT 22 ties straight back to the midpoint-bias math you practiced in [Subelement B]({{< relref "/element-3/subelement-b/_index.md" >}}).

@@ -27,8 +27,8 @@ In a crystalline semiconductor material—such as cadmium sulfide (CdS), lead su
 
 When photons of light with sufficient energy strike that crystalline solid, they transfer their energy to bound valence electrons, freeing them into the conduction band and creating mobile **electron-hole pairs**. With far more free charge carriers available:
 
-1. **Conductivity increases:** Whenever light shines on a photoconductive material, its conductivity increases {{< q "3-19C1" >}}. Formally, the **photoconductive effect** is the increased conductivity of an illuminated semiconductor junction {{< q "3-19C2" >}}.
-2. **Resistance decreases:** Because resistance ($R$) is the reciprocal of conductance ($G$), raising conductivity in a crystalline solid produces a noticeable change in electrical resistance {{< q "3-19C3" >}}—specifically, when a photosensitive semiconductor junction is illuminated, its junction resistance decreases {{< q "3-19C5" >}}.
+1. **Conductivity increases:** Illumination boosts the conductivity of a photoconductive material or semiconductor junction—the **photoconductive effect** {{< q "3-19C1" >}} {{< q "3-19C2" >}}.
+2. **Resistance decreases:** Because resistance ($R$) is the reciprocal of conductance ($G$), shining light on a crystalline solid or photosensitive junction lowers its electrical resistance {{< q "3-19C3" >}} {{< q "3-19C5" >}}.
 
 The *photoconductive* effect should be distinguished from the *photovoltaic* effect. A photovoltaic solar cell converts photon energy directly into electromotive voltage without an external battery, whereas a photoconductive device—such as a photoresistor (LDR) or reverse-biased photodiode—acts as a light-controlled variable resistance that requires an external bias source to drive current through the lowered resistance.
 
@@ -38,7 +38,7 @@ The *photoconductive* effect should be distinguished from the *photovoltaic* eff
 
 Engineers combine an electrical-to-light emitter and a light-to-electrical receiver inside a single opaque, light-tight integrated circuit package (commonly a 4-pin or 6-pin DIP or SMD chip) to create an **optoisolator**—synonymously called an **optocoupler**.
 
-Both terms describe the same physical pairing: an **optoisolator** {{< q "3-19C4" >}}—equally referred to as an **optocoupler** {{< q "3-19C6" >}}—consists of a [light-emitting diode (LED)]({{< relref "/element-3/kt-27-light-emitting-diodes.md" >}}) and a photosensitive device (typically an infrared LED optically aimed across a transparent insulating gap at a silicon photodiode, phototransistor, photo-Darlington, or photo-TRIAC) sealed together so ambient room light cannot interfere.
+Both terms describe the same sealed pairing: a [light-emitting diode (LED)]({{< relref "/element-3/kt-27-light-emitting-diodes.md" >}}) optically aimed across a transparent insulating gap at a photosensitive device (typically a silicon photodiode, phototransistor, photo-Darlington, or photo-TRIAC) so ambient room light cannot interfere {{< q "3-19C4" >}} {{< q "3-19C6" >}}.
 
 ### How It Works in Commercial Marine & Radio Hardware
 1. **Input Side (Transmitter):** An incoming electrical signal drives current through the internal LED, causing it to emit infrared light proportional to the input current (either digital on/off pulses or analog brightness).
@@ -54,8 +54,10 @@ Both terms describe the same physical pairing: an **optoisolator** {{< q "3-19C4
 
 ## Quick Exam Checkpoints
 
-- **Conductivity up means resistance down:** Illumination makes conductivity *increase* {{< q "3-19C1" >}} {{< q "3-19C2" >}}, so junction resistance *decreases* {{< q "3-19C3" >}} {{< q "3-19C5" >}}.
-- **Photoconductive vs. photovoltaic:** Generating electromotive voltage directly from light describes the *photovoltaic* effect (solar cells), *not* the photoconductive effect (increased conductivity of an illuminated junction) {{< q "3-19C2" >}}.
-- **Optoisolator and optocoupler:** Both terms refer to the same light-tight pairing of an LED and a photosensitive device {{< q "3-19C4" >}} {{< q "3-19C6" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Light strikes photoconductor | **Conductivity increases** (photoconductive effect) | {{< q "3-19C1" >}} {{< q "3-19C2" >}} |
+| Resistance change under light | **Resistance decreases** ($R = 1/G$) | {{< q "3-19C3" >}} {{< q "3-19C5" >}} |
+| Optoisolator / optocoupler | Sealed **LED + photosensitive device** for galvanic isolation | {{< q "3-19C4" >}} {{< q "3-19C6" >}} |
 
 {{< pool-quiz >}}

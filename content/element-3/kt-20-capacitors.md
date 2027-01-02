@@ -44,31 +44,36 @@ Because capacitive reactance is $X_C = \frac{1}{2\pi f C}$, a capacitor behaves 
 
 {{< diagram src="diagrams/e3-kt20/capacitor-geometry-and-coupling.svg" caption="Parallel-plate factors determining capacitance C = ε₀·k·A/d (3-20C1) contrasted with series coupling (blocks DC, passes AC, 3-20C6) and shunt bypass (signal ground, 3-20C4)." >}}
 
-## Analyzing Official Exam Schematics: Figure 3C4 and Figure 3C5
+## Neutralization, Signal Ground, Bypass & Tone: Figures 3C4 and 3C5
 
-Two official FCC schematic figures illustrate these capacitor roles in practical radio circuits: an RF tuned amplifier (**Figure 3C4**) and an audio amplifier stage (**Figure 3C5**).
+Two schematic figures show these capacitor roles inside real radio stages: a tuned RF amplifier (**Figure 3C4**) and a multi-stage audio amplifier (**Figure 3C5**).
 
 ### 1. Figure 3C4 — Neutralizing Capacitor & RF Signal Ground
 Every real RF amplifying device (whether a vacuum triode/tetrode or a high-frequency transistor) has unwanted internal **inter-electrode capacitance** between its output and input (plate-to-grid $C_{pg}$ or collector-to-base $C_{cb}$). At RF frequencies, that stray capacitance feeds energy backward from the high-level output tank circuit into the sensitive input. If that feedback arrives in phase, the amplifier turns into an unintended oscillator, generating **parasitic oscillations** that distort signals and radiate spurious energy.
 
-Engineers prevent this with **neutralization**: installing a small adjustable **neutralizing capacitor** ($C_N$, represented by the **dashed line** in Figure 3C4) that samples a small portion of output RF energy **$180^\circ$ out of phase** (typically from the opposite end of a split or tapped tank coil) and feeds it back to the input to cancel the internal feedback. In **Figure 3C4**, adding a small variable capacitor in place of the dashed line decreases parasitic oscillations {{< q "3-20C2" >}}.
+Engineers prevent this with **neutralization**: installing a small adjustable **neutralizing capacitor** ($C_N$, represented by the **dashed line** in Figure 3C4) that samples a small portion of output RF energy **$180^\circ$ out of phase** (typically from the opposite end of a split or tapped tank coil) and feeds it back to the input to cancel the internal feedback. In **Figure 3C4**, adding a small variable capacitor across the dashed line decreases parasitic oscillations {{< q "3-20C2" >}}.
 
 In that same RF amplifier schematic, the DC supply feed connects to the cold RF side of the tuned tank coil, where a direct wire to chassis ground would short the power supply. Component `2` in **Figure 3C4** is a shunt capacitor wired from that supply node to chassis ground, providing a **signal ground** {{< q "3-20C3" >}} (an RF return path) while keeping the DC supply voltage intact.
 
-{{< diagram src="figures/element3/fig-3c4.png" caption="Official FCC Figure 3C4: Three-stage tuned RF amplifier. The **dashed line** bridging the base (node `1`) and the opposite (180° out-of-phase) end of the center-tapped collector tank coil marks where a small variable **neutralizing capacitor** is installed to decrease parasitic oscillations (3-20C2). Shunt capacitor **`2`** from the `Vcc` center-tap feed to chassis ground provides the RF **signal ground** (3-20C3)." >}}
+{{< diagram src="figures/element3/fig-3c4.png" caption="Official FCC Figure 3C4: Tuned RF amplifier. The dashed line marks a variable neutralizing capacitor that reduces parasitic oscillations (3-20C2); shunt capacitor 2 provides the RF signal ground (3-20C3)." >}}
 
 ### 2. Figure 3C5 — Audio Amplifier Bypass Capacitor & Tone Control
-**Figure 3C5** shows a multi-stage audio amplifier with four numbered reference points (`1` at the input terminal below the `47 µF` coupling capacitor, `2` at the interstage potentiometer wiper feeding a `47 µF` coupling capacitor, `3` at the `0.1 µF` emitter bypass capacitor, and `4` at the second stage's collector node) plus a **$1\ \mu\text{F}$ capacitor** connected between collector node `4` and the wiper of the bias potentiometer wired between the `+12 V` supply rail and the second `2N3904` base:
+**Figure 3C5** shows a multi-stage audio amplifier with numbered nodes `1`–`4` and a **$1\ \mu\text{F}$ capacitor** wired from collector node `4` to a bias potentiometer between the `+12 V` rail and the second `2N3904` base:
 
-1. **Identifying the Bypass Capacitor (Component `3`):** Coupling capacitors sit in series along the horizontal signal path between input, transistor stages, and output. By contrast, **capacitor `3` in Figure 3C5** sits in **parallel across the emitter biasing resistor** to ground, functioning as a **bypass capacitor** {{< q "3-20C4" >}} that provides a low-impedance AC return around the bias resistor so audio gain stays high while DC bias stability is preserved.
-2. **Identifying the RC Tone Control ($1\ \mu\text{F}$ Capacitor + Potentiometer):** Because $X_C = \frac{1}{2\pi f C}$, the $1\ \mu\text{F}$ capacitor presents much lower reactance to high-pitched (treble) audio frequencies than to low-pitched (bass) frequencies. Moving the potentiometer wiper toward the base feeds inverted collector signal back as **negative feedback**, attenuating treble frequencies for a warmer sound; moving it toward the `+12 V` rail shifts the capacitive path away from the base, altering the high-frequency response of this [RC network]({{< relref "/element-3/kt-15-rc-time-constants-2.md" >}}). In **Figure 3C5**, the $1\ \mu\text{F}$ capacitor is connected to a potentiometer used to adjust tone {{< q "3-20C5" >}}.
+1. **Bypass Capacitor (Component `3`):** Coupling capacitors sit in series along the signal path between stages. By contrast, capacitor `3` (`0.1 µF`) sits in **parallel across the emitter resistor** to ground, acting as a **bypass capacitor** {{< q "3-20C4" >}} that gives audio current a low-impedance return without disturbing DC bias.
+2. **RC Tone Control ($1\ \mu\text{F}$ Capacitor + Potentiometer):** Because $X_C = \frac{1}{2\pi f C}$, the $1\ \mu\text{F}$ capacitor passes treble frequencies more easily than bass. Turning the potentiometer shifts how much inverted collector signal feeds back to the base—forming a variable high-frequency [RC network]({{< relref "/element-3/kt-15-rc-time-constants-2.md" >}}) used to **adjust tone** {{< q "3-20C5" >}}.
 
-{{< diagram src="figures/element3/fig-3c5.png" caption="Official FCC Figure 3C5: Multi-stage audio amplifier. Capacitor **`3`** (`0.1 µF`) wired in parallel across the `100 Ω` emitter resistor of the second `2N3904` is a **bypass capacitor** (3-20C4). The **`1 µF` capacitor** connected from collector node `4` to the bias potentiometer wiper forms a frequency-dependent feedback and tone-control path used to **adjust tone** (3-20C5)." >}}
+{{< diagram src="figures/element3/fig-3c5.png" caption="Official FCC Figure 3C5: Multi-stage audio amplifier. Capacitor 3 (0.1 µF) bypasses the emitter resistor (3-20C4), and the 1 µF capacitor with bias potentiometer adjusts tone (3-20C5)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Physical construction sets capacitance:** Applied voltage and stored charge do not alter $C$; plate area, **plate distance**, and **dielectric constant** determine capacitance {{< q "3-20C1" >}}.
-- **Coupling vs. bypass:** A **coupling** capacitor sits in *series* to block DC and pass AC {{< q "3-20C6" >}}; a **bypass** capacitor sits in *shunt* to ground to establish an AC signal ground while preserving DC {{< q "3-20C3" >}} {{< q "3-20C4" >}}.
-- **Figure 3C4 vs. Figure 3C5:** In Figure 3C4, the dashed variable capacitor decreases parasitic oscillations {{< q "3-20C2" >}} and component `2` provides a signal ground {{< q "3-20C3" >}}. In Figure 3C5, capacitor `3` is a bypass capacitor {{< q "3-20C4" >}} and the $1\ \mu\text{F}$ capacitor plus potentiometer adjusts tone {{< q "3-20C5" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Factors setting capacitance | Plate area, **plate distance**, and **dielectric constant** | {{< q "3-20C1" >}} |
+| Figure 3C4 dashed capacitor | Variable **neutralizing capacitor**; decreases parasitic oscillations | {{< q "3-20C2" >}} |
+| Figure 3C4 component `2` | Shunt capacitor providing an RF **signal ground** | {{< q "3-20C3" >}} |
+| Figure 3C5 component `3` | Emitter **bypass capacitor** (AC return, preserves DC bias) | {{< q "3-20C4" >}} |
+| Figure 3C5 $1\ \mu\text{F}$ + pot | Frequency-dependent feedback path to **adjust tone** | {{< q "3-20C5" >}} |
+| Coupling capacitor role | Series path that **blocks DC** and **passes AC** | {{< q "3-20C6" >}} |
 
 {{< pool-quiz >}}

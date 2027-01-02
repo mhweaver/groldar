@@ -21,12 +21,12 @@ sources:
 
 Following the BJT current-gain and saturation fundamentals in [Transistors-1]({{< relref "/element-3/kt-25-transistors-1.md" >}}), DC voltage measurements across a transistor's pins reveal which operating region a stage occupies. On a silicon NPN device, $V_{BE} \approx 0.7\text{ V}$ with collector voltage near half of $V_{CC}$ confirms linear active biasing, $V_{BE} = 0\text{ V}$ with $V_C = V_{CC}$ indicates cutoff, and $V_{CE} \approx 0.2\text{ V}$ indicates full saturation. Those two P-N junction bias states—combined with how the signal enters and leaves the **Common-Base**, **Common-Emitter**, and **Common-Collector (Emitter-Follower)** terminals—determine whether a stage acts as an open switch, a closed switch, a voltage amplifier, or a current buffer.
 
-## Silicon NPN Turn-On Threshold and the Three Operating Regions
+## Silicon NPN Turn-On Threshold and Operating Regions
 
 A bipolar transistor consists of two back-to-back semiconductor junctions: the **base-emitter (B-E) junction** and the **collector-base (C-B) junction**. The voltage polarities across those two junctions completely determine which of three operating states the transistor occupies.
 
 ### The 0.7-Volt Silicon Turn-On Barrier
-Before an NPN silicon transistor can conduct any meaningful current from emitter to collector, its P-type base must overcome the internal silicon diode barrier potential (~0.6 V to 0.7 V) relative to its N-type emitter. Specifically, **for current to flow in an NPN silicon transistor's emitter-collector path, the base must be at least 0.7 volts positive with respect to the emitter** {{< q "3-26C5" >}}. *(By contrast, a PNP silicon transistor requires the base to be at least $0.7\text{ V}$ negative with respect to the emitter, and older germanium transistors turn on around $0.3\text{ V}$.)*
+Before an NPN silicon transistor can conduct any meaningful current from emitter to collector, its P-type base must overcome the internal silicon diode barrier potential (~0.6 V to 0.7 V) relative to its N-type emitter. For emitter-collector current to flow, the base must sit at least **0.7 V positive** with respect to the emitter {{< q "3-26C5" >}}. *(By contrast, a PNP silicon transistor requires the base to be at least $0.7\text{ V}$ negative with respect to the emitter, and older germanium transistors turn on around $0.3\text{ V}$.)*
 
 ### Comparing Cutoff, Active (Class A), and Saturation
 
@@ -36,10 +36,10 @@ Before an NPN silicon transistor can conduct any meaningful current from emitter
 | **Active (Class A)** | **Forward-biased** ($\ge 0.7\text{ V}$) | **Reverse-biased** | Proportional to $I_B$ ($I_C = \beta I_B$) | Linear amplifier |
 | **Saturation** | **Forward-biased** | **Forward-biased** | **Maximum** ($I_{C(\text{sat})}$) | Closed switch (ON) |
 
-Walk through all three tested states:
-1. **Cutoff (Open Switch):** When the base-emitter junction is zero-biased or reverse-biased, no base current flows and the transistor shuts down completely. Formally, **for a transistor to be cut off means there is no current between emitter and collector** {{< q "3-26C2" >}}. *(Cutoff is fundamentally defined by zero **emitter-collector** conduction, because a reverse-biased B-E junction shuts off the collector-emitter channel so it acts as an open circuit.)*
+Walk through each of the three operating states:
+1. **Cutoff (Open Switch):** When the base-emitter junction is zero-biased or reverse-biased, no base current flows and the transistor shuts down completely. In cutoff, there is **no emitter-collector current** {{< q "3-26C2" >}}, because a reverse-biased B-E junction blocks conduction so the collector-emitter channel behaves as an open circuit.
 2. **Active Linear Region (Class A Amplifier):** To amplify a full $360^\circ$ audio or RF sine wave cleanly without clipping top or bottom peaks, an NPN [**Class A**]({{< relref "/element-3/kt-51-amplifiers-1.md" >}}) stage forward-biases its **base-emitter** junction while reverse-biasing its **collector-base** junction {{< q "3-26C6" >}}. For example, on a $12\text{ V}$ supply, an NPN Class A stage might sit at $V_E = 1.0\text{ V}$, $V_B = 1.7\text{ V}$ ($V_{BE} = +0.7\text{ V}$, forward-biased), and $V_C = 6.5\text{ V}$ ($V_{CB} = +4.8\text{ V}$, collector more positive than base, hence reverse-biased).
-3. **Saturation (Closed Switch):** If base current is driven so high that collector current hits its external load limit and collector voltage ($V_C$) collapses *below* base voltage ($V_B$)—say $V_E = 0\text{ V}$, $V_B = 0.8\text{ V}$, and $V_C = 0.2\text{ V}$—then the N-type collector becomes *negative* relative to the P-type base. Therefore, **when a transistor is operating in saturation, the base-emitter junction and collector-base junction are both forward biased** {{< q "3-26C4" >}}.
+3. **Saturation (Closed Switch):** If base current is driven so high that collector current hits its external load limit and collector voltage ($V_C$) collapses *below* base voltage ($V_B$)—say $V_E = 0\text{ V}$, $V_B = 0.8\text{ V}$, and $V_C = 0.2\text{ V}$—then the N-type collector becomes *negative* relative to the P-type base. In saturation, **both junctions forward-bias** (base-emitter and collector-base alike) {{< q "3-26C4" >}}.
 
 ## Comparing Common-Base and Emitter-Follower (Common-Collector) Amplifiers
 
@@ -49,7 +49,7 @@ Alongside the common-emitter topology introduced in [Semi-conductors]({{< relref
 In a **common-base** stage, the base is bypassed to AC ground, the input signal is driven into the **emitter** (very low input impedance, typically 10–50 $\Omega$), and the output is taken from the **collector** (very high output impedance, kilohms to tens of kilohms).
 - Because $I_C = \alpha I_E$ ($\alpha < 1$), its current gain is slightly **less than 1**.
 - However, pushing nearly that exact same current through a large collector load resistance produces a large voltage swing ($A_v \approx R_C / r_e$), and the grounded base electrostatically shields input from output (eliminating Miller capacitance for superior VHF/UHF stability).
-- In amplifier comparisons, **a common base amplifier has more voltage gain than common emitter or common collector** {{< q "3-26C1" >}}. *(By contrast, common-base has the lowest current gain, lower power gain than common-emitter, and the lowest—not highest—input impedance.)*
+- Compared against common-emitter and common-collector stages, the **common-base** configuration delivers the highest **voltage gain** {{< q "3-26C1" >}}. *(By contrast, common-base has the lowest current gain, lower power gain than common-emitter, and the lowest—not highest—input impedance.)*
 
 ### 2. Emitter-Follower (Common-Collector, CC) Amplifier
 In a **common-collector** stage—commonly called an **emitter follower** because the output voltage at the emitter tracks ("follows") the input voltage at the base minus a constant $0.7\text{ V}$ drop—the collector sits at AC ground, input enters the **base** (very high input impedance), and output leaves the **emitter** (very low output impedance).
@@ -61,8 +61,13 @@ In a **common-collector** stage—commonly called an **emitter follower** becaus
 
 ## Quick Exam Checkpoints
 
-- **BJT Biasing Trio:** In **cutoff**, both junctions are reverse-biased and **no current flows between emitter and collector** {{< q "3-26C2" >}}. In **Class A** linear operation, the B-E junction is **forward-biased** and the C-B junction is **reverse-biased** {{< q "3-26C6" >}}. In **saturation**, **both** B-E and C-B junctions are **forward-biased** {{< q "3-26C4" >}}.
-- **Silicon NPN Turn-On:** For emitter-collector current to flow, the base must be **at least 0.7 volts positive** with respect to the emitter {{< q "3-26C5" >}}.
-- **CB vs. CC Gain Strengths:** A **common-base** stage provides higher **voltage gain** than common-emitter or common-collector stages {{< q "3-26C1" >}}, whereas an **emitter-follower (common-collector)** stage provides higher **current gain** {{< q "3-26C3" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Silicon NPN turn-on | Base at least 0.7 V positive relative to emitter | {{< q "3-26C5" >}} |
+| Cutoff state | Both junctions reverse-biased; no emitter-collector current | {{< q "3-26C2" >}} |
+| Class A linear active | B-E forward-biased, C-B reverse-biased | {{< q "3-26C6" >}} |
+| Saturation state | Both B-E and C-B junctions forward-biased | {{< q "3-26C4" >}} |
+| Common-base strength | Highest voltage gain (lowest input impedance, shielding) | {{< q "3-26C1" >}} |
+| Emitter-follower strength | Highest current gain (voltage gain just below 1) | {{< q "3-26C3" >}} |
 
 {{< pool-quiz >}}

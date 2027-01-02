@@ -15,9 +15,9 @@ sources:
 
 Subelement D is the hinge point of Element 3: it is where the individual parts you met in [Subelement C]({{< relref "/element-3/subelement-c/_index.md" >}}) stop acting as standalone components and assemble into reusable **functional circuit blocks**. Almost every receiver, transmitter, and test instrument in the second half of this guide is built by combining the four circuit families covered in **Key Topics 29 through 32**.
 
-## How the Pieces Connect
+## Core Circuit Blocks on a Radio Chassis
 
-Before diving into the schematics and equations below, look at the distinct problem each circuit family solves inside a commercial radio:
+Each of the four Key Topics in Subelement D tackles a recurring engineering problem inside a commercial transceiver:
 
 ### 1. Selecting One Frequency Out of Many — R-L-C Resonance (KT 29)
 In [Subelement A]({{< relref "/element-3/subelement-a/_index.md" >}}), you saw that inductive reactance rises with frequency while capacitive reactance falls. Putting $L$ and $C$ together creates a single **resonant frequency ($f_r$)** where those two opposite reactances cancel completely, bringing circuit voltage and current back into phase ([R-L-C Circuits]({{< relref "/element-3/kt-29-r-l-c-circuits.md" >}})). Depending on how you wire the pair, you get opposite—and equally useful—tools: a **series R-L-C circuit** drops to minimum impedance at $f_r$ (passing one frequency while building resonant voltage rise across its elements), while a **parallel R-L-C tank** peaks at maximum impedance at $f_r$ with high circulating current inside the loop. Every RF preselector, IF transformer, and transmitter output tuning network you study later is an application of this exact cancellation.
@@ -31,6 +31,6 @@ Early commercial radios needed a separate quartz crystal for every channel. Mode
 ### 4. Reading Complete Circuit Diagrams Under Fault Conditions (KT 32)
 Knowing how ideal circuit blocks work is only half the job; a licensed technician must trace real schematics when something fails. [Schematics]({{< relref "/element-3/kt-32-schematics.md" >}}) brings the preceding topics together across official FCC **Figures 3D7 through 3D11**, showing how a single open coupling capacitor, shorted bias component, or stage fault ripples through DC operating points and AC signal paths.
 
-## What to Keep in Mind While Studying
+## Building a Visual Pattern Library
 
 Treat Subelement D as a visual pattern library. When you look at a schematic later in [Subelement F (Receivers)]({{< relref "/element-3/subelement-f/_index.md" >}}) or [Subelement G (Transmitters)]({{< relref "/element-3/subelement-g/_index.md" >}}), train yourself to spot these blocks immediately: a parallel tank tuning a collector load, a feedback network around an op-amp, a varactor-tuned VCO locked to a PLL, or a coupling capacitor separating DC bias between stages.
