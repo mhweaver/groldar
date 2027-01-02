@@ -44,7 +44,7 @@ def build() -> str:
 
     # Voltage ticks on left
     ticks = [
-        (by, "+5.0 V (Vcc)"),
+        (by, "+5.5 V max"),
         (by + h_high, "+2.0 V"),
         (by + h_high + h_ind, "+0.8 V"),
         (by + h_high + h_ind + h_low, "0.0 V (GND)"),
@@ -64,13 +64,13 @@ def build() -> str:
     # Annotations on right side of bar
     ax = 276
     parts.append(f'  <line x1="{bx+bw+2}" y1="{by+66}" x2="{ax-4}" y2="{by+66}" stroke="{TEAL}" stroke-width="1.8"/>')
-    parts.append(text(ax, by + 58, "Valid TTL HIGH: 2.0 V to 5.0 V", size=12, weight="700", fill=TEAL))
+    parts.append(text(ax, by + 58, "Valid TTL HIGH: 2.0 V to 5.5 V", size=12, weight="700", fill=TEAL))
     parts.append(text(ax, by + 76, "Open / floating TTL input defaults HIGH", size=10.5, fill=MUTED))
     parts.append(text(ax, by + 91, "(best practice: still tie unused pins)", size=10, fill=MUTED))
 
     parts.append(f'  <line x1="{bx+bw+2}" y1="{by+h_high+33}" x2="{ax-4}" y2="{by+h_high+33}" stroke="{AMBER}" stroke-width="1.8"/>')
     parts.append(text(ax, by + h_high + 28, "Forbidden Band: 0.8 V to 2.0 V", size=12, weight="700", fill=AMBER))
-    parts.append(text(ax, by + h_high + 45, "Unpredictable output state — avoid!", size=10.5, fill=MUTED))
+    parts.append(text(ax, by + h_high + 45, "Unpredictable output state — avoid", size=10.5, fill=MUTED))
 
     parts.append(f'  <line x1="{bx+bw+2}" y1="{by+h_high+h_ind+27}" x2="{ax-4}" y2="{by+h_high+h_ind+27}" stroke="{ACCENT}" stroke-width="1.8"/>')
     parts.append(text(ax, by + h_high + h_ind + 22, "Valid TTL LOW: 0.0 V to 0.8 V", size=12, weight="700", fill=ACCENT))

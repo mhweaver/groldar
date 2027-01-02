@@ -44,9 +44,9 @@ def build() -> str:
         text(620, 224, "Shorted End (λ/4 @ f₁)", size=9.6, weight="600", fill=RED, anchor="middle"),
         # Behavior boxes
         f'  <rect x="658" y="152" width="214" height="30" rx="4" fill="{BG}" stroke="{TEAL}" stroke-width="1.2"/>',
-        text(765, 171, "At f₁ (λ/4): OPEN Z (passes!)", size=10, weight="700", fill=TEAL, anchor="middle"),
+        text(765, 171, "At f₁ (λ/4): open Z (passes)", size=10, weight="700", fill=TEAL, anchor="middle"),
         f'  <rect x="658" y="190" width="214" height="30" rx="4" fill="{BG}" stroke="{RED}" stroke-width="1.2"/>',
-        text(765, 209, "At 2f₁ (λ/2): SHORT (absorbs!)", size=10, weight="700", fill=RED, anchor="middle"),
+        text(765, 209, "At 2f₁ (λ/2): short (absorbs)", size=10, weight="700", fill=RED, anchor="middle"),
 
         # Bottom-Left: 200-ft Coax Loss
         panel(24, 254, 428, 144, "3. 200-Foot Coax Loss Example (3-66J6)", "6 dB / 100 ft × 2 = 12 dB total loss (÷ 16 power)"),

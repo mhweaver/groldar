@@ -37,10 +37,12 @@ A GPS receiver determines position by measuring the transit time of radio signal
 
 A receiver cannot simply intersect spheres from three satellites unless its own clock is already synchronized to atomic GPS time. Instead, it solves simultaneously for four unknowns:
 
-1. **$x$** (latitude or ECEF coordinate)
-2. **$y$** (longitude or ECEF coordinate)
-3. **$z$** (altitude)
+1. **$x$** (ECEF Cartesian X-axis coordinate)
+2. **$y$** (ECEF Cartesian Y-axis coordinate)
+3. **$z$** (ECEF Cartesian Z-axis coordinate)
 4. **$\Delta t$** (receiver clock bias relative to GPS system time)
+
+*(After solving for $(x, y, z)$, the receiver converts those Cartesian coordinates into geodetic latitude, longitude, and altitude.)*
 
 Solving four unknowns requires four independent range equations, so **4 satellites** are needed for complete 3-D position and exact time {{< q "3-98P5" >}}. With only three satellites, a receiver can estimate a 2-D surface fix only by assuming a known altitude such as sea level.
 

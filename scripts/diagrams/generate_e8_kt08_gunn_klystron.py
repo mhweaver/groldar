@@ -51,12 +51,12 @@ def build() -> str:
         text(230, 382, "At High Frequencies, CMOS Power ≈ TTL Power (8-8A3)", size=10.2, weight="700", fill=AMBER, anchor="middle"),
 
         # Bottom-Right: ADC methods
-        panel(452, 240, 404, 158, "Analog-to-Digital Conversion Methods (8-8A2)", "Valid ADC topologies vs. exam distractor"),
+        panel(452, 240, 404, 158, "Analog-to-Digital Conversion Methods (8-8A2)", "Valid ADC topologies vs. non-ADC term"),
         text(480, 308, "✓  Delta-Sigma Modulation", size=11.5, weight="600", fill=TEAL),
         text(480, 330, "✓  Switched-Capacitor", size=11.5, weight="600", fill=TEAL),
         text(480, 352, "✓  Dual-Slope Integration", size=11.5, weight="600", fill=TEAL),
         f'  <rect x="476" y="362" width="356" height="24" rx="5" fill="{RED}" fill-opacity="0.10" stroke="{RED}" stroke-width="1.2"/>',
-        text(654, 378, "✗  Dynamic-Range Conversion (NOT an ADC!)", size=10.8, weight="700", fill=RED, anchor="middle"),
+        text(654, 378, "✗  Dynamic-Range Conversion (not an ADC)", size=10.8, weight="700", fill=RED, anchor="middle"),
     ]
     return svg_doc(
         w, h,

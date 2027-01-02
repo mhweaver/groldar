@@ -20,11 +20,11 @@ def build() -> str:
 
         f'  <rect x="44" y="128" width="388" height="58" rx="6" fill="{BG}" stroke="{RED}" stroke-width="1.5"/>',
         text(58, 149, "Series DC Motor — Load Removed (3-62I1)", size=11.5, weight="700", fill=RED),
-        text(58, 169, "Load gone → I ↓ → Φ ↓ → Accelerates until it falls apart!", size=10.5, fill=INK),
+        text(58, 169, "Load gone → I ↓ → Φ ↓ → overspeed / runaway", size=10.5, fill=INK),
 
         f'  <rect x="44" y="198" width="388" height="58" rx="6" fill="{BG}" stroke="{AMBER}" stroke-width="1.5"/>',
         text(58, 219, "Shunt DC Motor — Open Field (3-62I2)", size=11.5, weight="700", fill=AMBER),
-        text(58, 239, "Shunt field opens → Φ collapses → Motor speeds up!", size=10.5, fill=INK),
+        text(58, 239, "Shunt field opens → Φ collapses → motor speeds up", size=10.5, fill=INK),
 
         # Top-Right: Generators
         panel(468, 72, 428, 198, "2. Generators & Voltage Regulation (3-62I3, I6)", "Field current controls output of separately-excited AC alternator"),

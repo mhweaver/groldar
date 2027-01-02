@@ -45,7 +45,7 @@ def build_svg() -> str:
     # Bottom note strip
     parts.append(f'  <rect x="38" y="188" width="684" height="36" rx="6" fill="{SURFACE}" stroke="{GRID}" stroke-width="1.2"/>')
     parts.append(text(380, 204, "121.5 MHz homing beacon helps aircraft/vessels close the final miles to survivors", size=10.2, weight="700", fill=INK, anchor="middle"))
-    parts.append(text(380, 218, "False alert? Notify the U.S. Coast Guard or Rescue Coordination Center (RCC) AT ONCE — never ignore it!", size=9.5, weight="600", fill=RED, anchor="middle"))
+    parts.append(text(380, 218, "False alert? Notify the U.S. Coast Guard or Rescue Coordination Center (RCC) at once — never ignore it.", size=9.5, weight="600", fill=RED, anchor="middle"))
 
     return svg_doc(
         w,

@@ -37,7 +37,7 @@ HF marine signals reflect off a turbulent, fading ionosphere filled with atmosph
 ### 2. SITOR-A (ARQ) and SITOR-B (FEC) 7-Bit Constant-Ratio Code
 **SITOR** (*Simplex Teletype Over Radio*, also called NBDP—Narrow-Band Direct Printing, defined by ITU-R M.476/M.625 and used for **NAVTEX** broadcasts) takes a different self-checking approach to support the ARQ, FEC, and SFEC modes covered in [MF-HF, SSB-SITOR]({{< relref "/element-3/kt-86-mf-hf-ssb-sitor.md" >}}). Each SITOR-A and SITOR-B character uses a **7-bit constant-ratio code** containing **4 "zeros" (B-elements) and 3 "ones" (Y-elements)** {{< q "3-84M4" >}}. Because only $\binom{7}{3} = 35$ combinations satisfy that 4:3 weight, any single bit flip breaks the ratio immediately—triggering a repeat request in SITOR-A (ARQ) or printing an error asterisk in SITOR-B (FEC).
 
-In SITOR-B (FEC) mode, the transmitting station sends alternating phasing signals before traffic begins so receiving teleprinters lock onto 7-bit character boundaries and the 280 ms time-diversity offset. Within that alphabet, **Idle Signal (a)** (`0000111`—four zeros followed by three ones) serves as **FEC Phasing Signal 1** {{< q "3-84M5" >}}, paired with Idle Signal ($\beta$) as FEC Phasing Signal 2.
+In SITOR-B (FEC) mode, the transmitting station sends alternating phasing signals before traffic begins so receiving teleprinters lock onto 7-bit character boundaries and the 280 ms time-diversity offset. Within that alphabet, **Idle Signal ($\alpha$)**—written as `(a)` in legacy pool text (`0000111`, four zeros followed by three ones)—serves as **FEC Phasing Signal 1** {{< q "3-84M5" >}}, paired with **Idle Signal ($\beta$)** as FEC Phasing Signal 2.
 
 | SITOR Control Signal | Primary Role |
 | :--- | :--- |
@@ -49,7 +49,7 @@ In SITOR-B (FEC) mode, the transmitting station sends alternating phasing signal
 ### 3. From Protected Frames to Shared Cellular Slots: GSM TDM
 The same disciplined bit timing that keeps SITOR and DSC synchronized over HF also lets cellular systems pack multiple callers onto one RF channel. Connecting directly to the TDMA principles introduced in [Types of Transmissions]({{< relref "/element-3/kt-82-types-of-transmissions.md" >}}), **GSM** divides each 200 kHz radio carrier into repeating 8-slot frames so up to eight subscribers take turns transmitting brief bursts in assigned slices—an arrangement known as **Time Division Multiplex (TDM)** {{< q "3-84M6" >}}.
 
-{{< diagram src="diagrams/e3-kt84/sdr-dsp-dsc-sitor-gsm.svg" caption="SDR/DSP scope, 10-bit GMDSS-DSC error-correcting code, 7-bit SITOR constant-ratio code (4 zeros, 3 ones), idle signal (a), and GSM TDM (3-84M1–3-84M6)." >}}
+{{< diagram src="diagrams/e3-kt84/sdr-dsp-dsc-sitor-gsm.svg" caption="SDR/DSP scope, 10-bit GMDSS-DSC error-correcting code, 7-bit SITOR constant-ratio code (4 zeros, 3 ones), idle signal α, and GSM TDM (3-84M1–3-84M6)." >}}
 
 ## Quick Exam Checkpoints
 
@@ -59,7 +59,7 @@ The same disciplined bit timing that keeps SITOR and DSC synchronized over HF al
 | DSP limitation | Controls freq, mod, detect — **not SWR** | {{< q "3-84M2" >}} |
 | GMDSS-DSC code | **10-bit**: 7 data bits + 3-bit error check | {{< q "3-84M3" >}} |
 | SITOR-A / -B code | **7-bit constant ratio**: 4 "zeros", 3 "ones" | {{< q "3-84M4" >}} |
-| SITOR Idle Signal (a) | `0000111` = **FEC Phasing Signal 1** | {{< q "3-84M5" >}} |
+| SITOR Idle Signal ($\alpha$) | `0000111` = **FEC Phasing Signal 1** *(pool: `(a)`)* | {{< q "3-84M5" >}} |
 | GSM channel sharing | **Time Division Multiplex (TDM)** (links to KT 82 TDMA) | {{< q "3-84M6" >}} |
 
 {{< pool-quiz >}}

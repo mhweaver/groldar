@@ -36,7 +36,7 @@ def build() -> str:
         text(440, 289, "ramp for radar ranging / sweeps", size=10.5, fill=MUTED, anchor="middle"),
 
         # Card 3: Magnetron HV safety
-        panel(588, 74, 268, 242, "Magnetron Safety (8-9A6)", "Anode grounded; filament at HV!"),
+        panel(588, 74, 268, 242, "Magnetron Safety (8-9A6)", "Anode grounded; filament at HV"),
         f'  <circle cx="722" cy="182" r="52" fill="{GRID}" fill-opacity="0.5" stroke="{INK}" stroke-width="2.2"/>',
         f'  <circle cx="722" cy="182" r="20" fill="{RED}" fill-opacity="0.22" stroke="{RED}" stroke-width="2.2"/>',
         text(722, 186, "−HV", size=10.5, weight="700", fill=RED, anchor="middle"),

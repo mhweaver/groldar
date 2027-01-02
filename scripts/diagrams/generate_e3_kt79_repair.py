@@ -34,7 +34,7 @@ def build() -> str:
          "Prevents sharp angled stub razor hazards"),
         (618, 232, "6. ESD Wrist Strap (3-79L1)", RED,
          "Protects CMOS static-sensitive ICs",
-         "Exam key: < 100,000 Ω resistance path"),
+         "Safe ESD path: < 100,000 Ω resistance"),
     ]
 
     for x, y, title, color, l1, l2 in cards:

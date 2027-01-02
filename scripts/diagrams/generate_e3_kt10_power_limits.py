@@ -86,7 +86,7 @@ def power_wheel_limits() -> str:
     body.append(s.text(x2, 152, "R2 = 1500 Ω, 1 W", size=11.5, weight="700", fill=s.AMBER, anchor="middle"))
     body.append(f'  <rect x="676" y="294" width="128" height="48" rx="6" fill="{s.BG}" stroke="{s.AMBER}" stroke-width="1.5" stroke-dasharray="4,3"/>')
     body.append(s.text(740, 314, "√(1 × 1500) = 38.7 V", size=11, weight="700", fill=s.AMBER, anchor="middle", mono=True))
-    body.append(s.text(740, 331, "Overloads R1!", size=10.5, weight="600", fill=s.RED, anchor="middle"))
+    body.append(s.text(740, 331, "Overloads R1", size=10.5, weight="600", fill=s.RED, anchor="middle"))
 
     # Bottom formula box
     body.append(f'  <rect x="472" y="362" width="360" height="66" rx="7" fill="{s.BG}" stroke="{s.GRID}" stroke-width="1.3"/>')

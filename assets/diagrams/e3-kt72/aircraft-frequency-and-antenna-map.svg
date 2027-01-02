@@ -21,7 +21,7 @@
   <text x="24" y="54" font-size="12" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Key aviation frequency bands and antenna types mapped across a typical airframe (3-72K1–3-72K6, 3-70K4, 3-73K5).</text>
   <rect x="24" y="72" width="872" height="286" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Airframe Antenna Mounting Zones &amp; Frequency Bands</text>
-  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Memorize each system&#x27;s band and antenna geometry together</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Each navigation or comms system pairs a specific band with its antenna geometry</text>
   <path d="M 190 218 Q 200 192 260 192 L 640 192 L 690 206 L 640 226 L 260 226 Q 200 226 190 218 Z" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="2"/>
   <polygon points="595,192 660,126 696,126 664,196" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="2"/>
   <polygon points="390,214 480,214 460,236 370,236" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.6"/>
@@ -62,5 +62,5 @@
   <text x="741" y="297" font-size="10.2" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Radio Altimeter (3-72K5)</text>
   <text x="741" y="313" font-size="9.4" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4250–4350 MHz (C-Band)</text>
   <rect x="24" y="370" width="872" height="32" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.5"/>
-  <text x="460" y="391" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Mode S / TCAS Phased-Array Interrogation: 1030 MHz Directional Pattern (3-72K1)</text>
+  <text x="460" y="391" font-size="11.0" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">TCAS Air-to-Air Phased-Array / Ground Mode S SSR: 1030 MHz Interrogation (3-72K1)</text>
 </svg>

@@ -27,7 +27,7 @@ The prefix **"a-"** means *without*, so an **astable** multivibrator has **no st
 
 ## 2. Monostable Multivibrator (1 Stable State — One-Shot Timer)
 
-The prefix **"mono-"** means *one*, so a **monostable** multivibrator (commonly called a **one-shot**) rests indefinitely in **one stable state** (for example, `0`) until an external trigger pulse arrives. Once triggered, it flips momentarily into its opposite *quasi-stable* state (`1`) for an RC-timed interval ($t \approx 0.693 RC$) and then returns automatically to its **original state** {{< q "3-37E3" >}}. Practical radio and radar uses include debouncing mechanical switches, stretching narrow trigger spikes into fixed-width pulses, and generating radar transmitter pulse-width gates.
+The prefix **"mono-"** means *one*, so a **monostable** multivibrator (commonly called a **one-shot**) rests indefinitely in **one stable state** (for example, `0`) until an external trigger pulse arrives. Once triggered, it flips momentarily into its opposite *quasi-stable* state (`1`) for an RC-timed interval ($t \approx 0.693\,RC$ for a classic two-transistor BJT monostable, or $1.1\,RC$ for a 555 timer IC one-shot) and then returns automatically to its **original state** {{< q "3-37E3" >}}. Practical radio and radar uses include debouncing mechanical switches, stretching narrow trigger spikes into fixed-width pulses, and generating radar transmitter pulse-width gates.
 
 ## 3. Bistable Multivibrator (2 Stable States — The Flip-Flop)
 

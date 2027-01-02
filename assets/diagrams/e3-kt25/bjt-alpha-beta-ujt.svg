@@ -61,7 +61,7 @@
   <text x="440" y="417" font-size="9.8" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">FCC shorthand: common-emitter gain</text>
   <rect x="590" y="72" width="266" height="370" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="606" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Unijunction Transistor (3-25C4)</text>
-  <text x="606" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Only one P-N junction (NO gate!)</text>
+  <text x="606" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Only one P-N junction (no gate)</text>
   <circle cx="723" cy="204" r="54" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.6"/>
   <line x1="728" y1="168" x2="728" y2="240" stroke="var(--svg-teal, #0d7a6f)" stroke-width="4.5"/>
   <polyline points="728,176 754,176 754,132" fill="none" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>

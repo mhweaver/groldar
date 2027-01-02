@@ -57,7 +57,7 @@ def build() -> str:
         text(750, 115, "Inspect RF Envelope Shape", size=9.8, fill=MUTED, anchor="middle"),
 
         # Left scope: Linear
-        panel(24, 152, 428, 250, "1. Healthy Linear SSB Transmitter (Good!)", "Smooth rounded sine-envelope beads meeting at crisp X crossings"),
+        panel(24, 152, 428, 250, "1. Healthy Linear SSB Transmitter", "Smooth rounded sine-envelope beads meeting at crisp X crossings"),
         f'  <rect x="44" y="206" width="388" height="148" rx="7" fill="{BG}" stroke="{TEAL}" stroke-width="1.5"/>',
         f'  <line x1="54" y1="280" x2="422" y2="280" stroke="{GRID}" stroke-width="1" stroke-dasharray="4,3"/>',
         _two_tone_envelope(58, 360, 280, 56, None, TEAL),
@@ -65,7 +65,7 @@ def build() -> str:
         text(238, 393, "Minimal intermodulation distortion (IMD) & clean passband", size=10, fill=MUTED, anchor="middle"),
 
         # Right scope: Flat-topping
-        panel(468, 152, 428, 250, "2. Overdriven / Nonlinear (Flat-Topping!)", "Crests sheared flat along saturation ceiling"),
+        panel(468, 152, 428, 250, "2. Overdriven / Nonlinear (Flat-Topping)", "Crests sheared flat along saturation ceiling"),
         f'  <rect x="488" y="206" width="388" height="148" rx="7" fill="{BG}" stroke="{RED}" stroke-width="1.5"/>',
         f'  <line x1="498" y1="280" x2="866" y2="280" stroke="{GRID}" stroke-width="1" stroke-dasharray="4,3"/>',
         # Red limit rails

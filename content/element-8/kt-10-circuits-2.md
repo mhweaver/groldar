@@ -24,13 +24,13 @@ Board-level radar troubleshooting relies on reading schematic diagrams and integ
 ## Microprocessor & Logic-State Diagrams
 
 ### Figure 8A2 — General Registers and Address Pointers
-Picking up directly from the microprocessor block diagram in [Circuits-1]({{< relref "/element-8/kt-09-circuits-1.md" >}}), while the ALU executes arithmetic and the Control Unit sequences instructions, **address pointers** reside inside the **general registers** {{< q "8-10A5" >}}—serving as stack, index, and data pointers that track memory locations across the shared bus.
+Picking up directly from the microprocessor block diagram in [Circuits-1]({{< relref "/element-8/kt-09-circuits-1.md" >}}), while the ALU executes arithmetic and the Control Unit sequences instructions, **address pointers** reside inside the **general registers** {{< q "8-10A5" >}}—labeled `A0–A7` inside `GENERAL REGISTERS` on **Fig. 8A2** *(the official drawing contains a small `17x13` typo)*, serving as stack, index, and data pointers across the shared bus.
 
 ### Figure 8A4 — Dual D-Type Flip-Flop Clocking
 On the active clock edge of a positive-edge-triggered [D-type flip-flop]({{< relref "/element-3/kt-36-flip-flops.md" >}}) such as the 74LS74 (`U5`), output `Q` copies the logic level at its `D` input while $\bar{Q}$ takes the inverse.
 
-In **Fig. 8A4**, both flip-flops inside `U5` start in the **reset** state ($Q = \text{low}$, $\bar{Q} = \text{high}$), with preset/clear pins `1` and `4` held high (inactive):
-1. **Clock cycle `Clk A` arrives:** Flip-flop A latches the high level present at its `D` input onto output **Pin 5**, driving it high and setting the input state for flip-flop B.
+In **Fig. 8A4**, both flip-flops inside `U5` start in the **reset** state ($Q = \text{low}$, $\bar{Q} = \text{high}$), with preset/clear pins `1` and `4` held high (inactive). Because stage A's $\bar{Q}$ (Pin 6) feeds back directly to its own `D` input (Pin 2) in a divide-by-2 toggle hookup, reset places a **high** level on Pin 2:
+1. **Clock cycle `Clk A` arrives:** Flip-flop A latches the high level present at `D` (Pin 2) onto output **Pin 5**, driving it high and setting the input state for flip-flop B.
 2. **Clock cycle `Clk B` arrives:** Flip-flop B clocks in its input state, driving output **Pin 9** high.
 
 After one clock cycle of `Clk A` followed by one cycle of `Clk B` in **Fig. 8A4**, both **Pin 5** and **Pin 9** are high {{< q "8-10A1" >}}.

@@ -44,7 +44,7 @@ def capacitor_geometry_and_coupling() -> str:
 
     # Warning pill
     body.append(f'  <rect x="46" y="370" width="360" height="50" rx="7" fill="{s.SURFACE}" stroke="{s.RED}" stroke-width="1.4"/>')
-    body.append(s.text(226, 392, "Does NOT depend on voltage or stored charge!", size=11.5, weight="700", fill=s.RED, anchor="middle"))
+    body.append(s.text(226, 392, "Independent of voltage or stored charge", size=11.5, weight="700", fill=s.RED, anchor="middle"))
     body.append(s.text(226, 409, "More voltage stores more charge (Q = C·V), keeping ratio C constant", size=10, fill=s.MUTED, anchor="middle"))
 
     # Right Panel: Coupling vs. Bypass

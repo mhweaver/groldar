@@ -39,7 +39,7 @@ def build() -> str:
         text(376, 187, "Low distortion", size=9.5, fill=MUTED, anchor="middle"),
 
         f'  <rect x="46" y="216" width="386" height="46" rx="6" fill="{BG}" stroke="{RED}" stroke-width="1.3"/>',
-        text(239, 236, "WARNING: Non-Linear Amp (Class C) → DISTORTION!", size=11, weight="700", fill=RED, anchor="middle"),
+        text(239, 236, "Warning: Non-linear amp (Class C) → distortion", size=11, weight="700", fill=RED, anchor="middle"),
         text(239, 253, "Destroys voice envelope and splatters adjacent channels (3-55G1)", size=10, fill=MUTED, anchor="middle"),
 
         # Top-Right: Voice PEP vs Average Power

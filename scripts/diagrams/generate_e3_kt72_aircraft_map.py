@@ -15,7 +15,7 @@ def build() -> str:
         text(24, 34, "Commercial Aircraft Avionics Frequency & Antenna Placement Map", size=17, weight="700"),
         text(24, 54, "Key aviation frequency bands and antenna types mapped across a typical airframe (3-72K1–3-72K6, 3-70K4, 3-73K5).", size=12, fill=MUTED),
 
-        panel(24, 72, 872, 286, "Airframe Antenna Mounting Zones & Frequency Bands", "Memorize each system's band and antenna geometry together"),
+        panel(24, 72, 872, 286, "Airframe Antenna Mounting Zones & Frequency Bands", "Each navigation or comms system pairs a specific band with its antenna geometry"),
 
         # Stylized twin-engine aircraft side profile
         # Fuselage
@@ -76,9 +76,9 @@ def build() -> str:
         text(741, 297, "Radio Altimeter (3-72K5)", size=10.2, weight="700", fill=ACCENT, anchor="middle"),
         text(741, 313, "4250–4350 MHz (C-Band)", size=9.4, fill=INK, anchor="middle", mono=True),
 
-        # Bottom corner badge: Mode S / TCAS
+        # Bottom corner badge: Mode S ground vs TCAS
         f'  <rect x="24" y="370" width="872" height="32" rx="6" fill="{SURFACE}" stroke="{ACCENT}" stroke-width="1.5"/>',
-        text(460, 391, "Mode S / TCAS Phased-Array Interrogation: 1030 MHz Directional Pattern (3-72K1)", size=11.5, weight="700", fill=ACCENT, anchor="middle"),
+        text(460, 391, "TCAS Air-to-Air Phased-Array / Ground Mode S SSR: 1030 MHz Interrogation (3-72K1)", size=11.0, weight="700", fill=ACCENT, anchor="middle"),
     ]
     return svg_doc(
         w, h,

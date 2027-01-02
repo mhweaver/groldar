@@ -59,7 +59,7 @@ Walking through one net-loss, one break-even, and one net-gain station shows why
 | $75\text{ W}$ | $5\text{ dB}$ | $4\text{ dB}$ | $6\text{ dB}$ | $-3\text{ dB}$ | $37.6\text{ W}$ | Lossy coax/duplexer halves transmitter output | {{< q "3-67J3" >}} |
 | $100\text{ W}$ | $4\text{ dB}$ | $3\text{ dB}$ | $7\text{ dB}$ | $0\text{ dB}$ | $100\text{ W}$ | Gain exactly compensates total system loss | {{< q "3-67J4" >}} |
 | $100\text{ W}$ | $5\text{ dB}$ | $4\text{ dB}$ | $10\text{ dB}$ | $+1\text{ dB}$ | $126\text{ W}$ | Modest net gain (+26%) overcomes 9 dB loss | {{< q "3-67J5" >}} |
-| $50\text{ W}$ | $5\text{ dB}$ | $4\text{ dB}$ | $7\text{ dB}$ | $-2\text{ dB}$ | $31.5\text{ W}$ | 9 dB loss drops ERP to ~63% of bench rating | {{< q "3-67J6" >}} |
+| $50\text{ W}$ | $5\text{ dB}$ | $4\text{ dB}$ | $7\text{ dB}$ | $-2\text{ dB}$ | $31.5\text{ W}$ *(31.55 W)* | 9 dB loss drops ERP to ~63% of bench rating | {{< q "3-67J6" >}} |
 
 {{< diagram src="diagrams/e3-kt67/repeater-erp-link-budget.svg" caption="Commercial repeater signal-flow link budget and net dB power multiplier ladder (3-67J1–3-67J6)." >}}
 

@@ -21,7 +21,7 @@ def build() -> str:
         f'  <rect x="236" y="128" width="186" height="44" rx="6" fill="{RED}" fill-opacity="0.10" stroke="{RED}" stroke-width="1.4"/>',
         text(329, 146, "BAD Crystal (8-46F2)", size=9.6, weight="700", fill=RED, anchor="middle"),
         text(329, 162, "Shorted or open both ways", size=9.2, fill=INK, anchor="middle"),
-        text(232, 200, "Bad crystal? Replace BOTH Crystal + TR Tube!", size=9.8, weight="700", fill=RED, anchor="middle"),
+        text(232, 200, "Bad crystal: replace both crystal and TR tube", size=9.8, weight="700", fill=RED, anchor="middle"),
 
         # Top Right: Zero Mixer Current
         panel(460, 72, 416, 154, "2. Zero Mixer Crystal Current (8-46F6)", "No LO drive or open crystal path"),

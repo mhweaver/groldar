@@ -38,7 +38,7 @@ def build() -> str:
         f'  <rect x="496" y="132" width="340" height="104" rx="7" fill="{RED}" fill-opacity="0.09" stroke="{RED}" stroke-width="1.8"/>',
         text(666, 158, "⚠  NO Line Isolation Transformer?", size=12, weight="700", fill=RED, anchor="middle"),
         text(666, 180, "A grounded oscilloscope probe clip", size=10.2, fill=INK, anchor="middle"),
-        text(666, 198, "WILL short & destroy the SMPS!", size=10.2, weight="700", fill=RED, anchor="middle"),
+        text(666, 198, "can short and destroy the SMPS", size=10.2, weight="700", fill=RED, anchor="middle"),
         text(666, 220, "Always check for line isolation first (8-26C1)", size=9.2, fill=MUTED, anchor="middle"),
 
         # Bottom MOSFET card

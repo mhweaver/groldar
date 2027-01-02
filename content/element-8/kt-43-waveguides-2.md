@@ -33,7 +33,7 @@ Resistive losses remain remarkably small because skin-effect current spreads acr
 ### Coupling RF Energy Into and Out of a Waveguide
 RF energy is inserted into or extracted from a hollow waveguide using three physical mechanisms:
 - **Voltage probe:** A short quarter-wave wire inserted parallel to the electric ($E$) field.
-- **Current loop:** A small closed wire loop or J-hook oriented to link magnetic ($H$) field lines.
+- **Current loop:** A small closed wire loop (or wall-shorted **J-hook** coupler) oriented to link magnetic ($H$) field lines.
 - **Aperture window:** An opening cut between adjacent waveguides or cavities allowing fields to couple directly across.
 
 **Coupling capacitance** is excluded from waveguide energy transfer {{< q "8-43E4" >}}, because lumped discrete capacitors are ineffective as waveguide couplers at microwave frequencies.

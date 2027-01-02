@@ -21,7 +21,7 @@ def build() -> str:
         f'  <rect x="64" y="176" width="132" height="22" rx="4" fill="{CORE}" fill-opacity="0.5" stroke="{CORE_STROKE}" stroke-width="1.4"/>',
         text(130, 191, "72 Ω Left Half", size=10, weight="700", fill=INK, anchor="middle"),
         f'  <line x1="214" y1="168" x2="214" y2="206" stroke="{RED}" stroke-width="1.8" stroke-dasharray="4,3"/>',
-        text(214, 166, "Cut!", size=8.8, weight="700", fill=RED, anchor="middle"),
+        text(214, 166, "Cut", size=8.8, weight="700", fill=RED, anchor="middle"),
         f'  <rect x="232" y="176" width="132" height="22" rx="4" fill="{CORE}" fill-opacity="0.5" stroke="{CORE_STROKE}" stroke-width="1.4"/>',
         text(298, 191, "72 Ω Right Half", size=10, weight="700", fill=INK, anchor="middle"),
         text(232, 218, "Cutting a 72 Ω line in half leaves BOTH halves at 72 Ω (8-40E4)", size=9.2, weight="600", fill=TEAL, anchor="middle"),
@@ -50,7 +50,7 @@ def build() -> str:
         f'  <path d="M 196 330 Q 214 342 228 330 T 260 330" fill="none" stroke="{RED}" stroke-width="1.8" marker-end="url(#e8e40-arr-red)"/>',
         f'  <rect x="270" y="304" width="144" height="36" rx="5" fill="{AMBER}" fill-opacity="0.12" stroke="{AMBER}" stroke-width="1.3"/>',
         text(342, 320, "Ship Comm RX", size=9.8, weight="700", fill=AMBER, anchor="middle"),
-        text(342, 333, "Interference!", size=9.2, fill=RED, anchor="middle"),
+        text(342, 333, "Interference", size=9.2, fill=RED, anchor="middle"),
         text(232, 374, "Improper shielding/termination causes receiver interference", size=9.4, weight="600", fill=INK, anchor="middle"),
 
         # Panel 4: Horizontal Waveguide Drain Hole

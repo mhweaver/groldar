@@ -29,7 +29,7 @@ At the output of the 30 MHz or 60 MHz IF strip, each returning echo is still a b
 3. **Broad bandwidth and inductive peaking compensation:**
    Narrow $0.05\ \mu\text{s}$ radar video pulses contain harmonic energy spanning from near DC up to $10\text{–}20\text{ MHz}$. If stray input and output capacitances ($C_{\text{in}}$ and $C_{\text{out}}$) shunt those high frequencies to ground, fast target edges round off and weak pulses blur.
    - **Broad bandwidth:** Video amplifiers keep a wide passband so **weak pulses** are amplified faithfully without distorting their rapid rise and fall times {{< q "8-23C2" >}}.
-   - **Inductive peaking:** Parasitic stage capacitances are compensated by connecting one inductor in **series** with the **input capacitance** and another in **parallel** with the **output capacitance** {{< q "8-23C3" >}}.
+   - **Inductive peaking:** Legacy pool text describes compensating parasitic stage capacitances by connecting one inductor in **series** with the **input capacitance** and another in **parallel** with the **output capacitance** {{< q "8-23C3" >}} *(in textbook video-amplifier design, **series peaking** sits between $C_{\text{out}}$ and $C_{\text{in}}$ while **shunt peaking** sits in series with load resistor $R_L$ to resonant-extend bandwidth across $C_{\text{out}}$)*.
 
 ## Video Amplifier Inputs and the Resolver Exclusion
 

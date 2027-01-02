@@ -30,8 +30,8 @@ def build() -> str:
         text(161, 291, "Angular info carried on", size=9.2, weight="700", fill=TEAL, anchor="middle"),
         text(161, 305, "STATOR lines (8-41E1, E2)", size=9.2, weight="700", fill=INK, anchor="middle"),
         f'  <rect x="40" y="324" width="242" height="44" rx="6" fill="{AMBER}" fill-opacity="0.10" stroke="{AMBER}" stroke-width="1.2"/>',
-        text(161, 342, "Exam Key (8-41E5):", size=9, weight="700", fill=AMBER, anchor="middle"),
-        text(161, 357, "2 Rotor & 3 Stator windings", size=9.2, weight="600", fill=INK, anchor="middle"),
+        text(161, 342, "Pool Wording (8-41E5)*:", size=9, weight="700", fill=AMBER, anchor="middle"),
+        text(161, 357, "2 Rotor & 3 Stator (*see note)", size=8.8, weight="600", fill=INK, anchor="middle"),
 
         # Panel 2: 2-Phase Resolver
         panel(313, 72, 274, 314, "2. 2-Phase Resolver", "8-41E3, E4 — Modern RADAR standard"),

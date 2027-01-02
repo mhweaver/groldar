@@ -75,7 +75,7 @@ def zener_transformer_regulation() -> str:
     body.append(s.text(440, 398, "Impedance scales with turns²", size=10.5, fill=s.MUTED, anchor="middle"))
 
     # Panel 3: Voltage Regulation & Conductance (3-18B3, B5, B6)
-    body.append(s.panel(590, 72, 266, 370, "Regulation & Conductance", "Always divide by Full-Load V_FL!"))
+    body.append(s.panel(590, 72, 266, 370, "Regulation & Conductance", "Always divide by full-load V_FL"))
     # Open / Closed switch boxes
     body.append(f'  <rect x="610" y="138" width="106" height="58" rx="6" fill="{s.BG}" stroke="{s.ACCENT}" stroke-width="1.4"/>')
     body.append(s.text(663, 159, "No Load", size=11, weight="700", fill=s.ACCENT, anchor="middle"))

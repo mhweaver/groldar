@@ -56,7 +56,7 @@
   <line x1="520" y1="298" x2="520" y2="322" stroke="var(--svg-red, #b91c1c)" stroke-width="2.2" stroke-dasharray="4,3"/>
   <rect x="460" y="322" width="120" height="44" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.8"/>
   <text x="520" y="341" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Failed Device ✗</text>
-  <text x="520" y="356" font-size="9.5" font-weight="400" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Others keep working!</text>
+  <text x="520" y="356" font-size="9.5" font-weight="400" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Others keep working</text>
   <line x1="686" y1="298" x2="686" y2="322" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2"/>
   <rect x="626" y="322" width="120" height="44" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
   <text x="686" y="341" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Chartplotter</text>

@@ -34,7 +34,7 @@ Inside the marine radar transceiver chassis, the microwave front end bridges hig
 | **49** | **Crystal Detector (AFC Mixer)** | Mixes the attenuated magnetron sample (from block 47) with the klystron LO to produce the AFC IF | — |
 | **50** | **Discriminator** | Compares the AFC IF against center IF frequency to produce a DC error voltage steering the klystron repeller | — |
 
-{{< diagram src="figures/element8/fig-8a1.png" caption="Official FCC Figure 8A1: Marine RADAR microwave front-end block diagram (blocks 46 through 50). Identify the block referenced by 8-7A1 and 8-7A6 directly from the transmit/duplexer/mixer signal path." >}}
+{{< diagram src="figures/element8/fig-8a1.png" caption="Official FCC Figure 8A1: Marine RADAR microwave front-end block diagram (blocks 46 through 50). Identify the block referenced by 8-7A1 and 8-7A6 directly from the transmit/duplexer/mixer signal path. (Note: the printed graphic labels the IF amplifier '30 OR 40 MHz'; typical marine radars use 30 or 60 MHz.)" >}}
 
 ## Silicon Crystal Mixer/Detector Diodes
 

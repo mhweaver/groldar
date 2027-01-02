@@ -32,14 +32,14 @@ $$\text{Runtime (hours)} = \frac{\text{Battery Energy (Wh)}}{\text{Total Load Po
 Two worked scenarios illustrate how to sum active loads and convert decimal hours into hours and minutes:
 
 * **Decimal-hours scenario (12.6 V, 55 Ah battery feeding a 325 W transmitter + 50 W receiver):** Total load is $325 + 50 = 375\text{ W}$ drawn from $12.6 \times 55 = 693\text{ Wh}$ of stored energy, giving $t = 693 / 375 = 1.848\text{ hours} \approx \mathbf{1.8\text{ hours}}$ {{< q "3-61I1" >}}.
-* **Hours-and-minutes scenario (12.6 V, 50 Ah battery feeding a 315 W radar + 50 W radio):** Total load is $315 + 50 = 365\text{ W}$ drawn from $12.6 \times 50 = 630\text{ Wh}$, yielding $t = 630 / 365 = 1.726\text{ hours}$. Converting only the decimal fraction to minutes ($0.726 \times 60 = 43.6\text{ min}$) gives **1 hour 43 minutes** {{< q "3-61I3" >}}.
+* **Hours-and-minutes scenario (12.6 V, 50 Ah battery feeding a 315 W radar + 50 W radio):** Total load is $315 + 50 = 365\text{ W}$ drawn from $12.6 \times 50 = 630\text{ Wh}$, yielding $t = 630 / 365 = 1.726\text{ hours}$. Converting only the decimal fraction to minutes ($0.726 \times 60 = 43.6\text{ min}$) truncates to whole minutes as **1 hour 43 minutes** {{< q "3-61I3" >}} *(rounds to 1 h 44 min)*.
 
 The same energy-budget ratio applies across every shipboard combination—rising load power or shrinking Ah capacity lowers available runtime proportionally:
 
 | Battery Bank | Stored Energy ($\text{Wh}$) | Combined Load ($\text{W}$) | Runtime | Pool Ref |
 | :--- | :---: | :---: | :--- | --- |
 | $12.6\text{ V},\ 55\text{ Ah}$ | $693\text{ Wh}$ | $325 + 50 = 375\text{ W}$ | $\approx 1.8\text{ hours}$ | {{< q "3-61I1" >}} |
-| $12.6\text{ V},\ 50\text{ Ah}$ | $630\text{ Wh}$ | $315 + 50 = 365\text{ W}$ | $1.726\text{ h}$ ($\approx$ 1 hr 43 min) | {{< q "3-61I3" >}} |
+| $12.6\text{ V},\ 50\text{ Ah}$ | $630\text{ Wh}$ | $315 + 50 = 365\text{ W}$ | $1.726\text{ h}$ (1 hr 43 min trunc.) | {{< q "3-61I3" >}} |
 | $12\text{ V},\ 50\text{ Ah}$ | $600\text{ Wh}$ | $75 + 325 = 400\text{ W}$ | $1.5\text{ hours}$ ($1\frac{1}{2}\text{ h}$) | {{< q "3-61I4" >}} |
 | $12.6\text{ V},\ 8\text{ Ah}$ | $100.8\text{ Wh}$ | $50 + 300 = 350\text{ W}$ | $0.288\text{ h}$ ($\approx 0.3\text{ h}$ / 17 min) | {{< q "3-61I6" >}} |
 
@@ -49,7 +49,7 @@ Watt-hour math predicts *how long* a healthy bank can supply power, yet aging or
 
 $$I = \frac{E}{R_{\text{int}} + R_{\text{load}}}$$
 
-Even a tiny internal resistance noticeably trims current from its ideal value. Consider a $6\text{ V}$ battery with $R_{\text{int}} = 0.01\ \Omega$ feeding a $3\text{ W}$, $6\text{ V}$ lamp: the lamp's operating resistance is $R_{\text{lamp}} = E^2 / P = 36 / 3 = 12\ \Omega$, so total series resistance becomes $12.01\ \Omega$ and actual current drops just below the ideal $0.500\text{ A}$ to $I = 6 / 12.01 = 0.49958\text{ A} \approx \mathbf{0.4995\text{ amps}}$ {{< q "3-61I2" >}}.
+Even a tiny internal resistance noticeably trims current from its ideal value. Consider a $6\text{ V}$ battery with $R_{\text{int}} = 0.01\ \Omega$ feeding a $3\text{ W}$, $6\text{ V}$ lamp: the lamp's operating resistance is $R_{\text{lamp}} = E^2 / P = 36 / 3 = 12\ \Omega$, so total series resistance becomes $12.01\ \Omega$ and actual current drops just below the ideal $0.500\text{ A}$ to $I = 6 / 12.01 = 0.49958\text{ A}$, truncated in the pool to **0.4995 amps** {{< q "3-61I2" >}} *(rounds to `0.4996 A`)*.
 
 As plates age or sulfate and $R_{\text{int}}$ climbs into the ohm range, load current drops dramatically—especially across parallel loads. First combine any parallel branches before adding $R_{\text{int}}$ in series: for a $6\text{ V}$ battery with $R_{\text{int}} = 1.2\ \Omega$ feeding two $12\ \Omega$ bulbs in parallel, the load reduces to $R_{\text{load}} = 12 / 2 = 6.0\ \Omega$. Adding $1.2\ \Omega$ gives $R_{\text{total}} = 7.2\ \Omega$, and Ohm's Law yields $I = 6 / 7.2 = 0.8333\text{ A} \approx \mathbf{0.83\text{ amps}}$ {{< q "3-61I5" >}}.
 

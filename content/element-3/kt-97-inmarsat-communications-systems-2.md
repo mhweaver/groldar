@@ -40,7 +40,7 @@ Across data rates, **INMARSAT-M** trims bandwidth for smaller hulls—delivering
 
 {{< diagram src="diagrams/e3-kt97/inmarsat-terminal-comparison.svg" caption="INMARSAT maritime terminal comparison: INMARSAT-C, Mini-M, INMARSAT-M, and high-speed INMARSAT-B / M4 / Fleet (3-97P1–3-97P6)." >}}
 
-*(Note — Fleet Migration History: While **INMARSAT-C** remains active for GMDSS safety services on I-4 satellites, legacy voice/data services retired between 2016 and 2020 in favor of **FleetBroadband** and Fleet One: B and maritime Mini-M closed Dec. 30, 2016; M and M4 ended early 2017; Fleet 33/55 closed 2018; Fleet 77 closed Dec. 1, 2020. Historically, Inmarsat-M used a 4.8 kbps voice codec [6.4 kbps with FEC], and Inmarsat-B carried 9.6 kbps fax with 56/64 kbps data.)*
+*(Note — Fleet Migration History: While **Inmarsat-C** remains active for GMDSS safety services on I-4 satellites, legacy voice/data services retired between 2016 and 2020 in favor of **FleetBroadband** and Fleet One: Inmarsat-B and maritime Mini-M closed Dec. 30, 2016; Inmarsat-M/M4 and Fleet 33/55/77 followed over the next several years, ending with Fleet 77 on Dec. 1, 2020. Historically, Inmarsat-M used a 4.8 kbps voice codec [6.4 kbps with FEC], and Inmarsat-B carried 9.6 kbps fax with 56/64 kbps data.)*
 
 ## Quick Exam Checkpoints
 

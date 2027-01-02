@@ -31,7 +31,18 @@ An MF/HF marine transceiver serves two distinct communications modes on the same
 
 ## Distress Channels, Power Discipline, and Fine Tuning
 
-Across the MF and HF maritime bands, six dedicated radiotelephony/NBDP distress-and-safety frequencies exist—one at 2 MHz (`2182 kHz`, detailed in [MF-HF Frequency & Emission Selection]({{< relref "/element-1/kt-16-mf-hf-frequency-emission-selection.md" >}})) plus five HF bands at 4, 6, 8, 12, and 16 MHz. All MF/HF Distress, Urgency, and Safety communications operate **exclusively in simplex** on those six assigned frequencies for two reasons {{< q "1-15C2" >}}: non-GMDSS vessels can hear *both sides* of rescue coordination, and GMDSS/DSC-equipped vessels can shift straight from a DSC distress alert to the paired simplex voice or telex frequency so surrounding ships catch the follow-on traffic.
+Across the MF and HF maritime bands, six dedicated distress-and-safety **bands** exist (2, 4, 6, 8, 12, and 16 MHz), each with its own separate simplex frequencies for radiotelephony, NBDP telex, and DSC alerting:
+
+| Band | Radiotelephony (`J3E`) | NBDP / SITOR (`F1B`/`J2B`) | DSC Alerting (`F1B`/`J2B`) |
+| :--- | :--- | :--- | :--- |
+| **2 MHz (MF)** | `2182 kHz` | `2174.5 kHz` | `2187.5 kHz` |
+| **4 MHz (HF)** | `4125 kHz` | `4177.5 kHz` | `4207.5 kHz` |
+| **6 MHz (HF)** | `6215 kHz` | `6268 kHz` | `6312 kHz` |
+| **8 MHz (HF)** | `8291 kHz` | `8376.5 kHz` | `8414.5 kHz` |
+| **12 MHz (HF)** | `12290 kHz` | `12520 kHz` | `12577 kHz` |
+| **16 MHz (HF)** | `16420 kHz` | `16695 kHz` | `16804.5 kHz` |
+
+All MF/HF Distress, Urgency, and Safety communications operate **exclusively in simplex** on those assigned band frequencies for two reasons {{< q "1-15C2" >}}: non-GMDSS vessels can hear *both sides* of rescue coordination, and GMDSS/DSC-equipped vessels can shift straight from a DSC distress alert to the paired simplex voice or telex frequency so surrounding ships catch the follow-on traffic (see [MF-HF Frequency & Emission Selection]({{< relref "/element-1/kt-16-mf-hf-frequency-emission-selection.md" >}})).
 
 Because MF and HF sky waves carry thousands of miles across oceans, running full transmitter power when 50 watts clears the link wastes fuel or battery capacity and causes unnecessary interference far away. Always set MF/HF power to the **lowest level necessary** for effective communications {{< q "1-15C4" >}}.
 

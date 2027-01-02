@@ -57,7 +57,7 @@ def build() -> str:
     parts.append(text(484, 328, "CH 16   INT/USA   25W   DSC READY", size=10, weight="700", fill=ACCENT, mono=True))
     parts.append(text(484, 346, "LAT 32°38.4'N   LON 117°05.1'W", size=11.5, weight="700", fill=INK, mono=True))
     parts.append(text(484, 362, "SOG  8.4 KT     UTC 14:22", size=10.5, fill=TEAL, mono=True))
-    parts.append(text(638, 394, "Never hold red DISTRESS button to test GPS!", size=10.5, weight="600", fill=RED, anchor="middle"))
+    parts.append(text(638, 394, "Never hold red DISTRESS button to test GPS", size=10.5, weight="600", fill=RED, anchor="middle"))
 
     return svg_doc(
         w, h,

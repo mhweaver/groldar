@@ -30,7 +30,7 @@ def build() -> str:
 
         f'  <rect x="610" y="132" width="224" height="60" rx="7" fill="{TEAL}" fill-opacity="0.10" stroke="{TEAL}" stroke-width="1.8"/>',
         text(722, 155, "Display Output", size=10.8, weight="700", fill=TEAL, anchor="middle"),
-        text(722, 173, "ONLY Moving Targets!", size=9.8, weight="700", fill=INK, anchor="middle"),
+        text(722, 173, "Only moving targets", size=9.8, weight="700", fill=INK, anchor="middle"),
 
         # Red fault banner
         f'  <rect x="210" y="204" width="460" height="24" rx="5" fill="{RED}" fill-opacity="0.10" stroke="{RED}" stroke-width="1.3"/>',

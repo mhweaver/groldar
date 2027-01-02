@@ -42,7 +42,7 @@ def build() -> str:
         f'  <rect x="460" y="294" width="356" height="74" rx="7" fill="{SURFACE}" stroke="{AMBER}" stroke-width="1.8"/>',
         text(638, 322, "Active Signal May Burn the Retina", size=14, weight="700", fill=AMBER, anchor="middle"),
         text(638, 344, "Infrared (IR) light is completely INVISIBLE —", size=10.5, fill=INK, anchor="middle"),
-        text(638, 359, "no blink reflex warns you before damage occurs!", size=10.5, fill=MUTED, anchor="middle"),
+        text(638, 359, "no blink reflex warns you before damage occurs", size=10.5, fill=MUTED, anchor="middle"),
     ]
     return svg_doc(
         w, h,

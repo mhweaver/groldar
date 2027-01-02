@@ -34,6 +34,8 @@ Beyond a harbor, port, or Vessel Traffic Service area, short-range VHF alone can
 
 A distant lifeboat or sinking vessel running on a weak battery transmits a faint voice signal that is easily buried beneath routine chatter. To give those weak calls an unobstructed listening window, stations keeping watch on **2182 kHz** observe a **3-minute silent period** twice every hour, starting at **:00 and :30 minutes** past the hour (`:00–:03` and `:30–:33` UTC) {{< q "1-3A4" >}}. During those windows, routine traffic and transmitter tests on 2182 kHz are prohibited; only distress, urgency, and safety transmissions may break the silence.
 
+> **Currency Note:** Mandatory international `2182 kHz` silence periods were eliminated from SOLAS/ITU regulations during the GMDSS transition, and the U.S. Coast Guard terminated its `2182 kHz` voice watch in 2013. The rule remains tested in the legacy FCC Element 1 pool.
+
 {{< diagram src="diagrams/e1-kt03/silent-periods-watch.svg" caption="Figure 1. Left: Twice-hourly 3-minute silent periods on 2182 kHz (:00–:03 and :30–:33) protect weak distress calls. Right: Continuous non-GMDSS voice watch frequencies versus mandatory GMDSS DSC automated watch bands." >}}
 
 ## Channel 16 and the VTS Area A1 Exception

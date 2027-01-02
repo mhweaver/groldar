@@ -58,7 +58,7 @@ Multiply the AC voltmeter (RMS) reading by **0.9** to obtain the half-cycle aver
 | :--- | :---: | :---: | :---: | :---: |
 | **RMS (AC Meter)** | **1.414** | 2.828 | 1.000 | **0.900** |
 | **Peak** | 1.000 | 2.000 | 0.707 | 0.637 |
-| **Peak-to-Peak (Scope)** | 0.500 | 1.000 | 0.3535 | 0.318 |
+| **Peak-to-Peak (Scope)** | 0.500 | 1.000 | 0.3536 | 0.318 |
 | **Average** | 1.571 | 3.142 | 1.111 | 1.000 |
 
 ## Household AC Outlet Benchmark: 117 V RMS and 165.5 V Peak
@@ -75,7 +75,7 @@ The corresponding peak voltage at a 117-V RMS household outlet is **165.5 V** {{
 
 While an AC multimeter computes an RMS number for you, an oscilloscope draws a live picture of voltage versus time on a gridded screen (graticule). When viewing a pure sine wave on a scope, you do not need to locate the exact zero-volt centerline to read the full vertical span from the top positive crest down to the bottom negative trough: simply count vertical graticule divisions from crest to trough and multiply by the Volts/Div setting.
 
-For that reason, **peak-to-peak** is the easiest voltage amplitude to measure directly on an oscilloscope {{< q "3-6A4" >}}. Once you read $V_{pp}$ off the screen, dividing by 2 gives $V_p$, and multiplying $V_p$ by $0.707$ (or multiplying $V_{pp}$ by $0.3535$) yields $V_{\text{RMS}}$—a technique applied in [Ohm's Law-2]({{< relref "/element-3/kt-10-ohms-law-2.md" >}}) and [Measurement Procedures]({{< relref "/element-3/kt-78-measurement-procedures.md" >}}) to compute RF transmitter PEP across a 50-ohm dummy load.
+For that reason, **peak-to-peak** is the easiest voltage amplitude to measure directly on an oscilloscope {{< q "3-6A4" >}}. Once you read $V_{pp}$ off the screen, dividing by 2 gives $V_p$, and multiplying $V_p$ by $0.707$ (or multiplying $V_{pp}$ by $0.3536$) yields $V_{\text{RMS}}$—a technique applied in [Ohm's Law-2]({{< relref "/element-3/kt-10-ohms-law-2.md" >}}) and [Measurement Procedures]({{< relref "/element-3/kt-78-measurement-procedures.md" >}}) to compute RF transmitter PEP across a 50-ohm dummy load.
 
 {{< diagram src="diagrams/e3-kt06/sine-amplitude-conversions.svg" caption="Figure 1. Oscilloscope view of one 360° cycle of 117 V RMS household AC showing Peak (+165.5 V), RMS (117 V), Average (105.3 V), and Peak-to-Peak (331 V) relationships (3-6A1 through 3-6A6)." >}}
 

@@ -33,7 +33,7 @@ Energy propagates inside a waveguide through **electromagnetic and electrostatic
 Launching a microwave signal from a magnetron or coaxial adapter into a hollow waveguide—or extracting the received radar echo into a crystal mixer—uses two specialized wire structures:
 
 * **Thin Wire Probe:** Inserting a short quarter-wave **thin piece of wire** into the center of the broad wall (parallel to the electric $E$-field lines) behaves like a miniature dipole antenna inside the guide, launching or picking up energy cleanly {{< q "3-93O6" >}}.
-* **The J-Hook Pickup:** When coupling from a feedhorn end or rotary joint, a curved J-shaped wire probe loops into the waveguide's internal field; this **J-hook** extracts the RADAR signal from the waveguide {{< q "3-93O2" >}}.
+* **The J-Hook Pickup:** A curved J-shaped wire coupler mounted at a magnetron or waveguide feed section—called a **J-hook**—couples microwave energy into or out of the waveguide (acting as a loop when shorted to the wall to link the $H$-field, or a curved probe when open-ended) {{< q "3-93O2" >}}.
 
 ## Shipboard Radar Antennas: Slotted Arrays, Gain, and Beamwidth
 

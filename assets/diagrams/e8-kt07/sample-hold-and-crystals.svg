@@ -55,7 +55,7 @@
   <text x="222" y="298" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• Static sensitive → wrap in lead foil</text>
   <text x="222" y="318" font-size="10.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="start">• Very low current rating (8-7A4)</text>
   <text x="222" y="338" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">• Typical mixer current: 3 mA (8-7A5)</text>
-  <text x="226" y="376" font-size="10" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Never test a microwave crystal with a standard ohmmeter!</text>
+  <text x="226" y="376" font-size="10" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">Never test a microwave crystal with a standard ohmmeter</text>
   <rect x="452" y="236" width="404" height="162" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="468" y="260" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">TTL vs. CMOS NAND Output (8-7A3)</text>
   <text x="468" y="277" font-size="11.5" fill="var(--svg-muted, #526277)">Both drive outputs HIGH and LOW actively (no pull-up resistor needed)</text>

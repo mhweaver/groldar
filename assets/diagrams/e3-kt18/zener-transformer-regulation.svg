@@ -65,7 +65,7 @@
   <text x="440" y="398" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Impedance scales with turns²</text>
   <rect x="590" y="72" width="266" height="370" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="606" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Regulation &amp; Conductance</text>
-  <text x="606" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Always divide by Full-Load V_FL!</text>
+  <text x="606" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Always divide by full-load V_FL</text>
   <rect x="610" y="138" width="106" height="58" rx="6" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
   <text x="663" y="159" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">No Load</text>
   <text x="663" y="180" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">V_NL = 12 V</text>

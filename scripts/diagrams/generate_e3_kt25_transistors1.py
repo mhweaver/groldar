@@ -72,7 +72,7 @@ def bjt_alpha_beta_ujt() -> str:
     body.append(s.text(440, 417, "FCC shorthand: common-emitter gain", size=9.8, fill=s.MUTED, anchor="middle"))
 
     # Right Panel: Unijunction Transistor (UJT)
-    body.append(s.panel(590, 72, 266, 370, "Unijunction Transistor (3-25C4)", "Only one P-N junction (NO gate!)"))
+    body.append(s.panel(590, 72, 266, 370, "Unijunction Transistor (3-25C4)", "Only one P-N junction (no gate)"))
     # UJT symbol
     body.append(f'  <circle cx="723" cy="204" r="54" fill="{s.BG}" stroke="{s.GRID}" stroke-width="1.6"/>')
     # Vertical silicon bar

@@ -84,7 +84,7 @@ def build() -> str:
         f'  <line x1="718" y1="230" x2="718" y2="254" stroke="{AMBER}" stroke-width="2"/>',
         f'  <rect x="616" y="254" width="204" height="50" rx="6" fill="{AMBER}" fill-opacity="0.12" stroke="{AMBER}" stroke-width="1.6"/>',
         text(718, 274, "−700 to −1,000 V DC", size=10.5, weight="700", fill=AMBER, anchor="middle"),
-        text(718, 291, "Keep-Alive Supply (TR ONLY!)", size=9.2, fill=INK, anchor="middle"),
+        text(718, 291, "Keep-Alive Supply (TR only)", size=9.2, fill=INK, anchor="middle"),
 
         # Exam rules box
         f'  <rect x="600" y="318" width="236" height="82" rx="6" fill="{SURFACE}" stroke="{TEAL}" stroke-width="1.3"/>',

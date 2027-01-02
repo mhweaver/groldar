@@ -52,7 +52,7 @@ def build() -> str:
         f'  <line x1="520" y1="298" x2="520" y2="322" stroke="{RED}" stroke-width="2.2" stroke-dasharray="4,3"/>',
         f'  <rect x="460" y="322" width="120" height="44" rx="6" fill="{SURFACE}" stroke="{RED}" stroke-width="1.8"/>',
         text(520, 341, "Failed Device ✗", size=11, weight="700", fill=RED, anchor="middle"),
-        text(520, 356, "Others keep working!", size=9.5, fill=RED, anchor="middle"),
+        text(520, 356, "Others keep working", size=9.5, fill=RED, anchor="middle"),
         f'  <line x1="686" y1="298" x2="686" y2="322" stroke="{TEAL}" stroke-width="2.2"/>',
         f'  <rect x="626" y="322" width="120" height="44" rx="6" fill="{SURFACE}" stroke="{TEAL}" stroke-width="1.6"/>',
         text(686, 341, "Chartplotter", size=11, weight="700", fill=TEAL, anchor="middle"),

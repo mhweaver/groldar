@@ -55,5 +55,5 @@
   <rect x="460" y="294" width="356" height="74" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.8"/>
   <text x="638" y="322" font-size="14" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">Active Signal May Burn the Retina</text>
   <text x="638" y="344" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Infrared (IR) light is completely INVISIBLE —</text>
-  <text x="638" y="359" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">no blink reflex warns you before damage occurs!</text>
+  <text x="638" y="359" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">no blink reflex warns you before damage occurs</text>
 </svg>

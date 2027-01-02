@@ -47,7 +47,7 @@ def build() -> str:
         f'  <path d="{curve_d}" fill="none" stroke="{ACCENT}" stroke-width="2.6"/>',
         *dot_svg,
         f'  <rect x="64" y="348" width="354" height="32" rx="6" fill="{AMBER}" fill-opacity="0.11" stroke="{AMBER}" stroke-width="1.2"/>',
-        text(241, 368, "PRF ≤ 81,000 ÷ NM  (Always 'OR LESS'!)", size=10.8, weight="700", fill=AMBER, anchor="middle"),
+        text(241, 368, "PRF ≤ 81,000 ÷ NM  (always 'or less')", size=10.8, weight="700", fill=AMBER, anchor="middle"),
 
         # Right panel: Minimum range blind zone
         panel(476, 72, 380, 322, "Minimum Range Blind Zone (8-5A3, 8-5A4)", "Receiver is muted while the magnetron is transmitting"),

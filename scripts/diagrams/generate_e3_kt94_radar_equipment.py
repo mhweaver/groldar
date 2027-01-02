@@ -32,7 +32,7 @@ def build() -> str:
         f'  <rect x="44" y="310" width="218" height="72" rx="6" fill="{SURFACE}" stroke="{AMBER}" stroke-width="1.6"/>',
         text(153, 333, "1st Step Before Testing:", size=11, weight="700", fill=AMBER, anchor="middle"),
         text(153, 351, "Assure NO personnel are", size=11, fill=INK, anchor="middle"),
-        text(153, 367, "in front of the antenna!", size=11, weight="700", fill=RED, anchor="middle"),
+        text(153, 367, "in front of the antenna", size=11, weight="700", fill=RED, anchor="middle"),
         f'  <rect x="278" y="310" width="122" height="72" rx="6" fill="{SURFACE}" stroke="{RED}" stroke-width="1.8"/>',
         text(339, 338, "5.0", size=18, weight="700", fill=RED, anchor="middle"),
         text(339, 357, "mW/cm²", size=11, weight="700", fill=RED, anchor="middle"),

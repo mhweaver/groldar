@@ -45,7 +45,7 @@ In an abandon-ship scenario, every rescuer and raft needs direct voice coordinat
 
 To close those short-range links reliably without draining the battery too quickly, the minimum nominal transmitter output power of an SCT is **one watt (`1 W`)** {{< q "1-23D6" >}}.
 
-> **Note:** Detailed GMDSS performance rules state **`0.25 watts`** minimum *effective radiated power (ERP)* to account for the compact stubby antenna, while legacy portable survival-craft sets under **47 CFR § 80.271** specify at least `0.1 W` ERP. For additional technical requirements covering survival-craft VHF, SARTs, and EPIRBs together, see [Element 3: Survival Craft Equipment]({{< relref "/element-3/kt-87-survival-craft-equipment-vhf-sarts-epirbs.md" >}}).
+> **Note:** Detailed GMDSS performance rules state **`0.25 watts`** minimum *effective radiated power (ERP)* to account for the lossy compact stubby antenna—which is why `1-23D1` and `1-23D2` reference `0.25 W ERP` while `1-23D6` keys **`1 W` nominal transmitter output** (legacy portable survival-craft sets under **47 CFR § 80.271** specify at least `0.1 W` ERP). For additional technical requirements covering survival-craft VHF, SARTs, and EPIRBs together, see [Element 3: Survival Craft Equipment]({{< relref "/element-3/kt-87-survival-craft-equipment-vhf-sarts-epirbs.md" >}}).
 
 ## Quick Exam Checkpoints
 

@@ -46,7 +46,7 @@ When troubleshooting a frozen PLL channel selector or an unresponsive keypad mat
 
 A **logic probe** is a handheld pen-sized instrument powered directly from the board's 5 V rail that uses indicator LEDs (and often an audible tone) to show **HIGH**, **LOW**, **floating/bad level**, and **pulsing** states—stretching brief nanosecond transitions into a visible blink. For checking TTL circuits on the bench, the **logic probe** is the best instrument {{< q "3-33E5" >}}.
 
-{{< diagram src="diagrams/e3-kt33/ttl-voltage-thresholds.svg" caption="5 V TTL input voltage thresholds showing valid LOW (0.0–0.8 V), indeterminate zone (0.8–2.0 V), and valid HIGH (2.0–5.0 V), plus floating-HIGH and logic probe notes (3-33E1–3-33E6)." >}}
+{{< diagram src="diagrams/e3-kt33/ttl-voltage-thresholds.svg" caption="5 V TTL input voltage thresholds showing valid LOW (0.0–0.8 V), indeterminate zone (0.8–2.0 V), and valid HIGH (2.0–5.5 V), plus floating-HIGH and logic probe notes (3-33E1–3-33E6)." >}}
 
 ## Quick Exam Checkpoints
 

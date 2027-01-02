@@ -57,7 +57,7 @@
   <text x="440" y="330" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">• SCR 1 conducts + half-cycle</text>
   <text x="440" y="352" font-size="11" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">• SCR 2 conducts − half-cycle</text>
   <text x="440" y="376" font-size="11" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">• Each carries 50% of AC load</text>
-  <text x="440" y="400" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">No current hogging!</text>
+  <text x="440" y="400" font-size="10.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">No current hogging</text>
   <rect x="590" y="72" width="266" height="370" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="606" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">TRIAC (3-23C3, C4, C5)</text>
   <text x="606" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">2 opposing SCRs, 1 common gate</text>

@@ -65,7 +65,7 @@ def polar_coordinates_phasors() -> str:
             body.append(s.text(ex + 8, ey + 8, sub, size=10, fill=s.MUTED))
 
     # Right panel: Formulas
-    body.append(s.panel(524, 70, 332, 376, "Series vs. Parallel Polar Formulas", "Watch the inverted tangent ratio!"))
+    body.append(s.panel(524, 70, 332, 376, "Series vs. Parallel Polar Formulas", "Note the inverted tangent ratio"))
 
     # Series card
     body.append(f'  <rect x="544" y="128" width="292" height="104" rx="7" fill="{s.BG}" stroke="{s.TEAL}" stroke-width="1.6"/>')
@@ -81,7 +81,7 @@ def polar_coordinates_phasors() -> str:
 
     # Sign rule card
     body.append(f'  <rect x="544" y="366" width="292" height="58" rx="7" fill="{s.SURFACE}" stroke="{s.AMBER}" stroke-width="1.5"/>')
-    body.append(s.text(690, 389, "Sign Rule (Always!)", size=12, weight="700", fill=s.AMBER, anchor="middle"))
+    body.append(s.text(690, 389, "Sign Rule", size=12, weight="700", fill=s.AMBER, anchor="middle"))
     body.append(s.text(690, 409, "Inductive (+X_L) = +θ   |   Capacitive (−X_C) = −θ", size=11, weight="700", fill=s.INK, anchor="middle", mono=True))
 
     return s.svg_doc(

@@ -35,7 +35,7 @@ def build() -> str:
         text(217, 187, "8-19C1, C6", size=8.9, weight="600", fill=RED, anchor="middle"),
 
         box(286, 134, 114, 66, "Crystal Mixer", "1st Detector", "LO + RF → IF", ACCENT),
-        box(420, 134, 134, 66, "Logarithmic IF", "Cannot saturate!", "8-19C2", TEAL),
+        box(420, 134, 134, 66, "Logarithmic IF", "Cannot saturate", "8-19C2", TEAL),
         box(574, 134, 104, 66, "Video", "Detector", "2nd Detector", ACCENT),
         box(698, 134, 140, 66, "Video Amp →", "PPI / LCD Display", "8-19C4", AMBER),
 

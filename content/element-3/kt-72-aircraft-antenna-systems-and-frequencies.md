@@ -24,7 +24,7 @@ A commercial airliner carries over a dozen specialized low-drag fins, blades, lo
 ## Key Aircraft Frequency Bands
 
 1. **Aircraft VHF Voice Communications:**
-   Sitting immediately above the VHF [VOR]({{< relref "/element-3/kt-69-vhf-omnidirectional-range-vor.md" >}}) navigation band ($108.00\text{–}117.95\text{ MHz}$), aircraft Very High Frequency (VHF) air-ground voice communications span **118.000 MHz to 136.975 MHz** (and worldwide up to $151.975\text{ MHz}$) {{< q "3-72K3" >}}. Civil aviation uses AM voice (`A3E`) so that two simultaneous transmissions produce an audible heterodyne warning rather than one signal completely capturing and silencing the other.
+   Sitting immediately above the VHF [VOR]({{< relref "/element-3/kt-69-vhf-omnidirectional-range-vor.md" >}}) navigation band ($108.00\text{–}117.95\text{ MHz}$), civil aircraft Very High Frequency (VHF) air-ground voice communications span **118.000 MHz to 136.975 MHz** *(legacy pool wording extends the upper end to $151.975\text{ MHz}$, though standard ICAO civil airband voice stops at $136.975\text{ MHz}$ and higher frequencies hold military/other allocations)* {{< q "3-72K3" >}}. Civil aviation uses AM voice (`A3E`) so that two simultaneous transmissions produce an audible heterodyne warning rather than one signal completely capturing and silencing the other.
 
 2. **Emergency Locator Transmitters (ELTs):**
    Triggered automatically by impact deceleration (or manually from the cockpit), aircraft **Emergency Locator Transmitters (ELTs)** operate on **121.5, 243, and 406 MHz** {{< q "3-72K4" >}}:

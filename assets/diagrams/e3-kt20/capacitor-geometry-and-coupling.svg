@@ -36,7 +36,7 @@
   <text x="226" y="321" font-size="16" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">C = ε₀ · k · (A / d)</text>
   <text x="226" y="342" font-size="10.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Area ↑  ⇒  C ↑    •    Dielectric k ↑  ⇒  C ↑    •    Distance d ↑  ⇒  C ↓</text>
   <rect x="46" y="370" width="360" height="50" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
-  <text x="226" y="392" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Does NOT depend on voltage or stored charge!</text>
+  <text x="226" y="392" font-size="11.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Independent of voltage or stored charge</text>
   <text x="226" y="409" font-size="10" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">More voltage stores more charge (Q = C·V), keeping ratio C constant</text>
   <rect x="452" y="72" width="404" height="370" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="468" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Coupling vs. Bypass Roles (3-20C4, C6)</text>

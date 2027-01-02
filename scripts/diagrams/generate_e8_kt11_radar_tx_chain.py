@@ -60,7 +60,7 @@ def build() -> str:
 
         f'  <rect x="278" y="344" width="248" height="54" rx="6" fill="{AMBER}" fill-opacity="0.10" stroke="{AMBER}" stroke-width="1.5"/>',
         text(402, 366, "HV DC Supply (1–5+ kV DC)", size=11, weight="700", fill=AMBER, anchor="middle"),
-        text(402, 384, "Rectified DC — NOT >5,000 V AC!", size=9.6, weight="600", fill=RED, anchor="middle"),
+        text(402, 384, "Rectified DC — not >5,000 V AC", size=9.6, weight="600", fill=RED, anchor="middle"),
 
         # Feed arrow from HV DC up to Modulator
         f'  <path d="M 358 344 L 358 252" fill="none" stroke="{AMBER}" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#e8k11-arr-amber)"/>',

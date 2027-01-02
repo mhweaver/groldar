@@ -76,12 +76,12 @@ And for the phase angle, note the **inverted ratio** ($R$ over $X$) compared to 
 1. **Compute $X_C$:**
    $$X_C = \frac{1}{2\pi (500 \times 10^3\text{ Hz})(100 \times 10^{-12}\text{ F})} = \frac{1}{0.00031416} = 3{,}183.1\ \Omega$$
 2. **Compute parallel magnitude $|Z|$:**
-   $$|Z| = \frac{4{,}000 \times 3{,}183.1}{\sqrt{4{,}000^2 + 3{,}183.1^2}} = \frac{12{,}732{,}400}{\sqrt{26{,}132{,}126}} = \frac{12{,}732{,}400}{5{,}112} = \mathbf{2{,}490.7\ \Omega \approx 2{,}490\ \Omega}$$
+   $$|Z| = \frac{4{,}000 \times 3{,}183.1}{\sqrt{4{,}000^2 + 3{,}183.1^2}} = \frac{12{,}732{,}400}{\sqrt{26{,}132{,}126}} = \frac{12{,}732{,}400}{5{,}112} = \mathbf{2{,}490.7\ \Omega}$$ *(truncated to $2{,}490\ \Omega$ in the pool)*
 3. **Compute phase angle (capacitive $\implies$ negative, and $R/X_C = 4{,}000 / 3{,}183.1$):**
    $$\theta = -\arctan\left(\frac{4{,}000}{3{,}183.1}\right) = -\arctan(1.2566) = \mathbf{-51.5^\circ}$$
 - Polar result: **$2{,}490\ \Omega\ \angle -51.5^\circ$** {{< q "3-17B1" >}}
 
-*(Sanity check: The parallel impedance must be smaller than both $4{,}000\ \Omega$ and $3{,}183\ \Omega$ ($2{,}490\ \Omega$), and because the reactive branch is capacitive, the phase angle must be negative ($-51.5^\circ$)).*
+*(Sanity check: The parallel impedance must be smaller than both $4{,}000\ \Omega$ and $3{,}183\ \Omega$ [$2{,}490\ \Omega$], and because the reactive branch is capacitive, the phase angle must be negative [$-51.5^\circ$].)*
 
 {{< diagram src="diagrams/e3-kt17/polar-coordinates-phasors.svg" caption="Polar phasor plot showing magnitude and phase angle for series RLC (500 Ω ∠ +37°), parallel RL (240 Ω ∠ +36.9°), and series RC (500 Ω ∠ −53.1°) alongside series/parallel formulas (3-17B1–3-17B6)." >}}
 

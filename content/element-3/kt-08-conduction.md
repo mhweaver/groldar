@@ -77,7 +77,7 @@ Check the extremes for a DC source $E$ driving load $R_L$:
 - Between those extremes, $P_L = \left(\frac{E}{R_S + R_L}\right)^2 R_L$ peaks sharply when the **load impedance equals the source's internal impedance** {{< q "3-8A6" >}} ($Z_L = Z_S$ for resistive circuits, or the complex conjugate $Z_L = Z_S^*$ when reactances are present, canceling $X_L$ and $X_C$).
 
 **Worked Proof With Numbers:** Suppose a $10\text{ V}$ RF source has a fixed $50\ \Omega$ internal resistance:
-- At $R_L = 10\ \Omega$: $I = 10 / 60 = 0.167\text{ A} \implies P_L = (0.167)^2 \times 10 = 0.278\text{ W}$.
+- At $R_L = 10\ \Omega$: $I = 10 / 60 = 0.1667\text{ A} \implies P_L = (0.1667)^2 \times 10 = 0.278\text{ W}$.
 - At **$R_L = 50\ \Omega$ (Matched)**: $I = 10 / 100 = 0.100\text{ A} \implies P_L = (0.100)^2 \times 50 = \mathbf{0.500\text{ W}}$ (maximum).
 - At $R_L = 200\ \Omega$: $I = 10 / 250 = 0.040\text{ A} \implies P_L = (0.040)^2 \times 200 = 0.320\text{ W}$.
 

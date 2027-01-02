@@ -39,7 +39,7 @@ def build() -> str:
         f'  <rect x="480" y="300" width="376" height="72" rx="6" fill="{TEAL}" fill-opacity="0.10" stroke="{TEAL}" stroke-width="1.5"/>',
         text(668, 328, "Use ESD Mats & Wrist Straps", size=12, weight="700", fill=TEAL, anchor="middle"),
         text(668, 348, "Prevents immediate OR delayed", size=10.8, weight="700", fill=INK, anchor="middle"),
-        text(668, 364, "latent failures when radar is critically needed!", size=9.2, fill=MUTED, anchor="middle"),
+        text(668, 364, "latent failures when radar is critically needed", size=9.2, fill=MUTED, anchor="middle"),
     ]
     return svg_doc(
         w, h,

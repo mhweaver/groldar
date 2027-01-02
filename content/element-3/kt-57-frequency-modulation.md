@@ -37,7 +37,7 @@ Both ratios share the same algebraic form, differing only in whether the inputs 
 
 1. **Standard Wideband VHF Marine / Land-Mobile FM:**
    With a maximum frequency deviation $\Delta f_{\max} = \pm 5\text{ kHz}$ and a maximum modulation rate $f_{m(\max)} = 3\text{ kHz}$:
-   $$D = \frac{5\text{ kHz}}{3\text{ kHz}} = 1.6667 \approx \mathbf{1.66}$$ {{< q "3-57H2" >}}
+   $$D = \frac{5\text{ kHz}}{3\text{ kHz}} = 1.6667 \quad (\text{pool truncates to } \mathbf{1.66}\text{; rounds to } 1.67)$$ {{< q "3-57H2" >}}
 
 2. **Wider-Deviation Commercial FM System:**
    With a maximum frequency swing $\Delta f_{\max} = \pm 7.5\text{ kHz}$ and a maximum modulation rate $f_{m(\max)} = 3.5\text{ kHz}$:

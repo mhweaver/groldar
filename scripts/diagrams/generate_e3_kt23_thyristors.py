@@ -64,7 +64,7 @@ def scr_and_triac_architecture() -> str:
     body.append(s.text(440, 330, "• SCR 1 conducts + half-cycle", size=11, fill=s.INK, anchor="middle"))
     body.append(s.text(440, 352, "• SCR 2 conducts − half-cycle", size=11, fill=s.INK, anchor="middle"))
     body.append(s.text(440, 376, "• Each carries 50% of AC load", size=11, weight="600", fill=s.ACCENT, anchor="middle"))
-    body.append(s.text(440, 400, "No current hogging!", size=10.5, weight="700", fill=s.TEAL, anchor="middle"))
+    body.append(s.text(440, 400, "No current hogging", size=10.5, weight="700", fill=s.TEAL, anchor="middle"))
 
     # Right Panel: TRIAC
     body.append(s.panel(590, 72, 266, 370, "TRIAC (3-23C3, C4, C5)", "2 opposing SCRs, 1 common gate"))

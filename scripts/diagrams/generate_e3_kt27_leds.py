@@ -77,7 +77,7 @@ def led_circuit_and_color_bandgap() -> str:
         body.append(s.text(500, by + 37, note, size=10, fill=s.MUTED))
         body.append(s.text(816, by + 27, color_label, size=11.5, weight="700", fill=s.INK, anchor="end"))
 
-    body.append(s.text(654, 336, "Color is NOT set by lens tint, voltage, or current!", size=11, weight="700", fill=s.ACCENT, anchor="middle"))
+    body.append(s.text(654, 336, "Color is not set by lens tint, voltage, or current", size=11, weight="700", fill=s.ACCENT, anchor="middle"))
 
     # Optoisolator badge
     body.append(f'  <rect x="476" y="356" width="356" height="68" rx="7" fill="{s.SURFACE}" stroke="{s.TEAL}" stroke-width="1.6"/>')

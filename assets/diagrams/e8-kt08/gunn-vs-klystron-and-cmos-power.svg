@@ -58,10 +58,10 @@
   <text x="230" y="382" font-size="10.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">At High Frequencies, CMOS Power ≈ TTL Power (8-8A3)</text>
   <rect x="452" y="240" width="404" height="158" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="468" y="264" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Analog-to-Digital Conversion Methods (8-8A2)</text>
-  <text x="468" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Valid ADC topologies vs. exam distractor</text>
+  <text x="468" y="281" font-size="11.5" fill="var(--svg-muted, #526277)">Valid ADC topologies vs. non-ADC term</text>
   <text x="480" y="308" font-size="11.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">✓  Delta-Sigma Modulation</text>
   <text x="480" y="330" font-size="11.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">✓  Switched-Capacitor</text>
   <text x="480" y="352" font-size="11.5" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">✓  Dual-Slope Integration</text>
   <rect x="476" y="362" width="356" height="24" rx="5" fill="var(--svg-red, #b91c1c)" fill-opacity="0.10" stroke="var(--svg-red, #b91c1c)" stroke-width="1.2"/>
-  <text x="654" y="378" font-size="10.8" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">✗  Dynamic-Range Conversion (NOT an ADC!)</text>
+  <text x="654" y="378" font-size="10.8" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">✗  Dynamic-Range Conversion (not an ADC)</text>
 </svg>

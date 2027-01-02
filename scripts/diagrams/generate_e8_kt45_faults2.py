@@ -11,7 +11,7 @@ def build() -> str:
     w, h = 900, 410
     parts = [
         text(28, 34, "RADAR Faults-2 Matrix: AFC, Spoking, TR & Range Error", size=17, weight="700"),
-        text(28, 54, "Non-schematic diagnostics for Key Topic 45 (8-45F2, F3, F5, F6) — see Fig. 8F12 above for DAC faults (8-45F1, F4)", size=10.5, fill=MUTED),
+        text(28, 54, "Non-schematic diagnostics for Key Topic 45 (8-45F2, F3, F5, F6) — see Fig. 8F12 below for DAC faults (8-45F1, F4)", size=10.5, fill=MUTED),
 
         # Top Left: Defective AFC Crystal
         panel(24, 72, 416, 154, "1. Defective AFC Crystal (8-45F2)", "Receiver local oscillator drifts off frequency"),
@@ -41,7 +41,7 @@ def build() -> str:
         f'  <rect x="46" y="304" width="84" height="36" rx="5" fill="{RED}" fill-opacity="0.16" stroke="{RED}" stroke-width="1.5"/>',
         text(88, 326, "TX Pulse", size=9.8, weight="700", fill=RED, anchor="middle"),
         f'  <line x1="130" y1="322" x2="174" y2="322" stroke="{RED}" stroke-width="2.4" marker-end="url(#e8e45-arr-red)"/>',
-        text(152, 314, "Leak!", size=8.8, weight="700", fill=RED, anchor="middle"),
+        text(152, 314, "Leak", size=8.8, weight="700", fill=RED, anchor="middle"),
         f'  <rect x="180" y="304" width="84" height="36" rx="5" fill="{AMBER}" fill-opacity="0.14" stroke="{AMBER}" stroke-width="1.5"/>',
         text(222, 326, "RX Mixer", size=9.8, weight="700", fill=AMBER, anchor="middle"),
         text(280, 316, "Result:", size=9.6, weight="700", fill=RED),

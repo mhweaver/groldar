@@ -93,5 +93,5 @@
   <line x1="630" y1="344" x2="818" y2="344" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="724" y="369" font-size="13" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">τ = 0.5 × 440 = 220 s</text>
   <rect x="24" y="424" width="832" height="28" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
-  <text x="440" y="442" font-size="11.2" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Rule: MΩ × µF = seconds   •   ×2 and ÷2 cancel out!   •   Same symmetry applies to 470 kΩ &amp; 100 µF → 47 s (3-15B1–B6)</text>
+  <text x="440" y="442" font-size="11.2" font-weight="600" fill="var(--svg-muted, #526277)" text-anchor="middle">Rule: MΩ × µF = seconds   •   ×2 and ÷2 cancel out   •   Same symmetry applies to 470 kΩ &amp; 100 µF → 47 s (3-15B1–B6)</text>
 </svg>

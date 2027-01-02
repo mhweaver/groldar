@@ -89,7 +89,7 @@ def rc_series_parallel_symmetry() -> str:
 
     # Footer bar
     body.append(f'  <rect x="24" y="424" width="832" height="28" rx="6" fill="{s.SURFACE}" stroke="{s.GRID}" stroke-width="1.2"/>')
-    body.append(s.text(440, 442, "Rule: MΩ × µF = seconds   •   ×2 and ÷2 cancel out!   •   Same symmetry applies to 470 kΩ & 100 µF → 47 s (3-15B1–B6)", size=11.2, weight="600", fill=s.MUTED, anchor="middle"))
+    body.append(s.text(440, 442, "Rule: MΩ × µF = seconds   •   ×2 and ÷2 cancel out   •   Same symmetry applies to 470 kΩ & 100 µF → 47 s (3-15B1–B6)", size=11.2, weight="600", fill=s.MUTED, anchor="middle"))
 
     return s.svg_doc(
         880,

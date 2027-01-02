@@ -33,15 +33,15 @@ If that input coupling capacitor **fails open** (due to an internal break or cra
 An open input coupling capacitor therefore leaves **no amplification** while **DC voltages stay normal** {{< q "3-32D3" >}}. *(By contrast, a shorted coupling capacitor leaks DC from the preceding stage and upsets the transistor's DC biasing.)*
 
 ### Linear Regulated Power Supply Audit (Figure 3D9)
-Effective troubleshooting includes confirming when a circuit is already wired properly rather than altering a healthy design. **Figure 3D9** shows a linear series-pass DC regulated power supply containing rectifier diodes (`D1`, `D2`), a filter capacitor, a Zener voltage reference, a base bias resistor (`R1`), and an NPN series-pass transistor (`TR1`).
+Effective troubleshooting includes confirming when a circuit is already wired properly rather than altering a healthy design. **Figure 3D9** shows a linear series-pass DC regulated power supply containing rectifier diodes (`D-1`, `D-2`), filter capacitors (`C-1`, `C-2`), a `9.1 V` Zener voltage reference (`D-3`), a base bias resistor (`R-1`, `390 Ω`), and an NPN series-pass transistor (`TR-1`).
 
 Auditing a linear regulated power supply schematic checks four fundamentals:
-1. **Rectifier Polarity (`D1`, `D2`):** Cathodes point toward the positive filter rail, supplying positive unregulated DC to the collector of the NPN pass transistor.
-2. **Zener Reference Orientation:** Reverse-biased (cathode tied to the base node of `TR1`, anode to ground) so it clamps the base to a steady $+V_Z$.
-3. **Pass Transistor Polarity (`TR1`):** An **NPN** transistor wired as an emitter-follower (`Collector` to positive unregulated input, `Base` clamped by the Zener, `Emitter` supplying regulated $+V_{\text{out}} = V_Z - 0.7\text{ V}$) is standard and self-stabilizing.
-4. **Bias Resistor (`R1`):** Connected between the unregulated positive rail and the Zener/base node to supply safe Zener breakdown current plus base drive current for `TR1`.
+1. **Rectifier Polarity (`D-1`, `D-2`):** Cathodes point toward the positive filter rail, supplying positive unregulated DC to the collector of the NPN pass transistor.
+2. **Zener Reference Orientation (`D-3`):** Reverse-biased (cathode tied to the base node of `TR-1`, anode to ground) so it clamps the base to a steady $+V_Z$.
+3. **Pass Transistor Polarity (`TR-1`):** An **NPN** transistor wired as an emitter-follower (`Collector` to positive unregulated input, `Base` clamped by the Zener, `Emitter` supplying regulated $+V_{\text{out}} = V_Z - 0.7\text{ V} \approx 8.4\text{ V}$, labeled `9 V REG.`) is standard and self-stabilizing.
+4. **Bias Resistor (`R-1`):** Connected between the unregulated positive rail and the Zener/base node to supply safe Zener breakdown current plus base drive current for `TR-1`.
 
-Every component in **Figure 3D9** passes all four checks—**no problem** exists in the circuit {{< q "3-32D4" >}}.
+Every component in **Figure 3D9** passes all four checks—**no problem** exists in the circuit {{< q "3-32D4" >}}. *(Schematic note: Read `T1 12V CT` as 12-0-12 V RMS rather than 6-0-6 V RMS, since a 6 V half-winding would peak around 7.8 V after rectifier drop—below the 9.1 V Zener threshold.)*
 
 {{< diagram src="figures/element3/fig-3d9.png" caption="Official FCC Figure 3D9: Properly designed NPN series-pass regulated linear DC power supply (3-32D4)." >}}
 

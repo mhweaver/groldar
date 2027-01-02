@@ -31,7 +31,7 @@ def build() -> str:
          "Fast overall hardware/firmware check"),
         (321, 232, "5. Verify DSC GPS Feed (3-81L5)", ACCENT,
          "Check lat/lon coordinates on display",
-         "NEVER press red Distress button to test!"),
+         "Never press red Distress button to test"),
         (618, 232, "6. Activate VHF DSC (3-81L6)", TEAL,
          "Input registered 9-digit MMSI number",
          "Enables DSC emergency & selective calling"),

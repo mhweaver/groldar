@@ -43,7 +43,7 @@
   <text x="440" y="289" font-size="10.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">ramp for radar ranging / sweeps</text>
   <rect x="588" y="74" width="268" height="242" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="604" y="98" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Magnetron Safety (8-9A6)</text>
-  <text x="604" y="115" font-size="11.5" fill="var(--svg-muted, #526277)">Anode grounded; filament at HV!</text>
+  <text x="604" y="115" font-size="11.5" fill="var(--svg-muted, #526277)">Anode grounded; filament at HV</text>
   <circle cx="722" cy="182" r="52" fill="var(--svg-grid, #dce4ef)" fill-opacity="0.5" stroke="var(--svg-ink, #1b2430)" stroke-width="2.2"/>
   <circle cx="722" cy="182" r="20" fill="var(--svg-red, #b91c1c)" fill-opacity="0.22" stroke="var(--svg-red, #b91c1c)" stroke-width="2.2"/>
   <text x="722" y="186" font-size="10.5" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">−HV</text>

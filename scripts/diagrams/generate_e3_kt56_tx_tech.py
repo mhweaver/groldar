@@ -35,7 +35,7 @@ def build() -> str:
         f'  <line x1="212" y1="192" x2="212" y2="212" stroke="{RED}" stroke-width="2" marker-end="url(#e3k56-arr-red)"/>',
         f'  <rect x="148" y="214" width="128" height="24" rx="4" fill="{BG}" stroke="{RED}" stroke-width="1.2"/>',
         text(212, 230, "50 Ω Load (Absorbs)", size=10, weight="700", fill=RED, anchor="middle"),
-        text(355, 224, "Stops TX IMD!", size=10.5, weight="700", fill=ACCENT, anchor="middle"),
+        text(355, 224, "Stops TX IMD", size=10.5, weight="700", fill=ACCENT, anchor="middle"),
 
         # 2. Top-Right: Push-Pull Amplifier
         panel(468, 72, 428, 174, "2. Push-Pull Amplifier (3-56G5)", "Symmetrical 180° pair cancels even-order harmonics"),

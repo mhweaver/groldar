@@ -31,7 +31,7 @@ def build() -> str:
         f'  <rect x="150" y="136" width="100" height="12" rx="3" fill="{TEAL}"/>',
         # Unshadowed horizon sight line
         f'  <line x1="250" y1="142" x2="424" y2="142" stroke="{TEAL}" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#e8e49-arr-teal)"/>',
-        text(336, 134, "Unshadowed!", size=9, weight="700", fill=TEAL, anchor="middle"),
+        text(336, 134, "Unshadowed", size=9, weight="700", fill=TEAL, anchor="middle"),
         # Straight vertical waveguide run highlighted
         f'  <line x1="212" y1="148" x2="212" y2="274" stroke="{AMBER}" stroke-width="3.5"/>',
         text(224, 212, "Straight vertical", size=8.8, weight="700", fill=AMBER),

@@ -54,7 +54,7 @@ def build() -> str:
         bx += 52
     parts.append(text(162, 412, "4 Zeros (spaces)", size=10.5, weight="700", fill=ACCENT, anchor="middle"))
     parts.append(text(344, 412, "3 Ones (marks)", size=10.5, weight="700", fill=TEAL, anchor="middle"))
-    parts.append(text(238, 436, "Idle Signal (a) = 0000111 = FEC Phasing Signal 1 (3-84M5)", size=10.5, weight="700", fill=INK, anchor="middle"))
+    parts.append(text(238, 436, "Idle Signal (α) = 0000111 = FEC Phasing Signal 1 (3-84M5)", size=10.5, weight="700", fill=INK, anchor="middle"))
 
     # Bottom-Right: GSM Time Division Multiplex (3-84M6)
     parts.append(panel(468, 272, 428, 184, "4. GSM Time Division Multiplex (3-84M6)", "Shares 1 RF channel across 8 repeating time slots"))

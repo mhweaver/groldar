@@ -42,7 +42,7 @@ $$\text{Total Division Ratio} = 2^n$$
 - 3 flip-flops: divides by $2^3 = 8$
 - 4 flip-flops: divides by $2^4 = 16$
 
-Dividing a signal frequency by 4 takes **2 flip-flops** {{< q "3-36E3" >}}. Inside a marine VHF transceiver's [PLL synthesizer]({{< relref "/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md" >}}), cascaded flip-flops form the [prescalers and programmable dividers]({{< relref "/element-3/kt-40-counters-dividers-converters.md" >}}) that step a 156 MHz VCO down to a 5 kHz or 25 kHz channel-spacing reference.
+Dividing a signal frequency by 4 takes **2 flip-flops** {{< q "3-36E3" >}}. Inside a marine VHF transceiver's [PLL synthesizer]({{< relref "/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md" >}}), cascaded flip-flops form the [prescalers and programmable dividers]({{< relref "/element-3/kt-40-counters-dividers-converters.md" >}}) that step a 156 MHz VCO down to a 5 kHz or 25 kHz channel-spacing reference. Wired instead with one stage's data output (`Q`) driving the next stage's data input (`D`) under a *shared* clock, cascaded D flip-flops form a **shift register**, stepping binary bits one stage per clock pulse for serial-to-parallel or parallel-to-serial conversion (as in UARTs and radar range-marker delay lines).
 
 ## R-S Flip-Flop Behavior and the Missing Toggle Mode
 

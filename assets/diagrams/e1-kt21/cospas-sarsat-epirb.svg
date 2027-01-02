@@ -49,5 +49,5 @@
   <text x="651.0" y="153" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Dispatches SAR units</text>
   <rect x="38" y="188" width="684" height="36" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
   <text x="380" y="204" font-size="10.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">121.5 MHz homing beacon helps aircraft/vessels close the final miles to survivors</text>
-  <text x="380" y="218" font-size="9.5" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="middle">False alert? Notify the U.S. Coast Guard or Rescue Coordination Center (RCC) AT ONCE — never ignore it!</text>
+  <text x="380" y="218" font-size="9.5" font-weight="600" fill="var(--svg-red, #b91c1c)" text-anchor="middle">False alert? Notify the U.S. Coast Guard or Rescue Coordination Center (RCC) at once — never ignore it.</text>
 </svg>

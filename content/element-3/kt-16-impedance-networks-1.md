@@ -61,9 +61,9 @@ $$Z = \mathbf{40 + j31400}$$ {{< q "3-16B3" >}}
 
 ### Series RL (LF): $1.0\text{ mH}$ and $200\ \Omega$ at $30\text{ kHz}$
 Because $\text{kHz} \times \text{mH} = 10^3 \times 10^{-3} = 1$:
-$$X_L = 2\pi f L = 6.2832 \times 30 \times 1.0 = 188.5\ \Omega \approx 188\ \Omega$$
+$$X_L = 2\pi f L = 6.2832 \times 30 \times 1.0 = 188.5\ \Omega \quad (\text{pool truncates to } 188\ \Omega)$$
 In series with $R = 200\ \Omega$ ($+j$ for inductor):
-$$Z = \mathbf{200 + j188}$$ {{< q "3-16B4" >}}
+$$Z = \mathbf{200 + j188}\ \Omega$$ {{< q "3-16B4" >}}
 
 ### Series RC (MF): $0.001\ \mu\text{F}$ and $400\ \Omega$ at $500\text{ kHz}$
 First compute capacitive reactance $X_C$:

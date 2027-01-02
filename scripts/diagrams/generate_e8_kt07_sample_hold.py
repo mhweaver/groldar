@@ -52,7 +52,7 @@ def build() -> str:
         text(222, 298, "• Static sensitive → wrap in lead foil", size=10.8, fill=INK),
         text(222, 318, "• Very low current rating (8-7A4)", size=10.8, fill=INK),
         text(222, 338, "• Typical mixer current: 3 mA (8-7A5)", size=11, weight="700", fill=TEAL),
-        text(226, 376, "Never test a microwave crystal with a standard ohmmeter!", size=10, weight="600", fill=AMBER, anchor="middle"),
+        text(226, 376, "Never test a microwave crystal with a standard ohmmeter", size=10, weight="600", fill=AMBER, anchor="middle"),
 
         # Bottom-Right: TTL vs CMOS active pull-up
         panel(452, 236, 404, 162, "TTL vs. CMOS NAND Output (8-7A3)", "Both drive outputs HIGH and LOW actively (no pull-up resistor needed)"),

@@ -36,7 +36,7 @@
   <text x="343.0" y="185" font-size="8.9" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">LO + RF → IF</text>
   <rect x="420" y="134" width="134" height="66" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8"/>
   <text x="487.0" y="155" font-size="11.4" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Logarithmic IF</text>
-  <text x="487.0" y="171" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Cannot saturate!</text>
+  <text x="487.0" y="171" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Cannot saturate</text>
   <text x="487.0" y="185" font-size="8.9" font-weight="600" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">8-19C2</text>
   <rect x="574" y="134" width="104" height="66" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8"/>
   <text x="626.0" y="155" font-size="11.4" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Video</text>

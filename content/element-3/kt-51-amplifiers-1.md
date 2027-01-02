@@ -45,9 +45,9 @@ Those brief current pulses are highly nonlinear and rich in harmonics, so a Clas
 
 | Class | DC Bias Point | Conduction Angle | Typical Efficiency | Linearity / Distortion | Classic Commercial Radio Role |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| **Class A** | Midpoint of linear region (never hits cutoff) | $360^\circ$ | Lowest (~25%–50%) | Highest linearity / least distortion | Audio amps, receiver RF/IF, SSB drivers |
+| **Class A** | Midpoint of linear region (never hits cutoff) | $360^\circ$ | Lowest (~20%–35% typ.; 50% max) | Highest linearity / least distortion | Audio amps, receiver RF/IF, SSB drivers |
 | **Class AB** | Slightly above cutoff (small idle current) | $>180^\circ$ and $<360^\circ$ | Moderate (~50%–65%) | High linearity (in push-pull) | SSB linear power amplifiers, push-pull audio |
-| **Class B** | Right at cutoff (zero idle current) | $180^\circ$ | Good (~60%–75%) | Good (in push-pull / tuned RF) | High-power linear RF push-pull finals |
+| **Class B** | Right at cutoff (zero idle current) | $180^\circ$ | Good (~60%–65% typ.; 78.5% max) | Good (in push-pull / tuned RF) | High-power linear RF push-pull finals |
 | **Class C** | Well beyond cutoff | $<180^\circ$ | Highest (~70%–85%+) | Nonlinear (needs tank flywheel) | FM, CW, FSK RF finals; high-level AM finals |
 
 {{< diagram src="diagrams/e3-kt51/amplifier-classes-bias-angles.svg" caption="Amplifier Classes A, AB, B, and C bias points, conduction angles, linearity, and efficiency trade-offs (3-51G1–3-51G6)." >}}

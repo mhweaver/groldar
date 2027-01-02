@@ -69,7 +69,7 @@ def build() -> str:
         text(xs[2] + 75, ys[1] + 95, "0 Hz Doppler", size=8.0, fill=MUTED, anchor="middle", mono=True),
         f'  <rect x="{xs[2]+146}" y="{ys[1]+66}" width="102" height="36" rx="5" fill="{TEAL}" fill-opacity="0.10" stroke="{TEAL}" stroke-width="1.3"/>',
         text(xs[2] + 197, ys[1] + 82, "✓ Moving Ship", size=9.0, weight="700", fill=TEAL, anchor="middle"),
-        text(xs[2] + 197, ys[1] + 95, "±Δf Passed!", size=8.0, fill=TEAL, anchor="middle", mono=True),
+        text(xs[2] + 197, ys[1] + 95, "±Δf passed", size=8.0, fill=TEAL, anchor="middle", mono=True),
         text(xs[2] + 136, ys[1] + 124, "Discriminator as 2nd detector", size=9.4, weight="700", fill=INK, anchor="middle"),
         text(xs[2] + 136, ys[1] + 138, "eliminates stationary objects", size=8.8, fill=MUTED, anchor="middle"),
     ]

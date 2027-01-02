@@ -46,5 +46,5 @@
   <rect x="480" y="300" width="376" height="72" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.10" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.5"/>
   <text x="668" y="328" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Use ESD Mats &amp; Wrist Straps</text>
   <text x="668" y="348" font-size="10.8" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Prevents immediate OR delayed</text>
-  <text x="668" y="364" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">latent failures when radar is critically needed!</text>
+  <text x="668" y="364" font-size="9.2" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">latent failures when radar is critically needed</text>
 </svg>
