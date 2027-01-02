@@ -32,7 +32,7 @@ On a conventional shipboard magnetron radar, the tube relies on a strong permane
 
 Once the cabinet checks out and the radar is ready to radiate, move attention topside. Concentrated microwave energy from an active scanner can cause severe thermal injury to eyes and skin, complementing the broader RF exposure standards in [Radiation Exposure]({{< relref "/element-3/kt-99-radiation-exposure.md" >}}). Before energizing any radar unit for testing, always verify the area ahead of the **scanner is clear** of personnel {{< q "3-94O2" >}}.
 
-Where personnel work near active radar emitters, U.S. health guidelines cap microwave exposure power density at **5.0 mW/cm²** {{< q "3-94O5" >}}.
+Where personnel work near active radar emitters, FCC occupational/controlled guidelines (47 CFR § 1.1310, 1.5–100 GHz) cap microwave exposure power density at **5.0 mW/cm²** averaged over 6 minutes {{< q "3-94O5" >}}—whereas the stricter general-population/uncontrolled limit is **1.0 mW/cm²** averaged over 30 minutes (detailed in [Radiation Exposure]({{< relref "/element-3/kt-99-radiation-exposure.md" >}})).
 
 *(Note: Classic health-guideline text occasionally abbreviates this power-density limit as "5.0 mW/centimeter," referring to $5.0\text{ mW/cm}^2$.)*
 
@@ -52,7 +52,7 @@ To compute those true-motion vectors over bridge [NMEA]({{< relref "/element-3/k
 | Pre-test radar safety | Confirm **scanner area clear** of personnel | {{< q "3-94O2" >}} |
 | ARPA acronym | **Automatic RADAR Plotting Aid** | {{< q "3-94O3" >}} |
 | Magnetron care | No ferrous tools, heat, or shocks *(TR tuning is receiver-side)* | {{< q "3-94O4" >}} |
-| Microwave exposure limit | **5.0 mW/cm²** power density | {{< q "3-94O5" >}} |
+| Microwave exposure limit | **5.0 mW/cm²** occupational/controlled (1.0 mW/cm² public) | {{< q "3-94O5" >}} |
 | ARPA sensor inputs | **Gyrocompass**, **GPS**, **speed indicator** *(excludes anemometer)* | {{< q "3-94O6" >}} |
 
 {{< pool-quiz >}}

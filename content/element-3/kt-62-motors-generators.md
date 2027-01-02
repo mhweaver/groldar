@@ -47,7 +47,7 @@ As a result, opening the shunt field of a loaded shunt motor causes it to **spee
 ## Generator Voltage Regulation & Separately-Excited AC Output Control
 
 ### 1. Voltage Regulation of a Shunt-Wound DC Generator
-Just as with the electronic power-supply regulation formula in [Calculations]({{< relref "/element-3/kt-18-calculations.md" >}}), **voltage regulation** for a shunt-wound DC generator operating at constant speed/frequency describes voltage fluctuations from load to no-load {{< q "3-62I3" >}}, expressed as $\frac{V_{\text{NL}} - V_{\text{FL}}}{V_{\text{FL}}} \times 100\%$.
+Just as with the electronic power-supply regulation formula in [Calculations]({{< relref "/element-3/kt-18-calculations.md" >}}), **voltage regulation** for a shunt-wound DC generator operating at constant rotational speed describes voltage fluctuations from load to no-load {{< q "3-62I3" >}}, expressed as $\frac{V_{\text{NL}} - V_{\text{FL}}}{V_{\text{FL}}} \times 100\%$. *(DC generators have no output frequency; the phrase "constant frequency" occasionally appearing in legacy question text simply means constant prime-mover speed.)*
 
 ### 2. Controlling Output Voltage of a Separately-Excited AC Generator
 A shipboard diesel AC generator (alternator) turns at a fixed RPM so its line frequency stays locked at $60\text{ Hz}$ (or $400\text{ Hz}$ in aviation). Because engine speed cannot be altered without shifting line frequency, the automatic voltage regulator (AVR) holds output voltage steady at $120\text{ V}$ or $440\text{ V}$ as loads change by varying the DC **field current** feeding the rotating electromagnet.
@@ -74,7 +74,8 @@ From input power, solve for line current:
    - Real electrical input power (accounting for 95% efficiency):
      $$P_{\text{in}} = \frac{5{,}222\text{ W}}{0.95} = 5{,}496.8\text{ W}$$
    - AC line current (accounting for 120 V and 0.8 power factor):
-     $$I = \frac{5{,}496.8\text{ W}}{120\text{ V} \times 0.8} = \frac{5{,}496.8}{96} = 57.26\text{ A} \approx \mathbf{57.2\text{ amps}}$$ {{< q "3-62I4" >}}
+     $$I = \frac{5{,}496.8\text{ W}}{120\text{ V} \times 0.8} = \frac{5{,}496.8}{96} = 57.26\text{ A} \approx \mathbf{57.3\text{ amps}}$$ {{< q "3-62I4" >}}
+   *(Note: Truncating rather than rounding yields `57.2 amps`, which appears in the FCC pool key.)*
 
 2. **3-HP, 100 V DC Motor at 85% Efficiency:**
    - Useful mechanical shaft power: $P_{\text{out}} = 3 \times 746\text{ W} = 2{,}238\text{ W}$
@@ -82,7 +83,7 @@ From input power, solve for line current:
      $$P_{\text{in}} = \frac{2{,}238\text{ W}}{0.85} = 2{,}632.9\text{ W}$$
    - DC line current:
      $$I = \frac{2{,}632.9\text{ W}}{100\text{ V}} = 26.329\text{ A} \approx \mathbf{26.3\text{ amps}}$$ {{< q "3-62I5" >}}
-   *(Note: Rounded to three significant figures, `26.3 A` is sometimes printed as `26.300 amps`.)*
+   *(Note: Trailing zeros after a decimal point are significant, so the pool's `26.300 amps` format pads `26.3 A` to three decimal places—five significant figures.)*
 
 {{< diagram src="diagrams/e3-kt62/dc-motors-ac-gen-and-hp-math.svg" caption="Series and shunt DC motor runaway physics, separately-excited AC alternator field current control, and AC/DC horsepower current math (3-62I1–3-62I6)." >}}
 
@@ -93,7 +94,7 @@ From input power, solve for line current:
 | Unloaded series DC motor | Field flux collapses → accelerates until it falls apart | {{< q "3-62I1" >}} |
 | Open shunt DC motor field | Residual flux drops → motor speeds up | {{< q "3-62I2" >}} |
 | Shunt generator regulation | Voltage fluctuation between full load and no load | {{< q "3-62I3" >}} |
-| AC motor line current | Divide $(\text{HP} \times 746)$ by $(\eta \times E \times \text{PF})$ → $\approx 57.2\text{ A}$ | {{< q "3-62I4" >}} |
+| AC motor line current | Divide $(\text{HP} \times 746)$ by $(\eta \times E \times \text{PF})$ → $\approx 57.3\text{ A}$ *(pool: `57.2 A`)* | {{< q "3-62I4" >}} |
 | DC motor line current | Divide $(\text{HP} \times 746)$ by $(\eta \times E)$ → $\approx 26.3\text{ A}$ | {{< q "3-62I5" >}} |
 | AC alternator output control | Vary DC field current at constant shaft speed | {{< q "3-62I6" >}} |
 

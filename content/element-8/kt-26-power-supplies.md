@@ -50,13 +50,13 @@ Power MOSFETs used in radar switching supplies require a gate-to-source voltage 
 ## Secondary Rectifier Waveforms and Schmitt-Trigger Comparators
 
 ### Figure 8C10 — Switching Supply Secondary Rectifier and Choke Junction
-In **Fig. 8C10**, the high-frequency step-down transformer (operating at $20\text{–}100\text{ kHz}$, well above the 60 Hz AC mains) drives dual rectifier diodes `CR6` and `CR7`, whose cathodes join at the input of series filter choke `L1`:
+In **Fig. 8C10**, the high-frequency step-down transformer (operating at $20\text{–}100\text{ kHz}$, well above the 60 Hz AC mains) drives a packaged diode pair—series forward rectifier `CR6` and shunt freewheeling (catch) diode `CR7`—whose cathodes join at the input of series filter choke `L1`:
 - *After* `L1` and the shunt filter capacitor, the output is smooth filtered DC.
 - *Before* `L1`, at the junction of `CR6`, `CR7`, and `L1`, the inductor has not yet smoothed the switched pulses.
 
 Probing from the junction of `CR6`, `CR7`, and `L1` to ground in **Fig. 8C10** therefore displays **pulsating DC** at a frequency much higher than the AC line frequency {{< q "8-26C3" >}}.
 
-{{< diagram src="figures/element8/fig-8c10.png" caption="Official FCC Figure 8C10: Switching power supply output stage showing rectifiers CR6/CR7 feeding choke L1. The junction exhibits high-frequency pulsating DC well above the AC line frequency (8-26C3)." >}}
+{{< diagram src="figures/element8/fig-8c10.png" caption="Official FCC Figure 8C10: Switching power supply output stage showing forward rectifier CR6 and freewheeling diode CR7 feeding choke L1. The junction exhibits high-frequency pulsating DC well above the AC line frequency (8-26C3)." >}}
 
 While choke `L1` smooths those switched rectifier pulses into regulated DC rails, switching-supply control and clock-conditioning loops rely on comparator circuits to turn noisy or sinusoidal waveforms back into crisp logic edges—which is where the Schmitt trigger in **Fig. 8C11** enters the picture.
 
@@ -65,9 +65,9 @@ While choke `L1` smooths those switched rectifier pulses into regulated DC rails
 1. **Upper and lower trip points:** Positive feedback through the $5\text{ k}\Omega$ / $2\text{ k}\Omega$ resistive divider returns a fraction $\beta = \frac{2\text{ k}\Omega}{5\text{ k}\Omega + 2\text{ k}\Omega} = \frac{2}{7} \approx 0.2857$ of the $\pm 4.5\text{ V}$ output voltage to the non-inverting (`+`) reference input:
    $$\text{UTP / LTP} = \pm \left(4.5\text{ V} \times \frac{2}{7}\right) \approx \mathbf{\pm 1.2857\text{ volts}}$$
    With a nominal high output of $4.5\text{ V}$ in **Fig. 8C11**, the upper trip point is **$+1.285\text{ V}$** and the lower trip point is **$-1.285\text{ V}$** {{< q "8-26C6" >}}. *(Note: The exact result $\pm 1.2857\text{ V}$ is commonly truncated to three decimal places rather than rounded to $\pm 1.286\text{ V}$.)*
-2. **Input-to-output phase relationship:** Because the sinusoid drives the *inverting* (`-`) input, the output stays low during the positive half-cycle and transitions high—producing the leading rising edge of the output waveform—only after the input crosses downward past the negative-going threshold, **$180^\circ$ after** the positive-going zero crossing of the input waveform {{< q "8-26C4" >}}.
+2. **Input-to-output phase relationship:** Because the sinusoid drives the *inverting* (`-`) input, the output stays low during the positive half-cycle and transitions high—producing the leading rising edge of the output waveform—after the input crosses downward past the negative-going threshold, at $180^\circ + \arcsin(1.285/V_p)$ (approaching **$180^\circ$ after** the positive-going zero crossing for large input amplitudes $V_p \gg 1.285\text{ V}$) {{< q "8-26C4" >}}.
 
-{{< diagram src="figures/element8/fig-8c11.png" caption="Official FCC Figure 8C11: Hysteresis comparator (Schmitt trigger) with sinusoidal input and ±4.5 V output. Trip points are ±1.285 V (8-26C6) and the inverted output leading edge occurs 180° after the positive zero crossing (8-26C4)." >}}
+{{< diagram src="figures/element8/fig-8c11.png" caption="Official FCC Figure 8C11: Hysteresis comparator (Schmitt trigger) with sinusoidal input and ±4.5 V output. Trip points are ±1.285 V (8-26C6) and the inverted output leading edge occurs just past 180° (≈180° for large signals) after the positive zero crossing (8-26C4)." >}}
 
 ## Quick Exam Checkpoints
 

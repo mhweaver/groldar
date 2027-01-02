@@ -31,7 +31,7 @@ Every frequency counter, spectrum analyzer, and RF service monitor drifts slight
 
 ## Analog Wattmeter Full-Scale Accuracy Rule
 
-Consider an analog directional RF wattmeter (such as a Bird Model 43 Thruline) rated for `±5% of full scale` accuracy. With a $100\text{-watt}$ slug installed, `5% of 100 W full scale` equals an absolute error tolerance of $\pm 5\text{ watts}$, and that same $\pm 5\text{ watts}$ applies across the entire meter face. Measuring a $90\text{ W}$ transmitter in the **upper 1/3** of the scale keeps that error to a tight $\pm 5.6\%$ relative tolerance, whereas measuring a $10\text{ W}$ VHF radio on the same slug (the bottom 10% of the scale) turns it into a $\pm 50\%$ reading error. Because full-scale absolute error carries across the whole dial, only the **upper 1/3** of an analog wattmeter is truly calibrated and accurate {{< q "3-75L4" >}}. Always choose the lowest-wattage element or range that keeps the needle cleanly in that upper third.
+Consider an analog directional RF wattmeter (such as a Bird Model 43 Thruline) rated for `±5% of full scale` accuracy. With a $100\text{-watt}$ slug installed, `5% of 100 W full scale` equals an absolute error tolerance of $\pm 5\text{ watts}$, and that same $\pm 5\text{ watts}$ applies across the entire meter face. Measuring a $90\text{ W}$ transmitter in the **upper 1/3** of the scale keeps that error to a tight $\pm 5.6\%$ relative tolerance, whereas measuring a $10\text{ W}$ VHF radio on the same slug (the bottom 10% of the scale) turns it into a $\pm 50\%$ reading error. Although the dial is calibrated across its entire arc, only the **upper 1/3** maintains tight *percent-of-reading* accuracy (which legacy operating guidance summarizes as the only accurate portion of the scale) {{< q "3-75L4" >}}. Always choose the lowest-wattage element or range that keeps the needle cleanly in that upper third.
 
 ## Receiver Sensitivity on the Bench: The SINAD Meter
 
@@ -52,7 +52,7 @@ Stepping away from the bench to troubleshoot noisy shipboard or aircraft install
 | Frequency counter operation | Measures period between events or reciprocal frequency ($1/T$) | {{< q "3-75L1" >}} |
 | Frequency standard role | Produces a highly accurate reference frequency | {{< q "3-75L2" >}} |
 | Portable EMI locator | Portable AM receiver with directional ferrite loopstick | {{< q "3-75L3" >}} |
-| Analog wattmeter scale rule | Only the upper 1/3 is calibrated and accurate | {{< q "3-75L4" >}} |
+| Analog wattmeter scale rule | Use the upper 1/3 for tight percent-of-reading accuracy | {{< q "3-75L4" >}} |
 | Field time-base standard | Rubidium Standard bridges quartz and lab Cesium clocks | {{< q "3-75L5" >}} |
 | SINAD meter design | dB-calibrated AF voltmeter + sharp $1{,}000\text{ Hz}$ notch filter | {{< q "3-75L6" >}} |
 

@@ -32,7 +32,7 @@ A handheld VHF radio built for a yacht cockpit will not survive a plunging lifeb
 
 ## Channel Requirements and Exclusions
 
-All GMDSS survival-craft radiotelephony equipment must operate on **VHF Channel 16** {{< q "1-23D4" >}}. By contrast, `457.525 MHz` belongs to older non-GMDSS onboard rules under **§ 80.271**, and `121.5 MHz` is the aeronautical AM distress frequency.
+All GMDSS survival-craft radiotelephony equipment must operate on **VHF Channel 16** {{< q "1-23D4" >}}. By contrast, `457.525 MHz` is a UHF maritime on-board communications frequency (paired with `467.525 MHz` under **47 CFR § 80.373(g)**—distinct from older non-GMDSS portable survival-craft equipment under **§ 80.271**), and `121.5 MHz` is the aeronautical AM distress frequency.
 
 Two channel-exclusion rules distinguish survival-craft transceivers from standard bridge VHF sets:
 

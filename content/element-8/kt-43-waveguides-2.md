@@ -41,9 +41,9 @@ RF energy is inserted into or extracted from a hollow waveguide using three phys
 ### Magnetic and Electric Field Distribution in the TE₁₀ Mode
 Inside a rectangular waveguide operating in the dominant **$\text{TE}_{10}$ mode**:
 - The vertical **electric ($E$) field** follows a half-sine profile across the wide wall—peaking at the **center** and dropping to zero at the conductive side walls.
-- The **magnetic ($H$) field** loops horizontally around the $E$-field maximum and crowds along the outer boundaries, so the magnetic field is strongest **at the edges** (side walls) of the waveguide {{< q "8-43E5" >}}.
+- The **magnetic ($H$) field** wraps horizontally around the $E$-field maximum: its **longitudinal component ($H_z$)** peaks **at the edges** (side walls, where side-wall currents flow), which is the standard simplified statement {{< q "8-43E5" >}}. *(Precision note: transverse $H_x$ peaks at the center, so in WR-90 at marine X-band $9.4\text{ GHz}$—where $f > \sqrt{2}\,f_c \approx 9.27\text{ GHz}$—total $|H|$ is actually slightly stronger at the center than at the side walls.)*
 
-{{< diagram src="diagrams/e8-kt43/waveguide-rotary-joint-bend-and-fields.svg" caption="Waveguide installation: rotary joint and >2-inch X-band bend radius (8-43E1, E3), TE₁₀ edge H-field density (8-43E5), low resistive loss (8-43E2, E6), and valid coupling methods (8-43E4)." >}}
+{{< diagram src="diagrams/e8-kt43/waveguide-rotary-joint-bend-and-fields.svg" caption="Waveguide installation: rotary joint and >2-inch X-band bend radius (8-43E1, E3), TE₁₀ longitudinal H_z edge density (8-43E5), low resistive loss (8-43E2, E6), and valid coupling methods (8-43E4)." >}}
 
 ## Quick Exam Checkpoints
 
@@ -53,7 +53,7 @@ Inside a rectangular waveguide operating in the dominant **$\text{TE}_{10}$ mode
 | Low resistive loss | Large inner wall surface spreads skin-effect current | {{< q "8-43E2" >}} |
 | X-band bend radius | Right-angle bend requires a radius greater than 2 inches | {{< q "8-43E3" >}} |
 | Excluded coupler | Coupling capacitance is not used in waveguides | {{< q "8-43E4" >}} |
-| $\text{TE}_{10}$ magnetic field | Strongest at the waveguide edges (E-field peaks at center) | {{< q "8-43E5" >}} |
+| $\text{TE}_{10}$ magnetic field | Strongest at the waveguide edges (*$H_z$ peaks at walls; total $|H|$ shifts toward center above $\sqrt{2}f_c$*) | {{< q "8-43E5" >}} |
 | Waveguide vs. coax | Considerably less loss at microwave radar frequencies | {{< q "8-43E6" >}} |
 
 {{< pool-quiz >}}

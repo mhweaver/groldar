@@ -29,7 +29,7 @@ hugo server -D
 
 ## Loading the Full Official FCC Question Pools
 
-This repository currently ships with **small verbatim sample fixtures** under `data/pools/` (`"is_sample_fixture": true`) so the site and CI build immediately. To populate the full official question pools:
+This repository ships with the **full canonical FCC Commercial Radio Operator Question Pools** under `data/pools/` (`"is_sample_fixture": false`: 144 Element 1 + 600 Element 3 + 300 Element 8 = **1,044 questions**) so the site and CI build immediately. To re-import updated official PDFs in the future:
 
 1. Download the official PDFs from the FCC (see [`sources/MANIFEST.md`](sources/MANIFEST.md)) into `sources/pools/` (gitignored):
    - `sources/pools/element1.pdf`

@@ -25,10 +25,10 @@ def build() -> str:
         text(248, 136, "Rotary Joint (8-43E1)", size=9.4, weight="700", fill=TEAL),
         text(248, 150, "Stationary guide → rotating array", size=8.8, fill=MUTED),
         text(248, 180, "X-Band Bend Radius (8-43E3):", size=9.4, weight="700", fill=AMBER),
-        text(248, 194, "Greater than 2 inches!", size=10, weight="700", fill=INK),
+        text(248, 194, "Greater than 2 inches", size=10, weight="700", fill=INK),
 
         # Panel 2: TE10 Cross-Section Fields
-        panel(460, 72, 416, 158, "2. TE₁₀ Field Distribution (8-43E5)", "Cross-section showing E-field center & H-field edges"),
+        panel(460, 72, 416, 158, "2. TE₁₀ Field Distribution (8-43E5)", "Cross-section showing E-field center & H_z at side walls"),
         f'  <rect x="536" y="128" width="264" height="68" rx="3" fill="{SURFACE}" stroke="{CORE_STROKE}" stroke-width="2.2"/>',
         # E-field vertical arrows tallest in center
         f'  <line x1="600" y1="190" x2="600" y2="154" stroke="{ACCENT}" stroke-width="1.5" marker-end="url(#e8e43-arr-accent)"/>',
@@ -39,9 +39,9 @@ def build() -> str:
         # Highlighted H-field bars along left & right edges
         f'  <rect x="542" y="134" width="16" height="56" rx="2" fill="{AMBER}" fill-opacity="0.32" stroke="{AMBER}" stroke-width="1.4"/>',
         f'  <rect x="778" y="134" width="16" height="56" rx="2" fill="{AMBER}" fill-opacity="0.32" stroke="{AMBER}" stroke-width="1.4"/>',
-        text(516, 165, "H max", size=8.6, weight="700", fill=AMBER, anchor="end"),
-        text(814, 165, "H max", size=8.6, weight="700", fill=AMBER),
-        text(668, 214, "Magnetic (H) field is STRONGEST at the EDGES (8-43E5)", size=9.4, weight="700", fill=AMBER, anchor="middle"),
+        text(516, 165, "H_z max", size=8.6, weight="700", fill=AMBER, anchor="end"),
+        text(814, 165, "H_z max", size=8.6, weight="700", fill=AMBER),
+        text(668, 214, "Longitudinal H_z peaks at side walls (|H| shifts center > √2·f_c)", size=9.0, weight="700", fill=AMBER, anchor="middle"),
 
         # Panel 3: Low Resistive Loss
         panel(24, 246, 416, 150, "3. Why Waveguide Beats Coax (8-43E2, E6)", "Large inner surface area lowers microwave skin-effect loss"),

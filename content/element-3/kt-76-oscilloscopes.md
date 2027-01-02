@@ -42,7 +42,7 @@ Two core bench instruments offer complementary views of the same electrical sign
 
 That envelope view makes the oscilloscope the go-to bench tool for checking the **signal quality of an SSB transmission** {{< q "3-76L6" >}}. Extending the two-tone linearity test covered in [SSB Modulation]({{< relref "/element-3/kt-58-ssb-modulation.md" >}}), inspecting the live RF envelope reveals smooth, rounded peaks versus flat-topping overdrive distortion or carrier leak.
 
-Beyond RF envelopes, a general-purpose oscilloscope handles three everyday bench tasks: measuring **electrical voltage** directly on its vertical grid, measuring **phase difference** between two signals via dual-trace offset (see [Waveforms]({{< relref "/element-3/kt-12-waveforms.md" >}})) or Lissajous X-Y patterns, and measuring **current** indirectly by reading the voltage drop across a known series sense resistor ($I = V / R$). Optical speed measurements fall outside its capabilities: a scope cannot measure the **velocity of light** with an LED {{< q "3-76L5" >}}.
+Beyond RF envelopes, a general-purpose oscilloscope handles three everyday bench tasks: measuring **electrical voltage** directly on its vertical grid, measuring **phase difference** between two signals via dual-trace offset (see [Waveforms]({{< relref "/element-3/kt-12-waveforms.md" >}})) or Lissajous X-Y patterns, and measuring **current** indirectly by reading the voltage drop across a known series sense resistor ($I = V / R$). By contrast, an oscilloscope by itself paired only with a light-emitting diode—without a fast photodetector and optical path—is **not** used to measure the **velocity of light** {{< q "3-76L5" >}}. *(Laboratory demonstrations can time a light pulse over several meters, but only with a fast-rise source, photodiode receiver, and high-bandwidth scope.)*
 
 {{< diagram src="diagrams/e3-kt76/oscilloscope-vs-spectrum-analyzer.svg" caption="Oscilloscope (time domain) vs. spectrum analyzer (frequency domain), bandwidth limits, and 10:1 low-loading divider probe (3-76L1–3-76L6)." >}}
 
@@ -54,7 +54,7 @@ Beyond RF envelopes, a general-purpose oscilloscope handles three everyday bench
 | Scope vs. spectrum analyzer | Scope = **time domain**; spectrum analyzer = **frequency domain** | {{< q "3-76L2" >}} |
 | Maximum frequency response | Set by the **vertical amplifier** stage | {{< q "3-76L3" >}} |
 | Accuracy & stability limits | **Sweep oscillator quality** and **deflection amplifier bandwidth** | {{< q "3-76L4" >}} |
-| Out-of-scope task | Cannot measure **velocity of light** with an LED (can read V, phase, and I via R) | {{< q "3-76L5" >}} |
+| Non-standard task | Measuring **velocity of light** with only an LED (can read V, phase, and I via R) | {{< q "3-76L5" >}} |
 | SSB signal quality | Checked visually on an **oscilloscope** (envelope & two-tone linearity) | {{< q "3-76L6" >}} |
 
 {{< pool-quiz >}}

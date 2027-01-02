@@ -34,15 +34,15 @@ Substituting $I = E/R$ and $E = IR$ into $P = E \times I$ produces two essential
 ### Worked Bench Examples
 
 1. **Maximum Voltage Rating of a Single Power Resistor:**
-   What is the maximum DC or RMS voltage that may be connected across a $20\text{-watt}$, $2{,}000\text{-ohm}$ resistor without exceeding its wattage rating?
+   Consider a $20\text{-watt}$, $2{,}000\text{-ohm}$ resistor. To find the highest DC or RMS voltage it can safely handle before exceeding its thermal rating:
    $$E_{\max} = \sqrt{P \times R} = \sqrt{20\text{ W} \times 2{,}000\ \Omega} = \sqrt{40{,}000} = \mathbf{200\text{ volts}}$$ {{< q "3-10B2" >}}
 
 2. **Maximum Current Rating of a Single Power Resistor:**
-   What is the maximum rated current-carrying capacity of a resistor marked "$2{,}000\text{ ohms}, 200\text{ watts}$" (such as a heavy bleeder or transmitter dummy-load element)?
+   For a heavy bleeder or dummy-load element rated at $2{,}000\ \Omega$ and $200\text{ W}$, the continuous current ceiling follows directly from $P = I^2 R$:
    $$I_{\max} = \sqrt{\frac{P}{R}} = \sqrt{\frac{200\text{ W}}{2{,}000\ \Omega}} = \sqrt{0.10} \approx \mathbf{0.316\text{ amps}}$$ {{< q "3-10B6" >}}
 
 3. **Parallel Resistors — The "Weakest Link" Rule:**
-   Suppose a $500\ \Omega$, $2\text{-watt}$ resistor and a $1{,}500\ \Omega$, $1\text{-watt}$ resistor are connected in **parallel**. What is the maximum voltage that can be applied across the parallel combination without exceeding *either* resistor's wattage rating?
+   Now place a $500\ \Omega$, $2\text{-watt}$ resistor and a $1{,}500\ \Omega$, $1\text{-watt}$ resistor across the same **parallel** rails and determine the safe supply-voltage limit so *neither* part overheats.
    Because components in parallel share the *exact same voltage*, you must compute each resistor's individual voltage ceiling and choose the **lower** of the two:
    - For the $500\ \Omega$, $2\text{ W}$ resistor:
      $$E_{\max,1} = \sqrt{2\text{ W} \times 500\ \Omega} = \sqrt{1{,}000} \approx \mathbf{31.6\text{ volts}}$$

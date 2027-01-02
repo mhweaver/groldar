@@ -34,7 +34,7 @@ To carry those microwave bursts up the mast without heavy coaxial loss, energy t
 
 ### 3. Hardware Care, Collision Avoidance, and Microwave Safety (KT 94)
 
-[RADAR Equipment]({{< relref "/element-3/kt-94-radar-equipment.md" >}}) places radar hardware back onto a working vessel: protecting sensitive microwave tubes (**magnetrons** and magnetically focused **TWTs**), feeding speed, heading, and GPS inputs into **ARPA** collision-avoidance processors, and respecting microwave beam hazards—introducing the RF power-density safety threshold (**5.0 mW/cm²**) that ties directly into the formal exposure limits of [Subelement Q]({{< relref "/element-3/subelement-q/_index.md" >}}).
+[RADAR Equipment]({{< relref "/element-3/kt-94-radar-equipment.md" >}}) places radar hardware back onto a working vessel: protecting sensitive microwave tubes (**magnetrons** and magnetically focused **TWTs**), feeding speed, heading, and GPS inputs into **ARPA** collision-avoidance processors, and respecting microwave beam hazards—introducing the occupational/controlled RF power-density limit (**5.0 mW/cm²**, versus 1.0 mW/cm² for the general public) that ties directly into the formal exposure limits of [Subelement Q]({{< relref "/element-3/subelement-q/_index.md" >}}).
 
 ## Three Relationships That Govern Every Pulse Radar
 

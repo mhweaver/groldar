@@ -34,14 +34,14 @@ Instead of coiling hundreds of feet of bulky high-voltage coax inside a radar ca
 
 ## Resonant Charging: Doubling Supply Voltage With a Charging Choke
 
-When a PFN discharges into a matched load impedance ($Z_{\text{load}} = Z_{\text{PFN}}$), the voltage divides evenly in half—meaning a PFN charged to $V_{\text{PFN}}$ delivers only $\frac{1}{2} V_{\text{PFN}}$ to the pulse transformer primary. To develop a pulse amplitude greater than the DC power supply voltage without building a much larger, higher-voltage DC supply, designers connect a **resonant charging choke (inductor, $L_c$)** and a one-way **hold-off (charging) diode** in series between the DC supply ($E_{\text{DC}}$) and the PFN capacitance ($C_{\text{PFN}}$).
+When a PFN discharges into a matched load impedance ($Z_{\text{load}} = Z_{\text{PFN}}$), the voltage divides evenly in half—meaning a PFN charged to $V_{\text{PFN}}$ delivers only $\frac{1}{2} V_{\text{PFN}}$ to the pulse transformer primary. To store twice the DC supply voltage on the PFN (so a matched primary receives the full $E_{\text{DC}}$ instead of only $\frac{1}{2} E_{\text{DC}}$—while the pulse transformer secondary steps that pulse much higher to drive the magnetron) without building a larger high-voltage DC supply, designers connect a **resonant charging choke (inductor, $L_c$)** and a one-way **hold-off (charging) diode** in series between the DC supply ($E_{\text{DC}}$) and the PFN capacitance ($C_{\text{PFN}}$).
 
 Between transmit pulses, the LC charging circuit operates in three steps:
 1. Starting with the PFN discharged ($0\text{ V}$), current flows from $E_{\text{DC}}$ through the charging choke $L_c$, storing energy in the choke's magnetic field.
 2. When the PFN voltage reaches $E_{\text{DC}}$, the collapsing magnetic field in the choke continues driving current forward into the PFN, swinging the PFN voltage up to nearly **twice the DC power supply voltage ($2 \times E_{\text{DC}}$)**.
 3. At the peak of that half-sine resonant swing, the series hold-off diode becomes reverse-biased and holds the doubled voltage on the PFN until the synchronizer triggers the SCR or thyratron.
 
-Thus, a modulator pulse can exceed the raw DC supply voltage by employing a **resonant charging choke** {{< q "8-14B1" >}}—which also lowers the voltage rating required from the [high-voltage power supply]({{< relref "/element-8/kt-18-power-supplies.md" >}}).
+Thus, the modulator develops a charged PFN voltage—and, after step-up transformation, a magnetron drive pulse—well above the raw DC supply voltage by employing a **resonant charging choke** {{< q "8-14B1" >}}—which also lowers the voltage rating required from the [high-voltage power supply]({{< relref "/element-8/kt-18-power-supplies.md" >}}).
 
 {{< diagram src="diagrams/e8-kt14/pfn-artificial-line-and-resonant-charging.svg" caption="Guillemin PFN artificial delay line with series inductors and shunt capacitors (8-14B5), SCR/thyratron switching (8-14B2), pulse shape and duration control (8-14B3, 8-14B4, 8-14B6), and resonant charging choke swinging PFN voltage to ~2× E_DC (8-14B1)." >}}
 

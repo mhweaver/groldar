@@ -26,7 +26,7 @@ Geostationary satellites parked 22,200 miles over the equator cannot reach vesse
 
 Unlike geostationary maritime satellites covered in [INMARSAT Communications Systems-1]({{< relref "/element-3/kt-96-inmarsat-communications-systems-1.md" >}}), **Iridium** operates a constellation of 66 active cross-linked satellites across six near-polar orbital planes ($\approx 86^\circ$ inclination), each completing an orbit roughly every **100 minutes** as it sweeps continuously from pole to pole. Orbiting at an altitude of **485 miles** {{< q "3-95P1" >}} (about 780 km—far lower than [GPS]({{< relref "/element-3/kt-98-gps.md" >}}) in Medium Earth Orbit at 12,554 miles or INMARSAT in geostationary orbit at 22,177 miles), the spacecraft pass close enough for compact handheld transceivers to close the link reliably anywhere on Earth, including the Arctic and Antarctic.
 
-For subscriber voice and messaging links, Iridium operates in the L-band segment from **1616 to 1626 MHz** {{< q "3-95P2" >}} *(1616–1626.5 MHz in current ITU/FCC allocations)*, carrying baseline **digital voice and data** at **2.4 kbps** {{< q "3-95P3" >}}. To reuse that narrow band efficiently while maintaining strong link margins for small handheld whips, each satellite projects a honeycomb of **48 spot beams**, each covering a **30-mile** diameter footprint {{< q "3-95P4" >}}.
+For subscriber voice and messaging links, Iridium operates in the L-band segment from **1616 to 1626 MHz** {{< q "3-95P2" >}} *(1616–1626.5 MHz in current ITU/FCC allocations)*, carrying baseline **digital voice and data** at **2.4 kbps** {{< q "3-95P3" >}}. To reuse that narrow band efficiently while maintaining strong link margins for small handheld whips, each satellite projects a honeycomb of **48 spot beams**, listed in legacy FCC pool text as covering a **30-mile** diameter footprint {{< q "3-95P4" >}} *(physically, 48 beams span a ~4,500 km / ~2,800 mi service footprint from 780 km altitude, so each beam is roughly **300–400 miles / 600–700 km** wide—a 30-mile footprint is off by an order of magnitude)*.
 
 ## The COSPAS-SARSAT Polar Search and Rescue System
 
@@ -43,7 +43,7 @@ Even when a 406 MHz EPIRB carries no internal GPS receiver, a single polar-orbit
 | Iridium orbital altitude | **485 miles** (LEO; cf. GPS 12,554 mi, INMARSAT 22,177 mi) | {{< q "3-95P1" >}} |
 | Iridium frequency band | **1616–1626 MHz** (L-band) | {{< q "3-95P2" >}} |
 | Iridium baseline service | **Digital voice & data** at **2.4 kbps** | {{< q "3-95P3" >}} |
-| Iridium spot beams | **48 beams/satellite**, **30-mile** footprints | {{< q "3-95P4" >}} |
+| Iridium spot beams | **48 beams/satellite**, **30-mile** pool figure *(actually ~300–400 mi)* | {{< q "3-95P4" >}} |
 | COSPAS-SARSAT channel | Monitors **406 MHz** for EPIRB alerts | {{< q "3-95P5" >}} |
 | COSPAS-SARSAT locating | **Doppler shift** measured along one satellite's orbit | {{< q "3-95P6" >}} |
 

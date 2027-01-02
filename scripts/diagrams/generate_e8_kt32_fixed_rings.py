@@ -28,8 +28,7 @@ def build() -> str:
         f'  <rect x="222" y="136" width="166" height="74" rx="7" fill="{ACCENT}" fill-opacity="0.09" stroke="{ACCENT}" stroke-width="1.6"/>',
         text(305, 160, "Gated LC Oscillator", size=11.0, weight="700", fill=INK, anchor="middle"),
         text(305, 178, "f(kHz) ≈ 81 ÷ R(NM)", size=9.6, weight="700", fill=ACCENT, anchor="middle", mono=True),
-        text(305, 195, "12.36 μs / round-trip NM", size=8.6, fill=MUTED, anchor="middle"),
-
+        text(305, 195, "12.34 μs / round-trip NM", size=8.6, fill=MUTED, anchor="middle"),
         f'  <line x1="388" y1="173" x2="420" y2="173" stroke="{ACCENT}" stroke-width="1.8" marker-end="url(#e8d32-arr-accent)"/>',
 
         # Block 3: Blocking Osc
@@ -56,14 +55,14 @@ def build() -> str:
         text(808, 229, "Fixed Rings", size=9.0, weight="600", fill=TEAL, anchor="middle"),
 
         # Bottom 4-card worked reference strip
-        panel(24, 256, 852, 122, "Exact Exam Worked Reference: f(kHz) × R(NM) ≈ 80.9 (rounded to 81)", "Use f ≈ 81 ÷ NM or R ≈ 81 ÷ f(kHz) to verify every fixed range-ring problem"),
+        panel(24, 256, 852, 122, "Worked Reference: f(kHz) × R(NM) ≈ 81 kHz·NM", "Based on 12.34 μs/NM (1 ÷ 12.34 μs ≈ 81.04 kHz·NM); 12.4 μs/NM gives 80.65"),
     ]
 
     cards = [
         ("27 kHz → 3 NM", "81 ÷ 27 = 3.0 NM", "8-32D3", ACCENT),
-        ("10 NM → 8 kHz", "80.9 ÷ 10 = 8.09 kHz", "8-32D4", TEAL),
-        ("20 kHz → 4 NM", "80.9 ÷ 20 = 4.05 NM", "8-32D5", AMBER),
-        ("0.25 NM → 322 kHz", "80.9 ÷ 0.25 ≈ 323.6 kHz", "8-32D6", ACCENT),
+        ("10 NM → 8 kHz", "81 ÷ 10 = 8.1 kHz", "8-32D4", TEAL),
+        ("20 kHz → 4 NM", "81 ÷ 20 = 4.05 NM", "8-32D5", AMBER),
+        ("0.25 NM → 322 kHz", "12.4 μs/NM: 322.6 → 322 kHz", "8-32D6", ACCENT),
     ]
     cw = 196
     gap = 12
