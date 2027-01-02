@@ -15,9 +15,9 @@ sources:
 
 Theory tells you how a radio *should* behave; bench craft tells you what it is *actually* doing and how to bring it back within FCC specification without creating new faults. Subelement L (**Key Topics 74 through 81**) is the hands-on core of Element 3—connecting the instruments on a service bench, the standardized measurements they perform, and the physical installation, rework, and troubleshooting habits of a professional technician.
 
-## How the Pieces Connect
+## The Field-Service Workflow: Measure, Verify, Repair
 
-Work through these eight Key Topics as a complete field-service workflow, from looking inside a signal to fixing and verifying the hardware:
+These eight Key Topics follow the order of a real service call, from inspecting a live signal to fixing and certifying the hardware:
 
 ### 1. Choosing the Right Instrument for the Question (KT 74–77)
 Every test instrument shows one slice of reality and hides the rest, so skilled troubleshooting starts with selecting the right tool:
@@ -32,6 +32,6 @@ An instrument only produces trustworthy answers when used under consistent proce
 ### 3. Rework, Installation Standards, and Live Troubleshooting (KT 79–81)
 Once a test reveals a defect—or when commissioning a brand-new station—physical execution determines whether the system stays reliable in vibration, heat, and salt air. [Repair Procedures]({{< relref "/element-3/kt-79-repair-procedures.md" >}}) protects both the technician and sensitive boards through safety glasses, CMOS ESD wrist straps, vacuum desoldering, hot-gas reflow, thermal wire strippers, and flush-cut pliers. [Installation Codes & Procedures]({{< relref "/element-3/kt-80-installation-codes-procedures.md" >}}) prevents future faults with standardized 25-pair/100-pair telecom color codes, safe mobile cable routing, UV-stabilized outdoor ties, plumb racks, and high-voltage **GTO-15** marine SSB antenna wiring. Finally, [Troubleshooting]({{< relref "/element-3/kt-81-troubleshooting.md" >}}) ties measurements and circuit intuition together on real service calls—isolating SSB carrier leaks, adding RF bypass capacitors, running SDR built-in self-tests, and confirming live GPS feeds and 9-digit **MMSI** programming on marine DSC radios.
 
-## What to Keep in Mind While Studying
+## From Symptom to Verified Fix
 
-As you study Key Topics 74–81, keep linking *symptom → instrument → measurement → physical fix*. Notice how an oscilloscope's 10:1 probe ties back to impedance loading in [Subelement B]({{< relref "/element-3/subelement-b/_index.md" >}}), how SINAD ties back to receiver sensitivity in [Subelement F]({{< relref "/element-3/subelement-f/_index.md" >}}), and how marine SSB/DSC troubleshooting previews the dedicated shipboard chapters in [Subelement N]({{< relref "/element-3/subelement-n/_index.md" >}}).
+Effective bench and field service chains *symptom → instrument → measurement → physical fix*. Across Key Topics 74–81, an oscilloscope's 10:1 probe applies impedance loading from [Subelement B]({{< relref "/element-3/subelement-b/_index.md" >}}), SINAD ties back to receiver sensitivity in [Subelement F]({{< relref "/element-3/subelement-f/_index.md" >}}), and marine SSB/DSC troubleshooting bridges straight into the shipboard chapters of [Subelement N]({{< relref "/element-3/subelement-n/_index.md" >}}).

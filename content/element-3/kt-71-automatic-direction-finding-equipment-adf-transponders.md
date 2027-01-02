@@ -19,7 +19,7 @@ sources:
   - "Original engineering synthesis (public-domain antenna, transmission-line & avionics theory)"
 ---
 
-Commercial aviation combines legacy low-frequency direction finding with modern L-band secondary radar surveillance. **Automatic Direction Finding (ADF)** receivers home on Non-Directional Beacons (NDBs) beyond the optical horizon, while **Air Traffic Control Radar Beacon System (ATCRBS) Mode C and Mode S transponders** reply to ground radar interrogations with aircraft identity, pressure altitude, and active mid-air collision-avoidance coordination.
+Beyond the line-of-sight en-route and approach systems covered in [VOR]({{< relref "/element-3/kt-69-vhf-omnidirectional-range-vor.md" >}}) and [Instrument Landing System (ILS)]({{< relref "/element-3/kt-70-instrument-landing-system-ils.md" >}}), commercial aviation relies on two complementary radio links: **Automatic Direction Finding (ADF)** receivers that home on low-frequency Non-Directional Beacons (NDBs) beyond the optical horizon, and **Air Traffic Control Radar Beacon System (ATCRBS) Mode C and Mode S transponders** that report aircraft identity, pressure altitude, and collision-avoidance data to ATC and nearby traffic.
 
 ## Automatic Direction Finding (ADF) & NDB Propagation
 
@@ -40,7 +40,7 @@ From the aircraft's perspective, interrogation and reply frequencies are offset 
 - **Ground ATC radar interrogates** the aircraft on **$1{,}030\text{ MHz}$** (so the aircraft **receives at 1030 MHz**).
 - **Aircraft transponder replies** to ground ATC on **$1{,}090\text{ MHz}$** (so the aircraft **transmits at 1090 MHz**).
 
-An aircraft's Mode C transponder operating in the ATCRBS therefore **transmits at 1090 MHz and receives at 1030 MHz** {{< q "3-71K3" >}}.
+An aircraft's Mode C transponder operating in the ATCRBS therefore transmits at **1090 MHz** and receives at **1030 MHz** {{< q "3-71K3" >}}.
 
 ### 2. Mode C Encoding: Pulse-Position Modulation (PPM)
 A Mode A/C reply consists of two framing pulses spaced $20.3\ \mu\text{s}$ apart enclosing 12 precisely timed internal pulse positions that encode either the 4-digit octal squawk code (Mode A) or barometric pressure altitude in 100-foot increments (Mode C). Applying the [pulse-modulation]({{< relref "/element-3/kt-59-pulse-modulation.md" >}}) timing principles covered in Subelement H, **Pulse Position Modulation (PPM)** is the encoding method used in a Mode C transponder transmission to an ATCRBS ground station {{< q "3-71K5" >}}.
@@ -52,9 +52,13 @@ A Mode A/C reply consists of two framing pulses spaced $20.3\ \mu\text{s}$ apart
 
 ## Quick Exam Checkpoints
 
-- **ADF Frequency Span:** **190 kHz to 1750 kHz** (LF/MF in kHz, not MHz) {{< q "3-71K1" >}}; receives signals beyond the horizon via **ground waves** following Earth's curvature {{< q "3-71K6" >}}, while nighttime ionospheric reflections cause **night effect** {{< q "3-71K2" >}}.
-- **ADF Antenna Pairing & Broadcast Homing:** ADF relies on both a directional loop and an omnidirectional sense antenna (a sense antenna alone cannot resolve bearing), and commercial AM stations within its band can be used for homing {{< q "3-71K6" >}}.
-- **Transponder TX vs. RX Frequencies:** From the aircraft's viewpoint, a Mode C transponder **transmits at 1090 MHz** and **receives at 1030 MHz** {{< q "3-71K3" >}}.
-- **Mode C & Mode S Capabilities:** Mode C encodes replies with **Pulse Position Modulation (PPM)** {{< q "3-71K5" >}}; Mode S adds selective addressing and **mid-air collision avoidance** (TCAS) {{< q "3-71K4" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| ADF frequency range | LF/MF: 190 kHz to 1750 kHz | {{< q "3-71K1" >}} |
+| Night effect | Ionospheric skywave bounce causes erratic bearings at night | {{< q "3-71K2" >}} |
+| Mode C transponder freqs | Aircraft TX at 1090 MHz, RX at 1030 MHz | {{< q "3-71K3" >}} |
+| Mode S added capability | Discrete addressing enables mid-air collision avoidance (TCAS) | {{< q "3-71K4" >}} |
+| Mode C encoding method | Pulse Position Modulation (PPM) | {{< q "3-71K5" >}} |
+| Over-the-horizon ADF | LF/MF ground waves follow Earth's curvature | {{< q "3-71K6" >}} |
 
 {{< pool-quiz >}}

@@ -13,7 +13,7 @@ sources:
 
 A perfectly aligned transmitter connected to a damaged cable or a mismatched antenna still fails on the air. Subelement J (**Key Topics 63 through 67**) covers the entire RF path outside the chassis—explaining how guided electrical currents become free-space electromagnetic waves, why feedlines behave like distributed circuits rather than simple wires, and how every decibel of loss or gain adds up in a licensed station's Effective Radiated Power.
 
-## How the Pieces Connect
+## Tracing the RF Path From Jack to Tower
 
 Follow the RF signal outward from the transmitter output connector to see how these five Key Topics lock together:
 
@@ -28,6 +28,6 @@ Between the radio rack and the antenna sits the [transmission line]({{< relref "
 ### 3. Adding Up the Whole RF Chain — ERP Link Budgets (KT 67)
 Commercial repeater and coast-station licenses regulate [Effective Radiated Power (ERP)]({{< relref "/element-3/kt-67-effective-radiated-power.md" >}}), not just transmitter bench wattage. The ERP budget ties every preceding stage together: starting from transmitter output, you subtract insertion losses across duplexers, **one-way RF isolators/circulators** (which prevent strong nearby transmitters from mixing inside your PA), and feedlines, account for SWR reflections and harmonic suppression, and add antenna gain to determine the signal actually radiated off the tower.
 
-## What to Keep in Mind While Studying
+## Thinking Like a Matched RF Pipeline
 
-Think of the transmitter, coax, and antenna as a single impedance-matched pipeline. Every mismatch sends power back toward the PA; every wet connector or unbudgeted duplexer loss shrinks your coverage area; and decibel math turns multiplication and division along the RF chain into simple addition and subtraction. These transmission-line and antenna principles also carry straight into aircraft avionics ([Subelement K]({{< relref "/element-3/subelement-k/_index.md" >}})) and microwave radar waveguides ([Subelement O]({{< relref "/element-3/subelement-o/_index.md" >}}) and [Element 8]({{< relref "/element-8/_index.md" >}})).
+Transmitter, coax, duplexer, and antenna operate as one impedance-matched RF chain. Any mismatch reflects energy back toward the final stage, every wet connector or unbudgeted insertion loss shrinks station coverage, and decibel math turns cascaded gain and loss along the tower into straightforward addition and subtraction. Those same wave and line rules extend directly into airborne antennas ([Subelement K]({{< relref "/element-3/subelement-k/_index.md" >}})) and microwave radar waveguides ([Subelement O]({{< relref "/element-3/subelement-o/_index.md" >}}) and [Element 8]({{< relref "/element-8/_index.md" >}})).

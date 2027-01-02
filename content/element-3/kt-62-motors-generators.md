@@ -35,7 +35,7 @@ In a **series-wound DC motor**, the field coil is wired directly in series with 
 - Because the field is in series, field current and magnetic flux ($\Phi$) drop right along with it.
 - With $\Phi$ collapsing toward zero, the motor accelerates rapidly in an attempt to restore counter-EMF, until centrifugal forces tear the rotor windings and commutator apart.
 
-Consequently, removing the mechanical load from an operating series DC motor causes it to **accelerate until it falls apart** {{< q "3-62I1" >}}. Series DC motors should always be coupled positively via gears or a solid shaft rather than a belt that can slip or break.
+Consequently, removing the mechanical load from an operating series DC motor causes it to accelerate until it falls apart {{< q "3-62I1" >}}. Series DC motors should always be coupled positively via gears or a solid shaft rather than a belt that can slip or break.
 
 ### 2. Opening the Field Circuit of a Shunt DC Motor
 In a **shunt-wound DC motor**, the high-resistance field winding is wired in parallel (shunt) across the DC supply, providing steady flux $\Phi$ and nearly constant speed from no-load to full-load. If a broken wire or corroded brush opens that shunt field while the motor is running under load:
@@ -47,12 +47,12 @@ As a result, opening the shunt field of a loaded shunt motor causes it to **spee
 ## Generator Voltage Regulation & Separately-Excited AC Output Control
 
 ### 1. Voltage Regulation of a Shunt-Wound DC Generator
-Just as with the electronic power-supply regulation formula in [Calculations]({{< relref "/element-3/kt-18-calculations.md" >}}), **voltage regulation** for a shunt-wound DC generator operating at constant speed/frequency describes **voltage fluctuations from load to no-load** {{< q "3-62I3" >}}, expressed as $\frac{V_{\text{NL}} - V_{\text{FL}}}{V_{\text{FL}}} \times 100\%$.
+Just as with the electronic power-supply regulation formula in [Calculations]({{< relref "/element-3/kt-18-calculations.md" >}}), **voltage regulation** for a shunt-wound DC generator operating at constant speed/frequency describes voltage fluctuations from load to no-load {{< q "3-62I3" >}}, expressed as $\frac{V_{\text{NL}} - V_{\text{FL}}}{V_{\text{FL}}} \times 100\%$.
 
 ### 2. Controlling Output Voltage of a Separately-Excited AC Generator
 A shipboard diesel AC generator (alternator) turns at a fixed RPM so its line frequency stays locked at $60\text{ Hz}$ (or $400\text{ Hz}$ in aviation). Because engine speed cannot be altered without shifting line frequency, the automatic voltage regulator (AVR) holds output voltage steady at $120\text{ V}$ or $440\text{ V}$ as loads change by varying the DC **field current** feeding the rotating electromagnet.
 
-Just as mutual induction in [Transformers]({{< relref "/element-3/kt-21-transformers.md" >}}) depends on magnetic flux linking windings, stronger DC field current produces greater magnetic flux cutting the stator coils and raises AC output voltage, while lower field current reduces it. At constant shaft speed, the output of a separately-excited AC generator is therefore controlled by **the amount of field current** {{< q "3-62I6" >}}.
+Just as mutual induction in [Transformers]({{< relref "/element-3/kt-21-transformers.md" >}}) depends on magnetic flux linking windings, stronger DC field current produces greater magnetic flux cutting the stator coils and raises AC output voltage, while lower field current reduces it. At constant shaft speed, the output of a separately-excited AC generator is therefore controlled by the amount of **field current** {{< q "3-62I6" >}}.
 
 ## Motor Line Current Calculations (Horsepower, Efficiency, and Power Factor)
 
@@ -67,7 +67,7 @@ From input power, solve for line current:
   Because $P_{\text{in}} = E \times I \times \text{PF}$, divide by *both* voltage and power factor:
   $$I_{\text{AC}} = \frac{P_{\text{in}}}{E \times \text{PF}} = \frac{\text{HP} \times 746}{\eta \times E \times \text{PF}}$$
 
-### Worked Exam Motor Current Problems
+### Worked Motor Current Examples
 
 1. **7-HP AC Motor on 120 V, PF = 0.8, 95% Efficient:**
    - Useful mechanical shaft power: $P_{\text{out}} = 7 \times 746\text{ W} = 5{,}222\text{ W}$
@@ -81,17 +81,20 @@ From input power, solve for line current:
    - Electrical DC input power (accounting for 85% efficiency):
      $$P_{\text{in}} = \frac{2{,}238\text{ W}}{0.85} = 2{,}632.9\text{ W}$$
    - DC line current:
-     $$I = \frac{2{,}632.9\text{ W}}{100\text{ V}} = 26.329\text{ A} \approx \mathbf{26.300\text{ amps}}$$ {{< q "3-62I5" >}}
-   *(Note: Classic FCC pool rounding of `26.3` is printed as `26.300 amps`, distinct from `8.545`, `20.345`, and `25.000 amps`.)*
+     $$I = \frac{2{,}632.9\text{ W}}{100\text{ V}} = 26.329\text{ A} \approx \mathbf{26.3\text{ amps}}$$ {{< q "3-62I5" >}}
+   *(Note: Rounded to three significant figures, `26.3 A` is sometimes printed as `26.300 amps`.)*
 
 {{< diagram src="diagrams/e3-kt62/dc-motors-ac-gen-and-hp-math.svg" caption="Series and shunt DC motor runaway physics, separately-excited AC alternator field current control, and AC/DC horsepower current math (3-62I1–3-62I6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Divide by efficiency and power factor:** Because internal losses and lagging power factor force a motor to draw *more* line current to deliver rated shaft horsepower, both $\eta$ and $\text{PF}$ go in the denominator (multiplying instead of dividing by $0.85$ gives `19.023 amps` in the 3-HP DC example) {{< q "3-62I4" >}} {{< q "3-62I5" >}}.
-- **Open shunt field causes overspeed:** Opening a shunt motor's field winding collapses magnetic flux $\Phi$ in the speed denominator, making the motor **speed up** rather than stop {{< q "3-62I2" >}}.
-- **Unloaded series motor runs away:** Removing the load from a series DC motor collapses both armature and field current, causing it to **accelerate until it falls apart** {{< q "3-62I1" >}}.
-- **Shunt generator voltage regulation:** Measures **voltage fluctuations from load to no-load** at constant speed/frequency {{< q "3-62I3" >}}.
-- **Field current controls AC alternator output:** At constant shaft speed, alternator output level is governed directly by **the amount of field current** {{< q "3-62I6" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Unloaded series DC motor | Field flux collapses → accelerates until it falls apart | {{< q "3-62I1" >}} |
+| Open shunt DC motor field | Residual flux drops → motor speeds up | {{< q "3-62I2" >}} |
+| Shunt generator regulation | Voltage fluctuation between full load and no load | {{< q "3-62I3" >}} |
+| AC motor line current | Divide $(\text{HP} \times 746)$ by $(\eta \times E \times \text{PF})$ → $\approx 57.2\text{ A}$ | {{< q "3-62I4" >}} |
+| DC motor line current | Divide $(\text{HP} \times 746)$ by $(\eta \times E)$ → $\approx 26.3\text{ A}$ | {{< q "3-62I5" >}} |
+| AC alternator output control | Vary DC field current at constant shaft speed | {{< q "3-62I6" >}} |
 
 {{< pool-quiz >}}

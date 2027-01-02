@@ -35,25 +35,25 @@ Because both signals oscillate at $30\text{ Hz}$, an aircraft's VOR receiver sim
 - Due **Magnetic South ($180^\circ$)**: The variable signal lags the reference by **$180^\circ$**.
 - Due **Magnetic West ($270^\circ$)**: The variable signal lags the reference by **$270^\circ$**.
 
-Three core operating principles follow directly from this geometry:
-
-- **Phase-Difference Azimuth:** The VOR navigation system uses the **phase difference between two AC voltages** to determine an aircraft's **azimuth position** in relation to a selected VOR station {{< q "3-69K6" >}}.
-- **Variable-Signal Rotation Rate:** The transmitted VOR variable signal rotates at a rate equivalent to **30 revolutions per second** {{< q "3-69K2" >}} (equal to $1{,}800\text{ RPM}$—watch the per-second versus per-minute unit).
-- **Magnetic North Synchronization:** The AM variable-phase signal and FM reference-phase signal are synchronized so that both signals are in phase at the **$360^\circ$ North magnetic bearing** position of the VOR station {{< q "3-69K5" >}}.
+That phase-difference geometry establishes the defining rules of VOR operation. Rather than timing pulse echoes like DME, the VOR system compares the phase difference between two $30\text{ Hz}$ AC signals to determine an aircraft's **azimuth position** relative to the selected ground station {{< q "3-69K6" >}}. The ground station's variable-phase signal sweeps around the horizon at **30 revolutions per second** {{< q "3-69K2" >}} (equivalent to $1{,}800\text{ RPM}$), synchronized so the AM variable-phase and FM reference-phase signals arrive exactly in phase along the **$360^\circ$ North magnetic bearing** {{< q "3-69K5" >}}.
 
 ## Magnetic North, Radials, and VHF Frequency Range
 
-- **Magnetic North Alignment:** Because aircraft cockpit compasses and runway headings align with Earth's magnetic field, VOR bearings and courses are referenced strictly to **Magnetic north** {{< q "3-69K1" >}} rather than true north.
-- **Radials:** Think of 360 compass lines fanning outward like spokes from the ground station; each outgoing magnetic bearing line is called a **radial** {{< q "3-69K4" >}}. An aircraft located due east of a VOR sits on the `090°` radial regardless of which heading the aircraft's nose is pointed.
-- **Frequency Range:** Ground-based VOR stations operate from **108.00 MHz to 117.95 MHz** {{< q "3-69K3" >}}. Within the lower slice ($108.00\text{–}111.95\text{ MHz}$), even-tenth frequencies (`108.2`, `108.4`, `110.6 MHz`) are assigned to VORs while odd-tenth channels are reserved for [ILS Localizers]({{< relref "/element-3/kt-70-instrument-landing-system-ils.md" >}}); from $112.00\text{–}117.95\text{ MHz}$, all channels serve VORs, sitting immediately below the VHF air-ground communications band detailed in [Aircraft Antenna Systems and Frequencies]({{< relref "/element-3/kt-72-aircraft-antenna-systems-and-frequencies.md" >}}).
+Because aircraft cockpit compasses and runway headings align with Earth's magnetic field, VOR bearings and courses are referenced strictly to **Magnetic north** {{< q "3-69K1" >}} rather than true north. Imagine 360 magnetic bearing lines radiating outward like spokes from the station antenna; each outgoing course line is called a **radial** {{< q "3-69K4" >}}, so an aircraft positioned due east of a VOR sits on the `090°` radial regardless of which way its nose points.
+
+Ground-based VOR transmitters operate in the VHF navigation band from **108.00 MHz to 117.95 MHz** {{< q "3-69K3" >}}. Across the lower slice ($108.00\text{–}111.95\text{ MHz}$), even-tenth frequencies (`108.2`, `108.4`, `110.6 MHz`) serve VORs while odd-tenth channels are reserved for [ILS Localizers]({{< relref "/element-3/kt-70-instrument-landing-system-ils.md" >}}). From $112.00\text{–}117.95\text{ MHz}$, every channel serves VORs, sitting directly below the VHF air-ground voice communications band detailed in [Aircraft Antenna Systems and Frequencies]({{< relref "/element-3/kt-72-aircraft-antenna-systems-and-frequencies.md" >}}).
 
 {{< diagram src="diagrams/e3-kt69/vor-phase-radials.svg" caption="VOR compass rose showing 30 RPS rotating variable signal and cardinal phase differences relative to Magnetic North (3-69K1–3-69K6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Rotation Rate Units:** The variable-phase signal rotates at **30 revolutions per second** {{< q "3-69K2" >}} (not 1,800 per second, which confuses RPM with RPS).
-- **Magnetic North Reference:** VOR stations and zero-phase synchronization align to **Magnetic north** ($360^\circ$ magnetic bearing) rather than true north {{< q "3-69K1" >}} {{< q "3-69K5" >}}.
-- **Azimuth vs. Distance:** VOR phase comparison measures **azimuth position** (compass direction) {{< q "3-69K6" >}}, whereas DME measures slant-range distance.
-- **VHF Frequency Band:** Ground VOR stations operate in VHF from **108.00 MHz to 117.95 MHz** (MHz, not kHz) {{< q "3-69K3" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| VOR compass reference | Aligned to Magnetic north, not true north | {{< q "3-69K1" >}} |
+| Variable-signal sweep rate | Rotates at 30 revolutions per second (1,800 RPM) | {{< q "3-69K2" >}} |
+| VOR frequency band | VHF: 108.00 MHz to 117.95 MHz | {{< q "3-69K3" >}} |
+| Outgoing bearing lines | Spokes radiating outward are called radials | {{< q "3-69K4" >}} |
+| Zero-phase alignment | Variable and reference signals match at $360^\circ$ magnetic north | {{< q "3-69K5" >}} |
+| Navigation parameter | Phase difference between two AC voltages yields azimuth | {{< q "3-69K6" >}} |
 
 {{< pool-quiz >}}

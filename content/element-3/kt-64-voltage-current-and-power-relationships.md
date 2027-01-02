@@ -32,52 +32,47 @@ Conversely, alternating electric charge accumulates at the open ends on each hal
 | **Center Feedpoint** | **Maximum** | **Minimum** | Low (~$73\ \Omega$ in free space) |
 | **Outer Wire Ends (Tips)** | **Minimum** (near zero) | **Maximum** (RF burn hazard) | Very High (~$2{,}000\text{–}4{,}000\ \Omega$) |
 
-At the ends of a half-wave antenna, therefore, **maximum voltage and minimum current** exist compared to the rest of the element {{< q "3-64J4" >}}.
+At the ends of a half-wave antenna, therefore, maximum voltage and minimum current exist compared to the rest of the element {{< q "3-64J4" >}}.
 
-### Receiving Antenna Induced Voltage
-On receive, a passing electromagnetic wave's electric field (measured in microvolts per meter, $\mu\text{V/m}$) drives free electrons along the conductor. Doubling the field strength doubles the induced voltage across the terminals—induced terminal voltage scales directly with **received field strength** {{< q "3-64J2" >}}.
+## The Receive Side: Reciprocity and Induced Voltage
 
-## Standing Wave Ratio (SWR), Forward/Reflected Power, and Bench Calculations
+Antennas obey reciprocity: the same physical dipole geometry that radiates energy on transmit captures energy on receive. As a passing electromagnetic wave's electric field (measured in microvolts per meter, $\mu\text{V/m}$) sweeps past the conductor, it drives free electrons back and forth to develop an AC voltage at the feedpoint. Doubling the electric field doubles the terminal voltage, so induced voltage on a receiving antenna scales directly with received field strength {{< q "3-64J2" >}}.
 
-### 1. Best Possible Standing Wave Ratio (SWR)
-When a load impedance matches the transmission line's characteristic impedance ($Z_L = Z_0$, such as a $50\ \Omega$ antenna on $50\ \Omega$ coax), no power reflects toward the transmitter and voltage and current amplitudes remain uniform along the line. That ideal match corresponds to an SWR of **$1:1$**, which represents the **best standing wave ratio** {{< q "3-64J3" >}}; ratios such as `1:1.5`, `1:3`, or `1:4` (often written `1.5:1`, `3:1`, or `4:1`) indicate progressively greater mismatches.
+## Impedance Match & Power Balance
 
-### 2. Net Radiated Power With Reflected Power
-When an impedance mismatch exists between a transmitter and an antenna, a directional RF wattmeter reads both **forward power ($P_{\text{fwd}}$)** traveling toward the antenna and **reflected power ($P_{\text{ref}}$)** returning toward the transmitter. Neglecting feedline attenuation, the net RF power accepted and radiated by the antenna is their difference:
+When a load impedance matches a transmission line's characteristic impedance ($Z_L = Z_0$, such as a $50\ \Omega$ antenna on $50\ \Omega$ coax), no energy reflects toward the transmitter and voltage and current amplitudes remain uniform along the line. That ideal match corresponds to an SWR of **$1:1$**, the best standing wave ratio {{< q "3-64J3" >}}; higher ratios such as `1.5:1`, `3:1`, or `4:1` indicate progressively greater mismatches.
 
-$$P_{\text{radiated}} = P_{\text{forward}} - P_{\text{reflected}}$$
+When a mismatch does exist, a directional RF wattmeter reads both forward power ($P_{\text{fwd}}$) traveling toward the antenna and reflected power ($P_{\text{ref}}$) returning toward the transmitter. Neglecting feedline attenuation, the net RF power accepted and radiated by the antenna is their difference ($P_{\text{radiated}} = P_{\text{forward}} - P_{\text{reflected}}$). For example, if a $30\text{-watt}$ transmitter feeds a mismatched antenna that reflects $5\text{ watts}$ back down the line:
 
-**Worked Example:** If a $30\text{-watt}$ transmitter feeds a mismatched antenna that reflects $5\text{ watts}$ back down the line, the net radiated power is:
 $$P_{\text{radiated}} = 30\text{ W} - 5\text{ W} = \mathbf{25\text{ watts}}$$ {{< q "3-64J6" >}}
 
-### 3. RF Current on a Transmission Line
-Analogous to DC power ($P = I^2 R$), the RMS RF current on a matched transmission line of characteristic impedance $Z_0$ carrying RF power $P$ is:
+On a matched line of characteristic impedance $Z_0$ carrying RF power $P$, RMS current follows the RF equivalent of DC power ($P = I^2 R$):
 
 $$I = \sqrt{\frac{P}{Z_0}}$$
 
-**Worked Example:** For a **$52\ \Omega$** coaxial line carrying an input power of **$1{,}872\text{ watts}$**, the RF line current is:
+For a $52\ \Omega$ coaxial line carrying $1{,}872\text{ watts}$ of input power, the RF line current is:
+
 $$I = \sqrt{\frac{1{,}872\text{ W}}{52\ \Omega}} = \sqrt{36} = \mathbf{6\text{ amps}}$$ {{< q "3-64J1" >}}
 
-### 4. Harmonic Attenuation in Decibels
-Decibels express power ratios logarithmically via $\text{dB} = 10 \log_{10}(P_1 / P_2)$. Powers of 10 convert directly without a calculator:
-- Ratio of $10:1$ ($10^1$) $= \mathbf{10\text{ dB}}$
-- Ratio of $100:1$ ($10^2$) $= \mathbf{20\text{ dB}}$
-- Ratio of $1{,}000:1$ ($10^3$) $= \mathbf{30\text{ dB}}$
-- Ratio of $10{,}000:1$ ($10^4$) $= \mathbf{40\text{ dB}}$
+## Spectral Purity in Decibels
 
-**Worked Example:** Suppose an antenna radiates a **$500\text{-watt}$** fundamental signal alongside a **$0.5\text{-watt}$** second harmonic. To find the harmonic attenuation:
-1. Compute the power ratio:
-   $$\frac{P_{\text{primary}}}{P_{\text{2nd}}} = \frac{500\text{ W}}{0.5\text{ W}} = 1{,}000 = 10^3$$
-2. Convert to decibels:
-   $$\text{Attenuation} = 10 \log_{10}(1{,}000) = 10 \times 3 = \mathbf{30\text{ dB}}$$ {{< q "3-64J5" >}}
+Beyond moving carrier power to the antenna, commercial stations must suppress unwanted harmonics. Decibels express power ratios logarithmically via $\text{dB} = 10 \log_{10}(P_1 / P_2)$, so powers of 10 convert directly without a calculator: $10:1 = 10\text{ dB}$, $100:1 = 20\text{ dB}$, $1{,}000:1 = 30\text{ dB}$, and $10{,}000:1 = 40\text{ dB}$.
+
+If an antenna radiates a $500\text{-watt}$ fundamental alongside a $0.5\text{-watt}$ second harmonic, the power ratio is $500 / 0.5 = 1{,}000 = 10^3$, giving a harmonic attenuation of:
+
+$$\text{Attenuation} = 10 \log_{10}(1{,}000) = 10 \times 3 = \mathbf{30\text{ dB}}$$ {{< q "3-64J5" >}}
 
 {{< diagram src="diagrams/e3-kt64/halfwave-vi-and-swr-power.svg" caption="Half-wave dipole voltage and current standing-wave curves alongside worked line current, SWR/net power, and harmonic attenuation examples (3-64J1–3-64J6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Ends vs. center of a half-wave dipole:** At the open ends, current drops to a **minimum** and voltage peaks at a **maximum** {{< q "3-64J4" >}}.
-- **Induced receiving voltage:** Terminal voltage on a receiving antenna tracks **received field strength** directly in proportion {{< q "3-64J2" >}}.
-- **Best SWR and net power:** A **$1:1$** ratio represents the ideal impedance match {{< q "3-64J3" >}}; subtract reflected power from forward power ($30\text{ W} - 5\text{ W} = 25\text{ W}$) rather than adding them {{< q "3-64J6" >}}.
-- **Line current and harmonic dB:** Use $I = \sqrt{P/Z_0}$ for line current ($6\text{ A}$ for $1{,}872\text{ W}$ on $52\ \Omega$) {{< q "3-64J1" >}}, and count the zeros in a power-of-10 ratio ($500 / 0.5 = 1{,}000 \implies 30\text{ dB}$) {{< q "3-64J5" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| RF line current | $I = \sqrt{P/Z_0} = \sqrt{1{,}872 / 52} = 6\text{ A}$ | {{< q "3-64J1" >}} |
+| Receiving induced voltage | Proportional to received field strength ($\mu\text{V/m}$) | {{< q "3-64J2" >}} |
+| Best SWR | Ideal matched line gives a $1:1$ standing wave ratio | {{< q "3-64J3" >}} |
+| Half-wave dipole ends | Maximum RF voltage, minimum RF current | {{< q "3-64J4" >}} |
+| Harmonic attenuation in dB | $500\text{ W} / 0.5\text{ W} = 1{,}000 \implies 30\text{ dB}$ | {{< q "3-64J5" >}} |
+| Net radiated power | Subtract reflected from forward: $30\text{ W} - 5\text{ W} = 25\text{ W}$ | {{< q "3-64J6" >}} |
 
 {{< pool-quiz >}}

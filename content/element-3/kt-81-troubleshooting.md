@@ -19,42 +19,38 @@ sources:
   - "Original engineering synthesis (public-domain marine SSB/DSC troubleshooting, RF EMI bypassing, and modern transceiver diagnostics)"
 ---
 
-Practical field troubleshooting brings circuit diagrams ([Schematics]({{< relref "/element-3/kt-32-schematics.md" >}})), bench meters ([Test Equipment]({{< relref "/element-3/kt-75-test-equipment.md" >}})), and safe hardware intervention ([Repair Procedures]({{< relref "/element-3/kt-79-repair-procedures.md" >}})) together on real service calls. Six common commercial scenarios illustrate how symptoms map to root causes: diagnosing a **marine SSB transmitter emitting steady RF without voice**, suppressing **RF interference in a building elevator tachometer**, **programming portable and mobile radios**, running a **quick health check on a Software-Defined Transceiver**, verifying **GPS-to-DSC NMEA wiring** without triggering a false Coast Guard distress alert, and activating **DSC emergency calling via an MMSI**.
+Practical field troubleshooting brings circuit diagrams ([Schematics]({{< relref "/element-3/kt-32-schematics.md" >}})), bench meters ([Test Equipment]({{< relref "/element-3/kt-75-test-equipment.md" >}})), and safe rework ([Repair Procedures]({{< relref "/element-3/kt-79-repair-procedures.md" >}})) together on live service calls. Commercial faults typically fall into three diagnostic families: RF hardware defects, digital configuration checks, and marine DSC commissioning.
 
-## 1. Diagnosing Carrier Leak on a Marine SSB Transmitter
+## RF & Hardware Faults
 
-A healthy Single-Sideband Suppressed-Carrier (SSB, `J3E`) transceiver cancels its carrier inside a balanced modulator, so squeezing the Push-To-Talk (PTT) microphone switch in a quiet cabin without speaking produces **zero watts** on an RF wattmeter—output power rises only in proportion to spoken syllables.
+When a transmitter misbehaves or disrupts nearby building systems, check the RF path first. A healthy single-sideband suppressed-carrier (`J3E`) transceiver cancels its carrier inside a balanced modulator, so squeezing PTT in a quiet cabin produces zero watts—output rises only with spoken syllables. Seeing a **steady 75 watts** on a 150-watt marine HF SSB transmitter with no voice modulation points straight to a fault allowing an **unmodulated carrier** to leak through {{< q "3-81L1" >}}.
 
-If keying a $150\text{-watt}$ marine SSB HF transceiver with no voice modulation immediately produces a **steady $75\text{ watts}$**, the balanced modulator has drifted out of balance or a carrier-insertion fault is feeding an unmodulated carrier into the linear amplifier. Accordingly, **a steady output of 75 watts when keying a 150-watt marine SSB HF transceiver indicates a defect in the system causing the carrier to be transmitted** {{< q "3-81L1" >}}.
+Stray RF can also cause trouble outside the radio cabinet. Near rooftop repeaters or high-power dispatch stations, VHF/UHF energy can couple into an **elevator tachometer** feedback circuit, where semiconductor junctions rectify the RF into a spurious DC offset that upsets motor speed. Bridging the motor/tachometer leads with a compact **0.01 µF ceramic** bypass capacitor {{< q "3-81L2" >}} shunts VHF RF to ground (ideal $X_C \approx 0.1\ \Omega$ at 150 MHz with short leads) while leaving low-frequency tachometer signals undisturbed. A bulky $200\ \mu\text{F}$ electrolytic capacitor would load down the control signal and exhibits excessive internal inductance at VHF.
 
-## 2. Curing RF Interference in Sensitive Building Equipment
+## Digital Configuration & Diagnostics
 
-When a rooftop repeater or high-power dispatch base station operates in an office tower, stray VHF/UHF RF energy can couple into nearby analog building controls—such as an **elevator motor/tachometer speed feedback circuit**—where semiconductor junctions rectify the stray RF into a spurious DC offset that disrupts elevator speed control.
+Software-controlled radios shift much of routine service from screwdrivers to diagnostic menus and serial cables. To load frequencies, CTCSS/DCS tones, scan lists, and power limits into fleet portable and mobile transceivers, field technicians routinely connect them to a **laptop computer** {{< q "3-81L3" >}} running manufacturer programming software.
 
-Shunting high-frequency RF energy out of low-frequency tachometer wiring without disturbing normal control signals calls for a small non-polarized ceramic **RF bypass capacitor** across the affected leads:
-- A compact **$0.01\ \mu\text{F}$ ceramic disc capacitor** has low lead inductance and presents a low-reactance RF path (ideal $X_C \approx 0.1\ \Omega$ at 150 MHz with short leads) while appearing open to the elevator's low-frequency tachometer signal.
-- By contrast, a bulky $200\ \mu\text{F}$ electrolytic capacitor would load down the tachometer signal itself and exhibits high internal inductance (ESL) that renders it ineffective at VHF.
+On a modern **software-defined transceiver**, verifying basic operational health takes seconds rather than a full bench tear-down: running the radio's **built-in self-test (BIST)** {{< q "3-81L4" >}} checks PLL lock, internal supply rails, DSP/memory checksums, and RF loopback paths automatically.
 
-Therefore, **a common potential fix when a building's elevator tachometer experiences interference from a nearby radio system is to add a .01 µF capacitor across the motor/tachometer leads** {{< q "3-81L2" >}}.
+## Marine DSC Commissioning
 
-## 3. Modern Radio Programming and SDR Built-In Self-Test (BIST)
+Out of the box, a marine VHF transceiver's **Digital Selective Calling (DSC)** emergency distress feature on Channel 70 ($156.525\text{ MHz}$) remains locked until a registered **9-digit MMSI** (*Maritime Mobile Service Identity*) is programmed into memory {{< q "3-81L6" >}}.
 
-* **Field Programming Portable and Mobile Radios:** Commercial field technicians connect a programming cable (or wireless link) to configure frequencies, CTCSS/DCS tones, scan lists, and power limits using manufacturer CPS software. Specifically, **technicians routinely program portable and mobile radios with a laptop computer** {{< q "3-81L3" >}}.
-* **Quick Health Evaluation of a Software-Defined Transceiver:** Commercial SDR transceivers include microprocessor-controlled **Built-In Self-Test (BIST)** diagnostics that verify PLL lock, internal power supply rails, DSP/memory checksums, and RF loopback paths within seconds. Consequently, **in a software-defined transceiver, the best way to make a quick overall evaluation of the radio's operational condition is to use the built-in self-test feature** {{< q "3-81L4" >}}.
-
-## 4. Commissioning Marine VHF DSC Radios: GPS Verification and MMSI Activation
-
-Marine VHF transceivers incorporate **Digital Selective Calling (DSC)** on Channel 70 ($156.525\text{ MHz}$), enabling a vessel in distress to transmit an automated digital alert containing its identity and GPS coordinates when the protected red *Distress* button is activated. Two commissioning checks apply to every vessel installation:
-
-1. **Activating DSC Emergency Signaling:** Out of the box, a marine VHF radio's DSC emergency distress function remains locked out until the vessel's unique **9-digit Maritime Mobile Service Identity (MMSI)**—registered with the FCC or an authorized U.S. agent—is stored in memory. Thus, **to activate the DSC emergency signaling function on a marine VHF, you must input a registered 9-digit MMSI** {{< q "3-81L6" >}}.
-2. **Verifying GPS NMEA Connection Safely:** After connecting the vessel's GPS NMEA 0183 or NMEA 2000 output to the marine VHF radio, *never* press and hold the red distress button to test the link, as doing so transmits a live Coast Guard Search-and-Rescue false alert. Instead, **an installer verifies a correct GPS sentence to a marine DSC VHF radio by looking for latitude and longitude on the display** {{< q "3-81L5" >}}.
+After entering the MMSI and wiring the vessel's GPS feed over NMEA 0183 or NMEA 2000, confirm position data strictly by reading **latitude and longitude** on the radio's display {{< q "3-81L5" >}}—never press the red distress button for an installation test. *(See [VHF]({{< relref "/element-3/kt-85-vhf.md" >}}) for the full marine VHF Channel 70 and NMEA display-verification procedure.)*
 
 {{< diagram src="diagrams/e3-kt81/field-troubleshooting-scenarios.svg" caption="Field troubleshooting playbook: SSB carrier leak fault, .01 µF EMI bypass capacitor, laptop programming, SDR self-test, DSC GPS check, and MMSI activation (3-81L1–3-81L6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Testing DSC GPS Input Safely:** Confirm NMEA reception by **looking for latitude and longitude on the display**—never press the distress button for a routine installation test {{< q "3-81L5" >}}.
-- **Activating DSC:** A radio can send a DSC alert without a GPS fix (transmitting "no position"), but DSC emergency signaling cannot be activated without **inputting a registered 9-digit MMSI** {{< q "3-81L6" >}}.
-- **Elevator EMI Bypass Value:** Use **`.01 µF`** (RF ceramic bypass) across the motor/tachometer leads rather than `200 µF` (audio/power electrolytic) {{< q "3-81L2" >}}.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| SSB steady 75 W (no audio) | Fault transmitting an **unmodulated carrier** | {{< q "3-81L1" >}} |
+| Elevator tachometer EMI | Add **.01 µF ceramic** bypass across leads (not 200 µF) | {{< q "3-81L2" >}} |
+| Fleet radio programming | Routine configuration via **laptop computer** | {{< q "3-81L3" >}} |
+| SDR quick health check | Run the **built-in self-test** (BIST) | {{< q "3-81L4" >}} |
+| DSC GPS verification | Check display for **latitude and longitude** (cross-ref KT 85) | {{< q "3-81L5" >}} |
+| Activating DSC distress | Enter registered **9-digit MMSI** | {{< q "3-81L6" >}} |
 
 {{< pool-quiz >}}
+
