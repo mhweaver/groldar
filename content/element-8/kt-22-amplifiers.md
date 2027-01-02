@@ -58,7 +58,7 @@ Applying $10 \log_{10}$ by mistake yields $60\text{ dB}$, which applies only to 
 ### AGC and IAGC Gain-Control Span
 **Automatic Gain Control (AGC)** regulates overall receiver gain across gradual signal changes, while **Instantaneous Automatic Gain Control (IAGC)** reacts within microseconds on a pulse-by-pulse basis inside the IF stages to suppress extended patches of rain or land clutter without erasing real ships inside them (working alongside the range-timed suppression of [Sensitivity Time Control (STC)]({{< relref "/element-8/kt-25-sea-clutter-stc.md" >}})). **In a RADAR receiver, AGC and IAGC typically vary gain between 20 and 40 dB** {{< q "8-22C6" >}}.
 
-{{< diagram src="diagrams/e8-kt22/radar-if-strip-bw-and-log-gain.svg" caption="Marine RADAR 30/60 MHz IF amplifier strip showing 120 dB gain math (8-22C6), AGC/IAGC 20–40 dB span (8-22C5), overcoupling warning (8-22C1), adaptive bandwidth (8-22C3), and log-IF dynamic range (8-22C4)." >}}
+{{< diagram src="diagrams/e8-kt22/radar-if-strip-bw-and-log-gain.svg" caption="Marine RADAR 30/60 MHz IF amplifier strip showing 120 dB gain math (8-22C5), AGC/IAGC 20–40 dB span (8-22C6), overcoupling warning (8-22C1), adaptive bandwidth (8-22C3), and log-IF dynamic range (8-22C4)." >}}
 
 ## Quick Exam Checkpoints
 

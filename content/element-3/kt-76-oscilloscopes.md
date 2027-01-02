@@ -33,7 +33,7 @@ Inside a cathode-ray or digital oscilloscope, two orthogonal channels drive the 
 - **Vertical Deflection Channel (Y-axis — Voltage):** Incoming signals pass through an input attenuator and high-speed **vertical amplifier**. Because this amplifier handles the full RF or fast digital input signal directly, **the vertical amplifier stage determines the maximum frequency response of an oscilloscope** {{< q "3-76L3" >}} (commonly specified as the scope's $-3\text{ dB}$ analog bandwidth, such as $100\text{ MHz}$ or $500\text{ MHz}$).
 - **Horizontal Sweep Channel (X-axis — Time):** A calibrated **sweep oscillator** (time-base generator) sweeps the trace smoothly left to right at calibrated microseconds or nanoseconds per division, synchronized by trigger circuitry so repetitive waves hold steady on screen.
 
-Across both axes, **the factors that limit the accuracy, frequency response, and stability of an oscilloscope are sweep oscillator quality and deflection amplifier bandwidth** {{< q "3-76L4" >}}.
+Across both axes, **the factors that limit the accuracy, frequency response, and stability of an oscilloscope are sweep oscillator quality and deflection amplifier bandwidth** {{< q "3-76L4" >}}. *(By contrast, the voltage increments printed on the tube-face graticule and the deflection amplifier's output impedance do not set the instrument's overall bandwidth or time-base stability.)*
 
 ## Time Domain vs. Frequency Domain — And What an Oscilloscope Measures
 

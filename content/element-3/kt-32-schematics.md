@@ -37,24 +37,31 @@ An **inverting summing amplifier** feeds two or more DC input voltages ($V_1, V_
 
 $$V_{\text{out}} = -R_f \left( \frac{V_1}{R_1} + \frac{V_2}{R_2} + \dots \right)$$
 
-Applying this relationship to **Figure 3D7** gives two immediate checks:
-1. **Polarity:** Positive DC voltages applied to an *inverting* summing amplifier always yield a **negative** output voltage.
-2. **Magnitude:** Computing the weighted sum across the resistors in **Figure 3D7** yields a combined output voltage of **$-5.5\text{ V}$** {{< q "3-32D1" >}}.
+Applying this relationship to **Figure 3D7** gives a straightforward calculation:
+- All three input resistors are $R_1 = R_2 = R_3 = 10\text{ k}\Omega$ and the feedback resistor is $R_f = 100\text{ k}\Omega$, giving each channel an inverting gain of $-\frac{100\text{ k}\Omega}{10\text{ k}\Omega} = -10$.
+- The three positive DC inputs are $V_1 = 100\text{ mV}$, $V_2 = 200\text{ mV}$, and $V_3 = 250\text{ mV}$ (totaling $550\text{ mV} = 0.55\text{ V}$).
 
-{{< diagram src="figures/element3/fig-3d7.png" caption="Official FCC Figure 3D7: Inverting DC summing op-amp yielding −5.5 V at the output (3-32D2)." >}}
+$$V_{\text{out}} = -\frac{100\text{ k}\Omega}{10\text{ k}\Omega}\,(0.100\text{ V} + 0.200\text{ V} + 0.250\text{ V}) = -10 \times 0.550\text{ V} = \mathbf{-5.5\text{ V}}$$ {{< q "3-32D1" >}}
+
+{{< diagram src="figures/element3/fig-3d7.png" caption="Official FCC Figure 3D7: Inverting DC summing op-amp yielding −5.5 V at the output (3-32D1)." >}}
 
 ## 3. Figure 3D8 — Tracing Current in a Lamp & Diode Network
 
-**Figure 3D8** presents a DC voltage source connected to a network of nine numbered indicator lamps (`1` through `9`) interconnected with steering [diodes]({{< relref "/element-3/kt-24-diodes.md" >}}).
+**Figure 3D8** presents a DC voltage source connected to a network of nine numbered indicator lamps (`LP-1` through `LP-9`) interconnected with steering [diodes]({{< relref "/element-3/kt-24-diodes.md" >}}).
 
-To trace a lamp-and-diode schematic systematically:
-1. Start at the **positive (`+`) battery terminal** (using conventional current flow, which moves *in the direction of the diode triangle arrow*, from anode to cathode) and trace every continuous path back to the **negative (`-`) terminal**.
-2. Any branch blocked by a **reverse-biased diode** (arrow pointing *against* conventional current) carries zero current, leaving lamps solely in that blocked branch dark.
-3. Watch for **bypass paths**: if a direct wire or forward-biased diode parallels a lamp, current bypasses the lamp and it stays dark.
+To trace a lamp-and-diode schematic systematically, start at the **positive (`+`) battery terminal** (using conventional current flow, which moves *in the direction of the diode triangle arrow*, from anode to cathode) and trace every continuous path back to the **negative (`−`) terminal**:
+- **Left side from `+`:**
+  - **`LP-4` (lit):** Current flows down through `LP-4` and through the forward-biased diode pointing down to the `−` rail.
+  - **`LP-3` and `LP-2` (lit):** Current flows left through `LP-3`, down through `LP-2`, and right through the forward-biased lower-left diode pointing toward the `−` terminal.
+  - **`LP-1` (dark):** The upper-left diode points *right* (against conventional current flowing outward from `LP-3`), blocking the only entry path from `+` into `LP-1`.
+- **Right side from `+`:**
+  - **`LP-7` and `LP-8` (lit):** Current flows right through `LP-7`, down through `LP-8`, and left through the forward-biased lower-right diode pointing toward the `−` terminal.
+  - **`LP-6` (dark):** The vertical diode directly beneath `LP-6` points *upward*, blocking conventional current from reaching `−` through `LP-6`.
+  - **`LP-9` (dark):** The upper-right diode points *left* (blocking current flowing outward from `+` through `LP-7` into `LP-9`), and the lower-right return diode points left toward `−`.
 
-Tracing all active conductive loops in **Figure 3D8** shows that **lamps 2, 3, 4, 7, and 8 are lit** {{< q "3-32D2" >}}, while lamps 1, 5, 6, and 9 remain dark behind reverse-biased diodes or open/bypassed branches.
+*(Note on `LP-5`: In the printed schematic, the horizontal diode between the `LP-5`/`LP-6` node and the bottom of `LP-8` actually points rightward toward the lower-right return rail, which would also provide a forward-biased path for `LP-5` in real hardware. In the 2009 FCC question pool, however, every option that lists `LP-5` also wrongly includes a blocked lamp such as `LP-1` or `LP-6`.)* Accordingly, the official pool answer identifies **lamps 2, 3, 4, 7, and 8 as lit** {{< q "3-32D2" >}}.
 
-{{< diagram src="figures/element3/fig-3d8.png" caption="Official FCC Figure 3D8: DC lamp and diode current-tracing network used to determine which lamps illuminate (3-32D3)." >}}
+{{< diagram src="figures/element3/fig-3d8.png" caption="Official FCC Figure 3D8: DC lamp and diode current-tracing network used to determine which lamps illuminate (3-32D2)." >}}
 
 ## 4. Figure 3D9 — Auditing a Linear Regulated Power Supply
 
@@ -74,23 +81,30 @@ Every component in **Figure 3D9** passes all four checks, meaning **there is no 
 
 When a clean square wave drives a passive resistor-capacitor (RC) network, the output waveform depends on **which component the output is measured across** and how the RC time constant ($\tau = RC$) compares to the pulse width:
 
-* **RC Differentiator (Series Capacitor, Shunt Resistor — Output taken across `R`):** Acts as a *high-pass* filter. Only the abrupt rising and falling edges of the square wave pass through the capacitor; once the capacitor charges, output across `R` decays exponentially back toward zero, producing **sharp alternating positive and negative spikes** at every square-wave transition.
-* **RC Integrator (Series Resistor, Shunt Capacitor — Output taken across `C`):** Acts as a *low-pass* filter. Because capacitor voltage cannot change instantaneously, the output across `C` rounds off the square corners into **exponentially rising and falling ramps** (charging and discharging curves).
+* **RC Differentiator (Series Capacitor, Shunt Resistor — Output taken across `R`):** Acts as a *high-pass* filter. Only the abrupt rising and falling edges pass through the capacitor; once it charges, output across `R` decays back toward zero, producing **sharp alternating positive and negative spikes** (shown in distractor trace `4`).
+* **RC Integrator (Series Resistor, Shunt Capacitor — Output taken across `C`):** Acts as a *low-pass* filter. Because capacitor voltage cannot change instantaneously, the output rises on a **concave-down exponential charging curve** toward the high level and falls on a **concave-up exponential discharging curve** back toward zero.
 
-Applying these RC waveshaping rules to **Figure 3D10** with a square-wave input identifies **waveform `3`** as the expected output {{< q "3-32D5" >}}.
+**Figure 3D10** explicitly shows a series resistor and shunt capacitor—an **RC integrator**—driven by a square wave:
+- Trace `1` is a barely rounded square wave (very short $\tau$).
+- Trace `2` bends the wrong way (concave-up on the rising edge instead of slowing as it approaches the peak).
+- Trace `3` shows the true exponential integrator shape: rapid initial rise tapering off into a rounded peak, followed by a rapid initial drop tapering off toward zero.
+- Trace `4` shows bipolar spikes from a differentiator.
 
-{{< diagram src="figures/element3/fig-3d10.png" caption="Official FCC Figure 3D10: RC waveshaping network with square-wave input producing Output 3 (3-32D5)." >}}
+Therefore, **Figure 3D10** produces **waveform `3`** {{< q "3-32D5" >}}.
+
+{{< diagram src="figures/element3/fig-3d10.png" caption="Official FCC Figure 3D10: RC integrator network with square-wave input producing Output 3 (3-32D5)." >}}
 
 ## 6. Figure 3D11 — Diode Waveform Shaping With a Pure AC Sine Input
 
-When a pure AC sine wave enters a diode circuit, trace both half-cycles individually (an ideal diode conducts when anode voltage exceeds cathode voltage and blocks when reverse-biased):
-- **Series Diode (Half-Wave Rectifier):** Passes only the positive (or negative, if reversed) half-cycles and clips the opposite half flat at zero volts.
-- **Full-Wave Bridge / Center-Tapped Rectifier:** Flips the negative half-cycles upward so every half-cycle appears as a positive pulse.
-- **Shunt Clipper / Clamper:** Limits amplitude at a diode/bias threshold or shifts the AC wave onto a DC offset.
+When a pure AC sine wave enters a diode circuit, trace both half-cycles individually (a silicon diode conducts when anode voltage exceeds cathode voltage by roughly $0.7\text{ V}$ and acts as an open circuit when reverse-biased):
+- **Figure 3D11** uses a **series input resistor** feeding a **shunt diode pointing downward** (anode connected to the output terminal, cathode connected to the bottom return line):
+  - **Positive half-cycle:** The diode is **forward-biased**, clamping the positive output flat at its small forward voltage drop (just above $0\text{ V}$, while the series resistor drops the remaining input voltage).
+  - **Negative half-cycle:** The diode is **reverse-biased** (open circuit), so the full negative sine half-cycle passes unchanged to the output.
+- Comparing the four traces: `1` is an unclipped sine wave, **`2` clips the positive peaks flat while passing the full negative half-cycles**, `3` shows a reversed diode clipping the negative half-cycles, and `4` shows back-to-back antiparallel diodes clipping both peaks.
 
-Tracing the diode orientation in **Figure 3D11** with a pure AC sine-wave input produces oscilloscope display **waveform `2`** {{< q "3-32D6" >}}.
+Thus, **Figure 3D11** produces oscilloscope display **waveform `2`** {{< q "3-32D6" >}}.
 
-{{< diagram src="figures/element3/fig-3d11.png" caption="Official FCC Figure 3D11: Diode rectifier/clipper network with pure AC sine input producing Output 2 (3-32D6)." >}}
+{{< diagram src="figures/element3/fig-3d11.png" caption="Official FCC Figure 3D11: Shunt diode positive clipper with pure AC sine input producing Output 2 (3-32D6)." >}}
 
 ## Quick Exam Checkpoints
 

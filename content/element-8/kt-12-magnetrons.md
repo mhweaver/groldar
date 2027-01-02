@@ -42,7 +42,7 @@ Because the magnetron's heater filament ties directly to the pulsed cathode, the
 
 1. **Where high voltage is applied:** High voltage is applied to the **cathode** of the magnetron {{< q "8-12B1" >}}.
 2. **Why negative voltage goes to the cathode:** Negative high voltage is applied to the magnetron cathode instead of positive voltage to the anode so the anode block can remain at ground potential for **safety reasons** {{< q "8-12B5" >}}.
-3. **Why the anode stays grounded:** Operating the magnetron's outer anode block at ground potential is standard practice for **safety purposes** {{< q "8-12B6" >}}.
+3. **Why the anode stays grounded:** Operating the magnetron's outer anode block at ground potential is standard practice for **safety purposes** {{< q "8-12B6" >}}—not for higher efficiency or greater peak-power ratings.
 
 ## Pulse Rise Time and Range Measurement Accuracy
 
@@ -51,7 +51,7 @@ When a marine radar times the round trip of a microwave pulse to calculate targe
 - If the magnetron output pulse snaps cleanly from zero to full peak power (**fast, steep rise time**), the leading edge of the returning echo is sharp and pins target range accurately on the display.
 - If the pulse has a sluggish, sloping **rise time** (caused by a failing cathode, weak modulator switch, or misshaped [pulse forming network]({{< relref "/element-8/kt-14-pulse-forming-networks-modulation.md" >}})), the starting instant of the echo blurs across tens of yards and degrades range accuracy.
 
-Therefore, among the magnetron output pulse parameters, **rise time** is what governs accurate range measurement {{< q "8-12B2" >}}. (By contrast, pulse *duration* determines minimum range and range resolution between two targets.)
+Therefore, among the magnetron output pulse parameters, **rise time** is what governs accurate range measurement {{< q "8-12B2" >}}. *(By contrast, pulse duration determines minimum range and range resolution between two targets, and trailing-edge **decay time** or pulse **amplitude** do not set the leading-edge timing used to measure range.)*
 
 {{< diagram src="diagrams/e8-kt12/magnetron-cutaway-and-risetime.svg" caption="Cavity magnetron cross-section showing grounded copper anode block (8-12B5, 8-12B6), negative HV cathode (8-12B1), external permanent magnet diode structure (8-12B3, 8-12B4), and fast versus slow pulse rise time affecting range accuracy (8-12B2)." >}}
 

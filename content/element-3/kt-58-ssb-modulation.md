@@ -24,12 +24,12 @@ Single-sideband suppressed-carrier (`J3E`) transmitters—operated in marine ser
 ## SSB Transmitter Block Diagram (Figure 3H17)
 
 **Figure 3H17** presents the classic filter-method **Single-Sideband (SSB) radio transmitter** block diagram with four numbered points (`1` through `4`):
-- **Carrier Oscillator (`1`)** and **Audio / Microphone Amplifier (`2`)** feed into the **Balanced Modulator** (`3`), generating a Double-Sideband Suppressed-Carrier (DSB-SC) IF signal.
-- Immediately downstream sits **Block `4`**—the signature **Sideband Filter (Crystal/Mechanical Bandpass Filter)** (and subsequent linear stages) that characterizes an SSB transmitter.
+- **Carrier Oscillator (`1`)** (crystal-controlled at $455\text{ kHz}$) and **Audio / Microphone Amplifier (`2`)** (feeding an unlabeled filter/shaping block) feed into the **Balanced Modulator (`3`)** (circle with an `×`), generating a Double-Sideband Suppressed-Carrier (DSB-SC) IF signal passed into the `I.F. AMP`.
+- Immediately downstream of the `I.F. AMP` sits **Block `4`**—a **transmit mixer (heterodyne frequency translator)**, also drawn as a circle with an `×`, which upconverts the $455\text{ kHz}$ SSB IF signal to the final RF transmit frequency before two linear RF amplifier stages and the antenna. Together, the crystal carrier oscillator, balanced modulator, IF stage, and heterodyne mixer feeding linear RF amplifiers identify the block diagram as an **SSB radio transmitter**.
 
 In **Figure 3H17**, block `4` indicates that the diagram represents an **SSB radio transmitter** {{< q "3-58H1" >}}, while block diagram symbol `2` marks the audio input where modulating speech intelligence is applied {{< q "3-58H2" >}}.
 
-{{< diagram src="figures/element3/fig-3h17.png" caption="Official FCC Figure 3H17: SSB radio transmitter block diagram. Block 2 is where audio intelligence is applied (3-58H2), and block 4 identifies the schematic as an SSB transmitter (3-58H1)." >}}
+{{< diagram src="figures/element3/fig-3h17.png" caption="Official FCC Figure 3H17: SSB radio transmitter block diagram. Symbol 2 marks where audio intelligence is applied (3-58H2), and mixer stage 4 identifies the heterodyne SSB transmitter chain (3-58H1)." >}}
 
 ## Verifying SSB Amplitude Linearity: The Two-Tone Test
 
@@ -39,7 +39,10 @@ Instead, bench technicians inject **two equal-amplitude, non-harmonically relate
 - **Healthy Linear SSB Transmitter:** Smooth, rounded crests and sharp, clean crossover valleys touching zero cleanly.
 - **Overdriven or Nonlinear Transmitter:** Rounded peaks flatten into squared-off plateaus ("flat-topping"), or zero crossovers blur, indicating intermodulation distortion and adjacent-channel splatter.
 
-Accordingly, a **two-tone audio-frequency sine wave** serves as the test input for checking the amplitude linearity of an SSB phone transmitter while observing its output on an oscilloscope {{< q "3-58H3" >}}. On the display, the two-tone test directly illustrates the **linearity of an SSB transmitter** {{< q "3-58H4" >}}. For accurate results, the test uses **two non-harmonically related audio signals** within the transmitter's modulation bandpass {{< q "3-58H6" >}}; harmonically related tones such as $1{,}000\text{ Hz}$ and $2{,}000\text{ Hz}$ would allow the second harmonic of the lower tone to coincide with the upper tone and obscure distortion products.
+Three key exam points summarize this test:
+- **Test Signal:** A **two-tone audio-frequency sine wave** is used to check the amplitude linearity of an SSB phone transmitter on an oscilloscope {{< q "3-58H3" >}}—not a single tone, whistle, or square wave (whose abrupt edges contain unwanted harmonics).
+- **What the Display Shows:** The oscilloscope pattern directly illustrates the **amplitude linearity of an SSB transmitter** {{< q "3-58H4" >}}.
+- **Required Tone Relationship:** Use **two non-harmonically related audio signals** inside the transmitter's modulation bandpass {{< q "3-58H6" >}}. Harmonically related tones (such as $1{,}000\text{ Hz}$ and $2{,}000\text{ Hz}$) allow the second harmonic of the lower tone to land on top of the upper tone, and two identical frequencies shifted by $90^\circ$ simply combine into a single steady sine wave—neither reveals amplifier distortion properly.
 
 {{< diagram src="diagrams/e3-kt58/ssb-two-tone-test.svg" caption="SSB two-tone linearity test oscilloscope patterns comparing a clean linear envelope with flat-topped overdriven distortion (3-58H3, 3-58H4, 3-58H6)." >}}
 

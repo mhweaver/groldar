@@ -36,10 +36,20 @@ Also called **Pulse-Duration Modulation (PDM)**, **PWM** holds every pulse at co
 - Positive voice peak $\rightarrow$ wide (long-duration) pulse.
 - Quiet or negative voice trough $\rightarrow$ narrow (short-duration) pulse.
 
-In a **pulse-width modulation** system, the modulating signal varies the **pulse duration** {{< q "3-59H2" >}}. Equivalently, any modulation scheme in which the modulating signal alters the duration of the transmitted pulse is **pulse-width modulation** {{< q "3-59H3" >}}. When voice is transmitted via PWM, a standard-amplitude pulse is varied in duration by an amount proportional to the instantaneous voice waveform {{< q "3-59H6" >}}.
+Three key exam points reinforce how PWM is defined:
+- **Modulated parameter:** In a **pulse-width modulation** system, the modulating signal varies the **pulse duration** {{< q "3-59H2" >}}.
+- **Term identification:** Any modulation scheme in which the modulating signal alters the duration of the transmitted pulse is **pulse-width modulation** {{< q "3-59H3" >}}.
+- **Voice application:** When voice is transmitted via PWM, a standard-amplitude pulse is varied in **duration** by an amount proportional to the instantaneous voice waveform {{< q "3-59H6" >}}.
 
 ### 2. Pulse-Position Modulation (PPM — Varying Pulse Time of Occurrence)
 **Pulse-position modulation (PPM)** keeps every pulse identical in both amplitude and fixed narrow duration—keeping average transmitter power low and uniform—and instead shifts the exact moment each pulse occurs slightly earlier or later relative to a reference clock. In a PPM system, the modulating signal varies **the time at which each pulse occurs** {{< q "3-59H5" >}}. This timing method is used in aircraft Mode C transponders to encode altitude and identification replies, as detailed in [ADF & Transponders]({{< relref "/element-3/kt-71-automatic-direction-finding-equipment-adf-transponders.md" >}}).
+
+| Method | What Varies With Modulation | What Remains Fixed |
+| :--- | :--- | :--- |
+| **PWM / PDM** (Pulse-Width / Duration) | **Pulse duration (width)** | Amplitude and repetition rate |
+| **PPM** (Pulse-Position) | **Time at which each pulse occurs** | Amplitude and pulse duration |
+| **PAM** (Pulse-Amplitude) | Pulse height (amplitude) | Duration and repetition rate |
+| **PFM** (Pulse-Frequency) | Repetition rate (pulses per second) | Amplitude and pulse duration |
 
 ### 3. Pulse-Code Modulation (PCM) With Time-Division Multiplex (TDM)
 In **Pulse-Code Modulation (PCM)**, an analog voice or sensor signal is sampled periodically (at least twice the highest audio frequency per the Nyquist criterion), quantized into binary numbers, and transmitted as digital pulses. To carry multiple separate voice conversations or telemetry streams over one RF channel, **Time-Division Multiplexing (TDM)** interleaves sequential time slots (`Ch 1 | Ch 2 | Ch 3 | Ch 4 | Ch 1 | ...`) one after another—complementing the digital coding schemes covered in [Coding and Multiplexing]({{< relref "/element-3/kt-83-coding-and-multiplexing.md" >}}).

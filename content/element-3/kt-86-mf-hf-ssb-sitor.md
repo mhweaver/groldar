@@ -26,7 +26,10 @@ Once a vessel sails more than 20 to 30 nautical miles offshore beyond VHF line-o
 
 ### Normal Voice-Testing Behavior Aboard a Vessel
 
-A 150-watt marine HF SSB transceiver draws only 1–2 amperes on standby, yet surges to **25–30 amperes** on loud speech peaks—reflecting the voice-driven envelope behavior of [SSB modulation]({{< relref "/element-3/kt-58-ssb-modulation.md" >}}). Because boat DC wiring runs through battery switches and distribution panels, each spoken word creates a brief voltage transient and a strong local RF field near the navigation station. Consequently, **voltage panel indicator lamps glowing or flickering with each syllable** is a common occurrence when voice-testing an SSB aboard a vessel {{< q "3-86N1" >}}. By contrast, the DC ammeter deflects upward rather than downward on speech peaks, and an automatic antenna tuner holds its stored match instead of re-cycling on every word.
+A 150-watt marine HF SSB transceiver draws only 1–2 amperes on standby, yet surges to **25–30 amperes** on loud speech peaks—reflecting the voice-driven envelope behavior of [SSB modulation]({{< relref "/element-3/kt-58-ssb-modulation.md" >}}). Because boat DC wiring runs through battery switches and distribution panels, those heavy current swings create brief voltage transients plus a strong local RF field near the navigation station:
+
+- **Normal indicator behavior:** **Voltage panel indicator lamps glowing or flickering with each syllable** is a common occurrence when voice-testing an SSB aboard a vessel {{< q "3-86N1" >}}, caused by DC bus voltage sag and/or local RF pickup.
+- **Why other symptoms are wrong:** The 25–30 A speech peaks cause a *noticeable* DC bus drop rather than minimal voltage drop; the DC ammeter deflects *upward* rather than downward on speech peaks; and an automatic antenna tuner holds its stored match instead of re-cycling on every word.
 
 ### Apparent Low Voltage on Transmit: The Blown Black Negative Fuse
 

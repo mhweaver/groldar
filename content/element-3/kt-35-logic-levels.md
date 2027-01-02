@@ -54,9 +54,19 @@ Three exam questions present combinational networks of standard positive-logic g
 
 Applying this method to the three official Element 3 schematics yields:
 
-1. **Figure 3E12 (Positive Logic):** Tracing the input levels through each stage gives **A is low, B is high, and C is high** {{< q "3-35E2" >}}.
-2. **Figure 3E13 (Positive Logic):** Tracing the input levels through each stage gives **A is high, B is high, and C is high** {{< q "3-35E3" >}}.
-3. **Figure 3E14 (Positive Logic):** Tracing the input levels through each stage gives **A is low, B is high, and C is high** {{< q "3-35E5" >}}.
+1. **Figure 3E12 (Positive Logic — Inputs: top `H`, bottom `L`):**
+   - Upper inverter flips `H → L`; upper `AND` gate receives `(L, L)` → **`A = Low`**.
+   - Lower inverter flips `L → H`; lower `AND` gate receives `(H, H)` → **`B = High`**.
+   - Final `OR` gate receives `(A=L, B=H)` → **`C = High`** {{< q "3-35E2" >}}.
+2. **Figure 3E13 (Positive Logic — Inputs: top `L`, bottom `H`):**
+   - Left `NAND` gate receives `(L, H)` → **`A = High`** (a `NAND` is only low when *both* inputs are high).
+   - Upper-right `NAND` gate receives `(L, A=H)` → **`B = High`**.
+   - Lower-right `NAND` gate receives `(A=H, H)` → **`Low`** (both inputs high).
+   - Final `NAND` gate receives `(B=H, Low)` → **`C = High`** {{< q "3-35E3" >}}.
+3. **Figure 3E14 (Positive Logic — Inputs: `H`, `OPEN`, `L`, `H`):**
+   - In standard positive-logic TTL, an unconnected (`OPEN`) input floats **High (`H`)**. Thus the top `XOR` gate receives `(H, H)` → **`A = Low`** (matching inputs give low).
+   - The bottom inverter flips `H → L`; the lower `NAND` gate receives `(L, L)` → **`B = High`**.
+   - The final `NAND` gate receives `(A=L, B=H)` → **`C = High`** {{< q "3-35E5" >}}.
 
 {{< diagram src="figures/element3/fig-3e12.png" caption="Official FCC Figure 3E12: Positive-logic multi-gate schematic tracing inputs to outputs A=Low, B=High, C=High (3-35E2)." >}}
 

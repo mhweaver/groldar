@@ -24,7 +24,7 @@ Geostationary satellites parked 22,200 miles over the equator cannot reach vesse
 
 ## The Iridium LEO Satellite Communications System
 
-Unlike geostationary maritime satellites covered in [INMARSAT Communications Systems-1]({{< relref "/element-3/kt-96-inmarsat-communications-systems-1.md" >}}), **Iridium** operates a constellation of 66 active cross-linked satellites across six near-polar orbital planes sweeping continuously from pole to pole. Because the spacecraft pass close to Earth, compact handheld transceivers can close the link reliably anywhere on the globe, including the Arctic and Antarctic.
+Unlike geostationary maritime satellites covered in [INMARSAT Communications Systems-1]({{< relref "/element-3/kt-96-inmarsat-communications-systems-1.md" >}}), **Iridium** operates a constellation of 66 active cross-linked satellites across six near-polar orbital planes ($\approx 86^\circ$ inclination), each completing an orbit roughly every **100 minutes** as it sweeps continuously from pole to pole. Because the spacecraft pass close to Earth, compact handheld transceivers can close the link reliably anywhere on the globe, including the Arctic and Antarctic.
 
 Four baseline Iridium specifications define the system in the Element 3 pool:
 

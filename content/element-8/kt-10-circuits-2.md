@@ -54,7 +54,7 @@ When **either input `A` or input `B` is held low** (`0 V`):
 
 Therefore, **in Fig. 8A6, with either A or B low, Q1 is saturated and Q2 is off** {{< q "8-10A3" >}}.
 
-{{< diagram src="figures/element8/fig-8a6.jpg" caption="Official FCC Figure 8A6: TTL multi-emitter NAND gate (Q1/Q2) showing input/output switching action (8-10A3, 8-10A4)." >}}
+{{< diagram src="figures/element8/fig-8a6.jpg" caption="Official FCC Figure 8A6: TTL multi-emitter NAND gate (Q1/Q2) showing input/output switching action (8-10A3)." >}}
 
 ## Figure 8A7 — LED Current-Limiting Series Resistor
 
@@ -62,7 +62,7 @@ In **Fig. 8A7**, a $5.0\text{ V}$ supply drives an LED (forward drop $V_{\text{L
 
 $$R_S = \frac{V_{\text{supply}} - V_{\text{LED}}}{I_{f(\max)}} = \frac{5.0\text{ V} - 1.9\text{ V}}{0.040\text{ A}} = \frac{3.1\text{ V}}{0.040\text{ A}} = 77.5\ \Omega \approx \mathbf{77\text{ ohms}}$$ {{< q "8-10A4" >}}
 
-{{< diagram src="figures/element8/fig-8a7.png" caption="Official FCC Figure 8A7: 5 V LED circuit with 1.9 V forward drop at 40 mA yielding series resistor RS = 77 Ω (8-10A5)." >}}
+{{< diagram src="figures/element8/fig-8a7.png" caption="Official FCC Figure 8A7: 5 V LED circuit with 1.9 V forward drop at 40 mA yielding series resistor RS = 77 Ω (8-10A4)." >}}
 
 ## Figure 8A2 Address Pointers and Figure 8A8 Truth Table
 

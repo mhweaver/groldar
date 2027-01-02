@@ -43,6 +43,13 @@ Accordingly, **GMDSS-DSC** transmissions use a **10-bit error-correcting code** 
 
 In SITOR-B (FEC) mode, the transmitting station sends alternating phasing signals before traffic begins so receiving teleprinters lock onto the 7-bit character boundaries and the 280 ms time-diversity offset. Within that constant-ratio alphabet, **Idle Signal (a) (`0000111`)**—four zeros followed by three ones—is used for **FEC Phasing Signal 1** {{< q "3-84M5" >}}, paired with Idle Signal ($\beta$) as FEC Phasing Signal 2.
 
+| SITOR Control Signal | Primary Role |
+| :--- | :--- |
+| **Idle Signal ($\alpha$)** (`0000111`) | **FEC Phasing Signal 1** (and idle fill in ARQ) |
+| **Idle Signal ($\beta$)** | **FEC Phasing Signal 2** (alternated with $\alpha$ during phasing) |
+| **Signal Repetition (`RQ`)** | ARQ repeat request when a block fails the 4:3 constant-ratio check |
+| **Control Signal 1 (`CS1`)** | ARQ acknowledgement requesting the next odd/even block |
+
 ## Sharing One GSM Radio Channel: Time Division Multiplex
 
 Building on the channel-sharing principles in [Types of Transmissions]({{< relref "/element-3/kt-82-types-of-transmissions.md" >}}), a single 200 kHz **GSM** radio frequency carrier divides time into repeating 8-slot frames so up to eight mobile callers take turns transmitting brief bursts in their assigned slices. Accordingly, **Time Division Multiplex (TDM)** is the principle that allows multiple conversations to share one GSM radio channel {{< q "3-84M6" >}}.
