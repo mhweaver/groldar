@@ -30,7 +30,7 @@ Every frequency-selective filter is classified by which portion of the frequency
 3. **Band-Pass Filter:** Passes only a defined window of frequencies *between* a lower and upper cutoff while rejecting both lower and higher frequencies.
 4. **Band-Stop (Band-Reject / Notch) Filter:** Passes *both* low and high frequencies while forming a deep valley that blocks a specific band in the middle.
 
-Inspecting the four response curves (`A`, `B`, `C`, `D`) plotted on frequency-versus-amplitude axes in official FCC **Figure 3F16** shows that **curve A is a low-pass response and curve D is a band-stop response** {{< q "3-47F2" >}}.
+Inspecting the four response curves (`A`, `B`, `C`, `D`) plotted on frequency-versus-amplitude axes in official FCC **Figure 3F16** shows curve **A** as **low-pass** and curve **D** as **band-stop** {{< q "3-47F2" >}}.
 
 {{< diagram src="figures/element3/fig-3f16.png" caption="Official FCC Figure 3F16: Idealized filter frequency-response curves (A = Low-Pass, B = Band-Pass, C = High-Pass, D = Band-Stop) referenced by 3-47F2." >}}
 
@@ -42,22 +42,23 @@ Among standard IF filter widths (`500 Hz` for CW, `2.1 kHz` for tight SSB voice,
 
 ## Comparing Butterworth, Constant-k, and m-Derived Filters
 
-These three classic passive and active filter prototypes exhibit distinct passband and stopband trade-offs:
+Expanding on the steep-skirt preview in [Filters and IF Amplifiers]({{< relref "/element-3/kt-46-filters-and-if-amplifiers.md" >}}) (where Chebyshev traded ripple for steeper roll-off), these three classic prototypes complete the passband-versus-stopband picture:
 
-1. **Butterworth Filter (Maximally Flat Passband):**
-   Engineered mathematically so its passband response has zero ripple, staying smooth and level up to the $-3\text{ dB}$ cutoff knee before rolling off monotonically. The distinguishing feature of a Butterworth filter is that it has a **maximally flat response over its passband** {{< q "3-47F6" >}}.
-2. **Constant-k Filter (Strong Far-Out Attenuation):**
-   A classic LC ladder filter (T-section or Pi-section) in which the product of its series and shunt impedances remains constant across all frequencies ($Z_1 \cdot Z_2 = k^2$). Although its initial roll-off right outside cutoff is gradual, attenuation increases steadily at frequencies well beyond cutoff. Accordingly, an advantage of a constant-k filter is **high attenuation of signals at frequencies far removed from the passband** {{< q "3-47F5" >}}.
-3. **m-Derived Filter (Sharp Trap Close to Cutoff):**
-   Built by tuning an auxiliary resonant branch (parameterized by $m$ between $0$ and $1$) inside a constant-k section to place a sharp resonant **trap** just outside the cutoff edge. Formally, an m-derived filter **uses a trap to attenuate undesired frequencies too near cutoff for a constant-k filter** {{< q "3-47F4" >}}. Because attenuation rebounds slightly far beyond the trap notch, radio engineers often cascade an m-derived section for a steep cliff near cutoff with a constant-k section for deep far-out stopband rejection.
+1. **Butterworth Filter (Maximally Flat Passband):** Engineered mathematically for zero passband ripple, staying smooth and level up to the $-3\text{ dB}$ cutoff knee before rolling off monotonically—defined by its **maximally flat** passband response {{< q "3-47F6" >}}.
+2. **Constant-k Filter (Strong Far-Out Attenuation):** A classic LC ladder filter (T-section or Pi-section) keeping $Z_1 \cdot Z_2 = k^2$ across all frequencies. Its roll-off right outside cutoff is gradual, yet it excels at **high attenuation** at frequencies **far removed from the passband** {{< q "3-47F5" >}}.
+3. **m-Derived Filter (Sharp Trap Close to Cutoff):** Adds an auxiliary resonant branch (parameterized by $m$ between $0$ and $1$) to a constant-k section, planting a **trap** that attenuates undesired frequencies **too near cutoff** for a constant-k section {{< q "3-47F4" >}}. Because attenuation rebounds slightly far past the notch, radio engineers often cascade an m-derived section with a constant-k section for deep rejection both close to cutoff and far out.
 
 {{< diagram src="diagrams/e3-kt47/butterworth-constantk-mderived.svg" caption="Side-by-side comparison of Butterworth (maximally flat), Constant-k (deep far-out attenuation), and m-derived (sharp near-cutoff notch) filters (3-47F4–3-47F6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Filter Groupings & Figure 3F16:** The three general filter groupings are **high-pass, low-pass, and band-pass**; in Figure 3F16, curve **A** is low-pass and curve **D** is band-stop.
-- **Butterworth vs. Chebyshev:** **Butterworth** provides a *maximally flat* passband response, whereas **Chebyshev** allows *passband ripple* for a steeper transition skirt.
-- **Constant-k vs. m-Derived:** A **constant-k** filter achieves high attenuation *far removed* from the passband (with $Z_{\text{series}} \times Z_{\text{shunt}} = k^2$), while an **m-derived** filter adds a resonant *trap* to reject frequencies *too near cutoff* for a constant-k section.
-- **SSB Crystal Filter Width:** Both **2.1 kHz** and **2.4 kHz** serve SSB voice service, compared with 500 Hz for CW, 5–10 kHz for AM, and 15 kHz for wideband FM.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Three general groupings | High-pass, low-pass, and band-pass | {{< q "3-47F3" >}} |
+| Figure 3F16 curves | Curve `A` = low-pass; curve `D` = band-stop | {{< q "3-47F2" >}} |
+| SSB crystal filter width | `2.1 kHz` band-pass filter suits SSB voice | {{< q "3-47F1" >}} |
+| Butterworth response | Maximally flat over the passband (no ripple) | {{< q "3-47F6" >}} |
+| Constant-k advantage | High attenuation far removed from passband | {{< q "3-47F5" >}} |
+| m-Derived advantage | Uses a trap for frequencies too near cutoff | {{< q "3-47F4" >}} |
 
 {{< pool-quiz >}}

@@ -24,20 +24,15 @@ Modern commercial radios store channel tables, MMSI/DSC identities, receiver tun
 ## Core Semiconductor Memory Families: RAM, DRAM, and ROM
 
 ### 1. RAM (Random-Access Memory) — Read & Write Working Scratchpad
-A processor needs temporary working memory where it can rapidly read and write variables, stack pointers, and active receive/transmit buffers, jumping directly to any memory address in equal time without scanning sequentially. Formally, **RAM (Random-Access Memory) is the semiconductor memory IC whose digital data can be written or read, and whose memory word address can be accessed randomly** {{< q "3-38E1" >}}. Standard RAM is *volatile*, losing its contents when DC power is removed unless backed up by a battery or supercapacitor.
+A processor needs temporary working memory where it can rapidly read and write variables, stack pointers, and active receive/transmit buffers, jumping directly to any memory address in equal time without scanning sequentially. **RAM (Random-Access Memory)** holds data that can be both written and read with random word-address access {{< q "3-38E1" >}}. Standard RAM is *volatile*, losing its contents when DC power is removed unless backed up by a battery or supercapacitor.
 
 ### 2. DRAM (Dynamic Random-Access Memory) — Periodic Refresh Required
 RAM is built in two primary physical technologies:
 - **SRAM (Static RAM):** Uses multi-transistor [flip-flop]({{< relref "/element-3/kt-36-flip-flops.md" >}}) latches for each bit. It is fast and holds data automatically while power remains applied, though it is larger and more expensive per megabyte.
-- **DRAM (Dynamic RAM):** Stores each bit as an electric charge on a microscopic **capacitor** paired with a single MOSFET switch. Because microscopic capacitors leak charge within milliseconds, support circuitry must read and rewrite every row dozens to hundreds of times per second. Thus, **DRAM (Dynamic Random-Access Memory) is the random-accessed semiconductor memory IC that must be refreshed periodically to maintain reliable data storage in its memory matrix** {{< q "3-38E6" >}}.
+- **DRAM (Dynamic RAM):** Stores each bit as an electric charge on a microscopic **capacitor** paired with a single MOSFET switch. Because microscopic capacitors leak charge within milliseconds, support circuitry must read and rewrite every row dozens to hundreds of times per second. That need for **periodic refresh** defines **DRAM** {{< q "3-38E6" >}}.
 
 ### 3. ROM (Read-Only Memory) — Fixed Permanent Firmware
-When a marine VHF radio or aircraft NAV/COMM unit powers on, its processor must immediately initialize the synthesizer, scan the keypad, and enforce legal frequency bands—even after sitting unpowered for years. That permanent firmware resides in **non-volatile** read-only memory: **ROM (Read-Only Memory) is the semiconductor IC that has a fixed pattern of digital data stored in its memory matrix** {{< q "3-38E2" >}} (either mask-programmed during manufacture or stored in field-programmable variants such as PROM, EPROM, EEPROM, and Flash).
-
-## Microprocessor Basics: Programs and I/O
-
-* **Program:** Inside ROM or RAM sits an ordered sequence of binary opcodes and operands that instruct the [microprocessor]({{< relref "/element-3/kt-39-microprocessors.md" >}}) step-by-step on what to fetch, calculate, and control. **The name for a microprocessor's sequence of commands and instructions is a program** {{< q "3-38E4" >}}.
-* **I/O (Input-Output):** A processor exchanges signals with external hardware by reading front-panel buttons, rotary encoders, PTT switches, and GPS NMEA feeds (*inputs*) while driving LCD displays, synthesizer registers, status LEDs, and TX/RX relays (*outputs*). **Within a microprocessor system, the term "IO" means Input-output** {{< q "3-38E3" >}}.
+When a marine VHF radio or aircraft NAV/COMM unit powers on, its processor must immediately initialize the synthesizer, scan the keypad, and enforce legal frequency bands—even after sitting unpowered for years. That permanent firmware resides in non-volatile **ROM (Read-Only Memory)**, which stores a **fixed data pattern** inside its memory matrix {{< q "3-38E2" >}} (either mask-programmed during manufacture or stored in field-programmable variants such as PROM, EPROM, EEPROM, and Flash).
 
 ## Calculating Total Memory Cells From Address and Data Pins
 
@@ -59,10 +54,22 @@ $$\text{Total Memory Cells (Bits)} = 2^{\text{(Address Pins)}} \times \text{(Dat
 
 {{< diagram src="diagrams/e3-kt38/memory-matrix-architecture.svg" caption="16 × 4 semiconductor memory matrix (4 address pins × 4 data pins = 64 cells) alongside quick-reference definitions for RAM, DRAM, ROM, Program, and I/O (3-38E1–3-38E6)." >}}
 
+## Bridging to the Microprocessor: Programs and I/O
+
+Memory cells sit idle until a [microprocessor]({{< relref "/element-3/kt-39-microprocessors.md" >}}) fetches and executes them. Two key terms connect the memory matrix above to the processor architecture covered next:
+
+* **Program:** Inside ROM or RAM sits an ordered sequence of binary opcodes and operands telling the processor what to fetch, calculate, and control. That sequence of commands and instructions is a **program** {{< q "3-38E4" >}}.
+* **I/O (Input-Output):** A processor interacts with external radio hardware by reading front-panel buttons, rotary encoders, PTT switches, and GPS NMEA feeds while driving LCD displays, synthesizer registers, status LEDs, and TX/RX relays—known simply as **input-output (`IO`)** {{< q "3-38E3" >}}.
+
 ## Quick Exam Checkpoints
 
-- **Memory Cell Calculation:** Address pins scale in binary powers of 2 ($2^A$), rather than adding or multiplying pins directly: $2^4 = 16$ addresses $\times 4$ data bits $= \mathbf{64}$ cells.
-- **DRAM Refresh:** **Dynamic** RAM stores bits on leaky capacitors and therefore requires periodic refreshing to retain data.
-- **RAM vs. ROM:** Memory whose data can be written and read randomly is **RAM**; memory with a fixed pattern stored in its matrix is **ROM**.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| RAM | Read/write semiconductor memory with random address access | {{< q "3-38E1" >}} |
+| DRAM refresh | Capacitor-based RAM needing periodic refresh | {{< q "3-38E6" >}} |
+| ROM | Non-volatile IC with a fixed stored data pattern | {{< q "3-38E2" >}} |
+| Memory cell count | $2^A \times D$: 4 address, 4 data pins = 64 cells | {{< q "3-38E5" >}} |
+| Program | Sequence of commands and instructions for a CPU | {{< q "3-38E4" >}} |
+| IO | Stands for input-output | {{< q "3-38E3" >}} |
 
 {{< pool-quiz >}}

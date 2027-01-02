@@ -23,26 +23,23 @@ Microprocessors, frequency counters, PLL programmable dividers, and radar timing
 
 ## The Five Core Logic Gates (Plus XOR)
 
-### 1. AND Gate — All Inputs Must Be 1
-An **AND gate** behaves like two safety interlock switches wired in *series* on a high-voltage transmitter cabinet: the transmitter turns on (`1`) only if *both* Door Switch A and Door Switch B are closed (`1`).
-- Formally, **an AND gate produces a logic "1" at its output only if all inputs are logic "1"** {{< q "3-34E1" >}}.
-- In voltage-level terms, **an AND gate provides an active high output when both inputs are active high** {{< q "3-34E6" >}} (if *any* input is `0`, the output is `0`).
+### AND Gate — All Inputs High
+An **AND gate** works like two safety interlock switches wired in *series* on a high-voltage transmitter cabinet: power enables (`1`) only when both Door Switch A and Door Switch B are closed (`1`). Its output reaches **logic `1`** only when every input is `1` {{< q "3-34E1" >}}—equivalently, it drives an **active-high** output only when both inputs are active high {{< q "3-34E6" >}}. Any single `0` holds the output at `0`.
 
-### 2. NAND Gate — Inverted AND
-Adding a small inversion bubble to the output of an AND gate creates a **NAND gate** (a universal gate from which any other digital logic function can be constructed). Its output is the exact inverse of an AND gate: while an AND gate outputs `1` only when all inputs are `1`, **a NAND gate produces a logic "0" at its output only when all inputs are logic "1"** {{< q "3-34E2" >}}, and outputs `1` whenever *any* input is `0`.
+### NAND Gate — Inverted AND
+Adding a small inversion bubble to the output of an AND gate creates a **NAND gate** (a universal gate from which any other digital logic function can be built). It flips every row of the AND response, dropping to **logic `0`** only when all inputs are `1` {{< q "3-34E2" >}} and sitting at `1` whenever any input is `0`.
 
-### 3. OR Gate — Any Input Is 1
-An **OR gate** behaves like two alarm contacts wired in *parallel*: the warning indicator triggers (`1`) if Sensor A or Sensor B (or both) activates (`1`).
-- Formally, **an OR gate produces a logic "1" at its output if any input is logic "1"** {{< q "3-34E3" >}} (its output is `0` *only* when all inputs are `0`).
+### OR Gate — Any Input High
+An **OR gate** mirrors two alarm contacts wired in *parallel*: the warning trips (`1`) if Sensor A, Sensor B, or both close (`1`). Its output rises to **logic `1`** if any input is `1` {{< q "3-34E3" >}}, dropping to `0` only when every input is `0`.
 
-### 4. NOR Gate — Inverted OR
-Adding an inversion bubble to the output of an OR gate creates a **NOR gate** (the other universal gate), inverting every row of the OR truth table. Because an OR gate outputs `1` when any or all inputs are `1`, **a NOR gate produces a logic "0" at its output if any or all inputs are logic "1"** {{< q "3-34E4" >}}, and outputs `1` *only* when all inputs are `0`.
+### NOR Gate — Inverted OR
+Placing an inversion bubble at the tip of an OR gate forms a **NOR gate** (the second universal gate). It drops to **logic `0`** if any or all inputs are `1` {{< q "3-34E4" >}}, producing `1` only when all inputs sit at `0`.
 
-### 5. NOT Gate (Inverter) — Opposite of Input
-A **NOT gate** (commonly called an **inverter**) has one input and one output marked with an inversion bubble at the triangle tip, reversing the binary state: **a NOT gate produces a logic "0" at its output when the input is logic "1" and vice versa** {{< q "3-34E5" >}}.
+### NOT Gate (Inverter) — Opposite State
+A **NOT gate** (or **inverter**) has a single input and a bubble-tipped output that flips the binary state: **logic `0`** out when the input is `1`, and `1` out when the input is `0` {{< q "3-34E5" >}}.
 
 ### Contrast: XOR (Exclusive-OR) Gate
-An **XOR** gate outputs `1` only when its two inputs *differ* (`0,1` or `1,0`)—and outputs `0` when both inputs are `1` (or both `0`). Unlike an AND gate, an XOR gate therefore does *not* produce an active high output when both inputs are active high.
+An **XOR** gate outputs `1` only when its two inputs *differ* (`0,1` or `1,0`)—and returns `0` when both match (`0,0` or `1,1`). Unlike an AND gate, an XOR gate stays low when both inputs are active high.
 
 ## Complete Two-Input Truth Table Reference
 
@@ -57,12 +54,13 @@ An **XOR** gate outputs `1` only when its two inputs *differ* (`0,1` or `1,0`)�
 
 ## Quick Exam Checkpoints
 
-- **Output `1` vs. `0` and *Only* vs. *Any*:**
-  - **AND:** Output **`1`** *only* if **all** inputs are `1` (provides active high output when both inputs are active high).
-  - **NAND:** Output **`0`** *only* when **all** inputs are `1`.
-  - **OR:** Output **`1`** if **any** input is `1`.
-  - **NOR:** Output **`0`** if **any or all** inputs are `1`.
-  - **NOT:** Output **`0`** when input is **`1`** and vice versa.
-- **AND vs. XOR:** When *both* inputs are active high (`1, 1`), **AND** outputs active high (`1`), whereas XOR outputs `0`.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| AND (logic `1`) | Output `1` only when all inputs are `1` | {{< q "3-34E1" >}} |
+| AND (active high) | Active-high output when both inputs are active high (XOR gives `0`) | {{< q "3-34E6" >}} |
+| NAND | Output `0` only when all inputs are `1` | {{< q "3-34E2" >}} |
+| OR | Output `1` if any input is `1` | {{< q "3-34E3" >}} |
+| NOR | Output `0` if any or all inputs are `1` | {{< q "3-34E4" >}} |
+| NOT (inverter) | Output `0` for input `1`, and vice versa | {{< q "3-34E5" >}} |
 
 {{< pool-quiz >}}

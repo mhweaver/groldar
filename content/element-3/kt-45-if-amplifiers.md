@@ -26,8 +26,8 @@ After the first mixer translates an incoming signal to a fixed Intermediate Freq
 Every radio emission occupies a predictable slice of spectrum determined by its modulation type. Setting the receiver's IF bandpass filter width involves balancing distortion against interference (a division of labor across multi-stage IF strips examined further in [Filters and IF Amplifiers]({{< relref "/element-3/kt-46-filters-and-if-amplifiers.md" >}})):
 
 * **Too narrow:** Slices off upper voice sidebands or FM deviation peaks, causing muffled audio, distortion, and filter ringing.
-* **Too wide:** Lets nearby adjacent-channel transmissions and unnecessary extra background noise pass straight into the detector and speaker. Specifically, **an undesirable effect of using too wide a filter bandwidth in the IF section of a receiver is that undesired signals will reach the audio stage** {{< q "3-45F5" >}}.
-* **Just right:** **The filter bandwidth of a receiver IF section should be slightly greater than the received-signal bandwidth** {{< q "3-45F6" >}}—allowing enough margin for small transmitter frequency tolerances and clean modulation recovery while blocking adjacent channels.
+* **Too wide:** Lets nearby adjacent-channel transmissions and unnecessary extra background noise pass straight through—allowing **undesired signals** to reach the **audio stage** {{< q "3-45F5" >}}.
+* **Just right:** Sized **slightly greater** than the **received-signal bandwidth** {{< q "3-45F6" >}}, giving enough margin for small transmitter frequency tolerances while blocking adjacent channels.
 
 ## Optimal IF Selectivity Bandwidths by Modulation Mode
 
@@ -40,26 +40,25 @@ Three standard IF filter widths correspond to the major commercial voice modulat
 | **Double-Sideband AM (A3E)** | ~6–10 kHz (carrier + both upper & lower sidebands) | **10 kHz** {{< q "3-45F4" >}} | AM broadcast & aviation VHF AM communications |
 | **Wideband FM Phone (F3E)** | ~12–16 kHz (Carson's Rule: $2(\Delta f + f_m) = 2(5 + 3) = 16\text{ kHz}$ on 25 kHz channels) | **15 kHz** {{< q "3-45F1" >}} | Marine VHF FM (156–162 MHz, $\pm 5\text{ kHz}$ dev.) |
 
-Summarizing the three standard IF filter benchmarks:
-1. **2.4 kHz IF selectivity is optimum for SSB voice signals** {{< q "3-45F3" >}}. Because only one voice sideband is transmitted, 2.4 kHz cleanly passes intelligible speech while stripping out adjacent HF traffic.
-2. **10 kHz IF selectivity is optimum for double-sideband AM signals** {{< q "3-45F4" >}}. Because AM transmits *both* upper and lower sidebands mirrored around the carrier (for example, $\pm 5\text{ kHz}$ audio), it requires roughly 10 kHz total bandwidth.
-3. **15 kHz selectivity is desirable in the IF circuitry of a wideband FM phone receiver** {{< q "3-45F1" >}}. For standard $\pm 5\text{ kHz}$ deviation FM voice on 25 kHz marine VHF channels, Carson's rule calls for approximately $15\text{–}16\text{ kHz}$ passband.
+Notice how each width tracks its occupied spectrum: SSB carries just one speech sideband (2.4 kHz), DSB AM carries both mirrored sidebands (10 kHz), and ±5 kHz wideband FM voice fills roughly 15–16 kHz by Carson's rule on 25 kHz channels.
 
-## Micro-Miniature Receiver IF Filters: SAW Filters
+## Fitting Sharp IF Filters Into Handhelds
 
-Classic multi-pole LC tank transformers and mechanical filters occupy substantial circuit-board area, making them impractical for a palm-sized handheld marine VHF radio, aviation GPS receiver, or cellular handset.
+Classic multi-pole LC transformer cans and mechanical filters deliver crisp skirts, but they occupy substantial circuit-board area—impractical inside a palm-sized handheld marine VHF radio, aviation GPS receiver, or cellular handset.
 
-Modern compact equipment solves this space constraint with a **SAW (Surface Acoustic Wave) filter**. A SAW filter patterns microscopic interlocking metallic fingers ("interdigital transducers") onto a tiny chip of piezoelectric quartz or lithium niobate crystal. Incoming RF electrical energy converts into microscopic mechanical acoustic ripples traveling across the crystal's polished surface—where wavelengths are roughly 100,000 times shorter than electromagnetic waves in air—before converting back to filtered electrical RF at the output transducer. Because acoustic wavelengths are so short, a precision VHF/UHF bandpass filter fits inside a package only a few millimeters square.
-
-Consequently, **a receiver SAW IF filter is the filter that can be used in micro-miniature electronic circuits** {{< q "3-45F2" >}}.
+Compact equipment replaces those bulky cans with a **SAW (Surface Acoustic Wave) filter**. A SAW filter patterns microscopic interlocking metallic fingers ("interdigital transducers") onto a tiny chip of piezoelectric quartz or lithium niobate crystal. Incoming RF electrical energy converts into microscopic mechanical acoustic ripples traveling across the crystal's polished surface—where wavelengths are roughly 100,000 times shorter than electromagnetic waves in air—before converting back to filtered electrical RF at the output transducer. Because acoustic wavelengths are so short, a precision VHF/UHF bandpass filter fits inside a package only a few millimeters square—making the **SAW IF filter** ideal for **micro-miniature circuits** {{< q "3-45F2" >}}.
 
 {{< diagram src="diagrams/e3-kt45/if-bandwidth-matching.svg" caption="Nested IF filter passband comparison (SSB 2.4 kHz, AM 10 kHz, wideband FM 15 kHz) and SAW filter summary (3-45F1–3-45F6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Mode Bandwidth Trio:** Keep the ascending progression clear: **SSB = 2.4 kHz**, **DSB AM = 10 kHz**, and **Wideband FM = 15 kHz** (with narrower **2.1 kHz** SSB crystal filters and standard filter topologies covered in [Filters]({{< relref "/element-3/kt-47-filters.md" >}})).
-- **Ideal IF Bandwidth Ratio:** **Slightly greater** than the received-signal bandwidth—rather than half, twice, or four times wider.
-- **Excessive IF Bandwidth:** Allows **undesired signals to reach the audio stage**.
-- **Micro-Miniature IF Filtering:** Uses a **SAW (Surface Acoustic Wave) filter**.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Wideband FM IF width | 15 kHz selectivity for ±5 kHz FM phone | {{< q "3-45F1" >}} |
+| Micro-miniature IF filter | SAW (Surface Acoustic Wave) filter | {{< q "3-45F2" >}} |
+| SSB IF width | 2.4 kHz optimum for single voice sideband | {{< q "3-45F3" >}} |
+| DSB AM IF width | 10 kHz optimum for double-sideband AM | {{< q "3-45F4" >}} |
+| Too-wide IF filter | Undesired signals reach the audio stage | {{< q "3-45F5" >}} |
+| Ideal IF bandwidth ratio | Slightly greater than received-signal bandwidth | {{< q "3-45F6" >}} |
 
 {{< pool-quiz >}}

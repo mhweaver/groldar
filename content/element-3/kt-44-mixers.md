@@ -26,12 +26,11 @@ Commercial marine, aviation, and radar receivers convert incoming radio frequenc
 In RF engineering, **mixing** (also called *heterodyning*) differs fundamentally from linear audio mixing on a studio console. A linear audio console simply adds two voltages without creating new frequencies, whereas an RF **mixer** deliberately multiplies two signals inside a nonlinear semiconductor element (such as a Schottky diode ring, JFET, or dual-gate MOSFET).
 
 By the trigonometric product-to-sum identity ($\cos A \cdot \cos B = \frac{1}{2}[\cos(A - B) + \cos(A + B)]$):
-- **Definition of Mixing:** **The mixing process in a radio receiver is the combination of two signals to produce sum and difference frequencies** {{< q "3-44F2" >}}.
-- **Principal Frequencies at a Mixer Output:** As shown numerically in [PLLs, VCOs, and Mixers]({{< relref "/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md" >}}), **the principal frequencies that appear at the output of a mixer circuit are the original frequencies and the sum and difference frequencies** {{< q "3-44F4" >}}:
-  $$f_{\text{RF}}, \quad f_{\text{LO}}, \quad (f_{\text{RF}} + f_{\text{LO}}), \quad \text{and} \quad |f_{\text{RF}} - f_{\text{LO}}|$$
+- **Mixing** combines two signals to create **sum and difference** frequencies {{< q "3-44F2" >}}.
+- As snapshot-mapped in [PLLs, VCOs, and Mixers]({{< relref "/element-3/kt-31-phase-locked-loops-plls-voltage-controlled-oscillators-vcos-mixers.md" >}}), the principal outputs prior to filtering include both **original frequencies** alongside the **sum and difference** {{< q "3-44F4" >}}.
 
 ### What Happens When You Overdrive a Mixer?
-Mixers are designed to accept a strong, steady Local Oscillator injection drive alongside a small linear incoming RF signal. If excessive incoming RF signal energy floods into the mixer (for instance, from an over-gained RF preamplifier or a nearby kilowatt broadcast tower), higher-order nonlinear terms ($2f_1 \pm f_2$, $3f_1 \pm 2f_2$, $2f_{\text{RF}} \pm f_{\text{LO}}$, and so on) appear across the spectrum. Consequently, **if excessive amounts of signal energy overdrive the mixer circuit, spurious mixer products are generated** {{< q "3-44F6" >}}, creating false phantom stations ("birdies" and intermodulation chatter) across the receiver band.
+Mixers are designed to accept a strong, steady Local Oscillator injection drive alongside a small linear incoming RF signal. If excessive incoming RF signal energy floods into the mixer (for instance, from an over-gained RF preamplifier or a nearby kilowatt broadcast tower), higher-order nonlinear terms ($2f_1 \pm f_2$, $3f_1 \pm 2f_2$, $2f_{\text{RF}} \pm f_{\text{LO}}$, and so on) appear across the spectrum. Overdriving the mixer generates **spurious mixer products** {{< q "3-44F6" >}}, creating false phantom stations ("birdies" and intermodulation chatter) across the receiver band.
 
 ## Understanding and Calculating Image Frequencies
 
@@ -61,21 +60,25 @@ As a result, the **desired signal ($f_{\text{RF}}$)** and the unwanted **image f
    - A receiver mixes a $13.800\text{ MHz}$ VFO ($f_{\text{LO}}$) with a $14.255\text{ MHz}$ desired signal ($f_{\text{RF}}$) to produce a $455\text{ kHz}$ ($0.455\text{ MHz}$) IF ($14.255 - 13.800 = 0.455\text{ MHz}$).
    - Testing a **$13.345\text{ MHz}$** input gives:
      $$13.800\text{ MHz} - 13.345\text{ MHz} = 0.455\text{ MHz} = 455\text{ kHz}$$
-   - Because $13.345\text{ MHz}$ sits $455\text{ kHz}$ on the opposite side of the $13.8\text{ MHz}$ VFO ($14.255 - 2 \times 0.455 = 13.345\text{ MHz}$), **a 13.345 MHz signal will produce an image response in the receiver** {{< q "3-44F5" >}}.
+   - Sitting $455\text{ kHz}$ on the opposite side of the $13.8\text{ MHz}$ VFO ($14.255 - 2 \times 0.455 = 13.345\text{ MHz}$), **13.345 MHz** produces the **image response** {{< q "3-44F5" >}}.
 
 ## Where Must the Image Frequency Be Rejected?
 
 Once an unwanted image signal reaches the mixer, it converts onto the exact same fixed IF handed off to the [IF amplifier and filter strip]({{< relref "/element-3/kt-45-if-amplifiers.md" >}}), where no IF filter can separate the image from the desired channel.
 
-The only place to stop an image signal is *before* the mixer, using tuned preselector and front-end filtering in the [RF stage]({{< relref "/element-3/kt-42-rf-amplifiers.md" >}}). Therefore, **the image frequency is normally rejected in the RF stage** {{< q "3-44F3" >}}. Choosing a higher first IF—such as $45\text{ MHz}$ or $70\text{ MHz}$ instead of $455\text{ kHz}$—pushes the image $2 \times f_{\text{IF}}$ farther away, making it much easier for the RF stage's tuned bandpass filter to attenuate the image completely.
+The only place to stop an image signal is *before* the mixer, using tuned preselector and front-end filtering in the [RF stage]({{< relref "/element-3/kt-42-rf-amplifiers.md" >}})—so image rejection happens in the **RF stage** {{< q "3-44F3" >}}. Choosing a higher first IF—such as $45\text{ MHz}$ or $70\text{ MHz}$ instead of $455\text{ kHz}$—pushes the image $2 \times f_{\text{IF}}$ farther away, making it much easier for the RF stage's tuned bandpass filter to attenuate the image completely.
 
 {{< diagram src="diagrams/e3-kt44/mixer-and-image-frequency.svg" caption="Superheterodyne mixing products, symmetric image frequency separated by 2 × IF from the desired signal, and RF-stage image rejection (3-44F1–3-44F6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **Direction of Image Frequency:** Always verify which side of the desired signal the LO sits on. For $f_{\text{RF}} = 151\text{ MHz}$ and $f_{\text{LO}} = 140\text{ MHz}$ ($11\text{ MHz}$ IF), step further down from the LO by $11\text{ MHz}$: $140 - 11 = \mathbf{129.000\text{ MHz}}$ (do not add $11$ to $151$ to get `162 MHz`).
-- **RF Stage Rejects Images:** Because the image converts onto the IF once it enters the mixer, it must be rejected beforehand in the **RF** stage rather than the IF stage.
-- **All Four Mixer Outputs:** Unfiltered mixer output includes the **original frequencies** and the **sum and difference** frequencies.
-- **Mixer Overdrive:** Excessive RF drive into a mixer generates **spurious mixer products**.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Mixing process | Combines two signals to produce sum and difference frequencies | {{< q "3-44F2" >}} |
+| Principal mixer outputs | Original frequencies plus sum and difference | {{< q "3-44F4" >}} |
+| Mixer overdrive | Generates spurious mixer products | {{< q "3-44F6" >}} |
+| VHF image calculation | $f_{\text{LO}} = 140$, $\text{IF} = 11$ → $140 - 11 = 129.000\text{ MHz}$ | {{< q "3-44F1" >}} |
+| HF image identification | $13.8 - 0.455 = 13.345\text{ MHz}$ | {{< q "3-44F5" >}} |
+| Image rejection stage | Rejected beforehand in the RF stage | {{< q "3-44F3" >}} |
 
 {{< pool-quiz >}}

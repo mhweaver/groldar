@@ -35,30 +35,25 @@ Once the IF is chosen, the front and back ends of the IF strip perform distinct 
 - **First IF Amplifier Stage:** Sits directly behind the first mixer alongside the main roofing or channel filter to attenuate nearby adjacent-channel signals *before* they are amplified and drive later stages into distortion. The primary purpose of the first IF amplifier stage in a receiver is **selectivity** {{< q "3-46F3" >}}.
 - **Final IF Amplifier Stage:** With unwanted adjacent signals already removed, the final IF stage amplifies the desired IF signal by tens of decibels so it drives the detector or FM limiter reliably. The primary purpose of the final IF amplifier stage in a receiver is **gain** {{< q "3-46F1" >}}.
 
-## Active Op-Amp Audio Filters and Classic Filter Families
+## Active Filter Specification and Why IF Strips Need Steep Skirts
 
-### Op-Amp Audio Filter Design Parameter
-When designing an active audio filter around an operational amplifier—such as a 300–3,000 Hz communications voice filter or an 800 Hz CW peak filter—the designer must first specify the desired frequency-response shape (center frequency, cutoff points, and passband width) before selecting component values, taking advantage of the active signal gain noted in [Op Amps]({{< relref "/element-3/kt-30-op-amps.md" >}}). Accordingly, **bandpass characteristics** is the parameter that must be selected when designing an audio filter using an op-amp {{< q "3-46F4" >}}.
+Moving from stage roles to the filters inside those stages starts with specifying what each filter must pass. When designing an active audio filter around an op-amp—building on the gain-over-insertion-loss advantage noted in [Op Amps]({{< relref "/element-3/kt-30-op-amps.md" >}})—you begin by selecting its **bandpass characteristics** {{< q "3-46F4" >}} (center frequency, cutoffs, and width) before choosing resistor and capacitor values.
 
-### Chebyshev Filters: Steeper Roll-Off in Exchange for Passband Ripple
-Every filter design balances two competing goals: a flat passband (uniform gain across desired frequencies) versus a steep transition skirt dropping rapidly into the stopband past cutoff.
-- A **Butterworth filter** prioritizes a *maximally flat* passband with zero ripple, accepting a more gradual transition skirt (examined further in [Filters]({{< relref "/element-3/kt-47-filters.md" >}})).
-- A **Chebyshev filter** achieves a significantly **steeper roll-off skirt** for the same number of reactive components by trading away passband flatness. Specifically, the distinguishing feature of a Chebyshev filter is that it **allows ripple in the passband** {{< q "3-46F5" >}}—small uniform peaks and valleys (typically 0.1 dB to 1 dB) across the passband.
-
-### Constant-k vs. m-Derived Filters: Adding a Near-Cutoff Trap
-In classical passive LC ladder filter engineering:
-- A **constant-k filter** (named because the product of its series and shunt element impedances equals a constant $k^2 = L/C$ at all frequencies) delivers strong attenuation *far* from the passband, but has a relatively gentle roll-off slope close to its cutoff frequency.
-- An **m-derived filter** modifies a constant-k section by adding a resonant **trap** tuned just outside cutoff, creating a deep attenuation notch ("pole of attenuation") right beside the passband edge.
-
-Consequently, it is more desirable to use an **m-derived filter** over a constant-k filter when you need more attenuation at a certain frequency that is **too close to the cut-off frequency** for a constant-k filter {{< q "3-46F6" >}}.
+At IF frequencies, sharp adjacent-channel rejection demands steep transition skirts right outside the passband edge—a trade-off detailed across the full prototype comparison in [Filters]({{< relref "/element-3/kt-47-filters.md" >}}). Two classic design levers let engineers steepen those skirts beyond a flat Butterworth or basic constant-k response:
+- **Chebyshev Ripple Trade-Off:** A Chebyshev response steepens its roll-off skirt for the same part count by allowing **passband ripple** {{< q "3-46F5" >}} (small uniform peaks and dips across the passband).
+- **Near-Cutoff Rejection With m-Derived Sections:** When an unwanted signal sits **too close to cutoff** for a constant-k ladder filter to knock down, designers switch to an **m-derived filter** {{< q "3-46F6" >}}, which plants a resonant trap right beside the passband edge. *(The next chapter pairs these previews with Figure 3F16, Butterworth flatness, and constant-k far-out attenuation.)*
 
 {{< diagram src="diagrams/e3-kt46/if-stages-and-filter-families.svg" caption="IF strip division of labor (1st IF selectivity vs. final IF gain) plus Chebyshev passband ripple and m-derived near-cutoff notch curves (3-46F1–3-46F6)." >}}
 
 ## Quick Exam Checkpoints
 
-- **First IF vs. Final IF:** The first IF stage prioritizes **selectivity** to strip adjacent signals early, whereas the final IF stage prioritizes **gain** to drive the detector.
-- **IF Selection Trade-Off:** Choosing an intermediate frequency always balances **image rejection** (favored by a high IF) against **selectivity** (favored by a low IF).
-- **Chebyshev vs. Butterworth:** **Butterworth** maintains a *maximally flat* passband, whereas **Chebyshev** *allows ripple in the passband* in exchange for a steeper roll-off skirt.
-- **m-Derived vs. Constant-k:** Select an **m-derived** filter when strong attenuation is needed at a frequency *too close to cutoff* for a constant-k section.
+| Concept | Mental Anchor | Pool Ref |
+| --- | --- | --- |
+| Final IF stage role | Provides bulk voltage gain to drive the detector | {{< q "3-46F1" >}} |
+| Selecting an IF | Balances image rejection against selectivity | {{< q "3-46F2" >}} |
+| First IF stage role | Establishes selectivity before strong signals distort | {{< q "3-46F3" >}} |
+| Op-amp audio filter step | Select bandpass characteristics before part values | {{< q "3-46F4" >}} |
+| Chebyshev filter trait | Allows ripple in the passband for steeper skirts | {{< q "3-46F5" >}} |
+| When to use m-derived | Need extra attenuation too close to cutoff for constant-k | {{< q "3-46F6" >}} |
 
 {{< pool-quiz >}}

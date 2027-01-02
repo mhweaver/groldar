@@ -14,7 +14,7 @@ sources:
 
 Modern commercial radios are hybrid machines. Even when the antenna and power amplifier are purely analog RF stages, digital circuits choose the operating channel, divide VCO frequencies inside the PLL synthesizer, store MMSI identities and frequency tables, decode DSC or avionics data frames, and guard against software lockups. Subelement E (**Key Topics 33 through 40**) builds digital electronics from the voltage on a single IC pin up to a complete microprocessor-controlled radio.
 
-## How the Pieces Connect
+## Building From Pin Voltage to Microprocessor
 
 Digital systems look complex from the outside, yet they are built from a compact ladder of abstractions—each layer constructed directly from the one beneath it:
 
@@ -29,6 +29,6 @@ That bistable element is the [flip-flop]({{< relref "/element-3/kt-36-flip-flops
 ### 3. Stored Programs and the Analog Boundary
 Grouping thousands or millions of storage cells behind address and data buses creates [semiconductor memory]({{< relref "/element-3/kt-38-memory.md" >}})—non-volatile ROM holding permanent firmware alongside volatile RAM (including dynamic RAM that must be refreshed periodically before its capacitor charges leak away), where pin counts directly determine addressable storage capacity. A [microprocessor or microcontroller]({{< relref "/element-3/kt-39-microprocessors.md" >}}) orchestrates that memory using a master clock, an Arithmetic Logic Unit (ALU), shared data buses, and a **watchdog timer** that automatically resets a hung controller inside unattended repeaters or shipboard gear. Finally, because antennas radiate continuous waves and operators speak analog audio, **ADCs and DACs** in [Counters, Dividers, Converters]({{< relref "/element-3/kt-40-counters-dividers-converters.md" >}}) serve as the translators at both ends of the digital core.
 
-## What to Keep in Mind While Studying
+## Connecting Digital Logic to Radio Hardware
 
 As you move through Key Topics 33–40, keep connecting the binary diagrams back to real radio hardware: flip-flop dividers allow a VHF radio to lock onto Channel 16, and watchdog timers help mountaintop repeaters recover automatically after a power glitch. The binary, memory, and ADC/DAC foundations established here also reappear directly in [DSP and signal processing]({{< relref "/element-3/kt-84-signal-processing-software-and-codes.md" >}}) and digitized [radar memory systems]({{< relref "/element-8/kt-35-memory-systems.md" >}}).
