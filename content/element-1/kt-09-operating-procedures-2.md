@@ -39,17 +39,25 @@ When placing a preliminary voice call on **2182 kHz (SSB)** or **VHF Channel 16*
 
 When calling a coast station by radiotelephony for routine business, skip 2182 kHz and Channel 16 altogether whenever possible—initiate the call directly on that coast station's appropriate **ship-to-shore working frequency** {{< q "1-9B5" >}}.
 
+{{< diagram src="diagrams/e1-kt09/calling-channel-timeline.svg" caption="Figure 1. Voice calling-channel sequence on 2182 kHz and VHF Channel 16 (monitor first, call 30 s or less, wait at least 2 min if unanswered, switch to working frequency), paired with station ID and on-air test intervals." >}}
+
 ## Station Identification
 
 Regular identification lets coast stations, Vessel Traffic Services, and FCC monitors verify who is transmitting. Under **47 CFR § 80.102**, a station using radiotelephony ordinarily identifies at the **beginning and end** of each transmission, and at **15-minute intervals** during long exchanges {{< q "1-9B2" >}}. On U.S. vessels using VHF Channel 13 for [Bridge-to-Bridge Operations]({{< relref "/element-1/kt-07-bridge-to-bridge-operations.md" >}}), the vessel name may be used in lieu of the call sign.
 
 ## International Phonetic Alphabet
 
-When reading those call signs or passing critical words aloud, static, accent differences, and clipped SSB audio turn letters like B/D/P/T or M/N into guesswork. Spelling call signs and key terms with the **ITU International Phonetic Alphabet** keeps transcriptions unmistakable. In that standard alphabet, the words for **E, M, and S** are:
+When reading those call signs or passing critical words aloud, static, accent differences, and clipped SSB audio turn letters like B/D/P/T or M/N into guesswork. Spelling call signs and key terms with the **ITU International Phonetic Alphabet** keeps transcriptions unmistakable—including **E = Echo**, **M = Mike**, and **S = Sierra** {{< q "1-9B6" >}}:
 
-- **E** = **Echo**
-- **M** = **Mike**
-- **S** = **Sierra** {{< q "1-9B6" >}}
+| Letter | Word | Letter | Word | Letter | Word | Letter | Word |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **A** | Alfa | **H** | Hotel | **O** | Oscar | **V** | Victor |
+| **B** | Bravo | **I** | India | **P** | Papa | **W** | Whiskey |
+| **C** | Charlie | **J** | Juliett | **Q** | Quebec | **X** | X-ray |
+| **D** | Delta | **K** | Kilo | **R** | Romeo | **Y** | Yankee |
+| **E** | **Echo** | **L** | Lima | **S** | **Sierra** | **Z** | Zulu |
+| **F** | Foxtrot | **M** | **Mike** | **T** | Tango | | |
+| **G** | Golf | **N** | November | **U** | Uniform | | |
 
 ## Quick Exam Checkpoints
 

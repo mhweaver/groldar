@@ -28,9 +28,9 @@ As detailed in [Equipment Faults-3]({{< relref "/element-8/kt-46-equipment-fault
 
 ## RF Feed & Antenna Path
 
-Out along the masthead run, atmospheric rain attenuation clears the moment a squall passes. When distant echoes stay missing *immediately after* wet weather, moisture has entered the feed path and remained trapped inside, pointing to a **waveguide or rotary-joint leak** {{< q "8-47F3" >}}.
+Out along the masthead run, atmospheric rain attenuation clears the moment a squall passes. When distant echoes stay missing *immediately after* wet weather, moisture has entered the feed path and remained trapped inside, pointing to a **waveguide or rotary-joint leak** {{< q "8-47F3" >}}—water's high dielectric constant and conductivity detune the guide, cause impedance mismatches and ohmic microwave loss, and can even trigger internal arcing at peak pulse power.
 
-If the waveguide and rotary joint themselves check dry and intact yet VSWR climbs at the magnetron output, trace outward to the end of the [slotted waveguide array]({{< relref "/element-8/kt-39-antenna-systems.md" >}}). Because an end-fed slotted array relies on a matched absorbing dummy load at its far tip to prevent unused RF from reflecting down the mast, high magnetron VSWR with a healthy feedline points to a faulty **array termination** {{< q "8-47F4" >}}.
+If the waveguide and rotary joint themselves check dry and intact yet VSWR climbs at the magnetron output, trace outward to the end of the [slotted waveguide array]({{< relref "/element-8/kt-39-antenna-systems.md" >}}). Because an end-fed slotted array relies on a matched absorbing dummy load at its far tip to prevent unused RF from reflecting down the mast, high magnetron VSWR with a healthy feedline points to a faulty **array termination** {{< q "8-47F4" >}} *(check for cracked/burned absorbing material, water ingress, or loose flange hardware at the far end cap)*.
 
 ## Display & Calibration Cross-Checks
 

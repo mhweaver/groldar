@@ -35,7 +35,7 @@ On the searching vessel's X-band PPI radar screen, the SART reply appears as a r
 
 ## Maximizing SART Range
 
-At `9 GHz`, microwave signals travel strictly line-of-sight. Dropping a SART into seawater kills the signal completely, and laying it horizontally mismatches polarization. To maximize effective range, hold or mount the SART vertically and **as high as possible** above the water—for example, strapped to a liferaft canopy pole or raised on an oar {{< q "1-22D6" >}}. Additional technical and carriage details alongside EPIRBs and survival-craft VHF appear in [Element 3: Survival Craft Equipment]({{< relref "/element-3/kt-87-survival-craft-equipment-vhf-sarts-epirbs.md" >}}).
+At `9 GHz`, microwave signals travel practically line-of-sight. Dropping a SART into seawater kills the signal completely, and laying it horizontally mismatches polarization. To maximize effective range, hold or mount the SART vertically and **as high as possible** above the water—for example, strapped to a liferaft canopy pole or raised on an oar {{< q "1-22D6" >}}. *(Modern SOLAS vessels may also carry **AIS-SARTs**, which transmit GPS-based AIS locating bursts on VHF rather than replying to 9 GHz radar.)* Additional technical and carriage details alongside EPIRBs and survival-craft VHF appear in [Element 3: Survival Craft Equipment]({{< relref "/element-3/kt-87-survival-craft-equipment-vhf-sarts-epirbs.md" >}}).
 
 ## Quick Exam Checkpoints
 

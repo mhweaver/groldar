@@ -24,7 +24,14 @@ While [Timer - Trigger - Synchronizer Circuits]({{< relref "/element-8/kt-17-tim
 
 ## Inside the Master Timer
 
-The master timing stage in a marine radar is the **synchronizer** {{< q "8-31D2" >}}, also known as the master timer or trigger generator. Before the transmitter fires a pulse or the display begins counting range from zero miles, the timing circuit generates synchronizing pulses for the transmitter system {{< q "8-31D1" >}}. Smooth sine or triangle waves lack abrupt switching edges and would introduce range jitter, so the synchronizer outputs a sharp **pulse or square wave** {{< q "8-31D5" >}} capable of firing SCRs, thyratrons, and digital counters at repeatable instants.
+The master timing stage in a marine radar is the **synchronizer** {{< q "8-31D2" >}}, also known as the master timer or trigger generator. Before the transmitter fires a pulse or the display begins counting range from zero miles, the timing circuit generates synchronizing pulses for the transmitter system {{< q "8-31D1" >}}. Smooth sine or triangle waves lack abrupt switching edges and would introduce range jitter, so the synchronizer outputs a sharp **pulse or square wave** {{< q "8-31D5" >}} capable of firing **SCRs** (solid-state silicon-controlled rectifiers), **thyratrons** (gas-filled switching tubes), and digital counters at repeatable instants.
+
+Each pulse repetition interval (PRI) steps through four synchronized phases:
+
+1. **Trigger (`t = 0`):** The synchronizer emits one sharp reference pulse to both the transmitter and display simultaneously.
+2. **Transmit burst:** The modulator discharges the PFN into the magnetron for a fraction of a microsecond while the TR cell protects the receiver.
+3. **Listen & outward sweep:** An unblanking gate enables the display, the sweep ramp pulls the beam outward at the selected range scale, and range-marker oscillators begin counting from zero miles.
+4. **Retrace & recovery:** After the sweep reaches maximum range, blanking turns the beam off during snap-back while the PFN recharges for the next pulse. *(Switching to a **longer range scale** requires a longer listening window—forcing the timer to lower the **PRF** so echoes arrive before the next transmit pulse fires.)*
 
 ## What the Timer Controls—and What It Doesn't
 

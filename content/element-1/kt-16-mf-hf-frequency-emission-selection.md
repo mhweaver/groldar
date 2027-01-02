@@ -27,7 +27,7 @@ On the medium-frequency (MF) marine band, **`2182 kHz`** serves the same univers
 
 > **Note:** Although certain small passenger vessels must still carry `2670 kHz` capability under **47 CFR § 80.905(a)(2)**, the Coast Guard discontinued its `2670 kHz` weather broadcasts and MF watch on August 1, 2013.
 
-When operating radiotelephony on `2182 kHz`, the mandatory U.S. emission is **`J3E`**—single-sideband, suppressed-carrier telephony (upper sideband) {{< q "1-16C4" >}}. Single sideband packs more intelligible talk power into narrow bandwidth with far less wasted carrier energy than old double-sideband AM (`A3E`). Under **47 CFR § 80.369(a)(1)–(2)**, `H3E` may be used with foreign stations, and `A3E` by portable survival craft or pre-1972 transmitters.
+When operating radiotelephony on `2182 kHz`, the mandatory U.S. emission is **`J3E`**—single-sideband, suppressed-carrier telephony (upper sideband) {{< q "1-16C4" >}}. Single sideband packs more intelligible talk power into narrow bandwidth with far less wasted carrier energy than old double-sideband AM (`A3E`). Under **47 CFR § 80.369(a)(1)–(2)**, `H3E` (SSB full carrier) may be used with foreign stations, and `A3E` by portable survival craft or pre-1972 transmitters.
 
 To hail another ship by voice, normally call on **`2182 kHz` or [VHF Channel 16]({{< relref "/element-1/kt-14-vhf-channel-selection.md" >}})**, unless you know the other vessel maintains a simultaneous watch on a specific intership working frequency {{< q "1-16C1" >}}.
 
@@ -45,6 +45,8 @@ Once you move up into the high-frequency bands to work those paired or simplex c
 - **`ITU Channel 1212`** = `12` (the **12 MHz** band) + `12` (the **12th channel** in that band) {{< q "1-16C5" >}}.
 
 Other bands follow the same pattern (`401` = 4 MHz Ch 1, `824` = 8 MHz Ch 24, `1610` = 16 MHz Ch 10), letting you identify the operating band directly from the channel number.
+
+{{< diagram src="diagrams/e1-kt16/itu-hf-channel-decoder.svg" caption="Figure 1. Decoding ITU Channel 1212 (12 MHz band, channel 12), alongside paired (duplex) public coast-station channels versus simplex ship-to-ship and private coast-station channels." >}}
 
 ## Quick Exam Checkpoints
 

@@ -40,6 +40,7 @@ Every NAVTEX message begins with a four-character header identifying the transmi
 | --- | --- | --- |
 | **`A`** | Navigational warnings | Mandatory (cannot be rejected) |
 | **`B`** | Meteorological warnings | Mandatory (cannot be rejected) |
+| **`C`** | Ice reports | Optional (can be filtered out) |
 | **`D`** | Search and rescue information | Mandatory (cannot be rejected) |
 | **`L`** | Additional navigational warnings | Mandatory (cannot be rejected) |
 | **`E`** | Meteorological forecasts | Optional (can be filtered out) |
@@ -52,6 +53,8 @@ Because a ship does not need routine pilotage bulletins from stations 300 miles 
 NAVTEX runs on medium frequency (`518 kHz`) using low-angle ground-wave propagation over seawater, giving most coastal stations a typical transmitting range of **`200–400 nautical miles`** (360–720 km) {{< q "1-24D6" >}}.
 
 During daylight, the ionosphere's **D-layer** absorbs MF sky waves, confining `518 kHz` neatly to its daytime ground-wave footprint. Once the sun sets, the D-layer dissipates, allowing MF sky waves to bounce off higher ionospheric layers far past the normal horizon. That is why NAVTEX broadcasts typically achieve maximum transmitting range in the **middle of the night** {{< q "1-24D5" >}}. To prevent distant stations from jamming one another after dark, coastal transmitters broadcast in tightly scheduled time-division slots.
+
+{{< diagram src="diagrams/e1-kt24/navtex-propagation-and-header.svg" caption="Figure 1. Daytime 518 kHz ground-wave footprint (200–400 NM) versus nighttime sky-wave skip after D-layer dissipation, paired with the four-character ZCZC B1B2B3B4 NAVTEX header structure." >}}
 
 > **Go deeper:** For emission modes, decoding, and receiver specifics alongside marine weather facsimile, see [Element 3: Weather Fax & NAVTEX]({{< relref "/element-3/kt-88-fax-navtex.md" >}}).
 

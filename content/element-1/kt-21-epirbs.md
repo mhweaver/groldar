@@ -31,10 +31,10 @@ If a vessel goes down too fast for anyone to place a voice `MAYDAY`, the **Emerg
 
 **COSPAS-SARSAT** is the **international satellite-based search and rescue system** that listens continuously around the globe for emergency beacon transmissions {{< q "1-21D5" >}}.
 
-Compared with older analog `121.5 MHz` satellite monitoring, a **406 MHz satellite EPIRB** adds three decisive advantages {{< q "1-21D6" >}}:
+Compared with older analog `121.5 MHz` satellite monitoring—which COSPAS-SARSAT terminated in **February 2009** because of high false-alarm rates and coarse location accuracy—a **406 MHz satellite EPIRB** adds three decisive advantages {{< q "1-21D6" >}}:
 
 1. Full compatibility with **COSPAS-SARSAT satellites** and GMDSS regulations.
-2. **Fast, accurate alerting** and locating so the Coast Guard and rescue authorities can dispatch help quickly.
+2. **Fast, accurate alerting** and locating (via Doppler shift, tightened to tens of meters on GPS-equipped models) so the Coast Guard and rescue authorities can dispatch help quickly.
 3. A **digitally encoded message** containing the ship's unique identity (hex ID / MMSI) and nationality, letting rescuers look up registration details and emergency contacts immediately.
 
 Modern 406 MHz EPIRBs also include a low-power `121.5 MHz` homing transmitter so aircraft and rescue vessels can close the final miles. For RF specifications and carriage rules alongside companion survival gear, see [Element 3: Survival Craft Equipment]({{< relref "/element-3/kt-87-survival-craft-equipment-vhf-sarts-epirbs.md" >}}).

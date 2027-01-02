@@ -37,6 +37,8 @@ Two convenience modes help keep tabs on multiple channels without giving up your
 - **Dual Watch (`DW`):** Lets you listen on any **selected working channel** while periodically sampling **Channel 16** so you do not miss distress or calling traffic {{< q "1-13C3" >}}. It does not monitor Channel 70 DSC through the voice audio path; a separate dedicated DSC receiver guards Channel 70 continuously.
 - **Scan:** **Sequentially scans** all or selected VHF channels, stopping whenever squelch breaks on an active transmission {{< q "1-13C5" >}}.
 
+{{< diagram src="diagrams/e1-kt13/vhf-front-panel-controls.svg" caption="Figure 1. Annotated marine VHF-FM front panel showing squelch, 1W/25W power reduction, INT/USA channel-plan selector, Dual Watch, Scan, Channel 16 quick key, and the separate dedicated DSC Channel 70 receiver." >}}
+
 ## Why Safety and VTS Use Simplex
 
 In **duplex** mode, two stations transmit and receive on different frequencies, so nearby ships listening on the shore station's frequency hear only one half of the conversation. By contrast, in **simplex** mode every station transmits and receives on the exact same frequency. That is why all VHF Distress, Urgency, Safety, and VTS traffic calls must operate in **simplex** mode: so vessels not directly participating can **hear both sides** of the exchange {{< q "1-13C6" >}}. Full situational awareness prevents another ship from accidentally keying over a vessel in distress—and tells nearby mariners immediately if help is already on the way.

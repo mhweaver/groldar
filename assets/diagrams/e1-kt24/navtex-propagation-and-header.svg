@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-label="NAVTEX 518 kHz Propagation and Header Anatomy" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>NAVTEX 518 kHz Propagation and Header Anatomy</title>
+  <desc>Comparison of daytime ground-wave NAVTEX coverage (200 to 400 NM) and nighttime sky-wave extension when D-layer absorption vanishes, alongside the 4-character ZCZC B1B2B3B4 header structure.</desc>
+
+  <defs>
+    <marker id="e1k24-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e1k24-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e1k24-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e1k24-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="340" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">NAVTEX 518 kHz Propagation &amp; Message Header Anatomy</text>
+  <text x="28" y="54" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Daytime ground-wave footprint (200–400 NM) vs. nighttime sky-wave extension after D-layer dissipation</text>
+  <rect x="24" y="72" width="488" height="244" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">1. Day vs. Night Propagation on 518 kHz</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Coastal transmitters share scheduled time slots to avoid night interference</text>
+  <path d="M 48 258 Q 268 232 488 258" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2.5"/>
+  <line x1="76" y1="254" x2="76" y2="210" stroke="var(--svg-core-stroke, #475569)" stroke-width="2.4"/>
+  <text x="76" y="274" font-size="9.6" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">TX</text>
+  <path d="M 62 178 Q 268 156 474 178" fill="none" stroke="var(--svg-amber, #b45309)" stroke-width="6" stroke-opacity="0.32"/>
+  <text x="165" y="162" font-size="9.4" font-weight="600" fill="var(--svg-amber, #b45309)" text-anchor="middle">D-layer (daytime: absorbs sky wave)</text>
+  <path d="M 76 226 Q 175 212 276 244" fill="none" stroke="var(--svg-teal, #0d7a6f)" stroke-width="2.2" marker-end="url(#e1k24-arr-teal)"/>
+  <text x="220" y="224" font-size="9.6" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">Ground wave: ~200–400 NM</text>
+  <path d="M 62 134 Q 268 112 474 134" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="364" y="118" font-size="9.4" font-weight="600" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Night: D-layer vanishes → sky-wave skip</text>
+  <path d="M 76 212 Q 270 112 456 248" fill="none" stroke="var(--svg-accent, #0f4c81)" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#e1k24-arr-accent)"/>
+  <text x="456" y="274" font-size="9.2" font-weight="400" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Far beyond</text>
+  <text x="456" y="286" font-size="9.2" font-weight="400" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">horizon</text>
+  <text x="276" y="298" font-size="9.8" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Max range occurs in the middle of the night</text>
+  <rect x="528" y="72" width="328" height="244" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="544" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">2. Four-Character Header (ZCZC B1B2B3B4)</text>
+  <text x="544" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">Example: ZCZC GA14</text>
+  <rect x="556" y="138" width="54" height="44" rx="6" fill="var(--svg-core, #cbd5e1)" fill-opacity="0.25" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.4"/>
+  <text x="583" y="166" font-size="12" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">ZCZC</text>
+  <rect x="622" y="138" width="46" height="44" rx="6" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.14" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="645" y="167" font-size="18" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">G</text>
+  <text x="645" y="198" font-size="9.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B1</text>
+  <rect x="678" y="138" width="46" height="44" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.14" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="701" y="167" font-size="18" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">A</text>
+  <text x="701" y="198" font-size="9.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B2</text>
+  <rect x="734" y="138" width="90" height="44" rx="6" fill="var(--svg-amber, #b45309)" fill-opacity="0.14" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="779" y="167" font-size="18" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">14</text>
+  <text x="779" y="198" font-size="9.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">B3 B4</text>
+  <text x="556" y="226" font-size="10" font-weight="400" fill="var(--svg-accent, #0f4c81)" text-anchor="start">B1 — Transmitting station ID (filterable)</text>
+  <text x="556" y="247" font-size="10" font-weight="400" fill="var(--svg-teal, #0d7a6f)" text-anchor="start">B2 — Subject category (A, B, D, L mandatory)</text>
+  <text x="556" y="268" font-size="10" font-weight="400" fill="var(--svg-amber, #b45309)" text-anchor="start">B3B4 — Serial number (00–99; skips dupes)</text>
+  <text x="556" y="294" font-size="9.4" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Note: 518 kHz = English · 490 kHz = national</text>
+</svg>

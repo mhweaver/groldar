@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" role="img" aria-label="Small Passenger Vessel Offshore Radio Tiers and Power Limits" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Small Passenger Vessel Offshore Radio Tiers and Power Limits</title>
+  <desc>Distance tiers from nearest land comparing VHF-only coastal range (0 to 20 NM), current 47 CFR 80.905 MF tier (20 to 100 NM), and legacy 2009 pool tier (20 to 150 NM), with VHF 25 W ceiling and MF 60 W PEP floor.</desc>
+
+  <defs>
+    <marker id="e1k01-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e1k01-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e1k01-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e1k01-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="330" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Small Passenger Vessel Offshore Radio Tiers &amp; Power Limits</text>
+  <text x="28" y="54" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">Comparing legacy 2009 FCC Subpart S bands with current 47 CFR § 80.905 distance tiers (VHF ≤ 25 W, MF ≥ 60 W PEP)</text>
+  <rect x="24" y="72" width="832" height="168" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Distance From Nearest Land (Nautical Miles)</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">All U.S. commercial marine transmitters must carry FCC Part 80 certification (§ 80.203)</text>
+  <path d="M 48 198 L 48 160 L 82 146 L 106 168 L 106 198 Z" fill="var(--svg-core, #cbd5e1)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.5"/>
+  <text x="77" y="216" font-size="10" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Shore</text>
+  <line x1="106" y1="198" x2="834" y2="198" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.6"/>
+  <rect x="112" y="138" width="160" height="52" rx="6" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.14" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="192" y="159" font-size="12" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">0–20 NM</text>
+  <text x="192" y="176" font-size="10" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">VHF-FM (F3E) ≤ 25 W</text>
+  <text x="192" y="216" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">20 NM</text>
+  <rect x="280" y="138" width="246" height="52" rx="6" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.12" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="403" y="158" font-size="10.8" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Current § 80.905: 20–100 NM</text>
+  <text x="403" y="175" font-size="10" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Add MF-HF SSB (≥ 60 W PEP)</text>
+  <text x="526" y="216" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">100 NM</text>
+  <rect x="526" y="138" width="122" height="52" rx="6" fill="var(--svg-amber, #b45309)" fill-opacity="0.12" stroke="var(--svg-amber, #b45309)" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="587" y="158" font-size="10.2" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">2009 Pool Tier</text>
+  <text x="587" y="175" font-size="9.5" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">extends to 150 NM</text>
+  <text x="648" y="216" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">150 NM</text>
+  <rect x="656" y="138" width="174" height="52" rx="6" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-core-stroke, #475569)" stroke-width="1.5"/>
+  <text x="743" y="158" font-size="10.2" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Beyond 100 / 200 NM</text>
+  <text x="743" y="175" font-size="9.5" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle">Long-range GMDSS / Sat</text>
+  <text x="792" y="216" font-size="9.6" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">200+ NM</text>
+  <rect x="24" y="254" width="266" height="54" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.4"/>
+  <text x="157" y="275" font-size="11" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">VHF Carrier Ceiling</text>
+  <text x="157" y="293" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Max 25 W (1 W harbor reduction)</text>
+  <rect x="307" y="254" width="266" height="54" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="440" y="275" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Compulsory MF SSB Floor</text>
+  <text x="440" y="293" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Min 60 W PEP (J3E on 2182 kHz)</text>
+  <rect x="590" y="254" width="266" height="54" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.4"/>
+  <text x="723" y="275" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">DSC Controller Role</text>
+  <text x="723" y="293" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Automated MMSI distress &amp; selective calls</text>
+</svg>

@@ -20,6 +20,8 @@ sources:
   - "47 CFR § 80.329 — Safety signals and messages (eCFR)"
 ---
 
+Beneath [Distress (`MAYDAY`)]({{< relref "/element-1/kt-10-distress-communications.md" >}}), maritime radio reserves **Urgency (`PAN-PAN`)** and **Safety (`SECURITE`)** so urgent medical needs and navigational warnings clear the air without falsely triggering full distress procedures. This chapter covers when each signal applies, who may authorize it, and how it ranks against routine traffic.
+
 ## Why Maritime Radio Needs Two Tiers Below `MAYDAY`
 
 Not every serious situation at sea involves a sinking hull or imminent loss of life. Calling `MAYDAY` for a broken propeller shaft or a gale warning would drown out vessels truly fighting to stay afloat. Maritime rules therefore define two distinct priority tiers beneath [Distress (`MAYDAY`)]({{< relref "/element-1/kt-10-distress-communications.md" >}}): **Urgency (`PAN-PAN`)** and **Safety (`SECURITE`)**.

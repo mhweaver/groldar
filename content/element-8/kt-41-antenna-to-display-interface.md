@@ -32,6 +32,9 @@ The classic **synchro** operates as a brushless rotary transformer whose rotor s
 
 Because fixed-yoke PPIs and digital raster or LCD displays require orthogonal **X ($\cos\theta$)** and **Y ($\sin\theta$)** coordinate signals rather than three-phase $120^\circ$ voltages, modern marine radars standardized on **resolvers** and optical shaft encoders. Among these devices, **resolvers** are the most common antenna position indicators in modern radars {{< q "8-41E3" >}}. Resolving an angle $\theta$ into orthogonal $X = R \cos\theta$ and $Y = R \sin\theta$ components requires two stationary outputs in quadrature, so a basic resolver contains one rotor winding and two stator windings **90 degrees apart** {{< q "8-41E4" >}}.
 
+### Digital Bearing Pickup: Optical Shaft Encoders
+Most current solid-state and LCD radar pedestals generate digital bearing directly with an **optical encoder**: a slotted code wheel mounted on the scanner shaft rotates between an LED light source and a photodetector, producing a stream of fine **azimuth change pulses (ACP)** (typically 1,024–4,096 per revolution) plus a single **azimuth reset pulse (ARP)** each time the scanner crosses dead ahead (`000°`). Counting ACPs from each ARP gives the display processor exact digital bearing with zero analog phase drift.
+
 {{< diagram src="diagrams/e8-kt41/synchro-resolver-and-optical-encoder.svg" caption="Antenna-to-display bearing interfaces: 3-phase synchro (8-41E1, E2, E5), modern 2-phase 90° resolver (8-41E3, E4), and optical encoder (8-41E6)." >}}
 
 ## Quick Exam Checkpoints

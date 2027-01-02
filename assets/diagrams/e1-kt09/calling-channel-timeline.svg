@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 310" width="880" height="310" role="img" aria-label="Calling-Channel Timing Timeline" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Calling-Channel Timing Timeline</title>
+  <desc>Four-step voice calling timeline on 2182 kHz and VHF Channel 16: monitor first, call 30 seconds or less, wait at least 2 minutes if unanswered, and switch immediately to a working frequency upon reply.</desc>
+
+  <defs>
+    <marker id="e1k09-arr-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-accent, #0f4c81)"/>
+    </marker>
+    <marker id="e1k09-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-teal, #0d7a6f)"/>
+    </marker>
+    <marker id="e1k09-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-amber, #b45309)"/>
+    </marker>
+    <marker id="e1k09-arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--svg-red, #b91c1c)"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="310" rx="10" fill="var(--svg-bg, #f8fafd)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="var(--svg-ink, #1b2430)" text-anchor="start">Calling-Channel Procedure Timeline (2182 kHz &amp; VHF Ch 16)</text>
+  <text x="28" y="54" font-size="11" font-weight="400" fill="var(--svg-muted, #526277)" text-anchor="start">47 CFR § 80.92, § 80.102, § 80.116 &amp; § 80.101 timing rules for keeping shared distress/calling channels clear</text>
+  <rect x="24" y="72" width="832" height="146" rx="8" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-grid, #dce4ef)" stroke-width="1.2"/>
+  <text x="40" y="96" font-size="13.5" font-weight="700" fill="var(--svg-ink, #1b2430)">Preliminary Voice Call Sequence</text>
+  <text x="40" y="113" font-size="11.5" fill="var(--svg-muted, #526277)">For routine coast-station calls, initiate directly on a ship-to-shore working frequency</text>
+  <rect x="44" y="130" width="142" height="62" rx="7" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.12" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="115" y="155" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">1. Monitor First</text>
+  <text x="115" y="173" font-size="9.8" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Verify channel clear</text>
+  <line x1="186" y1="161" x2="216" y2="161" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.8" marker-end="url(#e1k09-arr-teal)"/>
+  <rect x="220" y="130" width="166" height="62" rx="7" fill="var(--svg-accent, #0f4c81)" fill-opacity="0.12" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.6"/>
+  <text x="303" y="155" font-size="11.5" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">2. Preliminary Call</text>
+  <text x="303" y="173" font-size="9.8" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">30 seconds or less</text>
+  <line x1="386" y1="161" x2="416" y2="161" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.8" marker-end="url(#e1k09-arr-accent)"/>
+  <rect x="420" y="130" width="182" height="62" rx="7" fill="var(--svg-amber, #b45309)" fill-opacity="0.12" stroke="var(--svg-amber, #b45309)" stroke-width="1.6"/>
+  <text x="511" y="155" font-size="11.5" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">3. If No Reply: Wait</text>
+  <text x="511" y="173" font-size="9.8" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">At least 2 minutes</text>
+  <line x1="602" y1="161" x2="632" y2="161" stroke="var(--svg-amber, #b45309)" stroke-width="1.8" marker-end="url(#e1k09-arr-amber)"/>
+  <rect x="636" y="130" width="198" height="62" rx="7" fill="var(--svg-teal, #0d7a6f)" fill-opacity="0.14" stroke="var(--svg-teal, #0d7a6f)" stroke-width="1.6"/>
+  <text x="735" y="155" font-size="11.5" font-weight="700" fill="var(--svg-teal, #0d7a6f)" text-anchor="middle">4. On Reply: Switch</text>
+  <text x="735" y="173" font-size="9.8" font-weight="600" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Authorized working freq</text>
+  <rect x="24" y="232" width="268" height="56" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-accent, #0f4c81)" stroke-width="1.4"/>
+  <text x="158" y="253" font-size="11" font-weight="700" fill="var(--svg-accent, #0f4c81)" text-anchor="middle">Station Identification (§ 80.102)</text>
+  <text x="158" y="272" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Beginning, end, and every 15 min</text>
+  <rect x="306" y="232" width="268" height="56" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-amber, #b45309)" stroke-width="1.4"/>
+  <text x="440" y="253" font-size="11" font-weight="700" fill="var(--svg-amber, #b45309)" text-anchor="middle">On-Air Test Limit (§ 80.101)</text>
+  <text x="440" y="272" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">Max 10 s in any 5-min period (KT 17)</text>
+  <rect x="588" y="232" width="268" height="56" rx="7" fill="var(--svg-surface, #ffffff)" stroke="var(--svg-red, #b91c1c)" stroke-width="1.4"/>
+  <text x="722" y="253" font-size="11" font-weight="700" fill="var(--svg-red, #b91c1c)" text-anchor="middle">Coast Station Protection</text>
+  <text x="722" y="272" font-size="10" font-weight="400" fill="var(--svg-ink, #1b2430)" text-anchor="middle">May interfere only in distress</text>
+</svg>

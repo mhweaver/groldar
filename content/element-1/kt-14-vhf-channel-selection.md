@@ -36,7 +36,7 @@ Each channel in the 156–162 MHz maritime VHF band has a dedicated job so emerg
 
 ## Aircraft vs. Marine Distress Modes
 
-Search-and-rescue operations frequently pair surface vessels with spotter planes and helicopters, so mariners should know how aviation emergency frequencies differ from the marine VHF band. Marine radios use **FM voice (`F3E`/`G3E`)**, whereas civil aircraft distress communications operate on **`121.500 MHz`** using **double-sideband AM voice (`A3E`)**, not FM {{< q "1-14C2" >}}. Military aircraft use `243.000 MHz` (also `A3E`), while marine Channel 70 (`156.525 MHz`) carries digital DSC using `G2B` under **47 CFR § 80.207(d)** rather than aviation voice.
+Search-and-rescue operations frequently pair surface vessels with spotter planes and helicopters, so mariners should know how aviation emergency frequencies differ from the marine VHF band. Marine radios use **FM voice (`F3E`, frequency modulation, or `G3E`, phase modulation/indirect FM)**, whereas civil aircraft distress communications operate on **`121.500 MHz`** using **double-sideband AM voice (`A3E`)**, not FM {{< q "1-14C2" >}}. Military aircraft use `243.000 MHz` (also `A3E`), while marine Channel 70 (`156.525 MHz`) carries digital DSC using **`G2B`** (phase-modulated digital subcarrier) under **47 CFR § 80.207(d)** rather than aviation voice.
 
 ## Quick Exam Checkpoints
 

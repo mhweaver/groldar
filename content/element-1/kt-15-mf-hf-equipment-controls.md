@@ -48,6 +48,8 @@ Because MF and HF sky waves carry thousands of miles across oceans, running full
 
 Finally, because single-sideband (`J3E`) omits the carrier, even a small frequency offset between two stations turns speech into a high-pitched squeal or muddy bass. Use the **RIT (Receiver Incremental Tuning)** or **Clarifier** knob to fine-tune the **receive frequency only** {{< q "1-15C6" >}}, clearing up the incoming voice without drifting your own transmit frequency off channel.
 
+{{< diagram src="diagrams/e1-kt15/mf-hf-modes-and-rit.svg" caption="Figure 1. MF/HF emission selection (J3E voice, F1B/J2B telex, SSB + FEC traffic lists), receive-only RIT/Clarifier tuning, and the six simplex distress bands (2, 4, 6, 8, 12, and 16 MHz)." >}}
+
 > **Go deeper:** For the protocol details of ARQ, FEC, and SFEC error correction, see [Element 3 MF-HF, SSB-SITOR]({{< relref "/element-3/kt-86-mf-hf-ssb-sitor.md" >}}).
 
 ## Quick Exam Checkpoints
